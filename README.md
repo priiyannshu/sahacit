@@ -1,5 +1,8 @@
 # sahacit — Symbiotic Cognition (सहचित्)
 
+> **Pending rescue branch (`s1-rescue-2026-12-19`):** Uncommitted `s1` edits (`AGENTS.md`, `docs/`, `library/`, `printed/`, `web/` source excluding `node_modules`/`dist`, `tests/`, `start.sh`, `jupyter_server_config.py`, `rename.md`) were saved to branch `s1-rescue-2026-12-19` during the Dec 19, 2026 `s1` NVMe cleanse. Review and merge/drop before starting new work here.
+
+
 A personalized, print-first cognitive preparation system built to ace **UPSC Civil Services & Forest Services Prelims on 23 May 2027**, combining AI preparation, physical printing, and structured daily logging.
 
 ## Leading Philosophy
