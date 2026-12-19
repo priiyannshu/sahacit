@@ -1,0 +1,84 @@
+{
+  "id": "gst-council",
+  "order": 17,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1c",
+  "verified_by": "verifier-1c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Art. 279A (inserted by 101st Amendment Act, 2016; notified 12 Sep 2016; Council constituted 15 Sep 2016), read with Art. 246A, 269A, 366(12A)/(26B); 56th Meeting (3 Sep 2025) & GSTAT launch (24 Sep 2025); Health Security se National Security Cess Act, 2025 & Central Excise (Amendment) Act, 2025 (w.e.f. 1 Feb 2026); 57th Meeting (8 Oct 2026).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-279a/",
+        "https://gstcouncil.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified 56th GST Council (3 Sep 2025), GSTAT launch (24 Sep 2025), and 57th GST Council (8 Oct 2026) via PIB/gstcouncil.gov.in; updated Compensation Cess transition (removed on general goods 22 Sep 2025; Nil on tobacco/pan masala w.e.f. 1 Feb 2026, replaced by HSNS Cess Act 2025 & Central Excise Amendment Act 2025 ahead of 31 Mar 2026 sunset)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 279A; GST Council Secretariat, New Delhi (Union Revenue Secretary as ex-officio Secretary to GST Council).",
+      "sources": [
+        "https://gstcouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 279A(2)–(3) & Art. 366(26B): Union Finance Minister (Chair), Union MoS Revenue/Finance, 1 Minister nominated by each State Govt (incl. Delhi, Puducherry, J&K UTs with Legislature); Vice-Chair chosen by State Ministers from amongst themselves.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-279a/",
+        "https://gstcouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 279A(1)–(3) (ex-officio Union Ministers + State Government nominations + State-elected Vice-Chairperson).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-279a/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 279A(2)–(3) (permanent Council; individual membership coterminous with Ministerial portfolio / State nomination).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-279a/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 279A (no separate salary or removal mechanism; ministerial office-holders; Secretariat funded via Dept. of Revenue).",
+      "sources": [
+        "https://gstcouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 279A(4)–(11) (Quorum 50%; >=3/4th weighted majority: Union 1/3rd, States 2/3rd; 11 special category States; 5 petroleum exclusions pending date; Art. 366(12A) alcohol exclusion; Art. 279A(10) vacancy saving; Art. 279A(11) dispute mechanism); GSTAT launched 24 Sep 2025; HSNS Cess & Central Excise transition (1 Feb 2026).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-279a/",
+        "https://gstcouncil.gov.in/",
+        "https://gstat.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated tobacco/pan masala regime to specify 40% GST + revised Central Excise / capacity-based HSNS Cess replacing GST Compensation Cess w.e.f. 1 Feb 2026."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Kelkar Task Force (2002); Empowered Committee of State Finance Ministers; Union of India v. Mohit Minerals Pvt. Ltd. (2022) (non-binding persuasive Art. 279A recommendations under Art. 246A cooperative federalism).",
+      "sources": [
+        "https://indiankanoon.org/doc/127147640/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

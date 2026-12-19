@@ -1,0 +1,82 @@
+{
+  "id": "central-vigilance-commission",
+  "order": 27,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2a",
+  "verified_by": "verifier-2a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Central Vigilance Commission Act, 2003 (Act No. 45 of 2003, assented 11 Sep 2003; est. 11 Feb 1964 by MHA Resolution, 1998 Ordinance); amended by Lokpal Act, 2013 (Secs. 8A–8B) & CVC (Amendment) Act, 2021 (Act No. 46 of 2021, Sec. 25(d) ED Director extensions).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cvc.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 2003 Act and 2021 Amendment Act No. 46 of 2021."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Independent Statutory Body (Administrative liaison: Ministry of Personnel, Public Grievances and Pensions — DoPT under GoI Allocation of Business Rules, 1961); HQ Satarkta Bhawan, New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://cvc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "DoPT is administrative liaison ministry."
+    },
+    "composition_and_eligibility": {
+      "citation": "CVC Act, 2003 Sec. 3(2)–(3) (1 CVC + max 2 VCs; two eligibility categories with proviso that not more than 2 of the 3 can come from the same category).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cvc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 3(3) category cap proviso."
+    },
+    "selection_and_appointment": {
+      "citation": "CVC Act, 2003 Sec. 4(1)–(2): President appoints by warrant on recommendation of PM (Chair) + Home Minister + LoP in LS (or leader of single largest opposition group in LS).",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Vacancy in committee does not invalidate appointment (Sec. 4(2))."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "CVC Act, 2003 Sec. 5(1)–(2) (4 years or 65 years age; no reappointment; 4-yr combined VC+CVC cap) & Sec. 5(6) (barred from diplomatic/UT/warrant office or any Union/State office of profit).",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 4-yr term and Sec. 5(6) post-retirement bar."
+    },
+    "removal_and_salary": {
+      "citation": "CVC Act, 2003 Sec. 5(7) (CVC = UPSC Chair salary; VC = UPSC Member salary; voted budget) & Sec. 6 (President removes after SC inquiry for proved misbehaviour/incapacity, or directly for insolvency/moral turpitude/paid employment/infirmity/conflict of interest).",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 5(7) and Sec. 6(1)–(3)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "CVC Act, 2003 Secs. 8, 8A–8B, 11 (Civil Court powers), 14 (Annual Report to President/Parliament), 17(3) proviso (reasons in writing if advice rejected), & Sec. 25 (ED Director 5-member panel + 2+1+1+1 max 5-yr term); DSPE Act Sec. 4C (SP+ CBI panel).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cvc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "CVC supervises CBI strictly for PC Act offences (Sec. 8(1)(a)); ED Director selected by Sec. 25(a) 5-member CVC-chaired panel."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Santhanam Committee (1962–64); Vineet Narain v. UoI (1997); Centre for PIL v. UoI (2011); Dr. Jaya Thakur v. UoI (2023).",
+      "sources": [
+        "https://indiankanoon.org/",
+        "https://www.scobserver.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified Jaya Thakur (July 2023) struck down the individual post-2021 ED Director extensions (Nov 2021 & Nov 2022) as violating Common Cause mandamus, while upholding the 2021 CVC/DSPE amendments prospectively; aligned twin_comparison Selection Panel text."
+    }
+  },
+  "unresolved_flags": []
+}

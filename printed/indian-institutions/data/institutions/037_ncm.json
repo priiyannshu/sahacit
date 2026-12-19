@@ -1,0 +1,96 @@
+{
+  "id": "ncm",
+  "order": 37,
+  "part": 2,
+  "name": "National Commission for Minorities",
+  "acronym": "NCM",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "National Commission for Minorities Act, 1992 (Act No. 19 of 1992, assented 17 May 1992; first statutory Commission constituted May 1993). Under Sec. 2(c), 'minority' means a community notified by the Central Government.",
+    "key_amendments": "Central Govt Notifications under Sec. 2(c): 23 Oct 1993 notified 5 religious communities (Muslims, Christians, Sikhs, Buddhists, Zoroastrians/Parsis); 27 Jan 2014 notified Jains as the 6th national minority community. NCM Act, 1992 was amended by NCM (Amendment) Act, 1995 (Act No. 41 of 1995, enacted 8 Sep 1995, w.e.f. 18 Sep 1995: added Vice-Chairperson in Sec. 3(2) & amended Sec. 2(b) to include Vice-Chairperson within 'Member').",
+    "nodal_ministry": "Ministry of Minority Affairs (carved out in Jan 2006; earlier Ministry of Social Justice & Empowerment / Welfare)",
+    "established_year": "1993 (statutory body under 1992 Act; preceded by non-statutory Minorities Commission created Jan 1978)",
+    "headquarters": "New Delhi (Lok Nayak Bhavan)",
+    "essential_summary": "Statutory body monitoring constitutional and legislative safeguards for India's 6 Central-notified religious minority communities, inquiring into complaints with civil court powers and recommending socio-economic and educational protections."
+  },
+  "composition": {
+    "chairperson": "Chairperson nominated by the Central Government from amongst persons of eminence, ability and integrity (must belong to one of the notified minority communities under Sec. 3(2) proviso).",
+    "members": "Total 7 members (Sec. 3(2)): 1 Chairperson + 1 Vice-Chairperson + 5 Members, all nominated by Central Govt. Proviso to Sec. 3(2): five Members including the Chairperson MUST be from amongst the minority communities.",
+    "eligibility_rules": "Sec. 3(2): Persons of eminence, ability, and integrity; at least 5 of the 7 (including Chairperson) must belong to notified minority communities. Act prescribes NO fixed judicial, educational, or age qualification.",
+    "internal_wings": "Commission Secretariat headed by Secretary (Civil Servant) with Research, Complaints, Media & Administration divisions; coordinates with State Minorities Commissions."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Minority Affairs) by nomination under Sec. 3(2)",
+    "selection_committee": "No independent statutory Selection Committee; Central Government nominates directly.",
+    "selection_short": "Central Govt nomination (no statutory selection panel)",
+    "tenure": "3 years from the date of assuming office (Sec. 4(1))",
+    "age_limit": "NO upper or lower age limit prescribed in the 1992 Act",
+    "reappointment_and_post_retirement": "Act is silent on reappointment (no statutory bar against re-nomination) and imposes NO post-retirement government employment bar.",
+    "reappointment_short": "Act silent (re-nomination not barred); no post-ret. bar",
+    "resignation_to": "Central Government in writing under own hand (Sec. 4(2))",
+    "removal_procedure": "Central Government SHALL remove Chairperson or any Member under Sec. 4(3)(a)–(f) if that person: (a) becomes an undischarged insolvent; (b) is convicted & sentenced to imprisonment for an offence involving moral turpitude; (c) becomes of unsound mind declared by a competent court; (d) refuses to act or becomes incapable of acting; (e) is absent from 3 consecutive meetings without leave; or (f) has abused position detrimentally to minority/public interest (reasonable opportunity of being heard mandatory under proviso to clause (f)).",
+    "removal_short": "Central Govt mandatory removal on 6 Sec. 4(3) grounds",
+    "funding_and_salary": "Central Government grants after Parliamentary appropriation (Sec. 10); CAG audits accounts (Sec. 11). Salaries & allowances governed by NCM (Salaries & Allowances and Conditions of Service of Chairperson and Members) Rules, 1995 (Rule 11 aligns residuary terms with Secretary to GoI; Rule 10 enables special-status orders—under executive orders, Chairperson holds Union Cabinet Minister rank, Vice-Chairperson holds Minister of State rank, and Members hold Secretary to GoI rank)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Evaluate & Monitor Safeguards (Sec. 9(1)(a)–(c))",
+        "text": "Evaluates progress of minority development under Union and States; monitors constitutional & statutory safeguards; recommends effective implementation steps to Centre and States."
+      },
+      {
+        "label": "Complaint Inquiry & Studies (Sec. 9(1)(d)–(f))",
+        "text": "Inquires into specific complaints of deprivation of minority rights/safeguards; commissions studies on discrimination & socio-economic/educational problems; submits periodical/special reports to Central Govt."
+      }
+    ],
+    "power_nature": "Statutory Recommendatory & Investigative Body (recommendations are advisory, NOT binding on Central/State Governments).",
+    "special_powers": "Under Sec. 9(4), while performing functions under Sec. 9(1)(a) (evaluating minority development), Sec. 9(1)(b) (monitoring safeguards), and Sec. 9(1)(d) (looking into specific complaints), NCM exercises Civil Court powers under CPC 1908 (summoning & examining on oath, discovery/production of documents, affidavits, requisitioning public records, issuing commissions).",
+    "jurisdiction_limits_and_exclusions": "Covers ONLY Central-notified religious minorities under Sec. 2(c) (6 communities); does NOT notify communities itself (power vests in Central Govt); cannot enforce binding orders or award compensation; linguistic minorities fall separately under Special Officer (Art. 350B).",
+    "reporting_chain": "Submits Annual & Special Reports to Central Government (Sec. 12), which lays them before each House of Parliament with an Action Taken Memorandum & reasons for non-acceptance (Sec. 13).",
+    "appellate_pathway": "NCM issues non-binding recommendations (no statutory appellate tribunal); aggrieved parties pursue Writ jurisdiction in High Courts (Art. 226) or Supreme Court (Art. 32)."
+  },
+  "genesis": {
+    "founding_committee": "Ministry of Home Affairs Executive Resolution (Jan 1978) first created a non-statutory Minorities Commission; given statutory footing by NCM Act, 1992.",
+    "landmark_cases": [
+      {
+        "label": "T.M.A. Pai Foundation v. State of Karnataka (2002, 11-Judge)",
+        "text": "Held that for Art. 30 minority educational institution rights, both linguistic and religious minorities must be determined State-wise (with the State as the unit), not on an all-India basis."
+      },
+      {
+        "label": "Bal Patil v. Union of India (2005)",
+        "text": "SC declined to issue mandamus compelling Central Govt to notify Jains under Sec. 2(c), reiterating T.M.A. Pai's State-as-unit principle and cautioning against proliferation of national minority notifications (Central Govt later notified Jains on 27 Jan 2014)."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Constitutional vs Statutory Trap",
+        "text": "NCM is a STATUTORY body (NCM Act, 1992)—NOT a Constitutional body (unlike Special Officer for Linguistic Minorities under Art. 350B or NCSC/NCST/NCBC under Arts. 338/338A/338B)!"
+      },
+      {
+        "label": "Who Defines & Notifies Minorities Trap",
+        "text": "The Constitution mentions 'minorities' (Arts. 29, 30, 350A, 350B) WITHOUT defining the term. NCM itself CANNOT notify a minority community; ONLY the Central Government notifies communities under Sec. 2(c) (6 religious communities: Muslims, Christians, Sikhs, Buddhists, Parsis, Jains)."
+      },
+      {
+        "label": "5-of-7 Minority Quota & Age Silence Trap",
+        "text": "Not all 7 members must be from minorities: Sec. 3(2) proviso requires at least 5 Members INCLUDING the Chairperson to belong to notified minority communities. Further, the 1992 Act prescribes NO upper age limit (only a 3-year term)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "National Commission for Minorities (NCM)", "Special Officer for Linguistic Minorities (CLM)"],
+      "rows": [
+        ["Legal Status", "Statutory (NCM Act, 1992)", "Constitutional (Art. 350B via 7th Amend. 1956)"],
+        ["Scope", "6 Central-notified religious minorities (Sec. 2(c))", "Linguistic minorities across all States/UTs"],
+        ["Structure", "7-member body (Chair + VC + 5 Members)", "Single Constitutional Officer (assisted by Regional Offices)"],
+        ["Civil Court Powers", "YES (Sec. 9(4) for Sec. 9(1)(a), (b) & (d) functions)", "NO (investigates & reports only)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Minorities Commissions (constituted by State statutes or executive orders in several States; reports relating to States are forwarded to State Govts).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NCM Act 1992 (as amended 1995); Arts. 29 & 30; PM's 15-Point Programme; MSDP / PMJVK; Special Officer for Linguistic Minorities (#38); NCSC/NCST/NCBC (#32–34)."
+  }
+}

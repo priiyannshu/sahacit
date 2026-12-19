@@ -1,0 +1,78 @@
+{
+  "id": "fifth-and-sixth-schedule-councils",
+  "order": 15,
+  "part": 1,
+  "name": "Fifth Schedule TAC & Sixth Schedule Autonomous District Councils",
+  "acronym": "TAC / ADC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Article 244(1) & Fifth Schedule (Scheduled Areas & Tribes Advisory Councils — 10 States); Article 244(2), Article 275(1) & Sixth Schedule (Tribal Areas & 10 Autonomous District Councils across 4 States: Assam, Meghalaya, Tripura, Mizoram).",
+    "key_amendments": "Para 21 (5th Sch.) & Para 21 (6th Sch.): Parliament may amend either Schedule by ORDINARY LEGISLATION (NOT deemed Art. 368 constitutional amendment!). 49th Amend. (1984: added Tripura to 6th Sch.); 1988 Act (Mizoram ADCs); Sixth Schedule (Amendment) Act, 2003 (expanded Bodoland Territorial Council [BTC] to max 46 members).",
+    "nodal_ministry": "Ministry of Tribal Affairs (Fifth Schedule / PESA policy); Ministry of Home Affairs (Sixth Schedule constitutional administration & Assam/NE matters)",
+    "established_year": "1950 (26 Jan — original Schedules V & VI); 1984 (Tripura TTAADC); 2003 (BTC 46-seat expansion)",
+    "headquarters": "State Capitals (10 Fifth Schedule TACs) & 10 ADC HQs (Assam: Kokrajhar, Diphu, Haflong; Meghalaya: Shillong, Jowai, Tura; Tripura: Khumulwng; Mizoram: Kamalanagar, Lawngtlai, Siaha)",
+    "essential_summary": "Asymmetric constitutional tribal governance: Fifth Schedule relies on Governor's regulatory powers advised by a Tribes Advisory Council (TAC), whereas Sixth Schedule creates quasi-autonomous legislative, executive, and judicial District Councils (ADCs) in 4 North-Eastern States."
+  },
+  "composition": {
+    "chairperson": "TAC: Chairperson regulated by Governor's rules (conventionally Chief Minister or Tribal Welfare Minister). ADC: Chief Executive Member (CEM) heads Executive Committee; Council Chairperson presides over legislative sittings.",
+    "members": "Fifth Schedule TAC (Para 4): Max 20 members, of whom as nearly as may be 3/4th MUST be ST MLAs of State Legislative Assembly (shortfall filled by other ST members). Currently in 10 Scheduled Area States (AP, Chhattisgarh, Gujarat, HP, Jharkhand, MP, Maharashtra, Odisha, Rajasthan, Telangana) + West Bengal, Tamil Nadu, Uttarakhand (non-Scheduled Area ST States). Sixth Schedule ADCs (Para 2): 10 ADCs across 4 States (Assam 3: BTC, Karbi Anglong, Dima Hasao; Meghalaya 3: Khasi, Jaintia, Garo; Tripura 1: TTAADC; Mizoram 3: Chakma, Lai, Mara). Standard ADC = max 30 members (max 4 nominated by Governor + rest elected by adult suffrage). EXCEPTION: Bodoland Territorial Council (BTC) = max 46 members (40 elected [30 ST, 5 non-tribal, 5 open] + 6 Governor-nominated incl. >=2 women).",
+    "eligibility_rules": "TAC: ST MLAs of State Assembly (plus ST community nominees if ST MLAs fall short of 3/4th). ADC: Adult suffrage electoral roll qualifications; nominated members chosen by Governor (in BTC, from unrepresented communities).",
+    "internal_wings": "TAC: Advisory body convened at Governor's discretion. ADC: District Council (legislative), Executive Committee (executive), and Village/District Council Courts (Para 4 & 5 — civil/customary and minor criminal trial jurisdiction where both parties are ST); Autonomous Regional Councils for distinct tribes inside an autonomous district."
+  },
+  "lifecycle": {
+    "appointing_authority": "TAC: Constituted under Governor's rules (President may also direct a TAC in non-Scheduled Area States having STs). ADC: Elected members by adult suffrage; max 4 (6 in BTC) nominated by Governor.",
+    "selection_committee": "TAC: 3/4th ex-officio/selected from ST MLAs + Governor nominees. ADC: Direct territorial elections + Governor nominations; Governor may appoint Commission to inquire into ADC administration (Para 14).",
+    "selection_short": "TAC: 3/4th ST MLAs | ADC: Elected + max 4 (BTC 6) Gov. Nominees",
+    "tenure": "TAC: Coterminous with State Assembly / Governor's rules. ADC: 5 years from first meeting (Para 2(6A)); Governor may extend up to 6 months at a time (max 1 yr total) during Emergency/impracticable polls, or dissolve ADC on Inquiry Commission recommendation (Para 16).",
+    "age_limit": "Governed by State Assembly/Council election rules (no Schedule V/VI upper age limit).",
+    "reappointment_and_post_retirement": "Unlimited re-election/re-nomination permitted.",
+    "reappointment_short": "Unlimited re-election/re-nomination",
+    "resignation_to": "ADC/TAC members resign per Governor's Council rules / Chairman.",
+    "removal_procedure": "Governor may annul or suspend any ADC Act/Resolution likely to endanger safety of India or public order (Para 15 — immediately laid before State Legislature) and may dissolve an ADC after Inquiry Commission report & State Legislature approval (Para 16).",
+    "removal_short": "Governor can suspend resolution (Para 15) / dissolve on inquiry (Para 16)",
+    "funding_and_salary": "Sixth Schedule ADCs have District/Regional Funds (Para 7), levy land revenue, taxes on professions/trades/animals/vehicles/entry of goods (Para 8), share mineral/forest royalties (Para 9), and receive mandatory Art. 275(1) CFI grants-in-aid. TAC is funded by State Govt."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Fifth Schedule: Governor's Law-Screening & Regulations (Para 5)", "text": "Governor may (1) direct any Parliamentary or State Act NOT to apply (or apply with modifications) to Scheduled Areas, and (2) after consulting TAC, make Regulations for peace & good government (restricting tribal land transfer & money-lending) — Regulations REQUIRE President's assent!"},
+      {"label": "Sixth Schedule: ADC Legislative Powers (Para 3 / 3A / 3B)", "text": "ADCs make laws on land allotment/occupation, non-reserved forest management, canal/waterway use, jhum (shifting) cultivation, village/town committees, inheritance, marriage/divorce, social customs & money-lending/trading by non-tribals — ALL ADC laws require Governor's assent!"},
+      {"label": "Sixth Schedule: Judicial & Fiscal Powers (Para 4, 8, 9)", "text": "Constitutes Village & District Council Courts for disputes where BOTH parties belong to STs (excluded from HC/SC only as specified by Governor/Para 4); collects land revenue, taxes & mineral royalties."},
+      {"label": "TAC Advisory Mandate (Para 4)", "text": "Advises the Governor on matters pertaining to welfare and advancement of Scheduled Tribes in the State referred by the Governor (must be consulted before Governor frames Para 5(2) Regulations)."}
+    ],
+    "power_nature": "Fifth Schedule TAC: Advisory (real legislative/regulatory power vests in Governor + President). Sixth Schedule ADC: Quasi-Legislative, Executive, Revenue & Customary Judicial autonomy (subject to Governor's assent).",
+    "special_powers": "President declares, alters, or rescinds Scheduled Areas under Fifth Schedule Para 6(2) (after consulting Governor for increases/alterations). Under Sixth Schedule Para 1(3), GOVERNOR (NOT President!) can create new autonomous districts, alter boundaries, or unite/divide them by public notification after Commission report!",
+    "jurisdiction_limits_and_exclusions": "Law Application Split (Para 12–12B): In ASSAM (Para 12), State laws on Para 3/non-distilled liquor apply only if ADC notifies (12(1)(a)), and GOVERNOR directs exemptions for BOTH Parliamentary & other State Acts (12(1)(b)). In MEGHALAYA (Para 12A), State Legislature law PREVAILS over any repugnant ADC law/regulation (12A(a)) with no Governor State-Act exemption clause, while PRESIDENT directs Parliamentary Act exemptions (12A(b)). In TRIPURA (Para 12AA) & MIZORAM (Para 12B), ADC notification governs Para 3/non-distilled liquor State laws (clause (a)), GOVERNOR directs other State Act exemptions (clause (b)), and PRESIDENT directs Parliamentary Act exemptions (12AA(c)/12B(c)).",
+    "reporting_chain": "Fifth Schedule Para 3: Governor submits Annual Report (or whenever required) on Scheduled Areas administration to the President; Union executive power extends to giving directions to the State. Sixth Schedule Para 14/15/16: Governor lays Commission reports & suspension orders before State Legislature.",
+    "appellate_pathway": "Sixth Schedule Council Court appeals go to High Court / Supreme Court as notified by Governor under Para 4(3); Para 5 Governor Regulations & ADC Acts subject to constitutional judicial review (Art. 226/32)."
+  },
+  "genesis": {
+    "founding_committee": "Sub-Committee on North-East Frontier (Assam) Tribal & Excluded Areas chaired by Gopinath Bordoloi (1947 — shaped Sixth Schedule) & Sub-Committee on Excluded and Partially Excluded Areas (other than Assam) chaired by A.V. Thakkar (1947 — shaped Fifth Schedule).",
+    "landmark_cases": [
+      {"label": "Samatha v. State of Andhra Pradesh (1997)", "text": "Interpreted Fifth Schedule Para 5(2) land-transfer regulations to hold that 'person' includes the State Government — barring transfer/lease of tribal Scheduled Area land to non-tribals or private mining companies."},
+      {"label": "BALCO Employees' Union v. UoI (2001)", "text": "Clarified that Samatha applied specifically to AP's Fifth Schedule regulation wording; upheld disinvestment where State-specific laws differed (later reinforced by PESA/FRA protections)."},
+      {"label": "Pu Myllai Hlychho v. State of Mizoram (2005)", "text": "Upheld Governor's discretionary power under Sixth Schedule Para 2(1) & 12B/20BB regarding ADC nominated members and Mizoram ADC governance."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Para 12 (Assam) vs 12A (Meghalaya) vs 12AA/12B (Tripura/Mizoram) Trap", "text": "In Assam (12(1)(b)), the GOVERNOR directs applicability of BOTH Parliamentary & State Acts; in Meghalaya (12A), State law prevails over repugnant ADC laws (12A(a)) & PRESIDENT directs Parliamentary Acts (12A(b)); in Tripura (12AA) & Mizoram (12B), GOVERNOR directs State Acts (clause (b)) while PRESIDENT directs Parliamentary Acts (12AA(c)/12B(c))!"},
+      {"label": "Who Alters Boundaries? (5th vs 6th Trap)", "text": "Under Fifth Schedule (Para 6), the PRESIDENT declares/alters Scheduled Areas; under Sixth Schedule (Para 1(3)), the GOVERNOR alters/reorganizes Autonomous Districts!"},
+      {"label": "Ordinary Law Amendment Trap", "text": "Parliament can amend BOTH the Fifth and Sixth Schedules by a simple/ordinary Act of Parliament (Para 21 of both Schedules) — NOT an Art. 368 special-majority amendment!"},
+      {"label": "BTC 46-Seat Exception & Non-Scheduled TACs", "text": "Standard ADCs cap at 30 members (<=4 nominated), EXCEPT Bodoland Territorial Council (46 members: 40 elected + 6 nominated). TACs can exist even in non-Scheduled Area States (e.g., West Bengal, TN, Uttarakhand) if President directs."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Fifth Schedule (TAC)", "Sixth Schedule (ADCs)"],
+      "rows": [
+        ["Coverage", "10 States (AP, CG, GJ, HP, JH, MP, MH, OD, RJ, TS)", "4 States ONLY — AMTM (Assam, Meghalaya, Tripura, Mizoram: 10 ADCs)"],
+        ["Core Organ & Cap", "Tribes Advisory Council: max 20 members (3/4th ST MLAs)", "Autonomous District Council: max 30 (BTC: 46); <=4 (BTC: 6) nominated"],
+        ["Legislative / Area Power", "Advisory TAC; Governor makes Regulations (President assent); President alters area", "ADC passes laws (Governor assent); Governor alters districts (Para 1(3))"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "10 Fifth Schedule TACs (+ 3 non-Scheduled State TACs); 10 Sixth Schedule ADCs (3 Assam, 3 Meghalaya, 1 Tripura, 3 Mizoram).",
+    "upsc_categories": ["Polity", "Geography", "Current Affairs"],
+    "linked_acts_and_missions": "PESA Act 1996; Forest Rights Act 2006; Art. 275(1) Grants; NCST (#33); PRIs (#13); Governor (#9); NEC (#19)."
+  }
+}

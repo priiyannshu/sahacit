@@ -1,0 +1,83 @@
+{
+  "id": "kvic",
+  "order": 83,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5c",
+  "verified_by": "verifier-5c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Khadi and Village Industries Commission Act, 1956 (Act No. 61 of 1956, assented 25 Sept 1956; operational April 1957); KVIC (Amendment) Act, 1987 & KVIC (Amendment) Act, 2006 (Act 10 of 2006).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://prsindia.org"
+      ],
+      "status": "VERIFIED",
+      "notes": "2006 Amendment restructured Sec. 4 composition and added National Khadi & Village Industries Board."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "KVIC Act, 1956; Allocation of Business Rules (Ministry of Micro, Small and Medium Enterprises); HQ Mumbai.",
+      "sources": [
+        "https://www.kvic.gov.in",
+        "https://msme.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sits under Ministry of MSME (NOT Textiles); HQ is Mumbai (NOT New Delhi)."
+    },
+    "composition_and_eligibility": {
+      "citation": "KVIC Act, 1956, Sec. 4(2)(a)–(d) & Sec. 4(3) (as amended in 2006): 6 zonal non-official members (>=10 yrs exp) + 4 expert non-official members + SBI Chair/DMD + CEO + Financial Adviser (13 total; Chair chosen from Sec. 4(2)(a)).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://prsindia.org"
+      ],
+      "status": "VERIFIED",
+      "notes": "Exact Sec. 4(2)–(3) member breakdown and 10-year experience rule verified."
+    },
+    "selection_and_appointment": {
+      "citation": "KVIC Act, 1956, Sec. 4(2)–(3) (Central Government appointments).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://www.kvic.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Chairman appointed by Central Govt from amongst the 6 zonal non-official members."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "KVIC Act, 1956, Sec. 13(1) (non-official members hold office at Central Govt pleasure for continuous period <= 5 years; Chairman holds over until successor enters office).",
+      "sources": [
+        "https://www.indiacode.nic.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Exact Sec. 13(1) wording verified."
+    },
+    "removal_and_salary": {
+      "citation": "KVIC Act, 1956, Secs. 6 (disqualifications), 6A (Gazette removal after show-cause opportunity, incl. 3 consecutive absences without leave) & 18 (Khadi, Village Industries & General Funds).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://www.kvic.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Mandatory show-cause safeguard under Sec. 6A verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "KVIC Act, 1956, Sec. 15 (functions); PMEGP, SFURTI, Gramodyog Vikas Yojana, Honey Mission, Khadi Mark certification.",
+      "sources": [
+        "https://www.kvic.gov.in",
+        "https://msme.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Distinguished from Ministry of Textiles (handloom/silk/jute) and Coir Board (MSME twin in Kochi)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "All India Village Industries Association (1934) -> All India Khadi & Village Industries Board (1953) -> KVIC Act 1956; Khadi trademark protection litigation.",
+      "sources": [
+        "https://www.kvic.gov.in",
+        "https://www.indiacode.nic.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Historical evolution and trademark enforcement verified."
+    }
+  },
+  "unresolved_flags": []
+}

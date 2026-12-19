@@ -1,0 +1,87 @@
+{
+  "id": "nhb",
+  "order": 53,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4b",
+  "verified_by": "verifier-4b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "National Housing Bank Act, 1987 (Act No. 53 of 1987, enacted 23 Dec 1987, commenced 9 July 1988); Finance Act, 2018 (Act No. 13 of 2018, Part IX Secs. 164–167, w.e.f. 1 June 2018; RBI ₹1,450 cr stake transfer completed 19 March 2019); Finance (No. 2) Act, 2019 (Act No. 23 of 2019, w.e.f. 9 Aug 2019)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Distinguished statutory commencement of Finance Act, 2018 Part IX (1 June 2018) from completion of RBI's ₹1,450 cr 100% equity divestment to GoI (19 March 2019, following 28 Feb 2019 Cabinet approval). Verified 9 Aug 2019 transfer of HFC regulation to RBI matching 044_rbi.json."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Finance (DFS); Headquarters: New Delhi",
+      "sources": [
+        "https://nhb.org.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "100% Central Govt owned; HQ New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "NHB Act, 1987 Sec. 6(1) (as amended by Finance Act, 2018 Sec. 166) & Sec. 8",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact Sec. 6(1) statutory director counts: CMD + 2 experts (b) + 2 housing/bank directors (c) + 2 elected non-govt shareholder directors (ca) + 1 RBI director (d, reduced from 2 by Finance Act, 2018 Sec. 166) + 3 Central Govt officials (e) + 2 State Govt officials (f)."
+    },
+    "selection_and_appointment": {
+      "citation": "NHB Act, 1987 Sec. 6(2) (amended by Finance Act, 2018 Sec. 166); FSIB Mandate",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Finance Act 2018 Sec. 166 deleted 'in consultation with the Reserve Bank' from Sec. 6(2) and omitted 'the Reserve Bank' from Sec. 6(1)(ca); FSIB recommends MD to ACC."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NHB Act, 1987 Sec. 7",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Term specified by Central Govt; eligible for reappointment."
+    },
+    "removal_and_salary": {
+      "citation": "NHB Act, 1987 Sec. 7(1), (3), (4) (amended by Finance Act, 2018 Sec. 167) & Sec. 8",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Finance Act 2018 Sec. 167 deleted ', in consultation with the Reserve Bank,' from Sec. 7(1), (3), and (4) removal/termination clauses; Sec. 7(3) retains show-cause safeguard."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NHB Act, 1987 Sec. 34; Finance (No. 2) Act, 2019 (9 Aug 2019); Union Budget 2023–24 (UIDF); NHB RESIDEX (2007)",
+      "sources": [
+        "https://nhb.org.in/",
+        "https://www.rbi.org.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Consistent with 044_rbi.json: RBI regulates HFCs since 9 Aug 2019; NHB retains refinance & operational supervision (Sec. 34 inspections), UIDF (₹10,000 cr/yr Tier-2/3 cities), and RESIDEX."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "C. Rangarajan High Level Group on Housing Finance (1987); NHB Act, 1987",
+      "sources": [
+        "https://nhb.org.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Rangarajan Group 1987 and 2019 RBI-NHB ownership/regulatory split verified."
+    }
+  },
+  "unresolved_flags": []
+}

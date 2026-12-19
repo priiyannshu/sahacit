@@ -1,0 +1,90 @@
+{
+  "id": "cert-in-and-nciipc",
+  "order": 118,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6a",
+  "verified_by": "verifier-6a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Information Technology Act, 2000 (as amended by IT (Amendment) Act, 2008, Act 10 of 2009) Secs. 70, 70A (NCIIPC) & 70B (CERT-In); IT (CERT-In) Rules, 2013 (G.S.R. 20(E)) & IT (NCIIPC) Rules, 2013 (G.S.R. 19(E)) + S.O. 18(E) dated 16 Jan 2014; CERT-In Directions dated 28 Apr 2022 (w.e.f. 27 June 2022); Jan Vishwas (Amendment of Provisions) Act, 2023 (Act No. 18 of 2023, w.e.f. 30 Nov 2023) amending Secs. 45, 67C, 69B, 70B(7) & 72A; DPDP Act, 2023 Sec. 44.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cert-in.org.in/",
+        "https://www.meity.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Secs. 70A/70B, 16 Jan 2014 notifications (S.O. 18(E), G.S.R. 19(E), G.S.R. 20(E)), 28 Apr 2022 Directions, Jan Vishwas 2023 amendments effective 30 Nov 2023, and DPDP Act Sec. 44 omission of IT Act Sec. 43A."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "CERT-In: Ministry of Electronics and Information Technology (MeitY); NCIIPC: unit of National Technical Research Organisation (NTRO) under PMO / Cabinet Secretariat (NSA oversight); both headquartered in New Delhi.",
+      "sources": [
+        "https://www.cert-in.org.in/",
+        "https://nciipc.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified critical split: CERT-In is under MeitY, whereas NCIIPC is under NTRO (PMO / Cabinet Secretariat)."
+    },
+    "composition_and_eligibility": {
+      "citation": "IT Act Sec. 70B(2) (DG CERT-In); IT (CERT-In) Rules, 2013; IT (NCIIPC) Rules, 2013 (Director NCIIPC & technical specialists).",
+      "sources": [
+        "https://www.cert-in.org.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed technical/civil staffing and sectoral CERT/CII verticals."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government / ACC appointment (MeitY for DG CERT-In; PMO/NTRO for NCIIPC Director); no independent statutory selection panel.",
+      "sources": [
+        "https://www.cert-in.org.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Central Govt appointment under Sec. 70B(2) and 2013 Rules."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Central Civil Service / Central deputation tenure norms (60-yr superannuation); no fixed statutory term in Secs. 70A–70B.",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified statutory silence on fixed tenure."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Services (CCA) / NTRO service rules; CERT-In voted under MeitY; NCIIPC/NTRO voted under Cabinet Secretariat/PMO.",
+      "sources": [
+        "https://www.meity.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed voted budgets across respective parent authorities."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "IT Act Secs. 45, 46, 48, 57(3) (45 days to TDSAT), 62 (60 days to HC), 70, 70A, 70B(4), 70B(6), 70B(7) (1 yr imprisonment OR ₹1 cr fine post-Jan Vishwas 2023); Apr 2022 Directions (6-hr reporting, 180-day logs, NIC/NPL clock sync); dual reporting with DPBI under DPDP Act 2023; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.cert-in.org.in/",
+        "https://www.indiacode.nic.in/",
+        "https://www.meity.gov.in/",
+        "https://tdsat.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Jan Vishwas Act 2023 kept 1-yr imprisonment in Sec. 70B(7) while hiking maximum fine from ₹1 lakh to ₹1 crore; added Sec. 57(3) 45-day TDSAT appeal, Sec. 62 60-day HC appeal, and Act 17 of 2026 TDSAT governance reform."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "National Cyber Security Policy, 2013; IT (Amendment) Act, 2008; SnTHostings v. Union of India (Delhi HC, Sept 2022 notice on 2022 CERT-In Directions).",
+      "sources": [
+        "https://www.meity.gov.in/",
+        "https://www.cert-in.org.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified statutory genesis and corrected petitioner name from 'Snell' to 'SnTHostings' in Delhi HC 2022 Directions challenge."
+    }
+  },
+  "unresolved_flags": []
+}

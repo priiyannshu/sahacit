@@ -1,0 +1,87 @@
+{
+  "id": "fci",
+  "order": 74,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5b",
+  "verified_by": "verifier-5b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Food Corporations Act, 1964 (Act No. 37 of 1964); FC (Amendment) Acts 1972 (Act 67 of 1972), 1982 (Act 53 of 1982), 2000 (Act 12 of 2000, assented 12 May 2000, w.e.f. 2 June 2000); Jan Vishwas (Amendment of Provisions) Act, 2023 (Act 18 of 2023, omitting Sec. 41)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://dfpd.gov.in/",
+        "https://egazette.gov.in/",
+        "https://www.prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 1964 Act, Act 12 of 2000 (assented 12 May 2000, w.e.f. 2 June 2000) substituting Sec. 34 for direct CAG audit, and Jan Vishwas 2023 omission of Sec. 41. Cross-verified consistent with #023 CAG."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department of Food and Public Distribution, Ministry of Consumer Affairs, Food and Public Distribution; est. 14 Jan 1965 (first HQ Chennai, now New Delhi)",
+      "sources": [
+        "https://dfpd.gov.in/",
+        "https://fci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DFPD nodal ministry, 14 Jan 1965 establishment, Thanjavur first district office, initial Chennai HQ -> New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Food Corporations Act, 1964 Secs. 7(1), 8, 10, 14",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://dfpd.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 7(1) Board (Chairman, 3 Central Govt reps [Food, Finance, Co-operation], CWC MD ex-officio, MD, 6 other directors), Sec. 8 disqualifications, and Sec. 14 Executive Committee."
+    },
+    "selection_and_appointment": {
+      "citation": "Food Corporations Act, 1964 Sec. 7(1)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://dfpd.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "All directors (except ex-officio CWC MD) appointed by Central Govt via PESB/CSS/ACC norms."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Food Corporations Act, 1964 Secs. 7(4) & 16; Food Corporations Rules, 1965 Rule 3",
+      "sources": [
+        "https://dfpd.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Refined Rule 3 tenure of MD (3 years, or 2 years / up to age 60 whichever earlier when a Govt officer is appointed on deputation) and noted 2-yr term for Board of Management members."
+    },
+    "removal_and_salary": {
+      "citation": "Food Corporations Act, 1964 Secs. 5, 9(1)–(3), 34(2) (as substituted by Act 12 of 2000)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://dfpd.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 9(1) MD removal (consult Corporation + show cause), Sec. 9(2) Board removal on Sec. 8 disqualification / >3 consecutive absences, Sec. 9(3) resignation effective on acceptance, and Sec. 34(2) verbatim direct annual CAG audit."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Food Corporations Act, 1964 Secs. 6(2), 13, 16, 17, 35; NFSA 2013 & PMGKAY (extended 5 yrs w.e.f. 1 Jan 2024)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://dfpd.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified MSP procurement (CACP recommends, FCI procures), PMGKAY 5-yr extension from 1 Jan 2024, OMSS(D), Sec. 35 Parliamentary laying, and CACP/FSSAI/WDRA boundaries."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Food Corporations Act, 1964; Shanta Kumar High-Level Committee (Jan 2015); 2000 Audit Amendment",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://dfpd.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Shanta Kumar Committee (constituted Aug 2014, reported Jan 2015) reforms on DCP, eastern-state procurement focus, silos, and PDS digitization."
+    }
+  },
+  "unresolved_flags": []
+}

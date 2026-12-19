@@ -1,0 +1,103 @@
+{
+  "id": "ifsca",
+  "order": 48,
+  "part": 3,
+  "name": "International Financial Services Centres Authority",
+  "acronym": "IFSCA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "International Financial Services Centres Authority Act, 2019 (Act 50 of 2019, assented 19 Dec 2019; Authority established 27 April 2020 under Sec. 4). Exercises unified regulatory powers inside IFSCs under Sec. 13 read with the First Schedule.",
+    "key_amendments": "Sec. 13(1) read with First Schedule transferred powers of RBI, SEBI, IRDAI & PFRDA under 14 financial Acts inside IFSCs (amendable by Central Govt notification under Sec. 14(2)); Finance Acts 2024–2026 expanded IFSC tax pass-through, aircraft/ship leasing & fund-management frameworks alongside IFSCA (Fund Management) Regulations, 2025; SAT appellate governance updated by Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+    "nodal_ministry": "Ministry of Finance (Department of Economic Affairs — DEA)",
+    "established_year": "2020 (Act 2019)",
+    "headquarters": "GIFT City, Gandhinagar, Gujarat (only operational IFSC in India)",
+    "essential_summary": "India's unified financial regulator for International Financial Services Centres (GIFT City), consolidating all banking, capital markets, insurance, and pension regulatory powers inside IFSCs."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 5(1)(a)).",
+    "members": "9-member Authority (Sec. 5(1)): 1 Chairperson + 4 members nominated 1 EACH by RBI, SEBI, IRDAI & PFRDA (Sec. 5(1)(b)) + 2 Central Govt officials from Ministry of Finance (Sec. 5(1)(c)) + 2 other whole-time or part-time members appointed by Central Govt on Selection Committee recommendation (Sec. 5(1)(d)).",
+    "eligibility_rules": "Chairperson and Sec. 5(1)(d) members must be persons of ability, integrity and standing with special knowledge or professional experience in banking, insurance, securities market, pension, finance, economics, law or accountancy.",
+    "internal_wings": "Unified regulatory verticals covering Banking (IBUs), Capital Markets, Insurance, Fund Management, Bullion Exchange (IIBX), Aircraft/Ship Leasing, and FinTech; IFSC Performance Review Committee (Sec. 17) & International Arbitration Centre."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (ACC), on Search-cum-Selection Committee recommendation (for Chair & Sec. 5(1)(d) members)",
+    "selection_committee": "Search-cum-Selection Committee headed by the Cabinet Secretary (with PMO/DEA representation & domain experts under IFSCA Rules, 2020) recommends Chair & Sec. 5(1)(d) members; RBI, SEBI, IRDAI & PFRDA nominate 1 member each; MoF nominates 2 officials.",
+    "selection_short": "Cab. Sec. Search Panel + 4 Regulators + 2 MoF → Central Govt",
+    "tenure": "3 years for Chairperson and Members under Sec. 6(1) of IFSCA Act, 2019 (salaries/allowances & Selection Committee governed by IFSCA (Salary, Allowances and other Terms and Conditions of Service of Chairperson and Members) Rules, 2020).",
+    "age_limit": "Chairperson: 65 years | Whole-Time Members: 62 years (Sec. 6(1) provisos, IFSCA Act, 2019).",
+    "reappointment_and_post_retirement": "Chairperson and Members ARE eligible for reappointment within the 65/62 age ceilings (Sec. 6(1), IFSCA Act, 2019). IFSCA Act Secs. 6–7 do not specify a separate statutory cooling-off clause (general Central Govt service/conduct rules apply).",
+    "reappointment_short": "3-yr term; eligible for reappointment (65 Chair / 62 WTM, Sec. 6(1))",
+    "resignation_to": "Central Government (written notice of not less than 3 months under Sec. 6(3)(a), IFSCA Act, 2019)",
+    "removal_procedure": "Under Sec. 7, Central Govt may remove Chairperson or any member if they: (a) are, or at any time have been, adjudged insolvent; (b) become physically or mentally incapable; (c) are convicted of an offence involving moral turpitude; (d) acquire prejudicial financial/other interest; or (e) abuse position detrimental to public interest (reasonable opportunity of being heard mandatory for (d) & (e)). Sec. 18 empowers Govt policy directions.",
+    "removal_short": "Central Govt on Sec. 7 enumerated grounds (hearing for conflict/abuse)",
+    "funding_and_salary": "IFSCA Fund (Sec. 15: Central Govt grants, fees, charges & sums received); IFSC financial transactions are conducted in specified foreign currencies (Sec. 20). Salaries governed by 2020 Rules."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Unified Four-Sector Regulation (Sec. 13(1))",
+        "text": "Exercises all regulatory, supervisory, and enforcement powers of RBI, SEBI, IRDAI, and PFRDA inside IFSCs under 14 First Schedule Acts (incl. RBI Act, BR Act, FEMA, SEBI Act, SCRA, Insurance Act, PFRDA Act)."
+      },
+      {
+        "label": "GIFT City Ecosystem & Global Financial Hubs",
+        "text": "Licenses and regulates IFSC Banking Units (IBUs), India International Bullion Exchange (IIBX), Fund Management Entities (2025 Regulations), Capital Market Intermediaries, IFSC Insurance Offices, and Aircraft/Ship Leasing units."
+      },
+      {
+        "label": "Foreign Currency & FinTech Innovation",
+        "text": "Promotes cross-border financial flows, green/sustainable finance, and FinTech Regulatory Sandboxes; advises Central Govt on establishing new IFSCs under the SEZ Act, 2005."
+      }
+    ],
+    "power_nature": "Unified Statutory Super-Regulator inside IFSCs (Sec. 13(1) 'notwithstanding anything contained in any other law' overrides domestic regulators within IFSC territory).",
+    "special_powers": "Sec. 13(1)–(3) exclusive transfer of powers under First Schedule statutes inside IFSCs; Sec. 13(5) foreign-currency penalty recovery; Sec. 17 Performance Review Committee oversight.",
+    "jurisdiction_limits_and_exclusions": "STRICTLY confined to notified IFSCs (currently GIFT City, Gandhinagar)—has NO jurisdiction over domestic Indian financial entities outside IFSCs (which remain under RBI, SEBI, IRDAI & PFRDA).",
+    "reporting_chain": "Submits Annual Report & Performance Review reports to Central Government (laid before both Houses of Parliament under Sec. 22); accounts audited by CAG (Sec. 16).",
+    "appellate_pathway": "No standalone IFSC tribunal: under Sec. 13(4)–(5), appellate provisions of respective First Schedule Acts apply (primarily Securities Appellate Tribunal — SAT under SEBI Act Sec. 15T / Insurance Act Sec. 110 / PFRDA Act Sec. 36, with penalties payable in foreign currency; SAT governed by Tribunals Reforms Act, 2026 [Act 17 of 2026]) → Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "Percy Mistry Committee on Making Mumbai an International Financial Centre (2007) & Raghuram Rajan Committee (2008); GIFT City notified under SEZ Act (2015) and unified statutory regulator announced in Union Budget 2019–20.",
+    "landmark_cases": [
+      {
+        "label": "Sec. 13(4) Borrowed Appellate Mechanism (SAT)",
+        "text": "Confirmed that appeals from IFSCA enforcement/adjudicatory actions route to SAT via the corresponding First Schedule statutes rather than requiring a new tribunal."
+      },
+      {
+        "label": "Non-Resident FEMA Carve-Out Inside IFSC",
+        "text": "IFSC units are treated as persons resident outside India under FEMA for cross-border financial transactions while remaining subject to Indian sovereign regulation via IFSCA."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "HQ & Nodal Department Trap",
+        "text": "IFSCA is headquartered at **GIFT City, Gandhinagar (Gujarat)** under **DEA (MoF)**—NOT Mumbai and NOT DFS!"
+      },
+      {
+        "label": "3-Year Statutory Tenure Trap",
+        "text": "Unlike SEBI, IRDAI, PFRDA & IBBI (all 5-yr terms), IFSCA Chair & Members serve **3-year terms** fixed directly in **Sec. 6(1) of IFSCA Act, 2019** (capped at 65 Chair / 62 WTM)."
+      },
+      {
+        "label": "9-Member Cross-Regulator Board Trap",
+        "text": "Includes 1 nominee EACH from **RBI, SEBI, IRDAI & PFRDA** (4) + 2 MoF + 2 CG + 1 Chair = 9 members (IBBI and NFRA are NOT on IFSCA's Board!)."
+      },
+      {
+        "label": "No Separate Tribunal Trap",
+        "text": "IFSCA Act 2019 creates NO standalone appellate tribunal—appeals route through the First Schedule Acts (mainly to **SAT** under Sec. 13(4)) with penalties denominated in foreign currency."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "IFSCA", "RBI", "SEBI"],
+      "rows": [
+        ["Domain", "Unified regulator for GIFT City IFSC (Banking+Markets+Insurance)", "Money, Banks, NBFCs, Forex, Payments", "Capital/Securities Markets, Mutual Funds, REITs"],
+        ["Enabling Act", "IFSCA Act, 2019 (HQ: Gandhinagar; DEA)", "RBI Act, 1934 (HQ: Mumbai; DFS)", "SEBI Act, 1992 (HQ: Mumbai; DEA)"],
+        ["Appellate Body", "SAT / Respective appellate mechanism (Sec. 13(4))", "RBI Ombudsman → ED-in-Charge, CEPD / HC writ (no SAT)", "Securities Appellate Tribunal (SAT) → SC"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Cross-border IFSCs fall under Union jurisdiction via SEZ Act 2005 & IFSCA Act 2019; currently only GIFT City, Gandhinagar).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "IFSCA Act 2019; SEZ Act 2005; Tribunals Reforms Act 2026; RBI (#44); SEBI (#45); IRDAI (#46); PFRDA (#47); FSDC (#50); SAT (#122)."
+  }
+}

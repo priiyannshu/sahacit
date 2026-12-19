@@ -1,0 +1,78 @@
+{
+  "id": "asi",
+  "order": 132,
+  "part": 7,
+  "name": "Archaeological Survey of India",
+  "acronym": "ASI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive / Statutory",
+    "basis": "Attached Office of the Ministry of Culture (established 1861 by executive order) exercising core statutory mandates under the Ancient Monuments and Archaeological Sites and Remains (AMASR) Act, 1958 (Act 24 of 1958) and the Antiquities and Art Treasures Act, 1972 (Act 52 of 1972).",
+    "key_amendments": "AMASR (Amendment and Validation) Act, 2010 inserted Sec. 20A (100m Prohibited Area), Sec. 20B (200m Regulated Area), and Sec. 20F establishing the statutory National Monuments Authority (NMA, operational 2011). Proposed AMASR buffer-zone flexibility Bills (urged for passage by Parliamentary Standing Committee in 2026) remain UNENACTED, and Jan Vishwas Acts have not altered the core 100m/200m AMASR zones. 2024–2025 UNESCO World Heritage milestones (ASI nodal agency): 43rd site Moidams of Charaideo, Assam (July 2024); 44th site Maratha Military Landscapes of India — 12 forts (July 2025).",
+    "nodal_ministry": "Ministry of Culture (NOT Ministry of Tourism!)",
+    "established_year": "1861 (Alexander Cunningham appointed first Archaeological Surveyor; statutory DG role evolved under 1904/1958 Acts)",
+    "headquarters": "Dharohar Bhawan, Tilak Marg, New Delhi",
+    "essential_summary": "Premier attached office under the Ministry of Culture responsible for archaeological excavation, epigraphy, museum management, antiquity anti-smuggling enforcement, and conservation of 3,686 Centrally Protected Monuments."
+  },
+  "composition": {
+    "chairperson": "Headed by a Director General (DG, ASI), appointed by the Central Government (Ministry of Culture / ACC); DG ASI also serves ex-officio on the statutory National Monuments Authority (NMA, Sec. 20F).",
+    "members": "Organized as a Central technical-administrative service under Ministry of Culture (not a multi-member board/commission), staffed by Additional DGs, Joint DGs, Directors, and Superintending Archaeologists heading regional Circles. Distinct from NMA (Sec. 20F: whole-time Chair + max 5 whole-time + max 5 part-time members for 3-yr non-renewable term + DG ASI ex-officio).",
+    "eligibility_rules": "Governed by Central Civil/Archaeological Service recruitment rules (ACC approval for DG rank; specialized archaeology/conservation qualifications). Note: NMA Sec. 20F explicitly BARS former ASI/Ministry of Culture officers from serving as NMA Chair/Members to preserve independent NOC oversight.",
+    "internal_wings": "38 Circles (37 regular Circles + 1 Leh Mini-Circle), Excavation Branches, Epigraphy Branch, Science Branch (Dehradun), Horticulture Branch, Underwater Archaeology Wing, Temple Survey Projects, and Site Museums (~50+ museums)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Culture / Appointments Committee of the Cabinet for DG)",
+    "selection_committee": "ACC / UPSC / Central Govt Departmental Recruitment Rules (no independent statutory Selection Panel for ASI DG; NMA whole-time/part-time members use Sec. 20G Selection Committee: Cabinet Secretary [Chair] + Secretary Culture + Secretary Urban Development).",
+    "selection_short": "Central Govt / ACC & UPSC service rules (NMA uses Sec. 20G panel)",
+    "tenure": "Standard Central Civil Service / ACC deputation tenure (typically 3–5 yrs for DG; no fixed tenure in AMASR Act for DG ASI, unlike NMA's statutory 3-yr term).",
+    "age_limit": "Standard Central Govt superannuation age (60 yrs; ACC contract/re-employment rules where applicable).",
+    "reappointment_and_post_retirement": "Standard Central Civil Service rules for ASI officers (note: ex-ASI officers are statutorily barred u/s 20F from becoming NMA Chairperson/Members).",
+    "reappointment_short": "Standard civil service rules (ex-ASI barred from NMA Chair/Member)",
+    "resignation_to": "Central Government (Ministry of Culture)",
+    "removal_procedure": "Central Civil Services (Classification, Control and Appeal) Rules / ACC orders.",
+    "removal_short": "Central Civil Services / ACC disciplinary rules",
+    "funding_and_salary": "Budgetary grant under Ministry of Culture (Demand for Grants); monument entry ticketing & National Culture Fund (NCF) CSR partnerships supplement conservation."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Centrally Protected Monuments (AMASR 1958)", "text": "Maintains, conserves, and protects 3,686 Centrally Protected Monuments (CPMs) and sites of national importance across 38 Circles (37 regular + 1 Leh Mini-Circle); enforces 100m Prohibited (Sec. 20A) and 200m Regulated (Sec. 20B) zones alongside Competent Authorities and NMA."},
+      {"label": "Antiquities & Export Control (1972 Act)", "text": "Enforces the Antiquities and Art Treasures Act, 1972—compulsory registration of specified antiquities (≥100 yrs old for coins/sculptures/paintings/epigraphs; ≥75 yrs old for manuscripts/documents), licensing internal dealers, and curbing illegal export/retrieval."},
+      {"label": "Excavations, Epigraphy & Museums", "text": "Conducts and licenses archaeological excavations nationwide (incl. Rakhigarhi, Vadnagar, Keezhadi collaborations), deciphers inscriptions (Epigraphy Branch), and runs ~50+ Archaeological Site Museums."},
+      {"label": "UNESCO World Heritage Nodal Agency", "text": "Serves as India's nodal technical agency for UNESCO World Heritage nominations (44 sites total by 2025: Moidams in July 2024; 12-fort Maratha Military Landscapes in July 2025)."}
+    ],
+    "power_nature": "Executive Attached Office exercising Statutory Inspection, Licensing, Protection & Anti-Encroachment Powers.",
+    "special_powers": "Empowered under AMASR Act 1958 to enter/inspect archaeological sites, grant excavation licences, issue demolition/removal notices for illegal encroachments inside CPMs/100m prohibited zones, and seize unregistered/unlawfully exported antiquities under the 1972 Act.",
+    "jurisdiction_limits_and_exclusions": "Protects ONLY Centrally Protected Monuments of national importance (State-protected monuments fall under State Archaeology Directorates; unprotected local sites lack AMASR cover). Does NOT independently grant construction NOCs inside 200m regulated zones—that statutory power belongs to the National Monuments Authority (NMA) & Competent Authorities u/s 20C–20G (and civil courts are barred u/s 20-O over NMA/Competent Authority determinations)!",
+    "reporting_chain": "Reports directly to Ministry of Culture (DG ASI → Secretary, Culture).",
+    "appellate_pathway": "Construction NOC/Competent Authority appeals → NMA / Central Govt → High Court writ jurisdiction (Art. 226); AMASR & Antiquities criminal offences → Magistrate / Criminal Courts."
+  },
+  "genesis": {
+    "founding_committee": "Founded in 1861 under Lord Canning with Alexander Cunningham as Archaeological Surveyor (later first DG in 1871); revitalized by Lord Curzon & Sir John Marshall via the Ancient Monuments Preservation Act, 1904.",
+    "landmark_cases": [
+      {"label": "Rajeev Mankotia v. Secretary to the President of India (1997)", "text": "SC halted conversion of Shimla's historic Viceregal Lodge (Rashtrapati Niwas) into a commercial hotel, directing preservation under the AMASR Act and heritage conservation duties."},
+      {"label": "M.C. Mehta v. UoI (Taj Trapezium Zone, 1996)", "text": "SC established the 10,400 sq km Taj Trapezium Zone (TTZ) around the Taj Mahal to curb industrial SO2/air pollution threatening ASI-protected marble heritage."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Ministry of Culture vs. Tourism Trap", "text": "ASI is an attached office of the MINISTRY OF CULTURE—NOT the Ministry of Tourism!"},
+      {"label": "ASI vs. NMA & Ex-ASI Disqualification Trap", "text": "ASI (est. 1861) is an attached office, whereas the National Monuments Authority (NMA, est. 2010 u/s 20F) is the statutory NOC/bye-law authority—and Sec. 20F BARS former ASI/Culture Ministry officers from becoming NMA Chair/Members!"},
+      {"label": "100m + 200m & 100-yr vs. 75-yr Thresholds", "text": "AMASR enforces a 100m Prohibited Area (Sec. 20A) PLUS an additional 200m Regulated Area (Sec. 20B) beyond it (= 300m total buffer). Under the 1972 Antiquities Act, manuscripts qualify at 75 years, whereas sculptures/coins/paintings require 100 years!"},
+      {"label": "2024–2025 UNESCO World Heritage Trap", "text": "Moidams (Charaideo, Assam, 2024) became India's 43rd WHS (Northeast's first cultural WHS); Maratha Military Landscapes (2025 — 12 forts: 11 in Maharashtra + Gingee in Tamil Nadu) became India's 44th WHS."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "ASI", "National Monuments Authority (NMA)", "INTACH"],
+      "rows": [
+        ["Legal Status", "Attached Office (Ministry of Culture, est. 1861)", "Statutory Body (AMASR Amend. Act, 2010, Sec. 20F)", "Registered Non-Profit Society / NGO (est. 1984)"],
+        ["Core Role", "Excavations, conservation of 3,686 CPMs, museums, Antiquities Act", "Heritage bye-laws & NOCs for 100m/200m buffer zones", "Heritage listing & conservation of unprotected monuments"],
+        ["Leadership", "DG ASI (ACC/Civil Service; ex-officio on NMA)", "Whole-time Chair + ≤5 WT + ≤5 PT members (3 yrs, non-renewable)", "Governing Council (autonomous NGO)"],
+        ["Statutory Enforcement", "Yes (AMASR 1958 & Antiquities 1972)", "Yes (Sec. 20C–20G NOC/bye-law authority)", "No statutory enforcement power"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Directorates of Archaeology and Museums (manage State-protected monuments under State Ancient Monuments Acts under List II Entry 12 / List III Entry 40).",
+    "upsc_categories": ["History and Art and Culture", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "AMASR Act, 1958 (2010 Amend.); Antiquities & Art Treasures Act, 1972; NMA; National Culture Fund; UNESCO World Heritage Convention; National Cultural Akademis & IGNCA (#133)."
+  }
+}

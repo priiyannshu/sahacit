@@ -1,0 +1,88 @@
+{
+  "id": "finance-commission",
+  "order": 16,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1c",
+  "verified_by": "verifier-1c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part XII, Articles 280 & 281; Finance Commission (Miscellaneous Provisions) Act, 1951 (Act No. 33 of 1951); 73rd & 74th Amendments (1992, Art. 280(3)(bb)/(c)); 16th Finance Commission (constituted 31 Dec 2023; report submitted 17 Nov 2025; tabled 1 Feb 2026 for 2026–31).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-280/",
+        "https://www.constitutionofindia.net/articles/article-281/",
+        "https://fincomindia.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 16th FC report submitted to President on 17 Nov 2025 and tabled in Parliament on 1 Feb 2026 alongside Union Budget 2026–27."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI Allocation of Business Rules, 1961 (Ministry of Finance, Department of Economic Affairs — Finance Commission Division); 1st FC constituted 22 Nov 1951.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://fincomindia.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 280(1)–(2); Finance Commission (Misc. Provisions) Act, 1951 Sec. 3 (Chair: public affairs; 4 Members: HC Judge/qualified, govt finance & accounts, financial administration, or economics), Sec. 4 (conflict-of-interest scrutiny), & Sec. 5 (disqualifications).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2150",
+        "https://fincomindia.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Fixed swapped section citations in 1951 Act: statutory disqualifications (unsound mind, undischarged insolvent, moral turpitude, conflicting interest) are in Sec. 5 (not Sec. 4)."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 280(1) (President appoints Chairperson + 4 Members every 5 years or earlier; no statutory selection committee).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-280/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Finance Commission (Misc. Provisions) Act, 1951 Sec. 6 (term specified in Presidential appointment order; explicitly eligible for reappointment; resignation to President).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2150",
+        "https://fincomindia.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Finance Commission (Misc. Provisions) Act, 1951 Sec. 4 (Presidential satisfaction on absence of conflicting financial/other interest), Sec. 5 (disqualifications) & Sec. 7 (salaries & allowances governed by Central Govt rules).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2150",
+        "https://fincomindia.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Fixed swapped section citation: President's duty to satisfy absence of conflicting financial/other interest is Sec. 4 (not Sec. 5)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 280(3)(a)–(d), Art. 281 (Explanatory Memorandum laid before Parliament), Art. 275 vs Art. 282; 1951 Act Sec. 8 (Civil Court powers under CPC 1908); 16th FC horizontal weights (41% vertical; Income Distance 42.5%, Pop. 17.5%, Contribution to GDP 10%, Area 10%, Demo 10%, Forest & Ecology 10%; Revenue Deficit Grants discontinued).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-280/",
+        "https://www.constitutionofindia.net/articles/article-281/",
+        "https://prsindia.org/",
+        "https://fincomindia.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified exact 16th FC horizontal weights (42.5 / 17.5 / 10 / 10 / 10 / 10; Tax & Fiscal Efforts dropped; Contribution to GDP 10% added) via PRS/PIB and noted 16th FC discontinuation of Revenue Deficit Grants alongside Rs. 1.4 lakh cr Union Budget 2026–27 FC grants."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Constituent Assembly Art. 280; State of West Bengal v. Union of India (1962).",
+      "sources": [
+        "https://indiankanoon.org/doc/124008/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ncpcr",
+  "order": 36,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2b",
+  "verified_by": "verifier-2b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Commissions for Protection of Child Rights Act, 2005 (Act 4 of 2006, Sec. 3–7, 13–25); CPCR (Amendment) Act, 2006 (Act 4 of 2007, Sec. 4 WCD Minister); RTE Act, 2009 Sec. 31; POCSO Act, 2012 Sec. 44; JJ Act, 2015 Sec. 109.",
+      "sources": [
+        "https://ncpcr.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed CPCR Act 2005, Act 4 of 2007 amendment switching HRD Minister to WCD Minister, and RTE/POCSO/JJ statutory monitoring provisions."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Ministry of Women and Child Development); Established 5 Mar 2007; HQ: Chanderlok Building, Janpath, New Delhi.",
+      "sources": [
+        "https://ncpcr.gov.in/",
+        "https://wcd.gov.in/",
+        "https://cabsec.gov.in/rules-of-business/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MWCD nodal ministry, March 2007 establishment, and Janpath HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "CPCR Act, 2005 Sec. 3(2)(a)–(b) (Chairperson + 6 Members across 6 child-welfare domains, at least 2 women).",
+      "sources": [
+        "https://ncpcr.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1+6 composition, 6 domain qualifications, and mandatory at-least-two-women clause."
+    },
+    "selection_and_appointment": {
+      "citation": "CPCR Act, 2005 Sec. 4 (as amended by Act 4 of 2007): 3-member Selection Committee chaired by Minister in-charge of MWCD for Chairperson only; 6 Members appointed directly by Central Govt.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://wcd.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Selection Committee applies solely to Chairperson and is chaired by WCD Minister."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "CPCR Act, 2005 Sec. 5(1) & proviso (3-year tenure, max 2 terms; 65 years age cap for Chairperson vs 60 years age cap for Members).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://ncpcr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed asymmetric 65/60 age limits, 3-year tenure, and 2-term ceiling in bare Sec. 5(1)."
+    },
+    "removal_and_salary": {
+      "citation": "CPCR Act, 2005 Sec. 5(2), Sec. 7 (removal by Central Govt after hearing), Sec. 27 & 29 (grants & CAG audit).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://wcd.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Sec. 7 removal by Central Government after opportunity of hearing."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "CPCR Act, 2005 Sec. 13 (functions & SCPCR parallel bar), Sec. 14 (Civil Court powers), Sec. 15 (recommendations/writs), Sec. 16 (annual report), Sec. 17–24 (SCPCRs), Sec. 25 (Children's Courts).",
+      "sources": [
+        "https://ncpcr.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Sec. 13(2) SCPCR exclusion, Sec. 14 Civil Court powers, Sec. 25 Children's Courts, and recommendatory power nature."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "UNCRC ratification (Dec 1992); National Charter for Children (2003); Re: Exploitation of Children in Orphanages in Tamil Nadu v. UoI (2017).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://ncpcr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed UNCRC genesis and 2017 SC direction on nationwide CCI audits."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,107 @@
+{
+  "id": "dpbi",
+  "order": 120,
+  "part": 6,
+  "name": "Data Protection Board of India",
+  "acronym": "DPBI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Digital Personal Data Protection (DPDP) Act, 2023 (Act No. 22 of 2023; assented 11 Aug 2023), Chapter V (Secs. 18–26: Establishment & Composition), Chapter VI (Secs. 27–28: Powers & Digital Procedure), Chapter VII (Secs. 29–32: Appeals to TDSAT, ADR & Voluntary Undertakings), Chapter VIII (Secs. 33–34 & Schedule: Monetary Penalties); read with DPDP Rules, 2025 (G.S.R. 846(E)) and Gazette notifications G.S.R. 843(E)–845(E) dated 13 Nov 2025.",
+    "key_amendments": "13 Nov 2025 (G.S.R. 843(E) commenced DPDP Act Secs. 18–26 establishing DPBI immediately alongside Sec. 44(3) amending RTI Act Sec. 8(1)(j) personal-info exemption [SC declined interim stay in 2026 PILs]; Consent Manager framework commenced 13 Nov 2026 & core Data Fiduciary obligations/enforcement phase in on 13 May 2027); 13–14 Nov 2025 (G.S.R. 844(E) formally established DPBI as body corporate in NCR; G.S.R. 845(E) notified composition of 1 Chair + 4 Members; G.S.R. 846(E) notified DPDP Rules, 2025); May–June 2026 (MeitY issued recruitment notifications for Chairperson & 4 Members; individual Gazette appointments remain in process); Aug 2026 (Tribunals Reforms Act, 2026 [Act 17 of 2026] reformed appellate tribunal TDSAT's governance & NTC selection); 14 Nov 2026 (MeitY launched dpbi.gov.in Consent Manager registration portal; minimum ₹2 cr net worth for Indian-incorporated Consent Managers).",
+    "nodal_ministry": "Ministry of Electronics and Information Technology (MeitY)",
+    "established_year": "2025 (13 November via G.S.R. 844(E) under DPDP Act, 2023)",
+    "headquarters": "National Capital Region (NCR) of India (notified under G.S.R. 844(E))",
+    "essential_summary": "India's digital-by-design statutory data-protection adjudicator under the DPDP Act, 2023—established in Nov 2025 (G.S.R. 844(E)) with a 5-member Board (2-year renewable term)—empowered to inquire into personal data breaches and impose Schedule penalties up to ₹250 crore, with appeals to TDSAT and the Supreme Court."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 19(1); G.S.R. 845(E)).",
+    "members": "1 Chairperson + 4 other Members (total strength of 5 notified under G.S.R. 845(E) & May 2026 MeitY recruitment notice; Sec. 19(1) requires 'such number of Members' as Central Govt notifies, with at least ONE Member being an expert in the field of law under Sec. 19(3)).",
+    "eligibility_rules": "Persons of ability, integrity and standing with special knowledge or practical experience in data governance, administration/implementation of laws relating to social or consumer protection, dispute resolution, information & communication technology, digital economy, law, regulation or techno-regulation, or any other useful field (Sec. 19(2)); at least one Member must be a law expert (Sec. 19(3)). May 2026 recruitment norms specify Indian citizenship, minimum Bachelor's degree, >=5 yrs relevant experience, senior Govt (JS/AS equivalent) or institutional/corporate leadership.",
+    "internal_wings": "Digital Office framework (Sec. 28(1): receipt of complaints, hearings & orders conducted digitally); Secretariat with officers & technical staff appointed under Sec. 24; Consent Manager registration & oversight interface (dpbi.gov.in)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MeitY, Sec. 19(1)).",
+    "selection_committee": "DPDP Rules, 2025 Rule 17: For Chairperson (Rule 17(1)) — Cabinet Secretary (Chair) + Secretary (Dept. of Legal Affairs) + Secretary (MeitY) + 2 experts of repute. For Members (Rule 17(2)) — Secretary (MeitY, Chair) + Secretary (Dept. of Legal Affairs) + 2 experts of repute.",
+    "selection_short": "Central Govt via Cabinet Secy / MeitY Search-cum-Selection Panels (Rule 17)",
+    "tenure": "2 years (Sec. 20(2)), or until 65 years of age (per May 2026 MeitY recruitment notification), whichever is earlier.",
+    "age_limit": "Minimum 55 years & maximum 65 years (per May 2026 MeitY recruitment notice; Act Sec. 20 specifies 2-year term).",
+    "reappointment_and_post_retirement": "Eligible for re-appointment (Sec. 20(2)). Under Sec. 22(3), for 1 year after ceasing to hold office, Chairperson/Members CANNOT accept any employment without prior approval of Central Government (and must disclose subsequent employment with any Data Fiduciary against whom proceedings were initiated during their tenure).",
+    "reappointment_short": "2 yrs (max age 65); reappointment allowed; 1-yr post-ret. bar without Govt approval",
+    "resignation_to": "Central Government (in writing under Sec. 22(1); takes effect on Govt acceptance, 3 months, successor appointment, or term end — whichever earliest).",
+    "removal_procedure": "Under Sec. 21(1)–(2), Central Government may remove Chairperson or Member if adjudged insolvent, convicted of an offence involving moral turpitude, physically/mentally incapable, acquires conflicting financial/other interest, or abuses position prejudicially to public interest—ONLY after giving a reasonable opportunity of being heard (Sec. 21(2)).",
+    "removal_short": "Central Govt removal on statutory grounds after opportunity of hearing (Sec. 21)",
+    "funding_and_salary": "DPDP Rules, 2025 Rule 18 & Fifth Schedule: Chairperson = ₹4,50,000/month consolidated (Level 17 TA/LTC parity); Members = ₹4,00,000/month consolidated (Level 15 parity), without govt house/car; terms cannot be varied to disadvantage post-appointment (Sec. 20(1)). Funded via MeitY grants; penalties levied go to Consolidated Fund of India (Sec. 34)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Breach Direction, Inquiries & Remedial Orders (Sec. 27)",
+        "text": "Directs urgent remedial/mitigation measures upon personal data breaches, conducts inquiries on intimations by Data Principals/Fiduciaries/Central Govt or references from courts, and inspects books/documents."
+      },
+      {
+        "label": "Monetary Penalty Adjudication (Sec. 33 & Schedule)",
+        "text": "Imposes graduated civil penalties (calibrated by gravity, duration, repetition & mitigation under Sec. 33(2)): up to ₹250 cr (failure of security safeguards, Sec. 8(5)), ₹200 cr (non-intimation of breach / children's data breach, Secs. 8(6) & 9), ₹150 cr (SDF breach, Sec. 10), ₹50 cr (other breaches), and up to ₹10,000 on Data Principals (Sec. 15)."
+      },
+      {
+        "label": "Consent Manager Governance & Voluntary Undertakings (Secs. 27, 31–32)",
+        "text": "Registers/monitors Consent Managers (suspending/cancelling registration on breach), refers disputes to mediation/ADR (Sec. 31), and accepts binding Voluntary Undertakings (Sec. 32) to halt/rectify non-compliance."
+      },
+      {
+        "label": "Blocking Recommendations (Sec. 37)",
+        "text": "Where a Data Fiduciary is penalized on >=2 occasions, DPBI may advise Central Government to block public access to its computer resource/platform in the interest of the general public."
+      }
+    ],
+    "power_nature": "Quasi-Judicial Digital Adjudicator & Civil Penalty Regulator (Civil Court summoning/discovery powers under Sec. 28(7); orders appealable to TDSAT).",
+    "special_powers": "Functions as a 'digital office' by statutory mandate (Sec. 28(1)); exercises Civil Court powers (summoning, examining on oath, receiving affidavit evidence, inspecting books/registers/documents under Sec. 28(7)); can summon and enforce attendance without physical courtrooms; deemed public servants (Sec. 25).",
+    "jurisdiction_limits_and_exclusions": "DPBI is an ADJUDICATOR, NOT a general policy/rule-maker (rule-making & SDF/Consent Manager policy rules lie with Central Govt/MeitY under Sec. 40); does NOT award monetary COMPENSATION to individual Data Principals (penalties go to CFI under Sec. 34, unlike IT Act Sec. 43A); excludes personal/domestic processing, publicly made-available data (Sec. 3(c)), and Central Govt exemptions (Sec. 17: sovereignty, security, research/archiving, startups).",
+    "reporting_chain": "Established under MeitY; deposits all realized penalties into the Consolidated Fund of India (Sec. 34); Central Govt frames rules laid before Parliament.",
+    "appellate_pathway": "Order/Direction of DPBI -> Appeal within 60 days to TDSAT (#122, designated Appellate Tribunal under Sec. 29(1)–(2); TDSAT governance/5-yr term/NTC selection reformed by Tribunals Reforms Act, 2026 [Act 17 of 2026]) -> Further appeal to Supreme Court under Sec. 29(9) DPDP Act r/w Sec. 18 TRAI Act, 1997 (on substantial questions of law within 90 days; Civil Court jurisdiction barred under Sec. 39)."
+  },
+  "genesis": {
+    "founding_committee": "Justice B.N. Srikrishna Committee (2017–2018) & Joint Parliamentary Committee (2019–2021) preceded the withdrawn 2019 Bill; MeitY drafted the lean DPDP Bill (2022) enacted as DPDP Act, 2023 (Act 22 of 2023).",
+    "landmark_cases": [
+      {
+        "label": "Justice K.S. Puttaswamy (Retd.) v. Union of India (9-Judge SC, 2017)",
+        "text": "Unanimously affirmed the Fundamental Right to Privacy (Art. 21) including informational privacy, directing the Union to enact a robust statutory data-protection regime."
+      },
+      {
+        "label": "DPDP Sec. 44(3) Constitutional Challenge (SC PILs, 2026)",
+        "text": "3-judge Supreme Court bench issued notice on PILs challenging DPDP Act Sec. 44(3)'s amendment of RTI Act Sec. 8(1)(j) (in force since 13 Nov 2025 via G.S.R. 843(E)), declining an interim stay pending final hearing."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "2-Year Term & Reappointment Allowed Trap",
+        "text": "Unlike CIC (#30, 3-yr term, NO reappointment in same post), DPBI Chairperson & Members have a SHORT 2-year term AND ARE eligible for re-appointment (Sec. 20(2)), paired with a 1-year post-retirement bar without Govt approval (Sec. 22(3))."
+      },
+      {
+        "label": "Zero Individual Compensation & CFI Trap",
+        "text": "DPBI CANNOT award damages/compensation to affected individuals—ALL monetary penalties (up to ₹250 crore) are deposited into the Consolidated Fund of India (Sec. 34)."
+      },
+      {
+        "label": "Appellate Route: Sec. 29(9) vs Sec. 32 Trap",
+        "text": "Appeals from DPBI go to TDSAT within 60 days (Sec. 29(2)), and further appeal to Supreme Court lies via Sec. 29(9) r/w Sec. 18 TRAI Act (NOT Sec. 32, which governs Voluntary Undertakings!)."
+      },
+      {
+        "label": "Phased Commencement & RTI Link Trap (Match #030!)",
+        "text": "Via G.S.R. 843(E) (13 Nov 2025), DPBI establishment (Secs. 18–26) and Sec. 44(3) (tightening RTI Sec. 8(1)(j)) commenced IMMEDIATELY, Consent Manager registration commenced on 13 Nov 2026 (dpbi.gov.in launched 14 Nov 2026), and full Data Fiduciary obligations/penalties commence on 13 May 2027 (18 months)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "DPBI (#120)", "CIC (#30)", "UIDAI (#119)"],
+      "rows": [
+        ["Parent Statute & Ministry", "DPDP Act, 2023; MeitY", "RTI Act, 2005; DoPT", "Aadhaar Act, 2016; MeitY"],
+        ["Composition & Term", "1 Chair + 4 Members; 2 yrs (reappointment allowed)", "1 CIC + up to 10 ICs; 3 yrs (reappointment barred)", "Chair + 2 part-time Members + CEO; 3 yrs"],
+        ["Appellate Pathway", "TDSAT (60 days, Sec. 29) -> Supreme Court", "No statutory appeal -> HC Writ (Art. 226)", "Aadhaar adjudication -> TDSAT -> SC"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (No State Data Protection Boards exist under DPDP Act, 2023; jurisdiction is exclusively national).",
+    "upsc_categories": ["Polity", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "DPDP Act, 2023 (Act 22 of 2023); DPDP Rules, 2025 (G.S.R. 846(E)); G.S.R. 843(E)–845(E) (13 Nov 2025); TRAI Act 1997 Sec. 18; Tribunals Reforms Act, 2026 (Act 17 of 2026); CIC/SIC (#30); TDSAT (#122); CERT-In (#118); UIDAI (#119)."
+  }
+}

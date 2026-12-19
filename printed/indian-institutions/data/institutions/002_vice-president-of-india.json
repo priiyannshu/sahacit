@@ -1,0 +1,107 @@
+{
+  "id": "vice-president-of-india",
+  "order": 2,
+  "part": 1,
+  "name": "Vice-President of India & Chairman of Rajya Sabha",
+  "acronym": "VP",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part V, Chapter I — Articles 63–71 (Vice-President) & Chapter II — Articles 89, 91, 92, 97, 100 (Ex-officio Chairman of Council of States / Rajya Sabha); Presidential & Vice-Presidential Elections Act, 1952; Salaries and Allowances of Officers of Parliament Act, 1953; Vice-President's Pension Act, 1997.",
+    "key_amendments": "11th Amend. Act, 1961 (amended Art. 66(1) to replace joint meeting of both Houses with an Electoral College of MPs; added Art. 71(4) saving election despite Electoral College vacancies); 44th Amend. (1978: restored Art. 71 SC exclusive jurisdiction); 1997 Amendment to 1952 Elections Act (raised proposers/seconders to 20+20 & deposit to ₹15,000).",
+    "nodal_ministry": "Independent Constitutional Office (Vice-President's Secretariat & Rajya Sabha Secretariat under Art. 98)",
+    "established_year": "1950 (Constitutional office created 26 Jan 1950; first VP elected 1952)",
+    "headquarters": "Uprashtrapati Bhavan / Vice-President's Enclave & Parliament House (Rajya Sabha), New Delhi",
+    "essential_summary": "Second-highest Constitutional Office in India (Art. 63), functioning primarily as the ex-officio Chairman of the Rajya Sabha (Art. 64/89) and acting as President during temporary absence or mid-term Presidential vacancies up to 6 months (Art. 65)."
+  },
+  "composition": {
+    "chairperson": "Single-member Constitutional Office (Ex-officio Chairman of Rajya Sabha under Art. 64 & 89(1); NOT a member of Rajya Sabha).",
+    "members": "Single officeholder; assisted by Vice-President's Secretariat and Rajya Sabha Secretariat (headed by Secretary-General of RS). When acting as President (Art. 65), VP ceases to perform Chairman RS duties—Deputy Chairman (Art. 91) presides over RS.",
+    "eligibility_rules": "Art. 66(3): Citizen of India; completed 35 years of age; qualified for election as a member of RAJYA SABHA (unlike President = Lok Sabha); must NOT hold any Office of Profit under Union, State, or local/other authority (sitting Pres, VP, Governor, Minister exempted under Art. 66(4) Explanation). Cannot remain MP/MLA/MLC upon entering office (Art. 66(2)). Nomination (1952 Act): 20 proposers + 20 seconders from MPs + ₹15,000 deposit (forfeited if <1/6th valid votes).",
+    "internal_wings": "Vice-President's Secretariat; Rajya Sabha Secretariat (Art. 98); 8 Departmentally Related Standing Committees (DRSCs) & RS House Committees (BAC, Rules, Privileges, Ethics, General Purposes) under RS Chairman's administrative control."
+  },
+  "lifecycle": {
+    "appointing_authority": "Elected indirectly by Electoral College of Parliament (Art. 66); Oath administered by President of India (or person appointed by President) under Art. 69.",
+    "selection_committee": "Electoral College (Art. 66(1)): ALL members of BOTH Houses of Parliament (both elected MPs AND 12 nominated RS MPs). State/UT MLAs & MLCs have ZERO vote! Secret ballot PR-STV (each MP carries uniform vote value of 1).",
+    "selection_short": "Indirect PR-STV by all MPs (Elected + Nominated; no MLAs)",
+    "tenure": "5 years from date of entering office (Art. 67); continues beyond 5 years until successor enters office (Art. 67 proviso (c)). Casual vacancy election held 'as soon as may be' (Art. 68(2) — NO fixed 6-month limit unlike Art. 62!), and newly elected VP serves a FULL 5-year term.",
+    "age_limit": "Minimum 35 years (Art. 66(3)(b)); NO upper retirement age cap.",
+    "reappointment_and_post_retirement": "Eligible for re-election any number of times (constitutionally silent on term limits; served two terms historically). Post-retirement: monthly pension at 50% of salary, furnished residence, medical/travel & secretarial assistance under Vice-President's Pension Act, 1997.",
+    "reappointment_short": "Unlimited re-election; no upper age cap",
+    "resignation_to": "President of India in writing (Art. 67 proviso (a)).",
+    "removal_procedure": "Resolution initiated ONLY in RAJYA SABHA (Art. 67 proviso (b)); minimum 14 days' notice; passed by EFFECTIVE MAJORITY of RS ('majority of all the then members of the Council') AND agreed to by LOK SABHA by simple majority. NO specific ground for removal is stated in the Constitution. Under Art. 92(2), while removal resolution is under consideration, VP CANNOT preside and CANNOT vote at all.",
+    "removal_short": "RS Effective Majority (init. RS only) + LS Simple Majority (14d notice)",
+    "funding_and_salary": "No separate salary attached to Vice-President's office in Constitution; draws ₹4,00,000/month as ex-officio Chairman of Rajya Sabha (Salaries and Allowances of Officers of Parliament Act, 1953, as amended 2018), CHARGED on CFI (Art. 112(3)(b)). When acting as President (Art. 65), draws President's emoluments (₹5,00,000/month) and NOT Chairman RS salary."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Ex-officio Chairman of Rajya Sabha (Art. 64 & 89)",
+        "text": "Presides over RS sittings, maintains order/decorum, rules on points of order, decides 10th Schedule anti-defection petitions for RS members, nominates RS members to 8 RS-serviced DRSCs & RS House Committees, and acts as guardian of RS privileges."
+      },
+      {
+        "label": "Casting Vote in Rajya Sabha (Art. 100(1))",
+        "text": "Being NOT a member of Rajya Sabha, cannot vote in the first instance; exercises ONLY a casting vote in case of an equality of votes (except during removal resolution under Art. 92(2), when VP has ZERO vote)."
+      },
+      {
+        "label": "Acting President (Art. 65)",
+        "text": "Acts as President upon vacancy (death, resignation, removal) until new President is elected (max 6 months under Art. 62), or discharges Presidential functions during temporary absence/illness. Enjoys all Presidential powers & immunities while acting."
+      },
+      {
+        "label": "Administrative & Institutional Roles",
+        "text": "Heads Rajya Sabha Secretariat (Art. 98); admits/refuses Judges (Inquiry) Act, 1968 removal motions (>=50 RS MPs) and constitutes 3-member Inquiry Committee; serves ex-officio as Chancellor of Delhi University, Panjab University, Pondicherry University, and President of Indian Institute of Public Administration (IIPA)."
+      }
+    ],
+    "power_nature": "Presiding Constitutional Authority over Upper House & Constitutional Stand-in Head of State (no independent executive powers when not acting as President).",
+    "special_powers": "Exclusive Constitutional Stand-in for President (Art. 65); exercises casting vote on RS ties (Art. 100(1)); decides 10th Schedule disqualifications for RS MPs (subject to judicial review per Kihoto Hollohan 1992).",
+    "jurisdiction_limits_and_exclusions": "Does NOT count toward Rajya Sabha 1/10th quorum (Art. 100(3) — unlike LS Speaker, because VP is not an RS member); CANNOT certify Money Bills (exclusive to LS Speaker, Art. 110(3)) and CANNOT preside over Joint Sittings (Art. 118(4) — Speaker presides, or Dy Speaker/RS Dy Chair in Speaker's absence); CANNOT vote in first instance OR during own removal resolution (Art. 92(2)).",
+    "reporting_chain": "Independent Constitutional Office; resigns to President; accountable to Rajya Sabha & Lok Sabha for removal under Art. 67(b).",
+    "appellate_pathway": "VP election disputes decided EXCLUSIVELY by Supreme Court (Art. 71(1)); 10th Schedule anti-defection orders reviewable by High Courts (Art. 226) / Supreme Court (Art. 32)."
+  },
+  "genesis": {
+    "founding_committee": "Constituent Assembly of India (modeled partly on US Vice-President as Upper House presiding officer, but deliberately rejected US automatic succession for unexpired Presidential term).",
+    "landmark_cases": [
+      {
+        "label": "Kihoto Hollohan v. Zachillhu (1992, 5-Judge)",
+        "text": "Subjected Presiding Officer (LS Speaker / RS Chairman) decisions under the 10th Schedule to judicial review on grounds of mala fides, perversity, or violation of natural justice."
+      },
+      {
+        "label": "In re Presidential Poll / Art. 71 Jurisprudence (1974)",
+        "text": "Clarified Art. 71(4) (11th Amend. 1961): incomplete Electoral College or vacant seats in Parliament/Assemblies do not invalidate or postpone Presidential/VP elections."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Electoral College & Removal Symmetry Traps",
+        "text": "Nominated RS MPs VOTE in VP election (Art. 66), whereas they do NOT vote in President's election (Art. 54). Conversely, State MLAs vote in President's election, NOT in VP's election. VP removal can ONLY start in Rajya Sabha (no ground specified, effective majority RS + simple majority LS), whereas President's impeachment can start in EITHER House."
+      },
+      {
+        "label": "RS Quorum & Removal Voting Split (Art. 92 vs Art. 96)",
+        "text": "Because VP is NOT an RS member, VP does NOT count toward RS 1/10th quorum (Art. 100(3)) and has ZERO vote during own removal proceedings (Art. 92(2)). By contrast, LS Speaker IS an LS member, counts toward LS quorum, and votes in the first instance (without casting vote) during removal proceedings (Art. 96(2))."
+      },
+      {
+        "label": "Indian VP vs US VP Succession Trap",
+        "text": "Unlike the US Vice-President (who becomes President for the entire unexpired term), the Indian VP only ACTS as President (max 6 months under Art. 62) until a fresh Presidential election is held."
+      },
+      {
+        "label": "Joint Sitting & Money Bill Exclusion",
+        "text": "VP NEVER presides over an Art. 108 Joint Sitting of Parliament (even if LS Speaker & Dy Speaker are absent, RS Deputy Chairman presides—NOT the VP!) and cannot certify Money Bills."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "Vice-President (RS Chairman)", "Lok Sabha Speaker"],
+      "rows": [
+        ["Membership & Eligibility", "NOT an RS member (Art. 64); must be eligible for RS; 35+ yrs.", "MUST be an LS member (Art. 93); 25+ yrs; elected by LS simple majority."],
+        ["Quorum & Removal Voting", "Does NOT count in RS quorum (Art. 100(3)); ZERO vote during own removal (Art. 92(2)).", "Counts in LS quorum; votes in 1st instance (no casting vote) during own removal (Art. 96(2))."],
+        ["Removal & Exclusive Powers", "Init. in RS ONLY (Effective Maj. RS + Simple Maj. LS); acts as President (Art. 65).", "LS Effective Majority ONLY; certifies Money Bills (Art. 110) & presides Joint Sitting (Art. 108)."]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "NO State counterpart exists (Article 153 provides no 'Vice-Governor'); Legislative Council Chairman (Art. 182) in 6 bicameral States is elected by Council members from among themselves.",
+    "upsc_categories": ["Polity"],
+    "linked_acts_and_missions": "Constitution Part V; Presidential & Vice-Presidential Elections Act, 1952; Salaries & Allowances of Officers of Parliament Act, 1953; Vice-President's Pension Act, 1997; President (#1); Parliament (#5); Parliamentary Committees (#6)."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "bar-council-of-india",
+  "order": 124,
+  "part": 7,
+  "name": "Bar Council of India",
+  "acronym": "BCI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Advocates Act, 1961 (Act No. 25 of 1961, assented 19 May 1961; Sec. 4), establishing the Bar Council of India as an autonomous body corporate regulating the legal profession and legal education across India.",
+    "key_amendments": "Advocates (Amendment) Acts 1973, 1977 & 1993; Advocates (Amendment) Act, 2023 (repealed Legal Practitioners Act 1879 tout provisions & inserted Sec. 45A criminalizing touting). BCI Rules for Registration and Regulation of Foreign Lawyers and Foreign Law Firms in India (notified March 2023, amended & operationalized May 2025) opened non-litigious foreign/international law practice on strict reciprocity with a 60-day/12-month fly-in-fly-out cap. In 2025–2026, SC High-Powered Election Supervisory Committees enforced Single Transferable Vote (STV) single-ballot State Bar Council elections, and in April 2026 BCI amended Chapter III Uniform Election Rules (post-Dhanya Kumar Jain) allowing Bar Association office-bearers to contest SBC polls.",
+    "nodal_ministry": "Ministry of Law and Justice (Department of Legal Affairs)",
+    "established_year": "1961",
+    "headquarters": "New Delhi (Rouse Avenue Institutional Area)",
+    "essential_summary": "Apex statutory self-regulatory body of the Indian legal profession setting standards of professional conduct, supervising State Bar Councils, regulating law colleges/AIBE, and governing foreign lawyers' non-litigious practice."
+  },
+  "composition": {
+    "chairperson": "1 Chairman and 1 Vice-Chairman elected by the Bar Council of India from amongst its members (Sec. 4(2)).",
+    "members": "Ex-officio + Elected federal Council (Sec. 4(1)): (a) Attorney General of India (ex-officio); (b) Solicitor General of India (ex-officio); and (c) ONE member elected by each State Bar Council from amongst its members. (State Bar Councils themselves have 15/20/25 elected members for electorates ≤5,000 / 5,001–10,000 / >10,000 plus Advocate General ex-officio under Sec. 3(2)).",
+    "eligibility_rules": "State Bar Council representatives on BCI must be Advocates on the State roll elected to their SBC; under Sec. 9 Disciplinary Committees include co-opted senior advocates (≥10 yrs practice); Legal Education Committee (Sec. 10(2)(b)) has 10 members (5 BCI members + 5 co-opted non-BCI persons incl. Judges/academics/Law Secretary).",
+    "internal_wings": "Disciplinary Committees (Sec. 9: 3 members — 2 Council + 1 co-opted); Executive Committee (Sec. 10(2)(a): 9 members); Legal Education Committee (Sec. 10(2)(b): 10 members); Legal Aid Committees (Sec. 9A); Advocates Welfare Fund; National Law Universities accreditation & AIBE Directorate."
+  },
+  "lifecycle": {
+    "appointing_authority": "Elected by State Bar Councils (representative members) and by BCI members (Chairman & Vice-Chairman); AGI & SGI sit ex-officio (Sec. 4)",
+    "selection_committee": "No Central Govt Selection Committee — democratic self-governance via indirect election by State Bar Councils (elected directly by advocates via Single Transferable Vote for 5-year terms under Sec. 8).",
+    "selection_short": "Elected by State Bar Councils + AGI/SGI ex-officio (no Govt selection panel)",
+    "tenure": "BCI Chairman & Vice-Chairman: 2 years (Sec. 4(3)/BCI Rules); BCI representative members hold office for 2 years if ex-officio on SBC, or coterminous with their 5-year State Bar Council term (Sec. 4(3)(i)–(ii)).",
+    "age_limit": "No statutory upper age limit in Advocates Act, 1961 (continues as long as an enrolled advocate & SBC member).",
+    "reappointment_and_post_retirement": "Eligible for re-election without statutory term caps; no post-tenure government employment bar in Advocates Act, 1961.",
+    "reappointment_short": "2-yr Chair/VP; 5-yr SBC cycle; re-election allowed (no upper age cap)",
+    "resignation_to": "Bar Council of India (written notice to the Council/Chairman; casual vacancies filled by the respective State Bar Council under Sec. 10B/Sec. 53)",
+    "removal_procedure": "Council members cease office upon ceasing to be SBC members, absence from 3 consecutive meetings without sufficient cause (Sec. 10B), or removal from State Roll for professional misconduct. Note: Central Govt has NO unilateral power to remove BCI office-bearers (BCI exercises supervisory power over SBCs under Sec. 48B).",
+    "removal_short": "No Govt removal — vacation via 3 consecutive absences (Sec. 10B) or roll removal",
+    "funding_and_salary": "Financed by statutory/rule-based fees and contributions (AIBE, law-college recognition/inspection, foreign-lawyer registration fees, and Central/State enrolment-fee allocations; note: original Sec. 46 on SBC enrolment-fee sharing with BCI was omitted by Advocates (Amendment) Act, 1993, while Advocates' Welfare Fund Act, 2001 Sec. 15 mandates SBCs pay 20% of enrolment fees to the State Advocates' Welfare Fund); accounts audited by qualified auditors (Sec. 12)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Professional Conduct & Etiquette (Sec. 7(1)(b), Sec. 49)",
+        "text": "Lays down binding standards of professional conduct and etiquette for advocates, prescribes enrolment conditions, and safeguards advocates' rights, privileges, and interests."
+      },
+      {
+        "label": "Legal Education, College Recognition & AIBE (Sec. 7(1)(h)–(i))",
+        "text": "Promotes legal education, sets curriculum/faculty standards in consultation with Universities and SBCs, inspects/recognizes law degrees (mandatory for enrolment u/s 24), and conducts the mandatory All India Bar Examination (AIBE) for Certificate of Practice."
+      },
+      {
+        "label": "Disciplinary Supervision & Foreign Lawyers (Secs. 35–38; May 2025 Rules)",
+        "text": "Exercises original disciplinary powers over advocates not on any State roll (Sec. 36) and appellate powers over State Bar Council DCs (Sec. 37). Under amended 2023/May 2025 Foreign Lawyers Rules, registers foreign lawyers/firms strictly for non-litigious foreign/international law & international arbitration on reciprocity (60-day/12-month fly-in-fly-out cap)."
+      }
+    ],
+    "power_nature": "Autonomous Statutory Self-Regulatory, Rule-Making & Quasi-Judicial Disciplinary Authority (Civil Court powers in disciplinary inquiries under Sec. 42).",
+    "special_powers": "Civil Court powers under Sec. 42 (summoning witnesses, discovery/production of documents, commissions); power to reprimand, suspend, or permanently strike an advocate off the roll (Sec. 35/36); power to issue binding directions to State Bar Councils (Sec. 48B).",
+    "jurisdiction_limits_and_exclusions": "Does NOT appoint judges or administer courts (Collegium/High Courts); does NOT regulate foreign lawyers for Indian court litigation (foreign lawyers/firms are strictly barred from appearing before Indian courts/tribunals/statutory authorities under May 2025 Rules); BCI cannot restrict fundamental freedom of legal practice beyond Sec. 49 statutory ambit without valid rules.",
+    "reporting_chain": "Autonomous statutory body independent of day-to-day ministerial control (Central Govt retains rule-approval / direction powers only in narrow statutory contexts like Sec. 49A / Sec. 48AA); disciplinary orders appealable directly to SC.",
+    "appellate_pathway": "State Bar Council Disciplinary Committee (Sec. 35) → Bar Council of India Disciplinary Committee within 60 days (Sec. 37) → Supreme Court of India within 60 days (Sec. 38). Legal education / rule-validity challenges go to High Courts (Art. 226) or Supreme Court (Art. 32)."
+  },
+  "genesis": {
+    "founding_committee": "All-India Bar Committee (1951, chaired by Justice S.R. Das) and 14th Report of the Law Commission of India (1958, M.C. Setalvad) recommended a unified All-India Bar and autonomous Bar Councils, leading to the Advocates Act, 1961.",
+    "landmark_cases": [
+      {
+        "label": "Bar Council of India v. Bonnie Foi Law College & Ors. (5-Judge SC, Feb 2023)",
+        "text": "Overruled V. Sudeer (1999) and upheld BCI's statutory competence under Secs. 24 & 49 to mandate the All India Bar Examination (AIBE) as a valid pre/post-enrolment condition to practice law."
+      },
+      {
+        "label": "Gaurav Kumar v. Union of India (SC, July 2024)",
+        "text": "SC barred State Bar Councils and BCI from charging exorbitant enrolment fees exceeding the statutory limits prescribed in Sec. 24(1)(f) of the Advocates Act (₹750 general / ₹125 SC-ST)."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "AGI + SGI Ex-Officio Seat Trap (Sec. 4)",
+        "text": "Both the **Attorney General of India** AND the **Solicitor General of India** sit ex-officio on the Bar Council of India (State Bar Councils have only the State Advocate General ex-officio)!"
+      },
+      {
+        "label": "Foreign Lawyers May 2025 Litigation Bar Trap",
+        "text": "Under BCI's amended **May 2025 Foreign Lawyers Rules**, foreign firms/lawyers may advise on **foreign/international law & international arbitration** on strict **reciprocity** (plus 60-day/12-month fly-in-fly-out), but are **STRICTLY BARRED** from appearing in Indian courts or practicing Indian law!"
+      },
+      {
+        "label": "Disciplinary Appeal Goes Straight to SC Trap (Sec. 38)",
+        "text": "Appeals from BCI's Disciplinary Committee bypass High Courts and go **directly to the Supreme Court within 60 days** under Sec. 38 (NOT to NCLAT or CAT)!"
+      },
+      {
+        "label": "Bonnie Foi 2023 & Sec. 24 Fee Cap Trap",
+        "text": "5-judge SC in **Bonnie Foi (2023)** upheld **AIBE** (overruling *V. Sudeer*), while **Gaurav Kumar (2024)** struck down excess SBC enrolment fees beyond Sec. 24(1)(f)'s ₹750/₹125 statutory ceiling."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "Bar Council of India (BCI)", "NALSA (#41)", "Law Commission of India (#42)"],
+      "rows": [
+        ["Nature & Act", "Statutory Bar Regulator (Advocates Act, 1961)", "Statutory Legal Aid Authority (LSA Act, 1987)", "Executive Advisory Body (Non-Statutory)"],
+        ["Leadership", "Elected Chairman/VP + SBC reps + AGI & SGI", "CJI (Patron-in-Chief) + 2nd senior-most SC Judge (Exec Chair)", "Retired SC Judge / HC CJ (Executive appointment)"],
+        ["Core Function", "Advocate discipline, law colleges, AIBE, Foreign Lawyers Rules", "Free legal aid, Lok Adalats & victim compensation", "Legal reform research & periodic Law Reports to GoI"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Bar Councils (established under Sec. 3 across States/UT groups, 15/20/25 elected members for 5-yr terms + Advocate General ex-officio) maintain State Rolls and first-instance Disciplinary Committees.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Advocates Act 1961 (2023 Amend.); BCI Foreign Lawyers Rules (2023/May 2025); Advocates Welfare Fund Act 2001; AGI/SGI (#11); NALSA (#41); Law Commission (#42)."
+  }
+}

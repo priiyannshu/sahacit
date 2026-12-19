@@ -1,0 +1,94 @@
+{
+  "id": "urban-local-bodies-dpc-mpc",
+  "order": 14,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1c",
+  "verified_by": "verifier-1c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part IXA, Articles 243P–243ZG & Twelfth Schedule (18 items, Art. 243W), inserted by 74th Constitutional Amendment Act, 1992 (w.e.f. 1 June 1993); Cantonments Act, 2006; Major Port Authorities Act, 2021.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243q/",
+        "https://www.indiacode.nic.in/handle/123456789/2049",
+        "https://mohua.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI Allocation of Business Rules, 1961 (Ministry of Housing and Urban Affairs for general ULBs; Ministry of Defence for Cantonment Boards; Ministry of Ports, Shipping & Waterways for Major Port Authorities).",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://mohua.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 243Q (3 tiers + industrial township proviso), 243R (direct election; nominated experts have no voting right), 243S (Wards Committees >=3 lakh), 243T (SC/ST/women >=1/3rd), 243V (min age 21 yrs), 243ZD (DPC: >=4/5th elected), 243ZE (MPC: >=10 lakh metro pop., >=2/3rd elected); 8 ULB types (incl. Special Purpose Agency).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243q/",
+        "https://www.constitutionofindia.net/articles/article-243r/",
+        "https://www.constitutionofindia.net/articles/article-243s/",
+        "https://www.constitutionofindia.net/articles/article-243zd/",
+        "https://www.constitutionofindia.net/articles/article-243ze/",
+        "https://mohua.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected 'Eight Types of Urban Local Bodies' table by unifying Municipality/Nagar Panchayat under Art. 243Q(1)(a)-(b) and restoring the omitted 8th ULB type: Special Purpose Agency."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 243R, 243ZA (SEC conducts Municipal polls), 243Y (SFC reviews Municipal finances), 243ZD & 243ZE (State Legislature provides manner of choosing DPC/MPC Chairpersons).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243za/",
+        "https://www.constitutionofindia.net/articles/article-243y/",
+        "https://www.constitutionofindia.net/articles/article-243zd/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 243U (5-year term; 6-month re-election; remainder term for reconstituted Municipality), Art. 243V(1)(a) (min age 21 years).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243u/",
+        "https://www.constitutionofindia.net/articles/article-243v/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 243ZA read with Art. 243K(2) (SEC removed only like a High Court Judge), Art. 243X (municipal taxes/fees), Art. 243Y (SFC), Art. 280(3)(c) (Union FC ULB grants: 16th FC Rs. 3,56,257 crore for 2026–31).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243x/",
+        "https://www.constitutionofindia.net/articles/article-243za/",
+        "https://prsindia.org/",
+        "https://fincomindia.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact 16th FC ULB grant allocation of Rs. 3,56,257 crore (2026–31: Basic Rs. 2,32,125 cr, Performance Rs. 58,032 cr, Special Infrastructure Component Rs. 56,100 cr, Urbanisation Premium Rs. 10,000 cr)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 243W (Twelfth Schedule, 18 items), Art. 243ZC (excludes Art. 244 Scheduled/Tribal Areas & Darjeeling Gorkha Hill Council; no Urban PESA enacted yet under Art. 243ZC(3)), Art. 243ZD(4)/243ZE(4) (DPC/MPC forward plans to State Govt), Art. 243ZG (bar to court interference).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243w/",
+        "https://www.constitutionofindia.net/articles/article-243zc/",
+        "https://www.constitutionofindia.net/articles/article-243zg/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Lord Ripon's Resolution (1882); National Commission on Urbanisation (1988); Kishansingh Tomar v. Municipal Corp. of Ahmedabad (2006); Saij Gram Panchayat v. State of Gujarat (1999); Vikas Kishanrao Gawali (2021).",
+      "sources": [
+        "https://indiankanoon.org/doc/1356137/",
+        "https://indiankanoon.org/doc/155249/",
+        "https://www.scobserver.in/cases/vikas-kishanrao-gawali-v-state-of-maharashtra-obc-reservation-local-bodies/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

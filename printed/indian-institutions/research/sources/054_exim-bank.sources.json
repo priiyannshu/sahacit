@@ -1,0 +1,82 @@
+{
+  "id": "exim-bank",
+  "order": 54,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4b",
+  "verified_by": "verifier-4b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Export-Import Bank of India Act, 1981 (Act No. 28 of 1981, assented 11 Sept 1981, commenced 1 Jan 1982); EXIM Bank (Amendment) Act, 2011 (Act No. 11 of 2012, assented 12 Jan 2012)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.eximbankindia.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact enacting Act number and assent date for the 2011 Amendment (Act No. 11 of 2012, assented 12 Jan 2012: raised authorized capital to ₹10,000 cr and enabled up to 2 WTDs). Verified Act No. 28 of 1981 and 1 Jan 1982 commencement."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Finance (DFS); Headquarters: Mumbai",
+      "sources": [
+        "https://www.eximbankindia.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "100% Central Govt owned; HQ Mumbai."
+    },
+    "composition_and_eligibility": {
+      "citation": "EXIM Bank Act, 1981 Sec. 6(1)(a)–(e) & Sec. 9",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.eximbankindia.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified word-for-word Sec. 6(1) board composition (Chair/MD, up to 2 WTDs, 1 RBI, 1 Development Bank/IDBI, 1 ECGC, up to 12 GoI nominees: 5 officials, <=3 scheduled banks, <=4 trade/finance experts) and Sec. 9 disqualifications."
+    },
+    "selection_and_appointment": {
+      "citation": "EXIM Bank Act, 1981 Sec. 6(1)(a)–(aa); FSIB Mandate",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "FSIB recommends MD and DMDs to ACC for Central Govt appointment."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "EXIM Bank Act, 1981 Sec. 6(2)",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Up to 5 years, eligible for reappointment."
+    },
+    "removal_and_salary": {
+      "citation": "EXIM Bank Act, 1981 Sec. 6(3), Sec. 6(5) & Sec. 9",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "3 months' notice/salary termination under Sec. 6(3); show-cause removal under Sec. 6(5)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "EXIM Bank Act, 1981 Sec. 10; IDEAS Framework (DEA/MEA); RBI AIFI Directions",
+      "sources": [
+        "https://www.eximbankindia.in/",
+        "https://www.rbi.org.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed AIFI status, IDEAS Lines of Credit, Buyer's Credit, and distinction from ECGC & DGFT."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "EXIM Bank Act, 1981 (carved out of IDBI International Finance Wing)",
+      "sources": [
+        "https://www.eximbankindia.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "IDBI International Finance Wing lineage verified."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,83 @@
+{
+  "id": "national-campa",
+  "order": 94,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3a",
+  "verified_by": "verifier-3a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Compensatory Afforestation Fund Act, 2016 (Act No. 38 of 2016, assented 3 Aug 2016, National Authority constituted w.e.f. 30 Sept 2018); CAF Rules, 2018 (10 Aug 2018); Van (Sanrakshan Evam Samvardhan) Adhiniyam / Forest (Conservation) Amendment Act, 2023 (Act 15 of 2023, w.e.f. 1 Dec 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2164",
+        "https://nationalcampa.nic.in/",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1923681"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Act 38 of 2016, 30 Sept 2018 commencement, 2018 Rules, and 2023 Forest (Conservation) Amendment Act linkage."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Compensatory Afforestation Fund Act, 2016, Sec. 8; MoEFCC; National CAMPA HQ New Delhi.",
+      "sources": [
+        "https://nationalcampa.nic.in/",
+        "https://moef.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Under MoEFCC, New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Compensatory Afforestation Fund Act, 2016, Sec. 8(3)–(5) (Governing Body & CEO), Sec. 9(2) (Executive Committee) & Sec. 9(3) (Monitoring Group); Secs. 10–11 (State Authorities).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2164",
+        "https://nationalcampa.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Governing Body composition under Sec. 8(4) to include the omitted Mission Director (Green India), Financial Adviser (MoEFCC), and 5 rotating regional PCCFs (Sec. 8(4)(viii)), and fixed '11 Central Secretaries' -> '10 Central Secretaries & CEO NITI Aayog' (Sec. 8(4)(ii))."
+    },
+    "selection_and_appointment": {
+      "citation": "Compensatory Afforestation Fund Act, 2016, Secs. 8–9 & 10–11.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2164"
+      ],
+      "status": "VERIFIED",
+      "notes": "Ex-officio designations + Central Govt appointment of CEO & non-official experts."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Compensatory Afforestation Fund Act, 2016, Sec. 8(4)(viii) & (x), Sec. 12 & CAF Rules, 2018.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2164"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected mis-citation of Sec. 8(5) (which covers CEO appointment): 2-year term (max 2 consecutive terms for experts) sits in Sec. 8(4)(viii)/(x) for Governing Body and Sec. 12 + CAF Rules, 2018 for Executive Committee & Monitoring Group."
+    },
+    "removal_and_salary": {
+      "citation": "Compensatory Afforestation Fund Act, 2016, Secs. 3–4, 12–13, 26–28 & CAF Rules, 2018.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2164",
+        "https://nationalcampa.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Non-lapsable interest-bearing Public Accounts; mandatory CAG audit (Sec. 27) & Parliamentary tabling."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Compensatory Afforestation Fund Act, 2016, Secs. 3–6, 9, 11 & 27; Forest (Conservation) Act, 1980 / Van (Sanrakshan Evam Samvardhan) Adhiniyam, 2023 (Act 15 of 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2164",
+        "https://egazette.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "90:10 State:National split; 80:20 core vs infrastructure utilization; CAMPA manages funds post-diversion (does not grant FC clearances). Replaced Billtrack URL with eGazette."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "T.N. Godavarman Thirumulpad v. UoI (SC orders of 30 Oct 2002 & 2009); Ashok Kumar Sharma v. UoI (W.P.(C) 1164/2023; SC interim order 19 Feb 2024 & 2025–2026 proceedings).",
+      "sources": [
+        "https://sci.gov.in",
+        "https://nationalcampa.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated Ashok Kumar Sharma v. UoI with exact W.P.(C) 1164/2023 interim order (19 Feb 2024) on Godavarman dictionary-sense protection pending Rule 16 identification & prior SC permission for zoos/safaris in non-protected forests, noting ongoing 2025–2026 proceedings."
+    }
+  },
+  "unresolved_flags": []
+}

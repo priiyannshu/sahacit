@@ -1,0 +1,76 @@
+{
+  "id": "uidai",
+  "order": 119,
+  "part": 6,
+  "name": "Unique Identification Authority of India",
+  "acronym": "UIDAI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (Act No. 18 of 2016, Sec. 11) — initially created as an executive attached office of the Planning Commission on 28 January 2009 before gaining statutory status in 2016.",
+    "key_amendments": "Aadhaar and Other Laws (Amendment) Act, 2019 (Act No. 14 of 2019, w.e.f. 25 July 2019): deleted Sec. 57 (private entity mandatory use), substituted Sec. 25 to create dedicated UIDAI Fund, introduced voluntary offline/VID verification, child opt-out at age 18, Sec. 23A directions, civil penalties (Secs. 33A–33F up to ₹1 cr) with TDSAT appeal, & raised Sec. 33 disclosure bar to High Court Judge + Secretary-level Oversight Committee; Jan Vishwas (Amendment of Provisions) Act, 2023 (Act No. 18 of 2023, Schedule Sl. No. 42, w.e.f. 30 Nov 2023): amended Sec. 41 substituting imprisonment with civil monetary penalty (up to ₹1 lakh individual / ₹10 lakh company) for enrolling/requesting entity defaults; DPDP Act, 2023 compliance alignment (2024–2026 rules); Tribunals Reforms Act, 2026 (Act 17 of 2026) reforming appellate tribunal TDSAT.",
+    "nodal_ministry": "Ministry of Electronics and Information Technology (MeitY) [attached earlier to Planning Commission 2009–2015, shifted to DeitY/MeitY in Sep 2015]",
+    "established_year": "2009 (28 Jan 2009 executive; statutory 12 July 2016 under Aadhaar Act)",
+    "headquarters": "Bangla Sahib Road, Behind Kali Mandir, Gole Market, New Delhi (with 8 Regional Offices & Central Identities Data Repository [CIDR])",
+    "essential_summary": "Statutory authority under MeitY responsible for issuing 12-digit Aadhaar numbers, operating the Central Identities Data Repository (CIDR), regulating authentication/offline verification ecosystems, and enforcing civil penalties—subject to strict privacy and proportionality guardrails laid down in Puttaswamy (2018)."
+  },
+  "composition": {
+    "chairperson": "Chairperson of UIDAI — appointed by the Central Government on either a part-time or full-time basis (Sec. 12(a)).",
+    "members": "Chairperson + two part-time Members + Chief Executive Officer (CEO, who serves ex-officio as Member-Secretary of the Authority) — total 4 statutory members (Sec. 12).",
+    "eligibility_rules": "Sec. 13: Chairperson and Members must be persons of ability, integrity, and standing with experience and knowledge of at least 10 years in technology, governance, law, development, economics, finance, management, public affairs, or administration. Sec. 18: CEO must hold a rank NOT below Additional Secretary to the Government of India.",
+    "internal_wings": "Central Identities Data Repository (CIDR, Bengaluru/Manesar), Technology & Development Centre (Bengaluru), 8 Regional Offices (Bengaluru, Chandigarh, Delhi, Guwahati, Hyderabad, Lucknow, Mumbai, Ranchi), Adjudicating Officers (Sec. 33B), and Authentication/Offline Verification ecosystem (AUAs/KUAs)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Sec. 12 & Sec. 18 of Aadhaar Act, 2016).",
+    "selection_committee": "No separate LoP/CJI statutory selection committee prescribed in the Aadhaar Act (Central Government / ACC appointment).",
+    "selection_short": "Central Govt / ACC (no statutory LoP/CJI panel)",
+    "tenure": "Chairperson and Members: 3 years from date of assuming office (Sec. 14(1)).",
+    "age_limit": "65 years upper age limit for Chairperson and Members (Sec. 14(1) proviso).",
+    "reappointment_and_post_retirement": "Eligible for re-appointment under Sec. 14(1) (subject to 65-year age cap); no statutory cooling-off bar on post-retirement government/private employment in the Aadhaar Act.",
+    "reappointment_short": "Eligible for reappointment (3-yr term, 65-yr cap); no post-ret. bar",
+    "resignation_to": "Central Government — by giving written notice of NOT less than 30 days (Sec. 14(3)(a)).",
+    "removal_procedure": "Under Section 15(1) (NOT Sec. 18!), Central Government may remove Chairperson or Member on 5 statutory grounds: (a) adjudged insolvent, (b) physical/mental incapacity, (c) conviction involving moral turpitude, (d) prejudicial financial/other interest, or (e) abuse of position prejudicial to public interest (with reasonable opportunity of hearing for (d)–(e)).",
+    "removal_short": "Central Govt u/s 15 on 5 statutory grounds (insolvency, incapacity, moral turpitude, conflict, abuse)",
+    "funding_and_salary": "Originally (2016 Act) fees/revenues went to the Consolidated Fund of India; the 2019 Amendment (Act 14 of 2019) substituted Sec. 25 to establish a dedicated Unique Identification Authority of India Fund (UIDAI Fund), into which all Parliamentary grants (Sec. 24, VOTED under MeitY), fees, and charges are credited to meet UIDAI salaries and expenses (whereas Sec. 33A civil penalties flow to govt accounts/CFI); audited by CAG (Sec. 26)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Aadhaar Enrolment, CIDR & Authentication (Sec. 23)", "text": "Develops policy, procedure, and systems for issuing 12-digit Aadhaar numbers to residents (minimum 182 days stay in preceding 12 months—proof of residence & identity, NOT citizenship or domicile!), maintains CIDR, and performs demographic/biometric authentication & offline QR/VID verification."},
+      {"label": "Ecosystem Directions & Civil Penalties (Secs. 23A, 33A–33F)", "text": "Issues binding directions to requesting entities and ecosystem partners (Sec. 23A, 2019 Amend.); Adjudicating Officers (Sec. 33B) levy civil penalties up to ₹1 crore (plus ₹10 lakh/day continuing default) for Aadhaar Act violations."},
+      {"label": "Strict Information Disclosure Guardrails (Sec. 33)", "text": "Prohibits sharing core biometric information (fingerprints/iris) for ANY purpose; identity/authentication records can be disclosed ONLY via (1) High Court Judge order (after hearing UIDAI and the Aadhaar holder, excluding core biometrics), or (2) Secretary-level national security order reviewed by an Oversight Committee (Cabinet Secretary + Law Secretary + MeitY Secretary), valid for 3 months (extendable by 3 months on review)."}
+    ],
+    "power_nature": "Statutory Regulatory, Identity-Infrastructure & Civil-Adjudicatory Authority (enforces ecosystem standards u/s 23A and adjudicates civil penalties via Sec. 33B Adjudicating Officers).",
+    "special_powers": "Empowered u/s 23A to issue binding directions; Adjudicating Officers (Sec. 33B) hold civil court powers to summon and impose up to ₹1 crore civil penalties; Central Government can supersede UIDAI in grave public necessity (Sec. 40).",
+    "jurisdiction_limits_and_exclusions": "Aadhaar is strictly proof of identity and residence, NOT proof of citizenship, domicile, or date of birth (Sec. 9, 2016 Act; UIDAI Circular No. 08 of Dec 2023 & Jan 2024 EPFO directive clarifying Aadhaar is not DoB proof)! Since Puttaswamy (2018) and the 2019 Amendment deleting Sec. 57, private entities CANNOT mandate Aadhaar authentication; banks/telecoms cannot force Aadhaar linking; no welfare benefit under Sec. 7 can be denied to a genuine resident solely for authentication failure (alternative ID mechanisms mandatory); UIDAI CANNOT share core biometrics even under Sec. 33 court/security orders!",
+    "reporting_chain": "Reports to Ministry of Electronics and Information Technology (MeitY); submits annual report & CAG-audited accounts to Central Government for laying before Parliament (Secs. 26–27).",
+    "appellate_pathway": "Adjudicating Officer penalty orders (Sec. 33B) → Appeal to Telecom Disputes Settlement and Appellate Tribunal (TDSAT) within 45 days (Sec. 33C, inserted 2019; TDSAT governance/5-yr term/NTC selection reformed by Tribunals Reforms Act, 2026 [Act 17 of 2026]) → Supreme Court on substantial questions of law within 45 days (Sec. 33E)."
+  },
+  "genesis": {
+    "founding_committee": "2006–2008 Group of Ministers / Planning Commission task force conceptualized Unique ID → UIDAI created via Planning Commission notification (28 Jan 2009) → statutory Aadhaar Act passed as Money Bill (Art. 110) in March 2016.",
+    "landmark_cases": [
+      {"label": "Justice K.S. Puttaswamy (Retd.) v. UoI (2017 — 9-Judge) & (26 Sept 2018 — 5-Judge, 4:1)", "text": "2017 bench declared Right to Privacy a fundamental right under Art. 21. 2018 bench upheld Aadhaar Act's constitutionality (including Money Bill passage by 4:1 majority—note: Money Bill issue later referred to 7-judge bench in Rojer Mathew 2019), upheld Sec. 7 welfare subsidies, BUT struck down Sec. 57 (private mandatory use), struck down mandatory bank/SIM linking, limited metadata retention to 6 months, and read down Sec. 33(1)–(2) leading to the 2019 Amendment!"}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Citizenship & DoB Proof Trap (Sec. 9)", "text": "Aadhaar is ONLY proof of identity/residence (182 days in India)—Section 9 explicitly states Aadhaar number does NOT confer any right of, or be proof of, CITIZENSHIP or DOMICILE!"},
+      {"label": "Section 15 vs. Section 18 Removal Trap", "text": "Removal of UIDAI Chairperson/Members is governed by Section 15 (5 statutory grounds), NOT Section 18—Section 18 governs appointment of the CEO (rank >= Additional Secretary)!"},
+      {"label": "Appellate Tribunal Trap (TDSAT!)", "text": "Appeals against UIDAI Adjudicating Officer penalty orders (Sec. 33B) do NOT go to DPBI or SAT or High Court—they go to TDSAT (Telecom Disputes Settlement and Appellate Tribunal) u/s 33C, and thence to Supreme Court!"},
+      {"label": "Core Biometrics Disclosure Trap (Sec. 33)", "text": "Even under a High Court Judge order or Secretary-level National Security Oversight Committee order (Sec. 33(2)), CORE BIOMETRIC INFORMATION can NEVER be shared!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "UIDAI (Aadhaar Act, 2016)", "Data Protection Board of India (DPDP Act, 2023)"],
+      "rows": [
+        ["Nodal Ministry", "MeitY", "MeitY"],
+        ["Composition", "Chair + 2 part-time Members + CEO (Member-Secy), 3-yr / 65-yr cap", "Chairperson + Members prescribed by Centre, 2-yr term (reappointment allowed)"],
+        ["Core Domain", "12-digit Unique ID, CIDR, authentication & offline verification", "Personal data breach adjudication & Data Fiduciary compliance"],
+        ["Appellate Tribunal", "TDSAT (Sec. 33C) → Supreme Court", "TDSAT (Sec. 29 DPDP Act) → Supreme Court"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State/UT Registrars (State Departments, Banks, Post Offices) act as enrolment registrars under UIDAI MoUs—no independent State UIDAI.",
+    "upsc_categories": ["Polity", "Science and Technology", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "Aadhaar Act 2016 (2019 Amend.); Jan Vishwas Act 2023 (Sl. No. 42 amending Sec. 41); DPDP Act 2023; Tribunals Reforms Act, 2026 (Act 17 of 2026); JAM Trinity; DBT; TDSAT (#122); CERT-In (#118); DPBI (#120)."
+  }
+}

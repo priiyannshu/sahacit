@@ -1,0 +1,79 @@
+{
+  "id": "cbfc",
+  "order": 130,
+  "part": 7,
+  "name": "Central Board of Film Certification",
+  "acronym": "CBFC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Cinematograph Act, 1952 (Act No. 37 of 1952, Secs. 3, 4, 5, 5A, 5B, 5C, 6AA, 6AB, 7) and Cinematograph (Certification) Rules, 2024 (superseding 1983 Rules).",
+    "key_amendments": "Tribunals Reforms Act, 2021 abolished the Film Certification Appellate Tribunal (FCAT; appeals go to High Court u/s 5C). Cinematograph (Amendment) Act, 2023 (Act 12 of 2023, assented 4 Aug 2023) formally OMITTED Sec. 6(1) (Central Govt revisional override), split 'UA' into three advisory age markers (UA 7+, UA 13+, UA 16+), granted perpetual certificate validity u/s 5A(3) (scrapping the 10-yr limit), tightened tampering penalties u/s 7(1) (up to 3 yrs / fine ≥₹10 lakh), and added anti-piracy Secs. 6AA & 6AB with Sec. 7(1A) penalties (3 months–3 yrs jail + ₹3 lakh up to 5% audited gross production cost) and Sec. 7(1B)(ii) online takedown directions. Jan Vishwas (Amendment of Provisions) Act, 2023 (Act 18 of 2023, Schedule Sl. No. 11) rationalized minor contraventions into civil penalties (10% minimum fine escalation every 3 yrs u/s 3), operationalized via Cinematograph (Certification) Rules, 2024 (15 Mar 2024) and Cinematograph (Adjudication of Penalty) Rules, 2024 (7 June 2024).",
+    "nodal_ministry": "Ministry of Information and Broadcasting (MIB)",
+    "established_year": "1952 (originally Central Board of Film Censors; renamed CBFC in 1983)",
+    "headquarters": "Mumbai (with 9 Regional Offices: Mumbai, Kolkata, Chennai, Bengaluru, Thiruvananthapuram, Hyderabad, New Delhi, Cuttack, Guwahati)",
+    "essential_summary": "Statutory film certification body under Ministry of Information & Broadcasting that examines and certifies motion pictures for public exhibition in India across U, UA (7+/13+/16+), A, and S categories."
+  },
+  "composition": {
+    "chairperson": "Whole-time or honorary Chairperson appointed by the Central Government (Sec. 3(1)).",
+    "members": "Chairperson + not less than 12 and not more than 25 other members appointed by Central Government (Sec. 3(1)).",
+    "eligibility_rules": "Persons qualified in the opinion of Central Govt to judge the effect of films on the public (Sec. 3(1)); under Rule 4 of the 2024 Certification Rules, at least one-third (1/3rd) of Board members MUST be women (preferably half / 50%). Central Govt also constitutes Regional Advisory Panels u/s 5.",
+    "internal_wings": "9 Regional Offices, Examining Committees, Revising Committees (constituted from Board members & Advisory Panels), and digital e-Cinepramaan certification portal."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Information and Broadcasting)",
+    "selection_committee": "Appointed directly by Central Government (MIB); no independent statutory Selection Panel in the 1952 Act.",
+    "selection_short": "Central Govt (MIB) direct executive appointment",
+    "tenure": "Not exceeding 3 years (holding office during pleasure of the Central Government, continuing until successor appointed) under Rule 3 of Cinematograph (Certification) Rules, 2024.",
+    "age_limit": "No upper age limit prescribed in the Cinematograph Act, 1952 or 2024 Rules.",
+    "reappointment_and_post_retirement": "Act/Rules do not bar reappointment or post-retirement government employment.",
+    "reappointment_short": "No statutory reappointment or post-retirement bar",
+    "resignation_to": "Central Government (Ministry of Information and Broadcasting)",
+    "removal_procedure": "Hold office during the pleasure of the Central Government (Rule 3, 2024 Rules).",
+    "removal_short": "Pleasure of Central Govt (Rule 3, 2024 Rules)",
+    "funding_and_salary": "Chairperson receives salary/allowances fixed by Central Govt; members receive meeting fees/allowances (Sec. 3(2)); CBFC funded via MIB budgetary grant & certification fees."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Film Certification (Sec. 5A)", "text": "Certifies films for public exhibition in India under U (unrestricted), UA 7+, UA 13+, UA 16+ (parental guidance age markers), A (adults only), and S (specialized groups) categories—now with perpetual validity."},
+      {"label": "Constitutional Restrictions Check (Sec. 5B)", "text": "Refuses or orders modifications if a film contravenes sovereignty/integrity of India, security of State, friendly relations with foreign States, public order, decency/morality, contempt of court, defamation, or incitement to offence (mirroring Art. 19(2))."},
+      {"label": "Anti-Piracy & Digital Accessibility (2023/2024)", "text": "Backed by 2023 anti-piracy provisions (Secs. 6AA/6AB preventing unauthorized theatrical camcording and exhibition) and 2024 Rules mandating closed captions/audio descriptions for persons with disabilities."},
+      {"label": "Broadcast Recertification (Sec. 5A)", "text": "Certifies 'A' or 'S' films separately ('U'/'UA') when edited for television broadcast or non-adult exhibition."}
+    ],
+    "power_nature": "Statutory Quasi-Judicial Prior-Certification Authority (Courts prosecute criminal Sec. 7(1)/(1A) offences; designated Adjudicating Officers levy civil penalties under 2024 Adjudication Rules).",
+    "special_powers": "Can direct excisions/modifications or refuse public exhibition certification; Revising Committee can review Examining Committee decisions; Sec. 6(2) allows Central Govt to suspend exhibition in specified areas for max 2 months on public order grounds (while Sec. 6(1) executive revisional override was struck down in K.M. Shankarappa and formally omitted by Act 12 of 2023).",
+    "jurisdiction_limits_and_exclusions": "Certifies FILMS for public theatrical exhibition (and TV edits of theatrical films) ONLY—does NOT certify OTT/streaming series, YouTube content, TV news/serials, or live theatre! FCAT no longer exists (abolished 2021). UA 7+/13+/16+ markers are advisory guidance for parents, not legally enforceable bans against cinema entry.",
+    "reporting_chain": "Reports to Ministry of Information and Broadcasting (annual activities reported in MIB Annual Report).",
+    "appellate_pathway": "Revising Committee (within CBFC) → High Court directly u/s 5C (following abolition of FCAT by Tribunals Reforms Act, 2021)."
+  },
+  "genesis": {
+    "founding_committee": "Indian Cinematograph Committee (1927–28) & Film Enquiry Committee (Patil Committee, 1951) led to centralization under the Cinematograph Act, 1952; Shyam Benegal Committee (2016) inspired age-graded UA categories and certification reforms.",
+    "landmark_cases": [
+      {"label": "K.A. Abbas v. UoI (1971)", "text": "SC upheld pre-censorship of films as valid prior restraint under Art. 19(2) (distinguishing cinema's visual impact from print), while nudging Parliament to create an independent appellate tribunal (leading to FCAT in 1981)."},
+      {"label": "S. Rangarajan v. P. Jagjivan Ram (1989)", "text": "SC lifted ban on 'Ore Oru Gramathile', holding that 'heckler's veto' or threat of protests cannot justify suppressing a certified film—State has a positive duty to maintain law and order."},
+      {"label": "UoI v. K.M. Shankarappa (2000)", "text": "SC struck down Central Govt's revisional power u/s 6(1) to override FCAT decisions, holding the Executive cannot sit in appeal over a quasi-judicial expert tribunal (Separation of Powers)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "FCAT Abolished Trap", "text": "Appeals against CBFC certification orders NO LONGER go to FCAT—the Film Certification Appellate Tribunal was abolished by the Tribunals Reforms Act, 2021; appeals go directly to the High Court (Sec. 5C)!"},
+      {"label": "2023 Amendment Traps (Perpetual + Advisory UA)", "text": "Act 12 of 2023 removed the 10-year validity limit (certificates are now PERPETUAL u/s 5A(3)) and introduced UA 7+, UA 13+, UA 16+ strictly as advisory guidance for parents (not statutory theatre bans)."},
+      {"label": "OTT & TV Exclusion Trap", "text": "CBFC does NOT certify OTT streaming originals (Netflix/Prime/etc.) or regular TV serials—OTT content falls under IT Rules 2021 three-tier self-regulation under MIB."},
+      {"label": "Central Govt Override Trap (Shankarappa & 2023 Act)", "text": "Following K.M. Shankarappa (2000), the Cinematograph (Amendment) Act, 2023 formally OMITTED Sec. 6(1)—Central Govt has NO revisional power to overturn CBFC certification orders due to apprehended protests."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "CBFC", "Press Council of India (#129)", "Prasar Bharati (#131)"],
+      "rows": [
+        ["Legal Status", "Statutory (Cinematograph Act, 1952)", "Statutory (Press Council Act, 1978)", "Statutory Corp. (Prasar Bharati Act, 1990)"],
+        ["Jurisdiction", "Films for public exhibition (NOT OTT/TV)", "Print media ONLY (NOT TV/OTT/digital)", "Public broadcaster (DD / Akashvani / WAVES)"],
+        ["Appellate Body", "High Court directly (FCAT abolished 2021)", "Final on merits u/s 14(3); HC/SC writs", "Broadcaster, not a licensing regulator"],
+        ["2023–24 Updates", "Act 12 of 2023 (UA+, perpetual, anti-piracy) & 2024 Rules", "PRP Act 2023 Sec. 15 PRGI Appellate Board", "WAVES OTT (Nov 2024) & MyWAVES (2026)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (film certification is exclusively Union List Entry 60; States regulate cinema hall licensing/public order exhibitions locally).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Cinematograph (Amendment) Act, 2023; Jan Vishwas Act, 2023; Tribunals Reforms Act, 2021; IT Rules 2021 (OTT); PCI (#129); Prasar Bharati (#131)."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "aec-and-dae",
+  "order": 113,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6b",
+  "verified_by": "overseer-resolution",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Currently in force: Presidential Order (3 Aug 1954) creating DAE; Government Resolution (1 Mar 1958, laid in Lok Sabha 24 Mar 1958) reconstituting AEC within DAE; Atomic Energy Act, 1962 (Act 33 of 1962) & CLND Act, 2010. Enacted replacement pending commencement: SHANTI Act, 2025 (Act No. 39 of 2025, assented 20 Dec 2025, gazetted 21 Dec 2025, repealing 1962 & 2010 Acts upon Sec. 1(2) commencement); Draft SHANTI Rules & Regulations, 2026 released Aug 2026.",
+      "sources": [
+        "https://dae.gov.in/",
+        "https://egazette.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified through 26 Nov 2026 across egazette.gov.in, dae.gov.in, aerb.gov.in, and pib.gov.in that neither a Sec. 1(2) commencement notification for SHANTI Act, 2025 nor final SHANTI Rules, 2026 have been gazetted yet. Updated JSON consistent with #106 AERB to clearly state the currently in-force 1954/1958/1962/2010 framework alongside the enacted SHANTI Act 2025 & Draft Rules 2026 with an explicit pending-notification caveat."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department of Atomic Energy (DAE) directly under the Prime Minister (AoB Rules, 1961); HQ: Anushakti Bhavan, Chhatrapati Shivaji Maharaj Marg, Mumbai.",
+      "sources": [
+        "https://dae.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Mumbai HQ and direct PM portfolio."
+    },
+    "composition_and_eligibility": {
+      "citation": "1 March 1958 Resolution (No. 13/7/58-Adm., para 3(a) amended via Notification No. AEC-1(2)/04/24 to 3–11 full-time and part-time members): Secy DAE as ex-officio Chair; Member for Finance (ex-officio Secy DAE in financial matters); Principal Secy to PM, Cabinet Secy, Foreign Secy, NSA, Secy Expenditure, Director BARC, Scientific Secy DAE, plus eminent scientists appointed per calendar year.",
+      "sources": [
+        "https://dae.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected stale '3 to 7' member cap to amended 'not less than 3 and not more than 11' per Gazette Notification No. AEC-1(2)/04/24."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government / ACC executive appointment under 1958 Resolution (no statutory selection panel for AEC/DAE; under SHANTI Act 2025 Sec. 17(4), AEC constitutes AERB's Search-cum-Selection Committee).",
+      "sources": [
+        "https://dae.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified executive appointment of AEC and AEC's statutory selection role over AERB under SHANTI Act 2025."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Ex-officio members co-terminus with substantive posts; non-official/part-time members appointed per calendar year (renewable); Secy DAE/Chair serves per ACC order.",
+      "sources": [
+        "https://dae.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Calendar-year appointment rule for part-time AEC members verified."
+    },
+    "removal_and_salary": {
+      "citation": "Executive pleasure of PM / ACC; DAE Demands for Grants voted by Parliament (CFI, non-charged); 1958 Resolution vests full GoI financial powers in AEC within sanctioned budget, with Member for Finance empowered to refer disagreements with Chair to PM & FM.",
+      "sources": [
+        "https://dae.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Member for Finance escalation clause verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Currently in force: DAE/AEC nuclear policy, R&D (BARC/IGCAR/RRCAT/VECC/AMD), PSUs (NPCIL/BHAVINI/UCIL/IREL/ECIL) under Atomic Energy Act 1962 & 1958 Resolution, Art. 226/32 writ review; civilian safety regulation rests with AERB (#106). Enacted transition pending Sec. 1(2) commencement: private/JV civil nuclear licensing & AERAC (Sec. 47) -> APTEL (Sec. 49) -> SC (Sec. 52) under SHANTI Act 2025.",
+      "sources": [
+        "https://dae.gov.in/",
+        "https://prsindia.org/",
+        "https://aerb.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Foregrounded currently in-force 1962 Act / 1958 Resolution / Art. 226 writ path and explicitly qualified SHANTI Act 2025 private/JV licensing and AERAC->APTEL->SC pathway as pending Sec. 1(2) commencement notification as of 26 Nov 2026 (aligned with #106 AERB)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Dr. Homi J. Bhabha's 1948 proposal (AEC Aug 1948 -> DAE 3 Aug 1954 -> AEC Resolution 1 Mar 1958); PUCL v. UoI (2004 SC, Atomic Energy Act Sec. 18); E.A.S. Sarma & Ors. v. UoI (SC PIL, 2026 challenging SHANTI Act Sec. 17(4)).",
+      "sources": [
+        "https://dae.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Consistent with #106 AERB landmark cases."
+    }
+  },
+  "unresolved_flags": []
+}

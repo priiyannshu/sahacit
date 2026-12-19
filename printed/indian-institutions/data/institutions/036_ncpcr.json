@@ -1,0 +1,75 @@
+{
+  "id": "ncpcr",
+  "order": 36,
+  "part": 2,
+  "name": "National Commission for Protection of Child Rights",
+  "acronym": "NCPCR",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Commissions for Protection of Child Rights (CPCR) Act, 2005 (Act No. 4 of 2006, Sec. 3–7, 13–17, 25); Right to Education (RTE) Act, 2009 (Sec. 31); POCSO Act, 2012 (Sec. 44); Juvenile Justice (JJ) Act, 2015 (Sec. 109).",
+    "key_amendments": "CPCR (Amendment) Act, 2006/2007 (Act 4 of 2007): shifted Chairperson's Selection Committee chair from Minister of HRD to Minister of Women and Child Development (MWCD). Additional statutory monitoring duties conferred by RTE Act 2009, POCSO Act 2012, and JJ Act 2015. NCPCR Chairperson became ex-officio deemed Member of NHRC under 2019 PHR Amendment.",
+    "nodal_ministry": "Ministry of Women and Child Development (MWCD)",
+    "established_year": "2007 (5 Mar)",
+    "headquarters": "Chanderlok Building, Janpath, New Delhi",
+    "essential_summary": "Statutory child-rights watchdog (covering 0–18 years per UNCRC) monitoring implementation of RTE 2009, POCSO 2012, and JJ Act 2015, inquiring into violations, and inspecting child-care institutions."
+  },
+  "composition": {
+    "chairperson": "Chairperson — person of eminence who has done outstanding work for promoting the welfare of children (Sec. 3(2)(a)).",
+    "members": "Chairperson + 6 Members = 7 total, of whom AT LEAST TWO MUST BE WOMEN (Sec. 3(2)(b)).",
+    "eligibility_rules": "6 Members appointed by Central Govt from persons of eminence, ability, integrity, standing & experience in: (i) education, (ii) child health/care/welfare/development, (iii) juvenile justice or neglected/marginalized/disabled children, (iv) elimination of child labour or children in distress, (v) child psychology or sociology, and (vi) laws relating to children.",
+    "internal_wings": "Member-Secretary (GoI Joint Secretary/equivalent rank, Sec. 21) + Divisions for Education (RTE), Juvenile Justice, Child Labour, Child Health & Nutrition, Cyber Safety / POCSO Monitoring, and Bal Swaraj portal tracking."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government by notification (Sec. 4).",
+    "selection_committee": "ONLY for Chairperson (Sec. 4 proviso): 3-member Selection Committee constituted by Central Government under Chairmanship of Minister in-charge of Ministry of Women and Child Development (+ 2 members appointed by Central Govt). Other 6 Members appointed directly by Central Govt.",
+    "selection_short": "Chair: 3-member panel led by WCD Minister | Members: Central Govt",
+    "tenure": "3 years from date of assumption of office (Sec. 5(1)).",
+    "age_limit": "ASYMMETRIC CAP (Sec. 5(1) proviso): Chairperson = 65 years | Members = 60 years!",
+    "reappointment_and_post_retirement": "Eligible for reappointment for NOT MORE THAN TWO terms total (Sec. 5(1)). No statutory bar on post-retirement government appointments.",
+    "reappointment_short": "Max 2 terms (≤65 Chair / ≤60 Members); no post-ret. govt job bar",
+    "resignation_to": "Central Government (writing under own hand, Sec. 5(2)).",
+    "removal_procedure": "Removed by Central Government (Sec. 7) on proved misbehaviour or incapacity (after reasonable opportunity of being heard—NO SC inquiry required!), or on insolvency, outside paid employment, refusal/incapacity, unsound mind, 3 consecutive meeting absences without leave, abuse of position, or moral-turpitude conviction.",
+    "removal_short": "Central Government after opportunity of hearing (Sec. 7; no SC inquiry)",
+    "funding_and_salary": "Grants from Central Government out of Parliament-voted appropriations (Sec. 27); accounts audited by CAG (Sec. 29)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Child Rights Inquiries & Safeguards (Sec. 13)", "text": "Examines legal safeguards for child rights (0–18 yrs), inquires into complaints & takes suo motu notice of child rights deprivation, inspects juvenile custodial/children's homes, and reviews terrorism/trafficking/disaster impacts."},
+      {"label": "RTE Act, 2009 Monitoring (Sec. 31)", "text": "Monitors children's free & compulsory education rights, examines complaints, and exercises civil court inquiry powers under RTE Sec. 31."},
+      {"label": "POCSO Act, 2012 & JJ Act, 2015 Monitoring", "text": "Monitors implementation of POCSO (Sec. 44) & JJ Act 2015 (Sec. 109) across States, tracks child-care institutions (CCIs), and conducts social audits."}
+    ],
+    "power_nature": "Recommendatory & Monitoring (Sec. 15: may recommend prosecution, interim relief, or approach SC/HC for directions/writs; cannot pass binding convictions or decrees).",
+    "special_powers": "Civil Court powers under Sec. 14 during inquiries (summoning attendance across India, discovery/production of documents, affidavits, requisitioning public records, issuing commissions). Under Sec. 25, State Govts (with HC Chief Justice concurrence) designate at least one Court of Session per district as a Children's Court for speedy trials. Chairperson sits as an ex-officio deemed Member of NHRC (added 2019).",
+    "jurisdiction_limits_and_exclusions": "Covers children aged 0–18 years only. Cannot inquire into a matter already pending before a State Commission (SCPCR) or any other statutory commission (Sec. 13(2) proviso). Recommendations under Sec. 15 are non-binding.",
+    "reporting_chain": "Annual & special reports submitted to Central Govt (MWCD) & concerned State Govt → laid before Parliament / State Legislature with Action-Taken Memorandum (Sec. 16).",
+    "appellate_pathway": "Recommendations are advisory → NCPCR or aggrieved citizens petition High Court (Art. 226) / Supreme Court (Art. 32) under Sec. 15(iii) for writs/orders; criminal trials run in Children's / POCSO Special Courts."
+  },
+  "genesis": {
+    "founding_committee": "India's ratification of the UN Convention on the Rights of the Child (UNCRC, Dec 1992) & National Charter for Children (2003) led to the CPCR Act, 2005.",
+    "landmark_cases": [
+      {"label": "Re: Exploitation of Children in Orphanages in Tamil Nadu v. UoI (2017)", "text": "SC directed NCPCR & SCPCRs to audit and strictly enforce JJ Act registration, social audits, and child protection standards across all child-care institutions nationwide."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Asymmetric Age Cap Trap (65 vs 60)", "text": "Under CPCR Act Sec. 5(1), NCPCR Chairperson retires at 65 years whereas ordinary Members retire at 60 years—one of the rare statutory bodies with split age limits!"},
+      {"label": "Women Quota & Selection Panel Trap", "text": "At least TWO (not one) of the 6 Members MUST be women. The 3-member Selection Committee (chaired by WCD Minister, changed from HRD Minister in 2007) selects ONLY the Chairperson—not the 6 Members."},
+      {"label": "SCPCR Built-In Trap", "text": "Unlike the NCW Act 1990, the CPCR Act 2005 directly provides for State Commissions (SCPCRs, Ch. IV) AND Children's Courts (Sec. 25) in the same statute."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NCPCR (CPCR Act, 2005)", "SCPCR (CPCR Act, 2005 Ch. IV)"],
+      "rows": [
+        ["Appointing Authority", "Central Government (Chair via WCD Min. panel)", "State Government (Chair via State WCD Min. panel)"],
+        ["Composition", "Chair + 6 Members (≥2 Women)", "Chair + 6 Members (≥2 Women)"],
+        ["Tenure & Age Cap", "3 yrs; max 2 terms; 65 (Chair) / 60 (Members)", "3 yrs; max 2 terms; 65 (Chair) / 60 (Members)"],
+        ["Parallel Bar", "Cannot probe matter pending before SCPCR", "Operates at State level; same Sec. 14 powers"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Commissions for Protection of Child Rights (SCPCRs) constituted by State Governments under Ch. IV (Sec. 17–24) of CPCR Act, 2005.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NCW (#35); NHRC (#31); RTE Act 2009; POCSO Act 2012; Juvenile Justice Act 2015; Mission Vatsalya."
+  }
+}

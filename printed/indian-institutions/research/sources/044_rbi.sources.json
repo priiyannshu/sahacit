@@ -1,0 +1,103 @@
+{
+  "id": "reserve-bank-of-india",
+  "order": 44,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "batch-pilot",
+  "verified_by": "batch-0-fix-verifier",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Reserve Bank of India Act, 1934 (Act 2 of 1934, commenced 1 Apr 1935); Reserve Bank (Transfer to Public Ownership) Act, 1948 (Act 62 of 1948, nationalized 1 Jan 1949); Banking Regulation Act, 1949; Banking Regulation (Amendment) Act, 2020; Finance Act, 2016 (Chapter IIIF, Sec. 45ZA–45ZO); PSS Act, 2007 Sec. 3 as amended by Finance Act, 2017 Secs. 152–153 (commenced 9 May 2025) & Payments Regulatory Board Regulations, 2025; FEMA, 1999",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2398",
+        "https://www.rbi.org.in/history/Brief_History.html",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2020/Banking%20Regulation%20(Amendment)%20Act,%202020.pdf",
+        "https://egazette.gov.in/WriteReadData/2025/263277.pdf",
+        "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61318",
+        "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2213154"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected anchor.basis short title to 'Reserve Bank (Transfer to Public Ownership) Act, 1948' (Act 62 of 1948) and clarified in anchor.key_amendments that Sec. 3 PSS Act, 2007 was amended by Finance Act, 2017 (Secs. 152–153), brought into force on 9 May 2025 alongside the Payments Regulatory Board Regulations, 2025. Core 1935/1949 lineage, Finance Act 2016 MPC, and BR Amendment 2020 verified against India Code, RBI, eGazette, and PIB."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "RBI Act, 1934; Constitution Seventh Schedule Union List Entries 36 & 38",
+      "sources": [
+        "https://www.rbi.org.in/history/Brief_History.html",
+        "https://www.rbi.org.in/scripts/regionaloffices.aspx",
+        "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61318"
+      ],
+      "status": "VERIFIED",
+      "notes": "Department of Financial Services (Ministry of Finance) serves as administrative nodal department (note: Department of Economic Affairs handles Sec. 45ZA inflation-target/MPC notifications and Coinage Act 2011 ₹1 note/coin rules). Central Office moved from Calcutta to Mumbai in 1937; RBI operates 4 Local Boards and 30+ Regional/Sub-offices."
+    },
+    "composition_and_eligibility": {
+      "citation": "RBI Act, 1934 Sec. 8(1) & Sec. 45ZB; PSS Act, 2007 Sec. 3(2)–(3) & PRB Regulations, 2025 Reg. 3(2); RBI (BFS) Regulations, 1994; DICGC Act, 1961 Sec. 6(1)(a)",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2398",
+        "https://financialservices.gov.in/sites/default/files/Act-Policies/2026-01/Payment-and-Settlement-Systems-Act_2007.pdf",
+        "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61318",
+        "https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=420",
+        "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx",
+        "https://www.npci.org.in/purpose-value"
+      ],
+      "status": "VERIFIED",
+      "notes": "Central Board (up to 21: 1+4+4+10+2), MPC (6 members: 3 RBI + 3 external; quorum 4 under Sec. 45ZI(5); Governor casting vote), PRB (6 members: Governor Chair, DG Payments, 1 Central Board-nominated RBI officer + 3 Central Govt nominees; Principal Legal Adviser permanent invitee under Reg. 3(2); Governor casting vote), BFS, 5 wholly owned subsidiaries (DICGC, BRBNMPL, ReBIT, IFTAS, RBIH), DICGC ₹5 lakh cap chaired by RBI DG, and NPCI Section 8 non-profit status (promoted by RBI & IBA) verified."
+    },
+    "selection_and_appointment": {
+      "citation": "RBI Act, 1934 Sec. 8(1)(a) & Sec. 45ZC(2); DFS FSRASC Mandate vs FSIB Mandate",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2398",
+        "https://www.financialservices.gov.in/sites/default/files/vacancy/Advertisment-English-DG-RBI.pdf",
+        "https://fsib.org.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Removed erroneous 'FSIB' reference from lifecycle.appointing_authority. RBI Governor and Deputy Governors are recommended by the Cabinet Secretary-chaired Financial Sector Regulatory Appointment Search Committee (FSRASC) and approved by the Appointments Committee of the Cabinet (ACC), matching lifecycle.selection_committee. FSIB recommends WTDs/NECs for PSBs, FIs, and PSIs only. External MPC Search-cum-Selection Committee under Sec. 45ZC(2) verified."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "RBI Act, 1934 Sec. 8(4), Sec. 9(3), Sec. 45ZC(1) proviso (i) & Sec. 45ZD(1)",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2398",
+        "https://www.financialservices.gov.in/sites/default/files/vacancy/Advertisment-English-DG-RBI.pdf"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected lifecycle.age_limit to state that the <70 upper age ceiling for external MPC members is a strict STATUTORY bar under Sec. 45ZC(1) proviso (i) of the RBI Act, 1934 (not an administrative convention). Corrected lifecycle.tenure to cite Sec. 8(4) (not Sec. 8(3)) for Central Board tenures and explicitly record that the 2 Central Government official Directors under Sec. 8(1)(d) hold office 'during the pleasure of the Central Government' (Sec. 8(4)). Also noted max 2 terms / 8 yrs for 10 nominated Directors (Sec. 8(4)) and Local Board members (Sec. 9(3)), alongside Sec. 45ZD(1) 4-yr non-renewable term for external MPC members."
+    },
+    "removal_and_salary": {
+      "citation": "RBI Act, 1934 Sec. 7(1), Sec. 10, Sec. 11, Sec. 45ZE & Sec. 47; Bimal Jalan ECF (2019) & 2025 Review",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2398",
+        "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=47983",
+        "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60513"
+      ],
+      "status": "CORRECTED",
+      "notes": "Separated Central Board removal (Sec. 11) from External MPC Member removal (Sec. 45ZE) in lifecycle.removal_procedure: (1) Sec. 11(1) gives Central Govt discretionary removal power over Governor, DG, or any Director/Local Board member without enumerated statutory grounds; (2) Sec. 11(2) (3 consecutive unexcused absences) and Sec. 11(3)/Sec. 10 disqualifications (salaried Govt/bank official, insolvency, unsound mind, bank officer/director—which does NOT list moral turpitude) apply to Directors/Local Board members; (3) Sec. 45ZE(1)(a)–(h) governs External MPC members, including moral turpitude conviction under Sec. 45ZE(1)(c) and mandatory opportunity of being heard under Sec. 45ZE(2) for clauses (d)–(h). Sec. 7(1) policy directions and ECF surplus transfer verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "RBI Act, 1934 Sec. 22, Sec. 33(2), Sec. 45ZA, Sec. 45ZL, Sec. 45ZM; Coinage Act, 2011 Sec. 2(a) & Sec. 24; Finance (No. 2) Act, 2019; RB-IOS 2021; IFSCA Act, 2019 Sec. 13(4)",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2398",
+        "https://www.rbi.org.in/scripts/bs_viewbulletin.aspx?Id=24174",
+        "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12185",
+        "https://rbidocs.rbi.org.in/rdocs/content/pdfs/Rbios2021.pdf",
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52732",
+        "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=47871",
+        "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=53392",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected two errors: (1) mandate.appellate_pathway & traps.twin_comparison now state Executive Director-in-Charge of Consumer Education and Protection Department (CEPD) as Appellate Authority under RB-IOS 2021 (replacing Deputy Governor) and RBI Ombudsman (replacing mislabeled Internal Ombudsman); (2) mandate.jurisdiction_limits_and_exclusions cleanly separates exclusions ('Does NOT regulate:') from the clarification that RBI DOES regulate Housing Finance Companies (HFCs) since 9 Aug 2019 under Finance (No. 2) Act, 2019 (with NHB retaining refinance and operational supervision). 4±2% CPI target renewal through 31 Mar 2031, Minimum Reserve System, Coinage Act 2011, 5 AIFIs, and PACS exclusion verified."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Hilton Young Commission (1926); Urjit Patel Committee (2014); IAMAI v. RBI (2020); RBI v. Jayantilal N. Mistry (2015), (2016) 3 SCC 525 & SC Order 28 Apr 2021",
+      "sources": [
+        "https://www.rbi.org.in/history/Brief_History.html",
+        "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1294",
+        "https://indiankanoon.org/doc/21565438/",
+        "https://api.sci.gov.in/pdfdate/index1.php?filename=supremecourt/2019/31871/31871_2019_37_1503_27802_Judgement_28-Apr-2021.pdf&dno=318712019&dt=2021-04-28"
+      ],
+      "status": "VERIFIED",
+      "notes": "Founding committees and both landmark Supreme Court judgments (IAMAI v. RBI 2020 proportionality strike-down of 2018 crypto banking circular; Jayantilal N. Mistry 2015/2016 RTI transparency ruling & 2021 reaffirmation) verified."
+    }
+  },
+  "unresolved_flags": []
+}

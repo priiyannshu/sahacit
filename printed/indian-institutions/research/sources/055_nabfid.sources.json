@@ -1,0 +1,87 @@
+{
+  "id": "nabfid",
+  "order": 55,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4b",
+  "verified_by": "verifier-4b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "The National Bank for Financing Infrastructure and Development Act, 2021 (Act No. 17 of 2021, enacted 28 March 2021); RBI Basel III AIFI Master Directions (2023)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Act No. 17 of 2021 (28 March 2021) and RBI regulation as 5th AIFI under Secs. 45L & 45N RBI Act."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Finance (DFS); Headquarters: Mumbai",
+      "sources": [
+        "https://nabfid.org/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Administrative ministry DFS; HQ Mumbai."
+    },
+    "composition_and_eligibility": {
+      "citation": "NaBFID Act, 2021 Sec. 6(1)(a)–(f) & Sec. 10",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Sec. 6(1)(d) wording from 'up to 2' to exact bare-Act count '2 Central Govt Official Directors' ('two directors, to be nominated by the Central Government'). Confirmed Chairperson, MD, up to 3 DMDs, up to 3 shareholder directors, and Independent Directors (<=3 or 1/3rd of Board)."
+    },
+    "selection_and_appointment": {
+      "citation": "NaBFID Act, 2021 Sec. 2(c) & Sec. 6(1); FSIB Notification",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://fsib.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Chair appointed by Central Govt in consultation with RBI; MD & DMDs appointed by Board on FSIB recommendation; Independent Directors by Board on NRC recommendation."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NaBFID Act, 2021 Sec. 9(1) & proviso",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Max 5-yr term, eligible for reappointment up to 10 yrs cumulative cap; strict statutory age cap 65 yrs (MD) and 62 yrs (DMDs)."
+    },
+    "removal_and_salary": {
+      "citation": "NaBFID Act, 2021 Secs. 5, 5(3), 11(1)(i)–(iii), 21 & 22; Income-tax Act, 1961 Sec. 10(48D) (via Finance Act, 2021)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://nabfid.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact section citations: Sec. 5 (₹1L cr authorized capital) & Sec. 5(3) (26% GoI floor), Sec. 21 (₹5,000 cr grant), Sec. 22 (concessional guarantee fee <=0.1%), Income-tax Act Sec. 10(48D) (10 consecutive assessment years tax exemption), and Sec. 11(1)(i)–(iii) removal with mandatory show-cause proviso."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NaBFID Act, 2021 Sec. 4, Sec. 29 & Sec. 35; RBI Act, 1934 Secs. 45L & 45N",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.rbi.org.in/",
+        "https://nabfid.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 4 dual objectives, Sec. 29 DFI licensing, Sec. 35 prior sanction immunity (3+1 month decision timeline with no deemed approval), and RBI 5th AIFI supervision."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Union Budget 2021–22; NIP Task Force (DEA); NaBFID Act, 2021",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Budget 2021–22 announcement and NIP financing rationale verified."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,76 @@
+{
+  "id": "bis",
+  "order": 73,
+  "part": 4,
+  "name": "Bureau of Indian Standards",
+  "acronym": "BIS",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Bureau of Indian Standards Act, 2016 (Act No. 11 of 2016, assented 21 Mar 2016; commenced 12 Oct 2017), replacing the BIS Act, 1986 (which had transformed the Indian Standards Institution — ISI, est. 6 Jan 1947 — into a statutory body on 1 Apr 1987).",
+    "key_amendments": "BIS Act, 2016 broadened mandate from goods/articles to processes, systems, and services; authorized Central Govt to mandate compulsory Standard Marks / Quality Control Orders (QCOs, Sec. 16) across public-health, environment, unfair-trade & national-security grounds; introduced mandatory hallmarking of precious metals (Sec. 14) with HUID (6-digit alphanumeric code); added product recall/compensation liability (Sec. 18) and first-offence compounding (Sec. 33). Subordinate BIS Rules, 2018 superseded 2017 rules. (BIS Act, 2016 was NOT amended in the final Schedule of Jan Vishwas Act, 2026 [Act 8 of 2026]; Sec. 29/30 penal provisions remain unchanged.)",
+    "nodal_ministry": "Ministry of Consumer Affairs, Food and Public Distribution (Department of Consumer Affairs)",
+    "established_year": "1987 (Statutory under 1986 Act; lineage from ISI 1947; 2016 Act in force Oct 2017)",
+    "headquarters": "Manak Bhavan, Bahadur Shah Zafar Marg, New Delhi (with 5 Regional Offices & Central/Regional Labs)",
+    "essential_summary": "India's National Standards Body under the Department of Consumer Affairs—formulating voluntary and mandatory Indian Standards (ISI mark, CRS for electronics, Eco-Mark, HUID Gold Hallmarking), enforcing Quality Control Orders (QCOs), and representing India in ISO and IEC."
+  },
+  "composition": {
+    "chairperson": "Ex-officio President of the Governing Council (Sec. 3(2)): Union Minister in charge of the Ministry/Department having administrative control of BIS (Minister of Consumer Affairs, Food and Public Distribution). Ex-officio Vice-President: Union Minister of State (or nominated person). Executive head: Director General (DG, Sec. 7).",
+    "members": "Governing Council (Sec. 3(2) & Rule 3(1)(a)–(m), BIS Rules 2018 — 27 members): Ex-officio President (Union Minister) + Ex-officio Vice-President (MoS/Dy Minister) + Secretary (Dept of Consumer Affairs) + DG (BIS) + 2 MPs (1 LS, 1 RS) + 3 Central Ministry/Department nominees + 5 State/UT zonal reps (rotation) + 2 consumer org reps + 1 farmers' interests rep + 5 industry/trade/CPSE reps (incl. 3 national federations, 1 CPSE, 1 quality-awardee firm) + 3 scientific/research/academic reps + 1 regulatory authority rep + 1 National Accreditation Body rep. Council may also associate up to 15 S&T experts (Rule 3(3)). Day-to-day management rests with Executive Committee (Sec. 4).",
+    "eligibility_rules": "Director General (Sec. 7 & Rule 9, BIS Rules 2018) is normally a senior officer (>=Additional Secretary rank) or qualified professional appointed on tenure/deputation. Non-ex-officio Governing Council members serve 2-year terms (Rule 4, eligible for reappointment). Technical standards are drafted by Division Councils & Technical Committees.",
+    "internal_wings": "Governing Council (Sec. 3); Executive Committee (Sec. 4); Advisory Committees (Sec. 5 — Standards, Conformity Assessment, Testing & Calibration, Finance); Central Laboratory (Sahibabad) & Regional/Branch Labs; National Institute of Training for Standardization (NITS, Noida); Hallmarking & CRS (Compulsory Registration Scheme) Divisions."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government constitutes the Governing Council (Sec. 3) and appoints the Director General (Sec. 7) via ACC/deputation rules.",
+    "selection_committee": "Central Government executive appointment for Governing Council nominees; ACC/Central Staffing Scheme or Search-cum-Selection panel for Director General (Rule 9, BIS Rules 2018).",
+    "selection_short": "Central Govt (ex-officio Minister chairs Council; DG via ACC/rules)",
+    "tenure": "Non-ex-officio Governing Council members: 2 years (Rule 4, BIS Rules 2018). Director General: 3 years, extendable up to 2 more years (max 5 yrs total) under Rule 9, BIS Rules 2018.",
+    "age_limit": "Director General: 60 years (whichever earlier — Rule 9, BIS Rules 2018).",
+    "reappointment_and_post_retirement": "Non-ex-officio Governing Council members are eligible for reappointment (Rule 4); DG term of 3 years is extendable by up to 2 years subject to 60-yr age cap (Rule 9). No statutory post-retirement bar in BIS Act, 2016 (central civil service rules apply to deputed officers).",
+    "reappointment_short": "Council members eligible (Rule 4); DG 3 yrs extendable +2 yrs up to age 60",
+    "resignation_to": "Central Government (for DG and nominated Governing Council members under BIS Rules, 2018).",
+    "removal_procedure": "Central Government may remove/repatriate DG under Central Civil Services/deputation rules (Rule 9) and terminate/replace nominated Governing Council members under BIS Rules, 2018 on conflict of interest, insolvency, moral turpitude, or public interest grounds.",
+    "removal_short": "Central Govt (CCS/deputation rules for DG; BIS Rules 2018 for nominees)",
+    "funding_and_salary": "Funded by certification/marking/hallmarking fees, Central Govt grants, sale of Indian Standards, and testing fees (Sec. 18–20). Accounts audited by CAG (Sec. 23) and annual report + audit report laid before both Houses of Parliament (Sec. 24)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Formulation of Indian Standards (Sec. 10)", "text": "Establishes, publishes, and reviews voluntary Indian Standards across engineering, chemicals, textiles, electronics, civil construction, and services through consensus-based Technical Committees."},
+      {"label": "Compulsory Certification & Quality Control Orders (Secs. 16–17)", "text": "Central Government (via line Ministries/DPIIT) issues QCOs under Sec. 16 mandating the BIS Standard Mark (ISI mark) or CRS for products impacting health, safety, environment, unfair trade, or national security—making non-certified manufacture/import/sale a cognizable offence (Sec. 29(3))."},
+      {"label": "Mandatory Gold/Silver Hallmarking & HUID (Secs. 14–15)", "text": "Certifies purity of precious-metal jewellery/bullion through Assaying and Hallmarking Centres (AHCs); enforces phased Mandatory Hallmarking with a 6-digit alphanumeric Hallmark Unique Identification (HUID) number."},
+      {"label": "Consumer Recall, Compensation & Global Harmonization", "text": "Empowered under Sec. 18 to direct recall/repair/compensation for non-conforming marked goods; functions as India's National Enquiry Point for WTO-TBT (Technical Barriers to Trade) and member of ISO & IEC."}
+    ],
+    "power_nature": "National Standards & Conformity Assessment Regulator (voluntary by default, becoming strictly mandatory & punitive wherever notified via QCOs under Sec. 16 or Hallmarking Orders under Sec. 14).",
+    "special_powers": "Search & seizure powers (Sec. 28); cognizance & criminal prosecution (Sec. 29(3): up to 2 yrs jail and/or fine >=₹2 lakh first offence, >=₹5 lakh subsequent, up to 10x goods value—cognizable offence); compounding of first-time offences by DG-authorized officer (Sec. 33, treating post-3-yr gap as fresh first offence).",
+    "jurisdiction_limits_and_exclusions": "Does NOT set FOOD safety & hygiene standards or issue FBO licenses (FSSAI, MoHFW—though BIS sets food-packaging container specs); does NOT regulate weights & measures declarations/MRP on packaged goods (Legal Metrology Division, Dept of Consumer Affairs); does NOT handle general quality-accreditation boards (QCI, an autonomous society under DPIIT) or mandatory star-energy labeling (BEE, Ministry of Power).",
+    "reporting_chain": "Submits Annual Report and CAG-audited accounts to Central Government (Dept of Consumer Affairs), laid before both Houses of Parliament (Sec. 24).",
+    "appellate_pathway": "Order refusing/cancelling licence or certification → First Appeal & Review to Director General BIS → Second Appeal to Central Government (Dept of Consumer Affairs) under Sec. 34."
+  },
+  "genesis": {
+    "founding_committee": "Originated on 6 January 1947 as the Indian Standards Institution (ISI) under Dept of Industries & Supplies; given statutory status via BIS Act, 1986 (w.e.f. 1 Apr 1987); modernized into the National Standards Body under BIS Act, 2016.",
+    "landmark_cases": [
+      {"label": "Quality Control Orders & WTO-TBT Alignment", "text": "BIS Act, 2016 Sec. 16 empowers line Ministries to issue QCOs non-discriminatorily on domestic and imported goods alike to curb substandard imports while remaining compliant with WTO Technical Barriers to Trade (TBT) norms."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Minister Chairing Governing Council Trap", "text": "Unlike independent regulators like FSSAI or CCPA, BIS's Governing Council is chaired EX-OFFICIO by the Union Minister for Consumer Affairs, Food & Public Distribution (Sec. 3(2))!"},
+      {"label": "BIS vs QCI vs BEE vs FSSAI Trap", "text": "BIS is a STATUTORY body under Consumer Affairs (ISI mark, HUID hallmarking, QCOs); QCI (#84) is an AUTONOMOUS society (NABCB/NABL accreditation) under Commerce/DPIIT; BEE (#86) handles Star Energy Labels under Power; FSSAI (#72) handles food safety under Health."},
+      {"label": "Compounding Recurrence Trap (Sec. 33)", "text": "Under BIS Act 2016 Sec. 33, a second offence committed AFTER 3 years from compounding of a previous offence is treated afresh as a first-time compoundable offence (and compounding sum cannot exceed Sec. 29 max fine)."},
+      {"label": "Appellate Pathway Trap (Sec. 34)", "text": "Appeals against BIS licensing/certification orders go first to the DG BIS and then to the CENTRAL GOVERNMENT (Sec. 34)—NOT to NCDRC or TDSAT!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "BIS (#73)", "QCI (#84)", "FSSAI (#72)"],
+      "rows": [
+        ["Legal Status", "Statutory (BIS Act, 2016)", "Autonomous Non-Profit Society (1997)", "Statutory (FSS Act, 2006)"],
+        ["Nodal Ministry", "Consumer Affairs (MoCAF&PD)", "Commerce & Industry (DPIIT)", "Health & Family Welfare (MoHFW)"],
+        ["Primary Role", "Standards formulation, ISI/QCOs & Hallmarking", "National accreditation (NABL/NABCB) & ZED/assessment", "Food safety standards & FBO licensing"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No State BIS bodies; operates as a single national standards body with 5 Regional Offices (Delhi, Mumbai, Kolkata, Chennai, Chandigarh), Branch Offices, and State-level Standards Clubs.",
+    "upsc_categories": ["Economics", "Polity", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "BIS Act 2016; BIS Rules 2018; Quality Control Orders (QCOs); Mandatory Gold Hallmarking & HUID; Eco-Mark; Legal Metrology Act 2009; FSSAI (#72); CCPA (#76); QCI (#84); BEE (#86)."
+  }
+}

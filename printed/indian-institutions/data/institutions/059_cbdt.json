@@ -1,0 +1,89 @@
+{
+  "id": "cbdt",
+  "order": 59,
+  "part": 3,
+  "name": "Central Board of Direct Taxes",
+  "acronym": "CBDT",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Central Boards of Revenue Act, 1963 (Act 54 of 1963, Sec. 3, effective 1 Jan 1964); administers direct tax laws under the Income-tax Act, 2025 (Act 30 of 2025, effective 1 Apr 2026, replacing Income-tax Act, 1961), Black Money Act, 2015, and Prohibition of Benami Property Transactions Act, 1988.",
+    "key_amendments": "Central Board of Revenue Act, 1924 bifurcated by 1963 Act into CBDT and CBEC w.e.f. 1 Jan 1964; Taxation Laws (Amendment) Act, 2019 (corporate tax overhaul); Finance Acts 2020–2024 (Faceless Assessment/Appeals, Taxpayer Charter, Angel Tax abolition 2024); Income-tax Act, 2025 (Act 30 of 2025, assented 21 Aug 2025, commenced 1 Apr 2026 with 536 sections, 23 chapters, 16 schedules & unified 'Tax Year'); Income-tax Rules, 2026 notified 20 March 2026 (G.S.R. 198(E) under Sec. 533); Tribunals Reforms Act, 2026 (Act 17 of 2026, assented 13 Aug 2026, effective 25 Aug 2026) bringing ITAT under National Tribunals Commission (NTC).",
+    "nodal_ministry": "Ministry of Finance (Department of Revenue)",
+    "established_year": "1964 (1 January — split from Central Board of Revenue est. 1924)",
+    "headquarters": "New Delhi (North Block, Central Secretariat)",
+    "essential_summary": "Apex statutory body administering direct taxation in India—formulating direct tax policy, framing Income-tax Rules, and supervising the Income Tax Department across assessment, investigation, international taxation, and digital compliance."
+  },
+  "composition": {
+    "chairperson": "Chairperson, CBDT — appointed from senior Indian Revenue Service (IRS-IT) officers; serves ex-officio in Apex Scale (equivalent to Secretary / Special Secretary to Government of India).",
+    "members": "Maximum 7 persons total (Sec. 3(2), Central Boards of Revenue Act, 1963): 1 Chairperson + up to 6 Members, each holding ex-officio rank of Special Secretary to Government of India (Apex Scale, Level 17) overseeing functional portfolios (Income Tax & Revenue, Legislation, Administration, Systems & Faceless Assessment, Investigation, Audit & Judicial).",
+    "eligibility_rules": "Governed by CBDT (Chairman and Members) Recruitment Rules, 2017 (Art. 309 proviso): selected from senior IRS (Income Tax) officers in the rank of Principal Chief Commissioner of Income Tax (Pr. CCIT) or equivalent meeting minimum residual-service rules on the date of vacancy (minimum 6 months for Chairman—relaxable by Govt if no Member qualifies—and 1 year for Member appointments).",
+    "internal_wings": "Income Tax Department field formations (Pr. CCIT regions across India); Directorate General of Income Tax (Investigation); Directorate of Income Tax (Systems / Insight / Project Insight); National Faceless Assessment Centre (NaFAC) & National Faceless Appeal Centre (NFAC); Foreign Tax & Tax Research (FT&TR) Division; Centralised Processing Centre (CPC, Bengaluru)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet — ACC, on proposal of Department of Revenue, MoF).",
+    "selection_committee": "Department of Revenue / DoPT empanelment and selection procedure under Recruitment Rules → approved by ACC.",
+    "selection_short": "Dept of Revenue empanelment → Central Govt (ACC)",
+    "tenure": "Governed by Central Government service/ACC appointment orders until superannuation (60 years) or fixed tenure/extension granted by ACC in public interest.",
+    "age_limit": "60 years (Central Civil Services superannuation age under Fundamental Rules; extensions beyond 60 require specific ACC approval).",
+    "reappointment_and_post_retirement": "Eligible for tenure extensions approved by ACC; post-retirement government/tribunal/regulatory appointments permitted subject to standard CCS cooling-off/service rules.",
+    "reappointment_short": "ACC extensions possible; CCS post-retirement rules",
+    "resignation_to": "Central Government (Department of Revenue, Ministry of Finance)",
+    "removal_procedure": "Central Civil Services (Classification, Control and Appeal) Rules and Article 311 constitutional safeguards / ACC orders (no special parliamentary impeachment).",
+    "removal_short": "Central Govt (CCS Rules / Art. 311)",
+    "funding_and_salary": "Budgetary grant under Ministry of Finance (Department of Revenue), voted by Parliament; Chairperson & Members draw Level 17 Apex Scale pay."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Direct Tax Administration & Rule-Making", "text": "Administers Income-tax Act, 2025 (replacing 1961 Act w.e.f. 1 Apr 2026), frames Income-tax Rules, 2026 (G.S.R. 198(E) dated 20 Mar 2026 under Sec. 533), issues binding Sec. 239 circulars/instructions (successor to Sec. 119 of 1961 Act) to subordinate authorities, and oversees direct tax collection (Personal IT & Corporate Tax)."},
+      {"label": "Anti-Evasion, Investigation & Black Money Enforcement", "text": "Conducts searches, seizures, and financial intelligence probes via Investigation Directorates; enforces Prohibition of Benami Property Transactions Act, 1988 and Black Money (Undisclosed Foreign Income and Assets) Act, 2015."},
+      {"label": "International Taxation & Treaties", "text": "Negotiates Double Taxation Avoidance Agreements (DTAAs), Tax Information Exchange Agreements (TIEAs), Advance Pricing Agreements (APAs), and implements OECD BEPS Pillar-Two / Common Reporting Standard (CRS) exchanges."},
+      {"label": "Faceless & Digital Taxpayer Services", "text": "Operates NaFAC, NFAC, CPC Bengaluru, AIS/26AS data analytics, and the unified 'Tax Year' compliance framework under the 2025 Act."}
+    ],
+    "power_nature": "Statutory Revenue Administration, Subordinate Rule-Making & Quasi-Judicial Supervision (circulars bind tax officers, NOT taxpayers or Courts; Sec. 4(2) rules under 1963 Act must be laid before Parliament for 30 days).",
+    "special_powers": "Power to issue general/special orders to field authorities (without interfering in any individual Assessing Officer's judicial discretion in a specific case), notify exemptions, grant search/survey authorizations, and enter into binding Advance Pricing Agreements.",
+    "jurisdiction_limits_and_exclusions": "Administers ONLY Union direct taxes (Income Tax, Corporate Tax, Capital Gains, STT, Equalisation Levy/Black Money/Benami). CANNOT levy or collect GST, Customs, or Central Excise (CBIC), nor state agricultural income tax (State List Entry 46). CBDT circulars CANNOT override statutory text to the detriment of taxpayers.",
+    "reporting_chain": "Functions as statutory Board within Department of Revenue (Ministry of Finance); rules framed under Sec. 4 Central Boards of Revenue Act, 1963 are laid before both Houses of Parliament.",
+    "appellate_pathway": "Assessing Officer (NaFAC) → CIT(Appeals) / JCIT(Appeals) (NFAC) → Income Tax Appellate Tribunal (ITAT, under First Schedule of Tribunals Reforms Act, 2026 & NTC) → High Court (substantial question of law) → Supreme Court."
+  },
+  "extra_tables": [
+    {
+      "title": "2026 Direct Tax Legal & Appellate Architecture",
+      "headers": ["Layer", "Key Instrument / Forum", "2025–2026 Change / Anchor"],
+      "rows": [
+        ["Primary Statute", "Income-tax Act, 2025 (Act 30 of 2025)", "Replaced 1961 Act w.e.f. 1 Apr 2026; 536 sections, 23 chapters, 16 schedules; unified 'Tax Year'."],
+        ["Subordinate Rules", "Income-tax Rules, 2026", "Notified by CBDT via G.S.R. 198(E) on 20 March 2026 (333 streamlined rules); effective 1 Apr 2026."],
+        ["Tribunal Tier", "Income Tax Appellate Tribunal (ITAT)", "Governed by Tribunals Reforms Act, 2026 (Act 17 of 2026) & National Tribunals Commission (5-yr term, 70/67 age caps)."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Originated from Central Board of Revenue Act, 1924; bifurcated into CBDT and CBEC (now CBIC) via the Central Boards of Revenue Act, 1963 (effective 1 Jan 1964) on Direct Taxes Administration Enquiry Committee (Mahavir Tyagi Committee, 1958–59) and Law Commission recommendations.",
+    "landmark_cases": [
+      {"label": "UCO Bank v. CIT (1999)", "text": "SC held that beneficial CBDT circulars issued under Sec. 119 bind departmental officers even if they tone down the rigour of strict statutory provisions in favour of assessees."},
+      {"label": "Azadi Bachao Andolan v. UoI (2003)", "text": "SC upheld CBDT's power to issue circulars clarifying treaty residence under India–Mauritius DTAA and affirmed treaty override principles."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Statutory Cap Trap (1 + 6 = 7)", "text": "Under Sec. 3(2) of the Central Boards of Revenue Act, 1963, each Board (CBDT and CBIC) can have AT MOST 7 persons total (Chairperson + up to 6 Members)—NOT an unlimited number."},
+      {"label": "Income-tax Act, 2025 Trap", "text": "The Income-tax Act, 1961 has been replaced by the Income-tax Act, 2025 (Act 30 of 2025) effective 1 April 2026, substituting the dual 'Previous Year / Assessment Year' framework with a single 'Tax Year'."},
+      {"label": "Circular Binding Asymmetry Trap", "text": "CBDT circulars bind Income Tax officers, NOT taxpayers, ITAT, or Courts—taxpayers can challenge adverse circulars, whereas beneficial circulars bind the Department."},
+      {"label": "Ex-Officio Rank & Service Trap", "text": "CBDT Members are IRS (Income Tax) officers holding Apex Scale (Level 17) / Special Secretary rank—they are NOT IAS officers from the general civil list, nor are they removable only by SC inquiry."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "CBDT (#59)", "CBIC (#60)"],
+      "rows": [
+        ["Parent Act", "Central Boards of Revenue Act, 1963 (est. 1 Jan 1964)", "Central Boards of Revenue Act, 1963 (renamed CBIC in 2018)"],
+        ["Tax Domain", "Direct Taxes (Income Tax, Corporate Tax, Benami, Black Money)", "Indirect Taxes (CGST/IGST, Customs, Central Excise, Narcotics)"],
+        ["Composition", "1 Chairperson + up to 6 Members (IRS-IT, Apex Scale)", "1 Chairperson + up to 6 Members (IRS-C&IT, Apex Scale)"],
+        ["Apex Tribunal", "ITAT (under Tribunals Reforms Act, 2026 / NTC)", "GSTAT (CGST Sec. 109, launched Sep 2025) & CESTAT (NTC)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None for Central Income Tax (Income Tax on non-agricultural income is Union List Entry 82; State Revenue/Commercial Tax Departments handle agricultural income tax, land revenue, and stamp duty).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Central Boards of Revenue Act 1963; Income-tax Act 2025; CBIC (#60); FIU-IND (#58); ED (#29); Finance Commission (#16)."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "sat-and-tdsat",
+  "order": 122,
+  "part": 7,
+  "name": "Securities Appellate Tribunal & TDSAT",
+  "acronym": "SAT / TDSAT",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "SAT: SEBI Act, 1992 (Act 15 of 1992), Chapter VIB Secs. 15K–15Z (constituted 1995/1997). TDSAT: Telecom Regulatory Authority of India (TRAI) Act, 1997 (Act 24 of 1997), Chapter IV Secs. 14–20 (inserted via TRAI Amendment Act, 2000 to separate adjudication from TRAI).",
+    "key_amendments": "Insurance Laws (Amendment) Act, 2015 (routed IRDAI appeals to SAT under Sec. 110 Insurance Act). Finance Act, 2017 expanded SAT (added PFRDA Act Sec. 36 appeals & Technical Members) AND merged Cyber Appellate Tribunal (IT Act 2000) & Airports Economic Regulatory Authority Appellate Tribunal [AERAAT] (AERA Act 2008) into TDSAT (w.e.f. 26 May 2017). Aadhaar (Amendment) Act, 2019 added UIDAI Adjudicating Officer appeals to TDSAT (Sec. 33C). IFSCA Act, 2019 (Sec. 13(4)) routed IFSC appeals to SAT. Digital Personal Data Protection Act, 2023 (Sec. 29) & Telecommunications Act, 2023 (Sec. 39) designated TDSAT as appellate forum for DPBI & Telecom Designated Appeals Committee orders. Tribunals Reforms Act, 2026 (Act 17 of 2026, assented 13 Aug 2026, w.e.f. 25 Aug 2026) placed BOTH SAT and TDSAT in its First Schedule under National Tribunals Commission (NTC) governance.",
+    "nodal_ministry": "SAT: Ministry of Finance (Dept. of Economic Affairs — DEA) | TDSAT: Ministry of Communications (DoT) [Both governed on appointments & service by independent National Tribunals Commission (NTC) under 2026 Act]",
+    "established_year": "SAT: 1995/1997 (Act 1992) | TDSAT: 2000 (29 May)",
+    "headquarters": "SAT: Mumbai | TDSAT: New Delhi",
+    "essential_summary": "India's two premier sectoral appellate tribunals: SAT adjudicates appeals against financial regulators (SEBI, IRDAI, PFRDA, IFSCA), while TDSAT functions as the multi-sector digital, telecom, broadcasting, airport-tariff, cyber, Aadhaar, and data-protection appellate/dispute forum."
+  },
+  "composition": {
+    "chairperson": "SAT (Sec. 15L & Sec. 15M): 1 Presiding Officer (sitting or retired SC Judge, OR sitting/retired Chief Justice of a High Court, OR sitting/retired High Court Judge with ≥7 years of service as HC Judge). TDSAT (Sec. 14B & Sec. 14C): 1 Chairperson (sitting or retired SC Judge OR sitting/retired Chief Justice of a High Court).",
+    "members": "SAT (Sec. 15L, amended 2017/2018): 1 Presiding Officer + such number of Judicial Members and Technical Members as Central Govt may determine (allows multi-bench sitting). TDSAT (Sec. 14B): 1 Chairperson + NOT MORE THAN 2 Members appointed by Central Govt (capped at 3 total).",
+    "eligibility_rules": "SAT (Sec. 15M): Presiding Officer = sitting/retired SC Judge, HC CJ, or HC Judge with ≥7 yrs service; Judicial Member = sitting/retired HC Judge for ≥5 yrs; Technical Member = Secretary/Addl. Secretary GoI (≥15 yrs in Finance/MCA/Law/revenue) OR person of proven ability/integrity/standing with ≥15 yrs special knowledge in securities, insurance, pension, finance, economics, accountancy, or law. TDSAT (Sec. 14C): Chairperson = sitting/retired SC Judge or HC CJ; Member = Secretary to GoI (or equivalent post for ≥2 yrs) OR person well-versed in technology, telecommunication, industry, commerce, or administration.",
+    "internal_wings": "SAT sits at Mumbai (can hold multi-member benches with Judicial & Technical Members under Sec. 15L(2)). TDSAT sits at New Delhi (exercises both original dispute-settlement and appellate benches under Sec. 14)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government, on Search-cum-Selection Committee recommendations constituted by the National Tribunals Commission (NTC) under Tribunals Reforms Act, 2026",
+    "selection_committee": "Under Tribunals Reforms Act, 2026 (Act 17 of 2026, First Schedule coverage for both SAT & TDSAT), Central Govt makes appointments within 3 months from a 1 primary + 1 waitlist panel recommended by judiciary-led NTC Search-cum-Selection Committees (NTC Chair & Judicial Members themselves appointed in consultation with CJI).",
+    "selection_short": "NTC Search-cum-Selection Committee (1 + waitlist, 2026 Act) → Central Govt",
+    "tenure": "5 years for Presiding Officer/Chairperson and Members of BOTH SAT and TDSAT (standardized by Tribunals Reforms Act, 2026).",
+    "age_limit": "SAT & TDSAT (Tribunals Reforms Act, 2026): Presiding Officer / Chairperson: 70 yrs | Members: 67 yrs (minimum 50-yr floor struck down in Madras Bar Association 2025).",
+    "reappointment_and_post_retirement": "Eligible for reappointment under Tribunals Reforms Act, 2026 subject to performance evaluation within the 70/67 age ceilings. Post-retirement: barred from appearing/pleading before SAT/TDSAT (SEBI Act Sec. 15N/15Q rules; TRAI Act Sec. 14G bar on Central/State Govt or commercial telecom employment for 1/2 years as prescribed).",
+    "reappointment_short": "5 yrs; reappointment allowed (70/67 caps under 2026 Act); post-ret. practice bar",
+    "resignation_to": "Central Government (written notice; continues up to 3 months or until successor assumes office/permitted earlier under SEBI Act Sec. 15Q & TRAI Act Sec. 14G)",
+    "removal_procedure": "Under SEBI Act Sec. 15Q(2) and TRAI Act Sec. 14G(2) read with Tribunals Reforms Act, 2026, Central Govt may remove on grounds of insolvency, moral turpitude conviction, physical/mental incapacity, conflicting interest, or abuse of position ONLY after an inquiry by a Supreme Court Judge (on reference by Central Govt) and under NTC complaint-screening/disciplinary oversight.",
+    "removal_short": "CG after SC Judge inquiry (Sec. 15Q / Sec. 14G) + NTC oversight (2026 Act)",
+    "funding_and_salary": "SAT funded via Ministry of Finance (DEA) grants; TDSAT funded via Ministry of Communications (DoT) grants. Salaries, allowances & service terms standardized under Tribunals Reforms Act, 2026 (cannot be varied to disadvantage after appointment)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "SAT: 4-Regulator Financial Appellate Hub",
+        "text": "Hears appeals (within 45 days) against quasi-judicial/adjudicatory orders of: (1) SEBI (SEBI Act Sec. 15T, SCRA 1956, Depositories Act 1996); (2) IRDAI (Insurance Act Sec. 110); (3) PFRDA (PFRDA Act Sec. 36); and (4) IFSCA (IFSCA Act Sec. 13(4))."
+      },
+      {
+        "label": "TDSAT: Original Telecom & Broadcasting Disputes (TRAI Act Sec. 14(a))",
+        "text": "Adjudicates original disputes between (i) licensor (DoT) and licensee, (ii) two or more service providers (telecom & broadcasting/cable), and (iii) service providers and a group of consumers; hears appeals against TRAI orders/directions within 30 days (Sec. 14A)."
+      },
+      {
+        "label": "TDSAT: Merged & Digital Appellate Mandates (5+ Statutes)",
+        "text": "Hears appeals under: (1) IT Act, 2000 (replacing Cyber Appellate Tribunal, 2017); (2) AERA Act, 2008 (30 days, replacing AERAAT, 2017); (3) Aadhaar Act, 2016 (45 days against UIDAI Adjudicating Officers, Sec. 33C); (4) DPDP Act, 2023 (60 days against DPBI orders, Sec. 29); and (5) Telecommunications Act, 2023 (30 days against Designated Appeals Committee / Govt orders, Sec. 39)."
+      }
+    ],
+    "power_nature": "Quasi-Judicial Appellate (SAT) & Original + Appellate Adjudicatory Authority (TDSAT); orders of TDSAT are executable as Civil Court decrees (Sec. 19 TRAI Act).",
+    "special_powers": "Both exercise Civil Court powers under CPC 1908 (summoning, discovery, inspection, commissions, reviewing decisions) while following Principles of Natural Justice rather than strict CPC (SEBI Act Sec. 15U; TRAI Act Sec. 16); Civil Courts barred from entertaining suits on matters within SAT/TDSAT jurisdiction (Sec. 15Y SEBI Act; Sec. 15 TRAI Act).",
+    "jurisdiction_limits_and_exclusions": "SAT CANNOT entertain appeals against SEBI's general administrative/legislative circulars issued under Sec. 11(1) (NSDL v. SEBI 2017) and does NOT cover RBI, CCI, IBBI, or NFRA. TDSAT CANNOT entertain individual consumer complaints (go to Consumer Commissions under CPA 2019), disputes covered by Arbitration & Conciliation Act 1996, or TRAI legislative regulations under Sec. 36 (BSNL v. TRAI 2013 → HC Art. 226).",
+    "reporting_chain": "Administrative links to MoF/DEA (SAT) and MoC/DoT (TDSAT); appointments, performance evaluation & data grid overseen by National Tribunals Commission (NTC) under 2026 Act.",
+    "appellate_pathway": "SAT → Supreme Court within 60 days (+60 days condonable) on a question of law only (SEBI Act Sec. 15Z; PFRDA Act Sec. 37). TDSAT → Supreme Court on substantial questions of law: 90 days (TRAI Act Sec. 18, AERA Act Sec. 31, DPDP Act Sec. 29(9) & Telecom Act 2023 r/w TRAI Sec. 18) and 45 days (Aadhaar Act Sec. 33E); consent orders are non-appealable. EXCEPTION — IT Act, 2000 Sec. 62: appeals from TDSAT lie to the HIGH COURT within 60 days (+60 days condonable), NOT directly to SC! High Courts also retain Art. 226 writ review."
+  },
+  "extra_tables": [
+    {
+      "title": "SAT vs. TDSAT — Multi-Statute Appellate Jurisdiction Map",
+      "headers": ["Tribunal", "Bodies Appealed From", "Filing Window", "Further Appeal Window"],
+      "rows": [
+        ["SAT (Mumbai)", "SEBI, IRDAI (Sec. 110), PFRDA (Sec. 36), IFSCA (Sec. 13(4))", "45 days", "SC: 60 days (+60d condonable; Sec. 15Z)"],
+        ["TDSAT (New Delhi)", "TRAI orders & Original Telecom/Broadcast disputes (Sec. 14)", "30 days (Sec. 14A)", "SC: 90 days (Sec. 18 TRAI Act)"],
+        ["TDSAT (Merged 2017)", "AERA (30d, ex-AERAAT) & IT Act Adjudicating Officers (ex-CyAT)", "30d (AERA) / 45d (IT Act)", "SC: 90 days (AERA Sec. 31) | HC: 60d+60d (IT Sec. 62)"],
+        ["TDSAT (Digital 2019–2023)", "UIDAI AO (Sec. 33C), DPBI (DPDP Sec. 29), Telecom DAC (Sec. 39)", "45d (Aadhaar) / 60d (DPDP) / 30d (Telecom)", "SC: 45d (Aadhaar Sec. 33E) / 90d (DPDP Sec. 29(9) & Telecom)"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "SAT created following SEBI statutory empowerment (1992/1995) to provide independent capital-market appellate review; TDSAT created by TRAI (Amendment) Act, 2000 after early DoT–TRAI jurisdictional conflicts, and massively expanded by Finance Act, 2017 (tribunal rationalization) & 2019–2023 digital laws.",
+    "landmark_cases": [
+      {
+        "label": "BSNL v. TRAI (2013)",
+        "text": "Constitution Bench held TDSAT lacks jurisdiction to test validity of TRAI's legislative regulations under Sec. 36 — such challenges lie strictly before High Courts under Art. 226."
+      },
+      {
+        "label": "NSDL v. SEBI (2017)",
+        "text": "SC held only quasi-judicial orders of SEBI are appealable to SAT under Sec. 15T — administrative or legislative circulars u/s 11(1) are non-appealable before SAT."
+      },
+      {
+        "label": "Madras Bar Association v. UoI (2025 INSC 1330) & 2026 Act",
+        "text": "Struck down 2021 Tribunal Reforms Act provisions; Tribunals Reforms Act, 2026 (Act 17 of 2026) placed both SAT & TDSAT under NTC with 5-yr terms and 70/67 age caps."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "TDSAT ≠ Purely Telecom (6-Statute Umbrella!) Trap",
+        "text": "TDSAT hears appeals not just under TRAI Act & Telecom Act 2023, but ALSO **AERA** (airports), **IT Act** (cyber), **Aadhaar Act** (UIDAI penalties), AND **DPDP Act 2023** (DPBI orders)!"
+      },
+      {
+        "label": "SAT Covers Insurance & Pensions — NOT RBI/CCI/NFRA Trap",
+        "text": "SAT hears appeals from **SEBI, IRDAI, PFRDA, and IFSCA** — appeals from **CCI**, **NFRA**, and **IBBI** go to **NCLAT**, NOT SAT!"
+      },
+      {
+        "label": "Individual Consumer Exclusion Trap (TDSAT)",
+        "text": "TDSAT settles disputes between service providers and a **group of consumers**, NOT **individual consumer complaints** (which go to Consumer Commissions under CPA 2019)."
+      },
+      {
+        "label": "Legislative Regulations Exclusion Trap",
+        "text": "Neither SAT (NSDL 2017) nor TDSAT (BSNL 2013) can strike down SEBI circulars u/s 11(1) or TRAI regulations u/s 36 — both require High Court Art. 226 writs."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "SAT", "TDSAT", "NCLAT (#121)"],
+      "rows": [
+        ["HQ & Nodal Ministry", "Mumbai; MoF (DEA) [via NTC]", "New Delhi; MoC (DoT) [via NTC]", "New Delhi + Chennai; MCA [via NTC]"],
+        ["Composition", "1 Presiding Officer + Judicial & Technical Members (no cap)", "1 Chairperson + max 2 Members (capped at 3)", "1 Chair + Judicial & Technical Members (cap removed 2020)"],
+        ["Regulators Covered", "SEBI, IRDAI, PFRDA, IFSCA", "TRAI, AERA, IT Act, UIDAI, DPBI, Telecom DAC", "NCLT, CCI, NFRA, IBBI Disciplinary Committee"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Both SAT at Mumbai and TDSAT at New Delhi are unitary national tribunals covering Union-subject regulators).",
+    "upsc_categories": ["Economics", "Polity", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "SEBI Act 1992; TRAI Act 1997; Insurance Act 1938; PFRDA Act 2013; IFSCA Act 2019; AERA Act 2008; IT Act 2000; Aadhaar Act 2016; DPDP Act 2023; Telecommunications Act 2023; Tribunals Reforms Act 2026; SEBI (#45); IRDAI (#46); PFRDA (#47); IFSCA (#48); TRAI (#67); AERA (#70); UIDAI (#119); DPBI (#120)."
+  }
+}

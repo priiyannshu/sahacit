@@ -1,0 +1,88 @@
+{
+  "id": "cerc",
+  "order": 68,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5a",
+  "verified_by": "verifier-5a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Electricity Act, 2003 (Act 36 of 2003, Secs. 76–91; continuing CERC est. 24 July 1998 under ERC Act 1998); Carbon Credit Trading Scheme, 2023 (S.O. 2825(E), 28 June 2023); Jan Vishwas (Amendment of Provisions) Act, 2026 (Act 8 of 2026, Serial No. 58, w.e.f. 1 June 2026); CERC Power Market Regulations & Draft Second Amendment 2026 (Market Coupling); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cercind.gov.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Secs. 76–91 of Electricity Act 2003, 2023 CCTS role, 2024–2026 Market Coupling pilots & draft 2026 regulations, and Act 17 of 2026 governance of APTEL; added Jan Vishwas Act, 2026 (Act 8 of 2026, w.e.f. 1 June 2026) amendments to Sec. 142 and decriminalization under Electricity Act."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Allocation of Business Rules, 1961 (Ministry of Power); Electricity Act, 2003 Sec. 76(4) (Head office Delhi).",
+      "sources": [
+        "https://cercind.gov.in/",
+        "https://powermin.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Ministry of Power is nodal; HQ in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Electricity Act, 2003 Sec. 76(2)(a)–(c) & Sec. 77(1)–(2).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cercind.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "1 Chair + 3 whole-time Members + Chairperson CEA (ex-officio); domain quotas (1 power tech, 1 law, 2 finance/econ/comm/mgmt) + optional SC/HC judge Chair under Sec. 77(2)."
+    },
+    "selection_and_appointment": {
+      "citation": "Electricity Act, 2003 Sec. 78(1)–(6).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cercind.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 78 Selection Committee chaired by Member, Planning Commission (functionally NITI Aayog post-2015) with Power Secretary (Convenor), PESB Chair, Law Secretary & 2 institution heads."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Electricity Act, 2003 Sec. 89(1)–(5) & Explanation.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cercind.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "5-year term / 65-year cap; not eligible for reappointment in same capacity; 2-year commercial employment bar in electricity sector."
+    },
+    "removal_and_salary": {
+      "citation": "Electricity Act, 2003 Sec. 89(2)–(4), Sec. 90(2) & proviso, Sec. 90(3) & proviso, Sec. 99 & Sec. 104.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cercind.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected subsection attribution: APTEL Chairperson inquiry is mandated by the proviso to Sec. 90(2) (not Sec. 90(3)); Sec. 90(3) covers suspension pending inquiry, and its further proviso exempts a Chairperson who at appointment was a sitting (not retired) SC Judge / HC Chief Justice / HC Judge."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Electricity Act, 2003 Secs. 66, 79, 86, 94, 107, 111, 125, 142 (as amended by Jan Vishwas Act, 2026), 166 & 178; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cercind.gov.in/",
+        "https://aptel.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated Sec. 142 penalty range (₹10,000–₹5 lakh + ₹1,000–₹10,000/day w.e.f. 1 June 2026 under Jan Vishwas Act, 2026); verified 45-day appeal to APTEL (Sec. 111) → 60-day appeal to SC (Sec. 125)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Electricity Regulatory Commissions Act, 1998; PTC India Ltd. v. CERC (2010); Energy Watchdog v. CERC (2017); IEX v. CERC (APTEL, Appeal No. 298 of 2025, 13 Feb 2026).",
+      "sources": [
+        "https://main.sci.gov.in/",
+        "https://aptel.gov.in/",
+        "https://cercind.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified SC Constitution Bench ruling in PTC India, Energy Watchdog, and refined APTEL 13 Feb 2026 IEX v. CERC outcome (appeal dismissed as premature against preliminary market-coupling directions)."
+    }
+  },
+  "unresolved_flags": []
+}

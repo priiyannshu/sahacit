@@ -1,0 +1,74 @@
+{
+  "id": "nhai",
+  "order": 78,
+  "part": 4,
+  "name": "National Highways Authority of India",
+  "acronym": "NHAI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The National Highways Authority of India Act, 1988 (Act No. 68 of 1988, assented 16 Dec 1988; operationalized Feb 1995) for development, maintenance, and management of National Highways vested in it under the National Highways Act, 1956.",
+    "key_amendments": "NHAI (Amendment) Act, 1995 & NHAI (Amendment) Act, 2013 adjusted member numbers (up to 6 full-time & 6 part-time members) and financial powers. NHAI (Term of Office and Other Conditions of Service of Members) Amendment Rules, 2020 (G.S.R. 666(E), 23 Oct 2020) revised Rule 5 tenure (3+2+2 yrs) and unified the age cap at 64 years. Jan Vishwas (Amendment of Provisions) Act, 2026 (Act 8 of 2026) amended Sec. 8B of the National Highways Act, 1956—replacing up to 5 years' criminal imprisonment for mischief rendering an NH impassable/less safe with a ₹10 lakh–₹1 crore civil penalty imposed/recovered by the Highway Administration under Sec. 26 of the Control of National Highways (Land and Traffic) Act, 2002.",
+    "nodal_ministry": "Ministry of Road Transport and Highways (MoRTH)",
+    "established_year": "1988 (Act 1988; operational Feb 1995)",
+    "headquarters": "G-5 & 6, Sector-10, Dwarka, New Delhi (with Regional Offices & Project Implementation Units)",
+    "essential_summary": "India's premier statutory highway development authority under MoRTH—constructing, upgrading, and tolling entrusted National Highways under NHDP/Bharatmala Pariyojana, deploying FASTag/GNSS tolling, and monetizing operational highways via ToT and NHAI InvIT (NHIT)."
+  },
+  "composition": {
+    "chairperson": "Chairman (Sec. 3(3)(a)) — full-time executive head appointed by Central Government; holds a second/casting vote in meetings (Sec. 7).",
+    "members": "Sec. 3(3): 1 Chairman + NOT MORE THAN 6 full-time Members + NOT MORE THAN 6 part-time Members (including at least 2 non-Government professionals — all appointed by Central Govt).",
+    "eligibility_rules": "Appointed by Central Government from senior civil servants/technical highway engineering, finance, and administration experts under NHAI Rules. Sec. 5 disqualifies moral-turpitude convicts, undischarged insolvents, persons of unsound mind, dismissed govt/PSU employees, and those with prejudicial financial interests.",
+    "internal_wings": "Regional Offices (ROs) & Project Implementation Units (PIUs); Indian Highways Management Company Ltd. (IHMCL — FASTag/NETC & tolling); National Highways Infra Trust (NHIT — SEBI-registered InvIT, est. Oct 2020); National Highways Logistics Management Ltd. (NHLML — MMLPs)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet / MoRTH) under Sec. 3(3).",
+    "selection_committee": "Search-cum-Selection Committee constituted by MoRTH / DoPT → ACC approval for Chairman and Full-Time Members.",
+    "selection_short": "Search-cum-Selection Committee (MoRTH) → ACC",
+    "tenure": "Chairman & Full-Time Members: 3 years initially, eligible for reappointment for 2 years, and extendable by another 2 years (Rule 5, NHAI Members Service Rules, 2003 as amended by G.S.R. 666(E), Oct 2020).",
+    "age_limit": "64 years for Members including Chairman (Rule 5(3) as amended by G.S.R. 666(E), 23 Oct 2020 — superseding the pre-2020 65/62-yr split).",
+    "reappointment_and_post_retirement": "Eligible for reappointment/extension (3+2+2 yrs under Sec. 6 & Rule 5, subject to the 64-year age cap).",
+    "reappointment_short": "Eligible for reappointment/extension (3+2+2 yrs, max 64 yrs)",
+    "resignation_to": "Central Government in writing under NHAI Rules.",
+    "removal_procedure": "Central Government may remove Chairman/Members on Sec. 5 disqualifications (insolvency, unsound mind, moral turpitude, dismissal from govt service, prejudicial financial interest) or under NHAI Rules.",
+    "removal_short": "Central Govt (Sec. 5 disqualifications & NHAI Rules)",
+    "funding_and_salary": "NHAI Fund (Sec. 18 — Central Govt grants, Central Road & Infrastructure Fund [CRIF] fuel-cess allocations, toll user fees, ToT & NHIT InvIT monetization proceeds, bonds/market borrowings). Accounts maintained & audited in consultation with CAG (Sec. 23) and laid before Parliament (Sec. 24)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "National Highway Construction & Bharatmala (Sec. 16)", "text": "Develops, maintains, and manages National Highways entrusted by Central Govt via EPC, Hybrid Annuity Model (HAM), and BOT (Toll) contracts across Bharatmala Pariyojana, Economic Corridors, and Expressways."},
+      {"label": "Tolling, FASTag & Asset Monetization (ToT / InvIT)", "text": "Collects user fees via IHMCL/FASTag (moving toward barrier-free MLFF/GNSS tolling) and recycles capital through Toll-Operate-Transfer (ToT) bundles and National Highways Infra Trust (NHIT, SEBI-registered InvIT)."},
+      {"label": "Multimodal Logistics & Wayside Amenities", "text": "Develops Multimodal Logistics Parks (MMLPs) via NHLML under PM Gati Shakti and green highway corridors."}
+    ],
+    "power_nature": "Statutory Infrastructure Executing, Contracting & Fee-Collecting Authority (operates under Central Govt policy control, Sec. 33).",
+    "special_powers": "Power to enter/survey land, restrict encroachments/ribbon development (alongside Control of National Highways (Land and Traffic) Act, 2002 Highway Administrations), levy/collect user fees, and form SPVs/InvITs.",
+    "jurisdiction_limits_and_exclusions": "Manages ONLY National Highway stretches formally entrusted to it by MoRTH—does NOT manage ALL National Highways (State PWDs, BRO in border areas, and NHIDCL in North-East/strategic regions manage remaining NHs!), State Highways, or rural PMGSY roads; does NOT regulate vehicle licensing/MV Act traffic (State RTOs/MoRTH) or inland waterways (IWAI).",
+    "reporting_chain": "Submits Annual Report and audited accounts to Central Government (MoRTH), laid before both Houses of Parliament (Sec. 24).",
+    "appellate_pathway": "Contract/arbitration disputes follow Arbitration & Conciliation Act / Commercial Courts; land-acquisition compensation disputes under NH Act 1956 Sec. 3G go to Central Govt-appointed Arbitrator → Civil Court; highway encroachment orders under 2002 Act go to Highway Tribunals/High Courts."
+  },
+  "genesis": {
+    "founding_committee": "Created by NHAI Act, 1988 (operationalized Feb 1995) to professionalize and corporatize National Highway execution ahead of the Golden Quadrilateral / NHDP launch (1998–99).",
+    "landmark_cases": [
+      {"label": "NHAI v. M. Hakeem (2021)", "text": "Supreme Court held that courts under Sec. 34 of Arbitration Act cannot modify/enhance arbitral awards in NHAI land-acquisition disputes—they can only set aside or uphold."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Does NOT Manage All National Highways Trap", "text": "NHAI manages ONLY those National Highways entrusted to it by MoRTH! Border roads are built by BRO (Ministry of Defence), strategic North-East/hill NHs by NHIDCL (MoRTH CPSE), and many NHs by State PWDs."},
+      {"label": "Member Count & 2020 Rule-5 Age Cap Trap", "text": "NHAI Board has 1 Chairman + up to 6 full-time + up to 6 part-time Members (Sec. 3(3)); under the Oct 2020 Amendment Rules (G.S.R. 666(E)), Rule 5 unified the upper age cap at 64 years for Members (including Chairman), superseding the older 65/62-year split."},
+      {"label": "BRO Ministry Trap", "text": "While NHAI & NHIDCL sit under MoRTH, Border Roads Organisation (BRO) sits under the Ministry of DEFENCE!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "NHAI (#78)", "IWAI (#79)", "BRO (MoD)"],
+      "rows": [
+        ["Legal Status", "Statutory (NHAI Act, 1988; ops 1995)", "Statutory (IWAI Act, 1985; est. 1986)", "Executive Border Road Force (1960)"],
+        ["Nodal Ministry", "Road Transport & Highways (MoRTH)", "Ports, Shipping & Waterways (MoPSW)", "Defence (since 2015 exclusively)"],
+        ["HQ & Domain", "New Delhi; entrusted National Highways", "Noida (UP); 111 National Waterways", "New Delhi; strategic border roads & tunnels"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State PWDs / State Highway Authorities manage State Highways and non-entrusted NH stretches; NHIDCL operates in NE/hill regions.",
+    "upsc_categories": ["Economics", "Polity", "Geography", "Current Affairs"],
+    "linked_acts_and_missions": "NHAI Act 1988; NH Act 1956 (Jan Vishwas 2026); Bharatmala Pariyojana; PM Gati Shakti; NHIT InvIT; FASTag; IWAI (#79)."
+  }
+}

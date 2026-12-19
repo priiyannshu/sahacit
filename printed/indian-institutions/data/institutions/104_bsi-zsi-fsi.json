@@ -1,0 +1,77 @@
+{
+  "id": "bsi-zsi-fsi",
+  "order": 104,
+  "part": 5,
+  "name": "Botanical, Zoological & Forest Surveys of India",
+  "acronym": "BSI / ZSI / FSI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Non-statutory Subordinate Scientific Offices functioning directly under MoEFCC (NOT created by an Act of Parliament and NOT registered societies). BSI est. 13 Feb 1890 (reorganized 29 Mar 1954); ZSI est. 1 July 1916; FSI est. 1 June 1981 replacing the Pre-Investment Survey of Forest Resources (PISFR, est. 1965 with UNDP/FAO) on National Commission on Agriculture (1976) recommendation.",
+    "key_amendments": "Wild Life (Protection) Amendment Act, 2022 (Act No. 18 of 2022, w.e.f. 1 April 2023) inserted Chapter VB for CITES compliance, reinforcing BSI (flora) & ZSI (fauna) roles as CITES Scientific Authorities in India. FSI published the 18th biennial India State of Forest Report (ISFR) 2023 on 21 December 2024 (total forest & tree cover: 8,27,357 sq km = 25.17% of geographical area).",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "BSI: 1890 (reorg. 1954) | ZSI: 1916 | FSI: 1981 (from 1965 PISFR)",
+    "headquarters": "BSI: Kolkata | ZSI: Kolkata | FSI: Dehradun",
+    "essential_summary": "Trio of non-statutory subordinate scientific offices under MoEFCC serving as India's apex national repositories for floristic taxonomy (BSI), faunal exploration (ZSI), and satellite-plus-ground forest inventory mapping (FSI)."
+  },
+  "composition": {
+    "chairperson": "Headed by career scientists/foresters as executive heads: Director, BSI (Kolkata); Director, ZSI (Kolkata); Director General, FSI (Dehradun — senior IFoS officer).",
+    "members": "No multi-member statutory board; staffed by Central Civil Service / scientific cadres (BSI/ZSI scientists) and Indian Forest Service (IFoS) & technical staff (FSI).",
+    "eligibility_rules": "Executive recruitment via UPSC / MoEFCC scientific & IFoS deputation rules (no statutory eligibility matrix).",
+    "internal_wings": "BSI: Central National Herbarium (Howrah), Acharya Jagadish Chandra Bose Indian Botanic Garden & 11 Regional Centres. ZSI: National Zoological Collection & 16 Regional Centres. FSI: Dehradun HQ + 4 Zonal Offices (Shimla [North], Kolkata [East], Nagpur [Central], Bengaluru [South])."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC / Appointments Committee of the Cabinet for senior posts)",
+    "selection_committee": "Central Govt / UPSC scientific selection & IFoS Civil Services Board deputation (no independent statutory search panel).",
+    "selection_short": "MoEFCC / UPSC executive & IFoS cadre appointment",
+    "tenure": "Governed by Central Govt deputation/service rules (typically 3–5 yrs for DG FSI deputation; permanent scientific cadre until superannuation for BSI/ZSI).",
+    "age_limit": "Standard Central Govt retirement age (60 years).",
+    "reappointment_and_post_retirement": "Standard Central Civil Service / IFoS rules; no statutory post-retirement bar.",
+    "reappointment_short": "Standard Central Govt service / deputation rules",
+    "resignation_to": "Central Government (MoEFCC)",
+    "removal_procedure": "Central Civil Services (CCA) / All India Services disciplinary and repatriation rules.",
+    "removal_short": "CCS / AIS service & repatriation rules",
+    "funding_and_salary": "100% funded through voted MoEFCC Central Sector budgetary grants."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "BSI — Floristic Survey & Red Data Book", "text": "Surveys & documents Indian flora ('Flora of India'), curates the Central National Herbarium (over 2 million specimens), maintains botanic gardens, publishes 'Red Data Book of Indian Plants', and acts as CITES Scientific Authority for plants."},
+      {"label": "ZSI — Faunal Survey & National Zoological Collection", "text": "Documents India's animal diversity ('Fauna of India', 'Red Data Book on Indian Animals'), maintains the National Zoological Collection (over 5 million specimens), conducts DNA barcoding/EIA fauna studies, and acts as CITES Scientific Authority for fauna."},
+      {"label": "FSI — Biennial ISFR & Forest Monitoring", "text": "Conducts nationwide remote-sensing & field forest inventory since 1987, publishing the biennial India State of Forest Report (ISFR 2023 released Dec 2024: 21.76% forest cover [7,15,343 sq km] + 3.41% tree cover [1,12,014 sq km] = 25.17% total [8,27,357 sq km]), tracks forest carbon stock, and runs near-real-time SNPP/MODIS Forest Fire Alerts."},
+      {"label": "Policy & Biodiversity Support", "text": "Provides scientific inputs to MoEFCC, NBA, NBWL, and State Forest Departments on threatened species, Wildlife Schedules, and e-Green Watch / CAMPA monitoring."}
+    ],
+    "power_nature": "Executive Scientific Research, Inventory, Taxonomic Repository & Technical Advisory Offices (non-regulatory, non-adjudicatory).",
+    "special_powers": "Designation as CITES Scientific Authorities (BSI & ZSI) for Non-Detriment Findings (NDFs) on international wildlife/plant trade; official custodians of India's national type specimens and forest cover baseline.",
+    "jurisdiction_limits_and_exclusions": "Purely scientific & survey mandate—CANNOT issue environmental/forest clearances (MoEFCC/FAC/NBWL), enforce wildlife arrests/seizures (WCCB), or regulate ABS contracts (NBA). Also distinct from Survey of India (Dehradun, Dept. of Science & Technology) and Archaeological Survey of India (Ministry of Culture).",
+    "reporting_chain": "Directly subordinate offices reporting to MoEFCC.",
+    "appellate_pathway": "Not applicable (non-adjudicatory scientific offices; administrative matters subject to CAT / High Court)."
+  },
+  "genesis": {
+    "founding_committee": "BSI founded 1890 under Sir George King (revived 1954); ZSI founded 1916 under Dr. Nelson Annandale from the Zoological & Anthropological Section of the Indian Museum; FSI created 1981 on the 1976 National Commission on Agriculture report (transforming 1965 UNDP/FAO PISFR).",
+    "landmark_cases": [
+      {"label": "ISFR 2023 Methodology Landmark (Dec 2024)", "text": "FSI's 18th biennial report mapped India's forest & tree cover at 8,27,357 sq km (25.17%), measuring all >=1 ha patches with >=10% canopy density regardless of land ownership or legal status."},
+      {"label": "CITES Non-Detriment Findings Role", "text": "BSI and ZSI provide mandatory scientific assessments guiding India's CITES Management Authority (Director of Wildlife Preservation, MoEFCC) under WPA 1972 Chapter VB."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Statutory vs Subordinate Executive Trap (Classic!)", "text": "BSI, ZSI, and FSI are NOT statutory bodies and NOT autonomous societies (unlike WII or CSIR)—they are non-statutory Subordinate Offices directly under MoEFCC!"},
+      {"label": "Headquarters Swap Trap", "text": "BSI & ZSI are both headquartered in KOLKATA, whereas FSI is in DEHRADUN (do NOT confuse FSI with Survey of India in Dehradun under Dept. of Science & Technology!)."},
+      {"label": "FSI 'Forest Cover' vs 'Recorded Forest Area' Trap", "text": "FSI's ISFR counts ANY >=1 hectare land patch with >=10% tree canopy density as 'Forest Cover'—including commercial plantations, orchards & bamboo—irrespective of legal forest notification or ownership!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Survey Body", "Est. Year & HQ", "Legal Status & Parent Ministry", "Flagship Output"],
+      "rows": [
+        ["BSI", "1890 (reorg. 1954) | Kolkata", "Subordinate Office | MoEFCC", "Flora of India & Red Data Book of Indian Plants"],
+        ["ZSI", "1916 | Kolkata", "Subordinate Office | MoEFCC", "Fauna of India & National Zoological Collection"],
+        ["FSI", "1981 (ex-1965 PISFR) | Dehradun", "Subordinate Office | MoEFCC", "Biennial India State of Forest Report (ISFR)"],
+        ["Survey of India", "1767 | Dehradun", "Subordinate Dept. | Dept. of Science & Tech (DST)", "National Topographic Maps & Geodetic Control"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (No State BSI/ZSI/FSI counterparts; operate nationwide through 11 BSI Regional Centres, 16 ZSI Regional Centres, and 4 FSI Zonal Offices).",
+    "upsc_categories": ["Environment and Ecology", "Geography", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "WPA 1972 (2022 CITES Amendment Chapter VB); Forest (Conservation) Act 1980; Biological Diversity Act 2002; National Forest Policy 1988; Green India Mission; NBA (#93); WCCB (#92); CAMPA (#94)."
+  }
+}

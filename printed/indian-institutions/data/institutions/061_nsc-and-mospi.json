@@ -1,0 +1,85 @@
+{
+  "id": "nsc-and-mospi",
+  "order": 61,
+  "part": 3,
+  "name": "National Statistical Commission & NSSO",
+  "acronym": "NSC / NSSO",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "NSC established via Government of India Resolution No. 85(2)/2005-C&P dated 1 June 2005 (Ministry of Statistics and Programme Implementation — MoSPI), read with Notification No. 465 dated 10 May 2006 (operationalized 12 July 2006). NSO/NSSO functions as the executive statistics wing of MoSPI (CSO + NSSO merged into unified National Statistical Office [NSO] by MoSPI Order dated 23 May 2019; Collection of Statistics Act, 2008 provides statutory survey-collection backing).",
+    "key_amendments": "May 23, 2019 MoSPI Order merged Central Statistics Office (CSO) and National Sample Survey Office (NSSO) into unified National Statistical Office (NSO) headed by Secretary, MoSPI (Chief Statistician of India); October 2024 MoSPI streamlining order formally standardized public/divisional nomenclature as 'National Statistics Office (NSO)', phasing out standalone legacy 'NSSO'/'CSO' titles. Draft NSC Bills (2019/2021) proposing statutory status for NSC remain UN-ENACTED through 2026 despite Standing Committee on Finance recommendations (while separate Indian Statistical Institute Bill was introduced in 2026).",
+    "nodal_ministry": "Ministry of Statistics and Programme Implementation (MoSPI)",
+    "established_year": "2005 (NSC Resolution 1 Jun 2005; operational 12 Jul 2006); NSSO orig. 1950 (NSS) / 1970 (NSSO) → merged into NSO in May 2019",
+    "headquarters": "New Delhi (NSC Secretariat at Khurshid Lal Bhawan / MoSPI at Sardar Patel Bhawan)",
+    "essential_summary": "Apex non-statutory advisory watchtower over India's official statistical system (NSC) paired with MoSPI's unified data-collection and national-accounts execution arm (NSO, formerly CSO & NSSO) producing GDP, CPI, IIP, PLFS, and Household Consumption Expenditure Surveys."
+  },
+  "composition": {
+    "chairperson": "NSC: Part-time Chairperson (eminent statistician or social scientist). NSO: Headed by Secretary, MoSPI, who concurrently serves as Chief Statistician of India (CSI) and Secretary to the NSC.",
+    "members": "NSC (7-position structure): 1 Part-time Chairperson + 4 Part-time Members (representing 4 domains: Economic Statistics, Social & Environment Statistics, Statistical Operations, and National Accounts/State Statistical Systems) + 1 Ex-officio Member (CEO, NITI Aayog, replacing Secretary, Planning Commission) + Chief Statistician of India (CSI, Secretary MoSPI) as Member-Secretary / Secretary to NSC.",
+    "eligibility_rules": "NSC Chair & 4 Members must be eminent experts/academics in specified statistical domains. CSI must be an Indian Statistical Service (ISS) or senior statistical/economics officer/expert (max application age typically 55 years, holding rank of Secretary to GoI).",
+    "internal_wings": "National Statistical Office (NSO — Statistics Wing of MoSPI incorporating Field Operations Division [FOD], Household Survey Division [HSD, reorganized from SDRD in Oct 2024], Enterprise Survey Division [EnSD, merging DPD & Industrial Statistics Wing in Oct 2024], Coordination & Quality Control / Data Informatics & Innovation Divisions, and National Accounts / Price Statistics / Economic Statistics Divisions); Indian Statistical Service (ISS) cadre."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet — ACC).",
+    "selection_committee": "NSC Chair/Members & CSI recommended by a high-level Search Committee (historically chaired by Deputy Chair/Vice-Chair of Planning Commission/NITI Aayog or Cabinet Secretary-level panel) → approved by ACC.",
+    "selection_short": "High-level Search Committee → Central Govt (ACC)",
+    "tenure": "NSC Chairperson & 4 Part-time Members: 3 years or until upper age cap, whichever is earlier (2005 Resolution / 10 May 2006 Notification No. 465). Chief Statistician of India (CSI): up to 5 years (or 3 years extendable by 2 years) or until superannuation.",
+    "age_limit": "NSC Chairperson: 70 years; 4 Part-time Members: 65 years (Notification No. 465 dated 10 May 2006); CSI: 65 years superannuation cap (applicants must be below 55 years at appointment).",
+    "reappointment_and_post_retirement": "Under Notification No. 465 (10 May 2006), NSC Chairperson and Part-time Members are NOT eligible for reappointment to the same post (though a Part-time Member remains eligible for appointment as Chairperson); CSI is eligible for extension/reappointment within the 5-year / 65-year cap.",
+    "reappointment_short": "Chair/Members NOT eligible for same-post reappointment; CSI up to 5 yrs / age 65",
+    "resignation_to": "President of India / Central Government (MoSPI)",
+    "removal_procedure": "Despite being created by an Executive Resolution, the framework provides strong tenure security modeled on constitutional Art. 317 safeguards: NSC Chairperson & Members are removable by the President ONLY on grounds of misbehaviour or incapacity after the Supreme Court of India, on a reference made to it, conducts an inquiry and reports that the person ought to be removed (subject to interim suspension pending inquiry).",
+    "removal_short": "President only after Supreme Court inquiry (2005 Resolution)",
+    "funding_and_salary": "Funded via MoSPI budgetary grants voted by Parliament; NSC Chair/Members receive part-time honoraria/allowances equivalent to MoS/Secretary status as notified in May 2006; CSI draws Secretary to GoI pay."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Statistical Policy, Standards & Audits (NSC)", "text": "Sets national priorities, evolves core statistical standards/concepts, exercises statistical audit over core official datasets, and coordinates Centre–State statistical agencies to safeguard data credibility."},
+      {"label": "Macroeconomic Accounts & Indices (NSO — erstwhile CSO)", "text": "Compiles National Accounts (GDP/GVA), Index of Industrial Production (IIP), Consumer Price Index (CPI), Annual Survey of Industries (ASI), and SDG National Indicator Framework."},
+      {"label": "Nationwide Socio-Economic Sample Surveys (NSO — erstwhile NSSO)", "text": "Conducts Periodic Labour Force Survey (PLFS), Household Consumption Expenditure Survey (HCES), Time Use Survey, ASUSE, and Situation Assessment of Agricultural Households via Computer Assisted Personal Interviewing (CAPI)."},
+      {"label": "Collection of Statistics Act, 2008 Enforcement", "text": "MoSPI/NSO and designated state statistics officers exercise statutory authority under the 2008 Act to mandate statistical returns while protecting respondent confidentiality."}
+    ],
+    "power_nature": "NSC: Executive Advisory & Statistical Watchtower (recommendations carry policy weight and are tabled in Parliament via MoSPI, but lack statutory enforcement teeth absent an NSC Act). NSO: Executive Statistics Wing of MoSPI.",
+    "special_powers": "Unique executive safeguard: President's removal of NSC Chair/Members requires prior Supreme Court inquiry report (unlike ordinary executive committees). Under Collection of Statistics Act, 2008, authorized officers can compel non-personal statistical information with penalties for non-compliance.",
+    "jurisdiction_limits_and_exclusions": "NSC CANNOT directly penalize Ministries for delayed data release or independently override RBI (banking/monetary stats), Registrar General of India / Census Commissioner (Decennial Population Census & Civil Registration under MHA!), or Labour Bureau/DPIIT (WPI) unless coordinated through policy standards.",
+    "reporting_chain": "NSC reports to the Government of India through MoSPI (Annual Report laid before Parliament); NSO functions directly under Secretary, MoSPI (Chief Statistician of India).",
+    "appellate_pathway": "Administrative/statutory challenges to statistical orders under Collection of Statistics Act, 2008 → Designated Appellate Authority under the Act / High Court writ jurisdiction (Article 226)."
+  },
+  "extra_tables": [
+    {
+      "title": "NSC vs NSO (Erstwhile CSO & NSSO) vs RGI (Census) — Prelims Matrix",
+      "headers": ["Body", "Legal Anchor & Ministry", "Core Mandate"],
+      "rows": [
+        ["NSC (2005/2006)", "Executive Cabinet Resolution (MoSPI)", "7-position advisory & audit watchtower (Chair + 4 Experts + CEO NITI + CSI)."],
+        ["NSO (2019 Merger)", "MoSPI Executive Wing (CSO + NSSO merged; Oct 2024 NSO branding)", "Produces GDP, CPI, IIP, ASI, PLFS, HCES; Field Operations Division (FOD)."],
+        ["RGI & Census Commissioner", "Census Act, 1948 (Ministry of Home Affairs — MHA!)", "Conducts Decennial Census & Civil Registration System (NOT under MoSPI!)."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "National Statistical Commission chaired by Dr. C. Rangarajan (2000–2001) recommended establishing a permanent statutory NSC and Chief Statistician of India; Government initially created NSC via 1 June 2005 Executive Resolution.",
+    "landmark_cases": []
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Statutory Status Trap (Pending NSC Bill)", "text": "NSC is STILL an EXECUTIVE body created by the June 2005 Cabinet Resolution—the Draft NSC Bill to give it statutory backing has NOT been enacted into law through 2026! (Collection of Statistics Act 2008 governs data collection, NOT NSC's constitution)."},
+      {"label": "Census vs NSO Trap", "text": "The Decennial Census of India is conducted by the Registrar General & Census Commissioner under the MINISTRY OF HOME AFFAIRS (Census Act, 1948)—NOT by NSO/NSSO or MoSPI!"},
+      {"label": "NSSO & CSO Merger Trap (2019 & Oct 2024)", "text": "CSO and NSSO were merged into NSO in May 2019, and MoSPI's October 2024 order standardized official branding uniformly under 'National Statistics Office (NSO)', phasing out standalone NSSO/CSO titles."},
+      {"label": "CPI vs WPI Ministry Trap", "text": "NSO (MoSPI) releases CPI (Combined) and IIP, whereas Wholesale Price Index (WPI) is compiled by the Office of Economic Adviser under DPIIT (Ministry of Commerce & Industry), and CPI-IW/AL/RL by Labour Bureau (Ministry of Labour)!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "NSC (#61)", "NITI Aayog (#20)"],
+      "rows": [
+        ["Legal Origin", "Cabinet Resolution (1 Jun 2005, MoSPI)", "Cabinet Resolution (1 Jan 2015, independent think tank)"],
+        ["Role", "Statistical standards, audit & credibility oversight", "Cooperative federalism policy & monitoring (SDG Index)"],
+        ["Linkage", "CEO, NITI Aayog is ex-officio Member of NSC", "Replaced Planning Commission Secretary in NSC composition"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Directorates of Economics & Statistics (DES) across every State/UT coordinate State Domestic Product & parallel NSS state-sample surveys.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Collection of Statistics Act 2008; NITI Aayog (#20); RBI (#44 — CPI inflation target consumer); Registrar General & Census Commissioner (MHA)."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "apeda-and-mpeda",
+  "order": 81,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5c",
+  "verified_by": "verifier-5c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "APEDA Act, 1985 (Act No. 2 of 1986, assented 8 Jan 1986); MPEDA Act, 1972 (Act No. 13 of 1972, assented 20 Apr 1972); Jan Vishwas (Amendment of Provisions) Act, 2023 (Act 18 of 2023) & Jan Vishwas (Amendment of Provisions) Act, 2026 (Act 8 of 2026, assented 7 Apr 2026, Sl. No. 50 Schedule, w.e.f. 23 June 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://egazette.gov.in",
+        "https://apeda.gov.in",
+        "https://mpeda.gov.in",
+        "https://www.pib.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed MPEDA Act 1972 amended in Jan Vishwas 2023; refined APEDA Act 1985 entry with Jan Vishwas 2026 Sl. No. 50 (Sec. 19(3) civil penalties & warning-first framework) and exact 23 June 2026 Gazette commencement under Sec. 1(2)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "APEDA Act, 1985 & MPEDA Act, 1972; Allocation of Business Rules (Department of Commerce, MoCI); APEDA HQ New Delhi; MPEDA HQ Kochi (Kerala).",
+      "sources": [
+        "https://apeda.gov.in",
+        "https://mpeda.gov.in",
+        "https://commerce.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Both sit under Department of Commerce (MoCI), NOT Agriculture or Fisheries ministries."
+    },
+    "composition_and_eligibility": {
+      "citation": "APEDA Act, 1985, Sec. 4(4) (38 members incl. Chairman + 3 MPs [2 LS, 1 RS]); MPEDA Act, 1972, Sec. 4(3) (Chairman + Director + 3 MPs [2 LS, 1 RS] + 5 Ministries + up to 20 other members).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://apeda.gov.in",
+        "https://mpeda.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Exact sub-clause member counts verified for both Acts."
+    },
+    "selection_and_appointment": {
+      "citation": "APEDA Act, 1985, Sec. 4; MPEDA Act, 1972, Sec. 4 (Central Government appointments / ACC for Chairs; Parliamentary elections for 3 MPs each).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://apeda.gov.in",
+        "https://mpeda.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "No independent statutory selection panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "APEDA Rules, 1986, Rule 3 (2 years from Gazette notification); MPEDA Rules, 1972, Rule 4 (not exceeding 3 years, eligible for re-appointment); Central deputation tenure rules for Chairmen.",
+      "sources": [
+        "https://mpeda.gov.in",
+        "https://apeda.gov.in",
+        "https://www.indiacode.nic.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected symmetric generalization ('up to 3 years' for both): APEDA Rules, 1986 Rule 3 prescribes a 2-year term for APEDA appointed/non-official members, whereas MPEDA Rules, 1972 Rule 4 prescribes up to 3 years."
+    },
+    "removal_and_salary": {
+      "citation": "MPEDA Act, 1972, Sec. 33(2)(b) & MPEDA Rules (removal for unsound mind, insolvency, moral turpitude, 3 consecutive absences without leave); APEDA Rules; Dept of Commerce grants.",
+      "sources": [
+        "https://mpeda.gov.in",
+        "https://www.indiacode.nic.in",
+        "https://commerce.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Chairmen governed by Central Civil Services / ACC repatriation rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "APEDA Act, 1985 (Scheduled Products, RCMC, NPOP organic secretariat, GI promotion); MPEDA Act, 1972 (marine exports, vessels/plants, NETFISH/NaCSA/RGCA).",
+      "sources": [
+        "https://apeda.gov.in",
+        "https://mpeda.gov.in",
+        "https://www.indiacode.nic.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified NPOP (APEDA/MoCI, export-focused) vs PGS-India (Min. of Agriculture) distinction."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "MPEDA replaced Marine Products EPC (1972); APEDA replaced Processed Foods EPC (1986); Agricultural Export Policy 2018.",
+      "sources": [
+        "https://apeda.gov.in",
+        "https://mpeda.gov.in",
+        "https://commerce.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Historical succession and AEP 2018 cluster role verified."
+    }
+  },
+  "unresolved_flags": []
+}

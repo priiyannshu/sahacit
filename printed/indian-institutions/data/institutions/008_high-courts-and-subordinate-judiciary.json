@@ -1,0 +1,104 @@
+{
+  "id": "high-courts-and-subordinate-judiciary",
+  "order": 8,
+  "part": 1,
+  "name": "High Courts & Subordinate Judiciary",
+  "acronym": "HC",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part VI, Chapter V — Articles 214–231 (High Courts) & Chapter VI — Articles 233–237 (Subordinate Courts); Part VIII Art. 241 (HC for UTs); Gram Nyayalayas Act, 2008 (Act 4 of 2009, w.e.f. 2 Oct 2009).",
+    "key_amendments": "7th Amend. Act, 1956 (Art. 230/231: common HC for 2+ States & UT extension; Art. 224: Additional/Acting Judges); 15th Amend. Act, 1963 (HC Judge retirement age 60→62; Art. 224A retired judges); 42nd Amend. (1976) curtailed & 44th Amend. (1978) restored Art. 226/227 writ/superintendence powers; 99th Amend. Act, 2014 (NJAC) struck down in 2015.",
+    "nodal_ministry": "Independent Judiciary (Administrative interface: Ministry of Law & Justice, Dept. of Justice)",
+    "established_year": "1862 (Calcutta, Bombay, Madras under Indian High Courts Act, 1861); today 25 High Courts across 28 States & 8 UTs (25th: Andhra Pradesh HC, 2019).",
+    "headquarters": "25 Principal Seats (with permanent/circuit benches in larger States; Subordinate Courts at every District/Taluka level)",
+    "essential_summary": "Apex judicial organ at State/UT level possessing wider writ jurisdiction than the Supreme Court (Art. 226) and constitutional administrative control over all District & Subordinate Courts (Art. 235)."
+  },
+  "composition": {
+    "chairperson": "Chief Justice of the High Court (appointed by President after consulting CJI & State Governor; convention: not from the same State HC).",
+    "members": "Permanent Judges + Additional Judges (temporary, max 2 yrs under Art. 224(1)) + Acting Judges (Art. 224(2)) + Retired Judges requested to sit (Art. 224A). Constitution fixes NO uniform numerical strength (President determines strength of each HC under Art. 216).",
+    "eligibility_rules": "HC Judge (Art. 217(2)): Citizen of India + (a) held a judicial office in India for >=10 yrs OR (b) been an advocate of a High Court (or 2+ HCs in succession) for >=10 yrs (NO 'distinguished jurist' category!). District Judge (Art. 233): already in Union/State judicial service OR >=7 yrs advocate/pleader recommended by HC. Civil Judge (Jr. Div.): minimum 1-yr District Court practice mandated by SC in Bhumika Trust v. UoI (21 Aug 2026, 2026 INSC 904), scaling down the 3-yr rule of All India Judges Assn. (20 May 2025, 2025 INSC 735), with transitional fresh-graduate eligibility for recruitment notifications up to 31 Mar 2027.",
+    "internal_wings": "High Court Collegium (HC Chief Justice + 2 seniormost HC Judges); State Judicial Academies; District & Sessions Courts (Art. 233); Civil Judge (Sr./Jr. Div.) & Judicial Magistrates (Art. 234); Gram Nyayalayas (mobile village courts under Act 4 of 2009 presided by Nyayadhikari)."
+  },
+  "lifecycle": {
+    "appointing_authority": "HC Judges: President of India by warrant under hand & seal (Art. 217). District Judges: Governor in consultation with HC (Art. 233). Other Subordinate Judges: Governor in consultation with SPSC & HC (Art. 234). Nyayadhikari: State Govt in consultation with HC (Sec. 5–6, 2008 Act).",
+    "selection_committee": "HC Judges (Third Judges Case, 1998): Initiated by HC Collegium (CJ + 2 seniormost HC Judges) → Governor/CM views → vetted by SC Collegium of CJI + 2 seniormost SC Judges! (Contrast Art. 222 HC Judge Transfers: CJI + 4 seniormost SC Judges + CJs of sending & receiving HCs).",
+    "selection_short": "HC: President via SC Collegium (CJI+2) | Sub. Courts: Governor + HC (+SPSC)",
+    "tenure": "Permanent HC Judges: Till 62 yrs | Additional Judges: Max 2 yrs (capped at 62 yrs) | Retired Judges (Art. 224A): Temporary sitting period with President's prior consent & judge's consent.",
+    "age_limit": "HC Judges: 62 years (15th Amend. 1963; Art. 224(3) bars Additional/Acting appointment past 62). Subordinate Judiciary: 60 years (State service rules / SC All India Judges directives).",
+    "reappointment_and_post_retirement": "Permanent HC Judge CANNOT plead or act in any court/authority in India EXCEPT Supreme Court & OTHER High Courts (Art. 220 — does NOT bar Additional Judges or elevation to SC / Tribunals!).",
+    "reappointment_short": "Permanent HC Judge: can practice only in SC & other HCs (Art. 220)",
+    "resignation_to": "HC Judge: President of India (writing under own hand, Art. 217(1)(a)). Subordinate Judges: Governor / State Govt per service rules.",
+    "removal_procedure": "HC Judge (Art. 217(1)(b) r/w Art. 218 & Judges (Inquiry) Act, 1968): Identical to SC Judge — Presidential order ONLY after Parliamentary address passed in same session by SPECIAL MAJORITY (majority of total membership + >=2/3rd present & voting of each House) on proved misbehaviour/incapacity. Subordinate Judges: Disciplinary control & dismissal inquiries vested in HC under Art. 235 (formal dismissal order issued by Governor).",
+    "removal_short": "HC Judge: Like SC Judge (Parl. special majority) | Sub. Courts: HC control + Governor order",
+    "funding_and_salary": "Salaries & allowances of HC Judges (CJ: Rs 2,50,000/mo; Judge: Rs 2,25,000/mo under HC Judges Act, 1954 as amended) and HC administrative expenses are CHARGED on Consolidated Fund of State (Art. 202(3)(d)/229(3)); EXCEPT HC Judges' PENSIONS are CHARGED on Consolidated Fund of India (Art. 112(3)(d)(iii))!"
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Writ & Fundamental Rights Jurisdiction (Art. 226)", "text": "Issues Habeas Corpus, Mandamus, Prohibition, Quo Warranto & Certiorari for enforcement of Fundamental Rights AND 'for any other purpose' (ordinary legal rights)—making Art. 226 territorially narrower than SC (Art. 32) yet substantively WIDER in subject-matter scope."},
+      {"label": "Power of Superintendence (Art. 227)", "text": "Exercises both judicial AND administrative superintendence over all courts and tribunals within its territorial jurisdiction (EXCEPT courts/tribunals constituted under laws relating to the Armed Forces, Art. 227(4))."},
+      {"label": "Court of Record & Constitutional Control (Art. 215, 228)", "text": "Maintains binding intra-State precedent and punishes for contempt of itself & subordinate courts (Art. 215); withdraws cases from subordinate courts involving substantial constitutional law questions (Art. 228)."},
+      {"label": "Original, Appellate & Grassroots Supervision (Art. 235)", "text": "Hears civil/criminal appeals from District/Sessions Courts, election petitions (RPA 1951 Sec. 80A), and exercises exclusive posting/promotion/leave control over subordinate judiciary (Art. 235) and Gram Nyayalayas (2008 Act)."}
+    ],
+    "power_nature": "Constitutional Court of Record with Original, Appellate, Supervisory & Plenary Writ Jurisdiction.",
+    "special_powers": "Can issue writs even against authorities located OUTSIDE its territory if cause of action wholly/partly arises within its territory (Art. 226(2)); judicial review is part of Basic Structure (L. Chandra Kumar, 1997—tribunal orders remain subject to HC Art. 226/227 division-bench scrutiny).",
+    "jurisdiction_limits_and_exclusions": "Art. 226 is discretionary (not itself a Fundamental Right, unlike Art. 32). Excluded from Armed Forces courts/tribunals under Art. 227(4) (though Art. 226 challenge on narrow jurisdictional/FR grounds exists per SC rulings). No original inter-State federal dispute jurisdiction (exclusive to SC under Art. 131).",
+    "reporting_chain": "Independent judicial organ; submits annual judicial data/vacancies to DoJ/SC; HC Judges take oath before Governor (Art. 219).",
+    "appellate_pathway": "Gram Nyayalaya (30 days; Sec. 33–34 Act 2008) → Sessions/District Court (NO further statutory appeal/revision; Art. 226/32 writs preserved) | District/Sessions Court → High Court → Supreme Court (Art. 132–134, 136 SLP)."
+  },
+  "extra_tables": [
+    {
+      "title": "Shared & Union Territory High Court Jurisdictions (25 HCs covering 28 States & 8 UTs)",
+      "headers": ["High Court", "Principal Seat & Benches", "Territorial Jurisdiction (States + UTs)"],
+      "rows": [
+        ["Gauhati HC", "Guwahati (Benches: Kohima, Aizawl, Itanagar)", "Assam, Nagaland, Mizoram & Arunachal Pradesh (4 States)"],
+        ["Bombay HC", "Mumbai (Benches: Nagpur, Chhatrapati Sambhajinagar, Panaji)", "Maharashtra, Goa & UT of Dadra & Nagar Haveli and Daman & Diu"],
+        ["Punjab & Haryana HC", "Chandigarh", "Punjab, Haryana & UT of Chandigarh"],
+        ["J&K and Ladakh HC", "Srinagar & Jammu (twin capitals)", "UT of Jammu & Kashmir and UT of Ladakh"],
+        ["Calcutta HC", "Kolkata (Circuit Benches: Port Blair, Jalpaiguri)", "West Bengal & UT of Andaman & Nicobar Islands"],
+        ["Madras HC", "Chennai (Bench: Madurai)", "Tamil Nadu & UT of Puducherry"],
+        ["Kerala HC", "Ernakulam (Kochi)", "Kerala & UT of Lakshadweep"],
+        ["Delhi HC & 17 Single-State HCs", "New Delhi (Delhi HC); e.g. Allahabad (Lucknow), MP (Gwalior, Indore), Karnataka (Dharwad, Kalaburagi), Rajasthan (Jaipur)", "NCT of Delhi is the ONLY UT with its own separate High Court; remaining 17 HCs each serve 1 State."]
+      ]
+    },
+    {
+      "title": "Subordinate Judiciary & Gram Nyayalayas (Art. 233–237 & Act 4 of 2009)",
+      "headers": ["Tier / Forum", "Appointing & Controlling Authority", "Eligibility & Appellate Rule"],
+      "rows": [
+        ["District & Sessions Judge (Art. 233, 236)", "Appointed/posted/promoted by Governor in consultation with HC; includes City Civil, Addl./Asst. DJ & Sessions Judges", "Judicial service promotion OR >=7 yrs advocate/pleader recommended by HC; appeals go to High Court."],
+        ["Civil Judge (Sr./Jr. Div.) & Judicial Magistrates (Art. 234–235)", "Appointed by Governor in consultation with SPSC & HC; posting/promotion/leave controlled exclusively by HC (Art. 235)", "Bhumika Trust (Aug 2026): 1-yr District Court practice (post 31 Mar 2027); fresh graduates eligible till 31 Mar 2027."],
+        ["Gram Nyayalaya (Gram Nyayalayas Act, 2008)", "Established by State Govt after consulting HC at intermediate Panchayat level; Nyayadhikari (JMFC rank) holds mobile village courts (Sec. 9)", "Summary civil & criminal procedure + mandatory conciliation (Sec. 19–27); appeal within 30 days to Sessions/District Court ONLY (final under Sec. 33(7)/34(6))."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Indian High Courts Act, 1861 (1862 charters); Constitution Part VI (1950); Law Commission 114th Report (1986) led to Gram Nyayalayas Act, 2008.",
+    "landmark_cases": [
+      {"label": "L. Chandra Kumar v. UoI (1997)", "text": "7-Judge Bench held Art. 226/227 & Art. 32 judicial review is Basic Structure; tribunal decisions (Art. 323A/323B) are first reviewable by a HC Division Bench."},
+      {"label": "Lok Prahari v. UoI (2021 & 30 Jan 2025)", "text": "Activated Art. 224A retired ad-hoc HC judges; Jan 2025 SC order kept the 20% regular-vacancy bar in abeyance and allowed 2–5 ad-hoc judges (max 10% of sanctioned strength) to clear criminal appeal backlogs."},
+      {"label": "Bhumika Trust v. UoI (21 Aug 2026, 2026 INSC 904)", "text": "Modified All India Judges Association (20 May 2025, 2025 INSC 735) by reducing mandatory Bar practice for Civil Judge (Jr. Div.) entry from 3 years to 1 year (transition window for fresh graduates through 31 Mar 2027)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "No 'Distinguished Jurist' for High Courts", "text": "Art. 124(3) allows a distinguished jurist to be appointed SC Judge, whereas Art. 217(2) has NO distinguished jurist route for High Court Judges (only 10 yrs judicial office or 10 yrs HC advocate)."},
+      {"label": "Salary (State) vs Pension (Centre) Trap", "text": "HC Judges' salaries & allowances are charged on the Consolidated Fund of the STATE, whereas their PENSIONS are charged on the Consolidated Fund of INDIA (Art. 112(3)(d)(iii))."},
+      {"label": "Appointment (CJI+2) vs Transfer (CJI+4) Collegium", "text": "SC Collegium for HC Judge appointments = CJI + 2 seniormost SC Judges; SC Collegium for Art. 222 HC Judge transfers = CJI + 4 seniormost SC Judges (+ CJs of both HCs)."},
+      {"label": "Art. 220 Practice Bar & Art. 217 Removal Parity", "text": "Art. 220 bars only PERMANENT HC judges from pleading in lower courts/same HC (allows SC & other HCs); Additional Judges face no Art. 220 bar. HC Judges are removed by Parliament just like SC Judges—NOT by the Governor who administers their oath!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "High Court (Art. 214–231)", "Supreme Court (Art. 124–147)"],
+      "rows": [
+        ["Retirement Age & Distinguished Jurist", "62 years; NO distinguished jurist quota", "65 years; distinguished jurist eligible (Art. 124(3)(c))"],
+        ["Writ Scope (Art. 226 vs Art. 32)", "FRs + 'any other purpose' (wider subject scope; discretionary)", "Fundamental Rights ONLY (itself a Fundamental Right; narrower subject scope)"],
+        ["Salary vs Pension Charge", "Salary on State CF; Pension on Consolidated Fund of India", "Both Salary & Pension on Consolidated Fund of India"],
+        ["Post-Retirement Practice", "Permanent Judge can plead in SC & OTHER HCs (Art. 220)", "Blanket bar on pleading in ANY court/authority in India (Art. 124(7))"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Subordinate Judiciary (Art. 233–237) and Gram Nyayalayas (2008 Act) sit directly under High Court administrative control (Art. 235) within each State/UT.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Part VI Ch. V–VI; HC Judges Act, 1954; Judges (Inquiry) Act, 1968; Gram Nyayalayas Act, 2008; Supreme Court (#7); NALSA (#41)."
+  }
+}

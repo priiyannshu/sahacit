@@ -1,0 +1,88 @@
+{
+  "id": "nhai",
+  "order": 78,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5b",
+  "verified_by": "verifier-5b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "National Highways Authority of India Act, 1988 (Act No. 68 of 1988, operational Feb 1995); NHAI (Amendment) Acts 1995 & 2013; Jan Vishwas Act, 2026 (Act 8 of 2026 amending NH Act 1956 Sec. 8B)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nhai.gov.in/",
+        "https://morth.nic.in/",
+        "https://www.prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Specified Jan Vishwas Act, 2026 (Act 8 of 2026) exact NH Act, 1956 amendment: Sec. 8B (mischief rendering NH impassable/less safe) shifted from up to 5 yrs imprisonment to ₹10 lakh–₹1 crore civil penalty imposed/recovered under Sec. 26 of Control of National Highways (Land and Traffic) Act, 2002."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Road Transport and Highways (MoRTH); HQ Dwarka, New Delhi",
+      "sources": [
+        "https://nhai.gov.in/",
+        "https://morth.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoRTH nodal ministry and Sector-10 Dwarka, New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "NHAI Act, 1988 Secs. 3(3), 5, 7",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nhai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Chairman + <=6 full-time + <=6 part-time members (incl. >=2 non-Govt professionals), Sec. 5 disqualifications, and Sec. 7 Chair casting vote."
+    },
+    "selection_and_appointment": {
+      "citation": "NHAI Act, 1988 Sec. 3(3) & NHAI Rules",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://morth.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Appointed by Central Govt via Search-cum-Selection Committee & ACC."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NHAI Act, 1988 Secs. 4 & 6; NHAI (Term of Office and Other Conditions of Service of Members) Rules, 2003 as amended by G.S.R. 666(E) (23 Oct 2020)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nhai.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected outdated pre-2020 65/62-yr age split and 3+2-yr cap: G.S.R. 666(E) dated 23 Oct 2020 amended Rule 5 to allow 3 yrs + 2 yrs + 2 yrs extension and unified the upper age cap at 64 years for Members (including Chairman)."
+    },
+    "removal_and_salary": {
+      "citation": "NHAI Act, 1988 Secs. 5, 18, 23–24",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nhai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Central Govt removal on Sec. 5/Rules grounds, Sec. 18 NHAI Fund (CRIF/tolls/ToT/NHIT), Sec. 23 CAG-consulted audit, and Sec. 24 Parliamentary laying."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NHAI Act, 1988 Secs. 16, 33; NH Act 1956 Sec. 3G; Control of National Highways (Land and Traffic) Act, 2002",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.pib.gov.in/",
+        "https://nhai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Bharatmala, HAM/EPC/BOT, IHMCL/FASTag, NHIT InvIT (est. Oct 2020), and exclusion of BRO/NHIDCL/State PWD stretches."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "NHAI Act, 1988; NHAI v. M. Hakeem (2021)",
+      "sources": [
+        "https://sci.gov.in/",
+        "https://nhai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified NHAI v. M. Hakeem (2021) ruling limiting Sec. 34 Arbitration Act review in NH land-acquisition awards."
+    }
+  },
+  "unresolved_flags": []
+}

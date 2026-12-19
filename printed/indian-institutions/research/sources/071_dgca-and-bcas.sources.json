@@ -1,0 +1,89 @@
+{
+  "id": "dgca-and-bcas",
+  "order": 71,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5a",
+  "verified_by": "verifier-5a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Bharatiya Vayuyan Adhiniyam, 2024 (Act 16 of 2024, assented 11 Dec 2024, w.e.f. 1 Jan 2025 via S.O. 5646(E), repealing Aircraft Act, 1934 & Aircraft (Amendment) Act, 2020 [Act 13 of 2020]); Bharatiya Vayuyan Niyam, 2026 (replacing Aircraft Rules, 1937 w.e.f. 1 Jan 2027).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.civilaviation.gov.in/",
+        "https://prsindia.org/billtrack/the-bharatiya-vayuyan-vidheyak-2024",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Act 16 of 2024, assent 11 Dec 2024, commencement 1 Jan 2025 (S.O. 5646(E)), and added Bharatiya Vayuyan Niyam, 2026 (notified to replace Aircraft Rules, 1937 w.e.f. 1 Jan 2027); corrected 1976 hijacking error in basis (1976 Indian Airlines hijacking to Lahore, NOT 1999 IC-814)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Allocation of Business Rules, 1961 (Ministry of Civil Aviation); Bharatiya Vayuyan Adhiniyam, 2024 Secs. 3, 5 & 8 (HQ New Delhi).",
+      "sources": [
+        "https://www.dgca.gov.in/",
+        "https://bcasindia.gov.in/",
+        "https://www.civilaviation.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "MoCA is nodal; both HQ in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Bharatiya Vayuyan Adhiniyam, 2024 Sec. 3(1)–(2) (DGCA), Sec. 5(1)–(2) (BCAS) & Sec. 7 (AAIB).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.dgca.gov.in/",
+        "https://bcasindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Single-head directorates headed by DG, DGCA and DG, BCAS appointed by Central Govt via Official Gazette notification."
+    },
+    "selection_and_appointment": {
+      "citation": "Bharatiya Vayuyan Adhiniyam, 2024 Secs. 3(1) & 5(1) (no statutory Selection Committee; Central Govt / ACC appointment).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-bharatiya-vayuyan-vidheyak-2024"
+      ],
+      "status": "VERIFIED",
+      "notes": "Act prescribes no independent Selection Committee; appointments governed by Central Govt / ACC."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Bharatiya Vayuyan Adhiniyam, 2024 Secs. 3 & 5 (statutorily silent on fixed tenure, age ceiling, and reappointment).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-bharatiya-vayuyan-vidheyak-2024"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed PRS/statutory analysis that the 2024 Act omits fixed tenure/age caps for DGs, keeping them under standard Central Govt service rules."
+    },
+    "removal_and_salary": {
+      "citation": "Bharatiya Vayuyan Adhiniyam, 2024 Sec. 8 (superintendence of Central Govt) & Sec. 32 (penalties up to ₹1 crore).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.civilaviation.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No statutory removal shield; subject to Sec. 8 Central Govt superintendence and service rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Bharatiya Vayuyan Adhiniyam, 2024 Secs. 3, 4, 5, 6, 7, 8, 9, 19, 32 & 33(1)–(7).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.civilaviation.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact subsection citations Sec. 33(1), (3), (5), (6) [finality of Central Govt order], and (7) [delegating filing period/manner to prescribed rules—30 days + 30 days condonable]; AAIB handles accident investigation (Sec. 7)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "B.D. Pandey Committee (1976, after Sept 1976 Indian Airlines hijacking to Lahore); Aircraft (Amendment) Act, 2020; Bharatiya Vayuyan Adhiniyam, 2024 (Act 16 of 2024).",
+      "sources": [
+        "https://bcasindia.gov.in/",
+        "https://www.civilaviation.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected '1976 IC-814' anachronism (IC-814 was Dec 1999 Kandahar; 1976 incident was Sept 1976 Indian Airlines Flight 491 hijacking to Lahore leading to B.D. Pandey Committee & Jan 1978 BCAS cell)."
+    }
+  },
+  "unresolved_flags": []
+}

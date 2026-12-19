@@ -1,0 +1,87 @@
+{
+  "id": "nsdc-and-ncvet",
+  "order": 87,
+  "part": 4,
+  "name": "National Skill Development Corporation & NCVET",
+  "acronym": "NSDC / NCVET",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Executive / Regulatory",
+    "basis": "NSDC: Incorporated on 31 July 2008 as a not-for-profit public limited company under Section 25 of Companies Act, 1956 (now Section 8 of Companies Act, 2013) via PPP (49% GoI / 51% Private Sector). NCVET: Non-statutory Executive Regulatory body established by MSDE Gazette Resolution No. SD-17/113/2017-E&PW dated 5 December 2018 (fully operational 1 August 2020), merging NCVT and NSDA.",
+    "key_amendments": "2018–2020 NCVET consolidation subsumed the erstwhile National Council for Vocational Training (NCVT, 1956) and National Skill Development Agency (NSDA, 2013); post-NEP 2020 alignment integrated NCVET with National Credit Framework (NCrF) and Academic Bank of Credits (ABC). NSDC expanded into Skill India Digital Hub (SIDH) and NSDC International.",
+    "nodal_ministry": "Ministry of Skill Development and Entrepreneurship (MSDE)",
+    "established_year": "NSDC: 2008 (31 July 2008) | NCVET: 2018 notified (5 Dec 2018) / 2020 operational (1 Aug 2020)",
+    "headquarters": "New Delhi (both)",
+    "essential_summary": "Twin pillars of India's skilling architecture under MSDE: NSDC (2008, 49:51 PPP Section 8 company) catalyzes training delivery, Sector Skill Councils, and PMKVY implementation, while NCVET (2018/2020, Executive regulator merging NCVT + NSDA) regulates awarding bodies, assessment agencies, and NSQF quality."
+  },
+  "composition": {
+    "chairperson": "NSDC: Non-executive Chairperson + MD & CEO appointed by Board/GoI under Articles of Association. NCVET: Full-time Chairperson appointed by the Central Government (MSDE) under the 2018 Resolution.",
+    "members": "NSDC: Professional Board of Directors representing 49% GoI (MSDE nominees) and 51% private sector/industry chambers. NCVET (2018 Resolution): Minimum 6 to maximum 10 members comprising Chairperson + at least 2 Executive Members (Executive Members cannot exceed half of Council strength) + at least 2 Non-Executive Members + 1 Central Government nominated member.",
+    "eligibility_rules": "NCVET Resolution: Executive Members/Chairperson drawn from senior civil servants/academics/industry experts (applicant cap 62 years on closing date). NSDC: Corporate governance norms under Companies Act, 2013 Sec. 8.",
+    "internal_wings": "NCVET: National Skills Qualification Committee (NSQC — includes rotating State Mission Directors on 1-yr tenure, Central Ministries, NCVET Executive Members & CEO NSDC), Recognition & Regulation Wings for Awarding Bodies (ABs) and Assessment Agencies (AAs). NSDC: Sector Skill Councils (SSCs, 36+), PMKVY Cell, Skill India Digital Hub (SIDH), NSDC International, and NSDF fund interface."
+  },
+  "lifecycle": {
+    "appointing_authority": "NCVET: Central Government (MSDE / ACC for Chairperson & Executive Members). NSDC: Board of Directors / Shareholders (MSDE + private equity holders).",
+    "selection_committee": "NCVET: Executive Search-cum-Selection process under MSDE. NSDC: Corporate Board / GoI nomination under Articles of Association.",
+    "selection_short": "MSDE Search-cum-Selection (NCVET) / PPP Board (NSDC)",
+    "tenure": "NCVET: Executive Members / Chair hold office for 5 years or until age 65, whichever is earlier (max cumulative 10 yrs as Member under 2018 Resolution); NSQC rotating State Mission Directors serve 1 year. NSDC: Corporate tenure under AoA.",
+    "age_limit": "NCVET: 65 years (62 yrs entry cap under Resolution/guidelines). NSDC: Companies Act / corporate Board norms.",
+    "reappointment_and_post_retirement": "NCVET: Max cumulative tenure of 10 years as Member under 2018 Resolution. NSDC: Eligible per Articles of Association.",
+    "reappointment_short": "Max 10 yrs cumulative (NCVET) / Corporate AoA (NSDC)",
+    "resignation_to": "NCVET: Central Government (MSDE); NSDC: Board of Directors / MSDE.",
+    "removal_procedure": "NCVET: Removal/termination by Central Government (MSDE) under 2018 Resolution conditions. NSDC: Corporate removal/repatriation under Companies Act, 2013 & AoA.",
+    "removal_short": "Central Govt / MSDE (NCVET) | Companies Act (NSDC)",
+    "funding_and_salary": "NCVET: Budgetary grants from MSDE + recognition/qualification fees. NSDC: Equity/loans/grants from National Skill Development Fund (NSDF), MSDE schemes (PMKVY), and CSR/fee revenues."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "NCVET — Overarching Vocational Regulator", "text": "Regulates entities engaged in vocational education & training (both long-term ITIs/DGT & short-term skilling) by recognizing and monitoring Awarding Bodies (ABs) and Assessment Agencies (AAs)."},
+      {"label": "NCVET — NSQF & Credit Alignment", "text": "Approves National Occupational Standards (NOS) and Qualifications under the National Skills Qualifications Framework (NSQF) via NSQC, and operationalizes the National Credit Framework (NCrF) / Academic Bank of Credits."},
+      {"label": "NSDC — PPP Financing & Delivery Catalyst", "text": "Catalyzes private training partners, incubates/funds Sector Skill Councils (SSCs), implements Pradhan Mantri Kaushal Vikas Yojana (PMKVY), Skill India Digital Hub (SIDH), and facilitates overseas mobility via NSDC International."}
+    ],
+    "power_nature": "NCVET: Non-Statutory Executive Sectoral Regulator (can grant/suspend/revoke AB/AA recognition). NSDC: Executive PPP Implementation, Financing & Incubation Company.",
+    "special_powers": "NCVET sets binding quality, assessment, and qualification norms for all MSDE/Central Ministry-recognized Awarding Bodies and Assessment Agencies (including NSDC-incubated SSCs), and can derecognize non-compliant bodies.",
+    "jurisdiction_limits_and_exclusions": "NCVET regulates vocational skilling (NSQF levels), NOT university degrees/general higher education (UGC #127) or school boards (CBSE #128)—though it coordinates credit mobility via NCrF. NSDC is a PPP implementer/funder, NOT a statutory regulator.",
+    "reporting_chain": "Both operate under the Ministry of Skill Development and Entrepreneurship (MSDE).",
+    "appellate_pathway": "NCVET recognition/derecognition reviews lie internally / to MSDE under Resolution guidelines; High Court writ jurisdiction (Art. 226)."
+  },
+  "extra_tables": [
+    {
+      "title": "India's Skilling Architecture — NCVET vs NSDC vs DGT / SSCs",
+      "headers": ["Body", "Legal Form", "Core Role & Key Distinction"],
+      "rows": [
+        ["NCVET", "Executive Regulatory Body (2018/2020)", "Merged NCVT + NSDA; regulates Awarding Bodies & Assessment Agencies; approves NSQF Qualifications"],
+        ["NSDC", "Section 8 PPP Company (2008; 49% GoI / 51% Private)", "Funds training partners, incubates Sector Skill Councils (SSCs), executes PMKVY & Skill India Digital Hub"],
+        ["DGT (MSDE)", "Directorate under MSDE (Attached Office)", "Governs long-term Craftsmen Training (ITIs) & Apprenticeship; acts as an Awarding Body regulated by NCVET"],
+        ["Sector Skill Councils (SSCs)", "Industry-led Not-for-Profit Bodies", "Incubated/funded by NSDC; regulated as Awarding Bodies by NCVET"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "NSDC was announced in Union Budget 2008–09 (initially under MoF, transferred to MSDE after MSDE creation in 2014). NCVET was approved by Union Cabinet in Oct 2018 (following Sharda Prasad Committee recommendations on Sector Skill Councils & regulatory fragmentation) to unify NCVT and NSDA.",
+    "landmark_cases": [
+      {"label": "NEP 2020 & National Credit Framework (NCrF, 2023)", "text": "NCVET designated alongside UGC and NCERT as a core co-architect of the NCrF, enabling credit transfer between vocational skilling and formal school/higher education."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Statutory Status Trap", "text": "NEITHER NSDC nor NCVET is a statutory body created by an Act of Parliament! NSDC is a Section 8 (earlier Sec. 25) PPP company (2008), and NCVET was created by an Executive Gazette Resolution (5 Dec 2018)."},
+      {"label": "Who Regulates Whom Trap", "text": "NCVET regulates Awarding Bodies—including Sector Skill Councils (SSCs) incubated by NSDC! NSDC does NOT regulate NCVET, and NCVET merged NCVT + NSDA (NOT NSDC)!"},
+      {"label": "49:51 Shareholding Trap", "text": "The 49% GoI / 51% Private equity split belongs to NSDC (NOT NCVET, which is a fully government-constituted executive regulatory council)."},
+      {"label": "Ministry Trap (MSDE vs Education)", "text": "Both NSDC and NCVET sit under the Ministry of Skill Development and Entrepreneurship (MSDE)—NOT the Ministry of Education!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NSDC (#87)", "NCVET (#87)"],
+      "rows": [
+        ["Legal Origin", "Section 8 PPP Company (31 July 2008; 49% GoI / 51% Private)", "Executive Gazette Resolution (5 Dec 2018; operational 1 Aug 2020)"],
+        ["Subsumed / Linked Bodies", "Incubates Sector Skill Councils (SSCs); linked to NSDF", "Merged erstwhile NCVT + NSDA into single regulator"],
+        ["Functional Role", "Training delivery, financing, PMKVY & SIDH execution", "Regulates Awarding Bodies & Assessment Agencies; NSQF / NCrF"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Skill Development Missions (SSDMs) across States/UTs (rotating State Mission Directors sit on NCVET's NSQC).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Companies Act 2013 (Sec. 8); Apprentices Act 1961; Skill India Mission; PMKVY; NSQF; NCrF; NEP 2020; UGC (#127)."
+  }
+}

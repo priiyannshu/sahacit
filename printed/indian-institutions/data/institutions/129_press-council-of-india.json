@@ -1,0 +1,78 @@
+{
+  "id": "press-council-of-india",
+  "order": 129,
+  "part": 7,
+  "name": "Press Council of India",
+  "acronym": "PCI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Press Council Act, 1978 (Act No. 37 of 1978, Secs. 4, 5, 6, 13, 14, 15) — quasi-judicial statutory watchdog for print media; also constitutes the Press and Registration Appellate Board under Sec. 15 of the Press and Registration of Periodicals Act, 2023.",
+    "key_amendments": "First established 16 Nov 1966 under Press Council Act, 1965; abolished during the Emergency (Dec 1975 Ordinance & Press Council (Repeal) Act, 1976); re-established under Press Council Act, 1978. Press and Registration of Periodicals (PRP) Act, 2023 (Act 51 of 2023, w.e.f. 1 March 2024; replacing the 1867 Act) designated PCI Chairperson + 2 PCI members as the Press and Registration Appellate Board (Sec. 15) hearing 60-day appeals against the Press Registrar General of India (PRGI).",
+    "nodal_ministry": "Ministry of Information and Broadcasting (MIB)",
+    "established_year": "1966 (first PCI) / 1979 (re-established under 1978 Act)",
+    "headquarters": "Soochna Bhawan, New Delhi",
+    "essential_summary": "Statutory quasi-judicial self-regulatory watchdog of India's print media (newspapers, periodicals, and news agencies) mandated to preserve press freedom and maintain journalistic ethics."
+  },
+  "composition": {
+    "chairperson": "Chairman nominated by the 3-member Selection Committee (Sec. 5(2)); by convention, a retired Judge of the Supreme Court of India (whole-time salaried officer).",
+    "members": "Chairman + 28 other members = 29 total (Sec. 5(1) & 5(3)): 13 Working Journalists (6 editors + 7 non-editor journalists, with at least 3 editors & 4 non-editors from Indian-language newspapers); 6 Newspaper Owners/Managers (2 big, 2 medium, 2 small); 1 News Agency representative; 3 Special-knowledge nominees (1 by UGC [education/science], 1 by Bar Council of India [law], 1 by Sahitya Akademi [literature/culture]); and 5 MPs (3 nominated by LS Speaker + 2 by RS Chairman).",
+    "eligibility_rules": "Representational quotas fixed strictly under Sec. 5(3)(a)–(e); working journalists/owners nominated from panels of recognized associations; MPs must remain sitting MPs (cease on losing seat u/s 6(3)).",
+    "internal_wings": "Inquiry Committee(s) (handling Sec. 14 ethics complaints) and the Press and Registration Appellate Board (constituted u/s 15 of the PRP Act, 2023: PCI Chair + 2 PCI members, at least one from special-knowledge/press category)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Selection Committee nominates Chairman (notified by Central Govt in Official Gazette, Sec. 5(2)); Central Govt notifies members per Sec. 5(3) nominations.",
+    "selection_committee": "Under Sec. 5(2): (1) Chairman of the Rajya Sabha (Vice-President of India) + (2) Speaker of the Lok Sabha + (3) A person elected by PCI members from amongst themselves (NO PM, NO LoP, NO CJI!).",
+    "selection_short": "RS Chairman + LS Speaker + 1 elected PCI member (Sec. 5(2))",
+    "tenure": "3 years for Chairman and members (Sec. 6(1)); Chairman holds office until Council reconstitution or 6 months post-term, whichever earlier.",
+    "age_limit": "No upper age limit prescribed in the Press Council Act, 1978.",
+    "reappointment_and_post_retirement": "A retiring member is eligible for re-nomination for NOT MORE THAN ONE term (Sec. 6(7)); per SC in Harbhajan Singh v. PCI (2002), this bars more than 2 CONSECUTIVE terms, NOT re-nomination after a gap. No statutory bar on post-retirement govt employment.",
+    "reappointment_short": "Max 1 consecutive re-nomination (Sec. 6(7); gap allowed)",
+    "resignation_to": "Central Government (Chairman) / Chairman (other members, Sec. 6(4))",
+    "removal_procedure": "Immediate statutory cessation u/s 6(2) if a journalist/owner/agency member is censured u/s 14(1); MPs cease u/s 6(3) upon ceasing to be MPs; vacation for 3 consecutive absences without excuse or Central Govt removal/disqualification under Sec. 6 & Rules.",
+    "removal_short": "Statutory cessation on Sec. 14 censure / loss of MP seat / rules",
+    "funding_and_salary": "Grants by Central Govt (MIB) plus fees levied by PCI on registered newspapers/news agencies (Sec. 16); Chairman is salaried while other members receive meeting allowances (Sec. 7)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Press Freedom & Standards (Sec. 13)", "text": "Preserves freedom of the press, builds a code of conduct for newspapers/journalists, tracks developments restricting free flow of information, and studies concentration of ownership."},
+      {"label": "Adjudication & Censure (Sec. 14)", "text": "Inquires into complaints against newspapers, editors, or journalists for violating journalistic ethics or public taste, and against authorities/governments interfering with press freedom; empowered to warn, admonish, or censure."},
+      {"label": "Source Protection Shield (Sec. 15(2))", "text": "Explicitly prohibits compelling any newspaper, news agency, editor, or journalist to disclose the source of any news or information published or reported."},
+      {"label": "PRGI Appellate Board (PRP Act 2023 Sec. 15)", "text": "Hears appeals within 60 days against Press Registrar General of India orders refusing, suspending, or cancelling periodical registration or imposing penalties."}
+    ],
+    "power_nature": "Quasi-Judicial & Moral/Advisory ('Toothless Tiger' — moral censure only; no punitive fines or imprisonment for journalistic misconduct).",
+    "special_powers": "Under Sec. 15(1), holds civil court powers under CPC 1908 (summoning witnesses on oath, discovery/inspection of documents, affidavits, requisitioning public records), and inquiries are judicial proceedings u/s 15(3); HOWEVER, Sec. 15(2) bars compelling disclosure of news sources.",
+    "jurisdiction_limits_and_exclusions": "Covers PRINT MEDIA ONLY (newspapers, periodicals, and news agencies). Does NOT regulate television news channels, OTT platforms, films, social media, or digital-only news portals! CANNOT impose fines, jail journalists, or shut down/suspend newspapers.",
+    "reporting_chain": "Submits Annual Report to Central Government (MIB), laid before both Houses of Parliament (Sec. 20).",
+    "appellate_pathway": "PCI orders are final in terms of Sec. 14(3) (cannot be questioned in court on merits), subject only to Constitutional Writ Jurisdiction of High Courts (Art. 226) and Supreme Court (Art. 32/136)."
+  },
+  "genesis": {
+    "founding_committee": "First Press Commission (1952–54, chaired by Justice G.S. Rajadhyaksha) recommended an independent statutory Press Council to safeguard editorial independence and professional ethics.",
+    "landmark_cases": [
+      {"label": "Sakal Papers v. UoI (1962) & Bennett Coleman v. UoI (1973)", "text": "Foundational Art. 19(1)(a) press-freedom rulings striking down page-price controls and restrictive newsprint quotas as unconstitutional burdens on circulation and free speech."},
+      {"label": "Ajay Goswami v. UoI (2007)", "text": "SC declined to restrict newspaper content beyond existing statutory/PCI self-regulatory mechanisms, affirming the balance between Art. 19(1)(a) press freedom and Art. 19(2) decency/child protection."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Print Media ONLY Trap", "text": "PCI's jurisdiction is strictly confined to PRINT media (newspapers, periodicals, news agencies)—it has ZERO jurisdiction over TV channels, OTT platforms, or digital-only news websites!"},
+      {"label": "Selection Panel Trap (NO PM / NO CJI!)", "text": "PCI Chairman is selected by RS Chairman + LS Speaker + 1 elected PCI member (Sec. 5(2))—NOT by PM, LoP, or CJI (and NOT directly by Central Govt alone)."},
+      {"label": "Source Disclosure & Censure Trap", "text": "Despite holding CPC civil court powers (Sec. 15(1)), PCI CANNOT compel any journalist/editor to disclose news sources (Sec. 15(2)) and CANNOT impose fines or jail terms (moral censure only u/s 14; censured members immediately lose PCI seat u/s 6(2))."},
+      {"label": "One Re-nomination Limit Trap", "text": "Under Sec. 6(7), a retiring PCI member can be re-nominated for NOT MORE THAN ONE consecutive term (max 2 consecutive 3-yr terms—per Harbhajan Singh v. PCI (2002), a fresh nomination after a gap is NOT barred)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Press Council of India (PCI)", "CBFC (#130)", "Prasar Bharati (#131)"],
+      "rows": [
+        ["Domain", "Print media (newspapers, periodicals, agencies)", "Public exhibition of cinematograph films", "Public service TV & radio (DD / Akashvani / WAVES)"],
+        ["Enabling Act", "Press Council Act, 1978", "Cinematograph Act, 1952 (2023 Amend.)", "Prasar Bharati Act, 1990"],
+        ["Selection Panel", "RS Chair + LS Speaker + 1 PCI member", "Central Govt appointment (no statutory panel)", "RS Chair + PCI Chair + President's nominee"],
+        ["Sanction Power", "Moral censure only (no fines/bans)", "Cut/modify/refuse film certification", "Public broadcaster (not an external regulator)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (no State Press Councils; PCI is a single national statutory body for print media across India).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Press and Registration of Periodicals (PRP) Act, 2023 (PRGI); IT Rules 2021 (digital news ethics); NBDSA (private TV self-regulation); Prasar Bharati (#131); CBFC (#130)."
+  }
+}

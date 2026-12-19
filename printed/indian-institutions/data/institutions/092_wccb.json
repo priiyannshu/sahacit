@@ -1,0 +1,77 @@
+{
+  "id": "wildlife-crime-control-bureau",
+  "order": 92,
+  "part": 5,
+  "name": "Wildlife Crime Control Bureau",
+  "acronym": "WCCB",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Wild Life (Protection) Act, 1972 — Chapter IVC (Sections 38Y & 38Z), inserted via Wild Life (Protection) Amendment Act, 2006 (Act 39 of 2006); constituted by Central Govt Gazette Order on 6 June 2007 (operational 2008).",
+    "key_amendments": "Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, Secs. 20–21, w.e.f. 1 April 2023) renamed Chapter IVC ('TIGER AND OTHER ENDANGERED SPECIES' -> 'WILD LIFE') and Sec. 38Y ('Wild Life Crime Control Bureau') and updated Sec. 38Y(e) from 'Central Excise' to 'Central Goods and Services Tax' (Sec. 38Z remained untouched). Separately, Act 18 of 2022 inserted Chapter VB (Secs. 49D–49R & Schedule IV) for CITES enforcement and Secs. 2(16A) & 62A for invasive alien species.",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "2007 (constituted 6 June 2007; operational 2008)",
+    "headquarters": "New Delhi (5 Regional Offices: Delhi, Kolkata, Mumbai, Chennai, Jabalpur + 3 Sub-Regional Offices: Guwahati, Amritsar, Cochin + 5 Border Units)",
+    "essential_summary": "Statutory multi-disciplinary enforcement & intelligence bureau under MoEFCC mandated to combat organized domestic and trans-border wildlife crime and coordinate CITES implementation."
+  },
+  "composition": {
+    "chairperson": "Director of Wildlife Preservation (MoEFCC) serves ex-officio as Director, WCCB (Sec. 38Y(a); NOT PM, NOT Env Minister!).",
+    "members": "Statutory composition under Sec. 38Y(a)–(f): (a) Director of Wild Life Preservation (ex-officio Director); (b) Inspector-General of Police (Additional Director); (c) Deputy Inspector-General of Police (Joint Director); (d) Deputy Inspector-General of Forests (Joint Director); (e) Additional Commissioner (Customs and Central Goods and Services Tax) (Joint Director); and (f) other prescribed officers from All India/Central Services (supporting deputation posts such as Assistant Directors / Wildlife Inspectors).",
+    "eligibility_rules": "Multi-agency deputation combining All-India/Central Forest (IFoS), Police (IPS), and Customs & CGST (IRS) officers under Sec. 38Y.",
+    "internal_wings": "Centralized Wildlife Crime Data Bank, 5 Regional Offices (Delhi, Kolkata, Mumbai, Chennai, Jabalpur), 3 Sub-Regional Offices (Guwahati, Amritsar, Cochin), and 5 Border Units: Moreh (Indo-Myanmar), Nathula (Indo-China), Motihari & Gorakhpur (Indo-Nepal), and Ramanathapuram (Indo-Sri Lanka maritime)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC via Gazette Order)",
+    "selection_committee": "Executive / Departmental deputation from Forest, Police & Customs/CGST services (no independent statutory Selection Panel).",
+    "selection_short": "Central Govt departmental deputation (IFoS / IPS / Customs & CGST)",
+    "tenure": "Deputation-governed (typically 3–5 yrs; Sec. 38Y prescribes no fixed statutory term)",
+    "age_limit": "Standard Central Govt service retirement (60 yrs)",
+    "reappointment_and_post_retirement": "Standard Central deputation rules; no constitutional/statutory post-retirement bar.",
+    "reappointment_short": "Standard deputation tenure rules",
+    "resignation_to": "Central Government (MoEFCC)",
+    "removal_procedure": "Repatriation / removal by Central Government under civil service deputation rules.",
+    "removal_short": "Central Govt repatriation / service rules",
+    "funding_and_salary": "Budgetary grant under MoEFCC (Central Sector allocation)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Central Crime Data Bank & Intel", "text": "Collects, collates & disseminates wildlife crime intelligence to States/Police/Customs (Sec. 38Z)."},
+      {"label": "Inter-Agency & Border Coordination", "text": "Coordinates State forest departments, Police, BSF/SSB/Customs at ports & borders; runs pan-India operations (e.g., Operation Save Kurma, Operation Clean Art, Operation Soft Gold, Operation Thunderbird, Operation WILDNET / WILDNET-II)."},
+      {"label": "CITES & Foreign Assistance", "text": "Implements international wildlife trade treaty obligations (CITES, Interpol Wildlife Crime Working Group, SAWEN) and assists foreign agencies."},
+      {"label": "Capacity Building & Policy Advice", "text": "Builds forensic/investigation capacity for States and advises Central/State Govts on wildlife crime policy & statutory amendments."}
+    ],
+    "power_nature": "Statutory Intelligence, Search, Seizure, Arrest, Investigation & Prosecution Cognizance Agency.",
+    "special_powers": "Under Sec. 38Z(2)(i), exercises delegated WPA powers under: Sec. 5(1) (powers delegated by Director of Wild Life Preservation); Sec. 50(1) (entry, search, seizure, arrest & detention); Sec. 50(8) (for Asst. Director/ACF rank & above: issuing search warrants, enforcing witness attendance on oath, compelling discovery/production of documents & material objects, and receiving/recording evidence); and Sec. 55 (filing complaints / cognizance of offences).",
+    "jurisdiction_limits_and_exclusions": "Strictly wildlife offences under WPA 1972 & CITES customs interface—does NOT approve development/diversion clearances (that is NBWL/FAC) or manage tiger reserve funding/plans (NTCA).",
+    "reporting_chain": "Reports administratively to MoEFCC (Director of Wildlife Preservation).",
+    "appellate_pathway": "Prosecutions tried in designated Criminal/Magistrate Courts under WPA 1972 → Sessions / High Court."
+  },
+  "genesis": {
+    "founding_committee": "Tiger Task Force ('Joining the Dots', Sunita Narain Committee, 2005) after Sariska tiger extinction crisis recommended a dedicated wildlife enforcement bureau + NTCA.",
+    "landmark_cases": [
+      {"label": "UNEP Innovation Awards (2018 & 2020)", "text": "Won UNEP Asia Environmental Enforcement Award (Innovation) in 2018 for its online Wildlife Crime Database Management System (supporting Operations Save Kurma, Thunderbird & Wildnet) and in 2020 (5th edition) for Operation WILDNET-II targeting online wildlife trafficking."},
+      {"label": "CITES Certificate of Commendation", "text": "Awarded CITES Secretary-General's Certificate of Commendation (69th CITES Standing Committee) specifically for Operation Save Kurma (live turtle & tortoise crackdown)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Ministry Trap", "text": "WCCB sits under MoEFCC (NOT Ministry of Home Affairs, even though IPS/Police & Customs/CGST officers serve as Additional/Joint Directors!)."},
+      {"label": "Statutory Origin & 2022 Amend Trap", "text": "Created by the 2006 Amendment to WPA 1972 (constituted 6 June 2007—NOT an executive order). Act 18 of 2022 (w.e.f. 1 Apr 2023) renamed Chapter IVC/Sec. 38Y and updated Central Excise -> CGST, leaving Sec. 38Z untouched."},
+      {"label": "Statutory Chair vs Convention Trap", "text": "WCCB is statutorily chaired by the Director of Wildlife Preservation (Sec. 38Y(a)), NBWL by the PM (Sec. 5A), and NTCA by the Union Environment Minister (Sec. 38L)—whereas CZA Sec. 38A(2) is statutorily silent ('a chairperson' appointed by Central Govt; Union Env Minister chairs by convention)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Body (All under WPA 1972)", "Chairperson", "Core Role"],
+      "rows": [
+        ["WCCB (Sec. 38Y)", "Director of Wildlife Preservation (ex-officio, statutory)", "Wildlife crime intelligence, border enforcement & CITES coordination"],
+        ["NTCA (Sec. 38L)", "Union Environment Minister (statutory)", "Project Tiger governance, Tiger Reserve boundaries & funding"],
+        ["NBWL (Sec. 5A)", "Prime Minister (statutory)", "Apex wildlife policy & clearances inside National Parks/Sanctuaries"],
+        ["CZA (Sec. 38A(2))", "Union Environment Minister (by Govt appointment/convention; statute silent)", "Recognition, standards & animal exchange for Indian Zoos"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Wildlife Crime Cells / State Forest Vigilance Units (no separate State WCCBs; WCCB coordinates across States via 5 Regional Offices).",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "WPA 1972 (2006 & 2022 Amendments); CITES; SAWEN; NTCA (#90); NBWL (#89); CZA (#91)."
+  }
+}

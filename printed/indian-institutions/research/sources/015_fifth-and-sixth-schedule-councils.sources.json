@@ -1,0 +1,87 @@
+{
+  "id": "fifth-and-sixth-schedule-councils",
+  "order": 15,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1c",
+  "verified_by": "verifier-1c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Art. 244(1) & Fifth Schedule (10 Scheduled Area States); Art. 244(2), Art. 275(1) & Sixth Schedule (4 States AMTM — 10 ADCs); 49th Amendment Act, 1984 (Tripura); Sixth Schedule (Amendment) Act, 2003 (BTC 46-seat expansion); Para 21 of both Schedules (ordinary Parliamentary legislation amendment power).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-244/",
+        "https://tribal.nic.in/",
+        "https://legislative.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI Allocation of Business Rules, 1961 (Ministry of Tribal Affairs for Fifth Schedule; Ministry of Home Affairs for Sixth Schedule & North-East constitutional administration).",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://tribal.nic.in/",
+        "https://www.mha.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "Fifth Schedule Para 4 (TAC: max 20 members, ~3/4th ST MLAs of State Assembly); Sixth Schedule Para 2(1) (10 ADCs across Assam, Meghalaya, Tripura, Mizoram: max 30 members, max 4 Governor-nominated + rest adult-suffrage elected; BTC proviso: max 46 members = 40 elected [30 ST, 5 non-tribal, 5 open] + 6 Governor-nominated incl. >=2 women).",
+      "sources": [
+        "https://www.constitutionofindia.net/schedules/fifth-schedule/",
+        "https://www.constitutionofindia.net/schedules/sixth-schedule/",
+        "https://tribal.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "selection_and_appointment": {
+      "citation": "Fifth Schedule Para 4(3) (Governor makes TAC rules); Sixth Schedule Para 2(1)–(6A) (direct adult suffrage election + Governor nominations; Para 14 Commission of Inquiry).",
+      "sources": [
+        "https://www.constitutionofindia.net/schedules/fifth-schedule/",
+        "https://www.constitutionofindia.net/schedules/sixth-schedule/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Sixth Schedule Para 2(6A) (5-year ADC term from first meeting; extendable up to 6 months at a time, max 1 yr, during Art. 352/impracticability); Para 16 (dissolution on Commission recommendation).",
+      "sources": [
+        "https://www.constitutionofindia.net/schedules/sixth-schedule/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Sixth Schedule Para 15 (Governor annulment/suspension of ADC Acts endangering safety/order), Para 16 (dissolution), Para 7–9 (District Fund, taxes & mineral/forest royalty sharing), Art. 275(1) CFI grants.",
+      "sources": [
+        "https://www.constitutionofindia.net/schedules/sixth-schedule/",
+        "https://www.constitutionofindia.net/articles/article-275/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Fifth Schedule Para 3 (Governor annual report to President), Para 5(1)–(2) (Governor law-modification & Regulations with President's assent), Para 6(2) (President alters Scheduled Areas); Sixth Schedule Para 1(3) (Governor alters Autonomous Districts), Para 3–5 (ADC laws with Governor assent & Council Courts), Para 12(1)(a)–(b) (Assam), 12A(a)–(b) (Meghalaya: State law prevails over repugnant ADC law; President directs Parliamentary Acts), 12AA(a)–(c) (Tripura), 12B(a)–(c) (Mizoram).",
+      "sources": [
+        "https://www.constitutionofindia.net/schedules/fifth-schedule/",
+        "https://www.constitutionofindia.net/schedules/sixth-schedule/",
+        "https://legislative.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected asymmetric Para 12A vs 12AA/12B wording: Para 12A (Meghalaya) has only clauses (a) State law supremacy over repugnant ADC laws/regulations and (b) President exemption for Parliamentary Acts (no Governor State-Act exemption clause), whereas Tripura (12AA) and Mizoram (12B) have (a) ADC notification on Para 3/liquor State laws, (b) Governor exemption for other State Acts, and (c) President exemption for Parliamentary Acts."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Bordoloi Sub-Committee (1947) & Thakkar Sub-Committee (1947); Samatha v. State of AP (1997); BALCO Employees' Union v. UoI (2001); Pu Myllai Hlychho v. State of Mizoram (2005).",
+      "sources": [
+        "https://indiankanoon.org/doc/1969682/",
+        "https://indiankanoon.org/doc/1723770/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

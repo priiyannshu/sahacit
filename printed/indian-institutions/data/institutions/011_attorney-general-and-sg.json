@@ -1,0 +1,78 @@
+{
+  "id": "attorney-general-and-sg",
+  "order": 11,
+  "part": 1,
+  "name": "Attorney General of India & Solicitor General",
+  "acronym": "AGI / SGI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional / Statutory",
+    "basis": "Attorney General (AGI): Constitutional — Part V, Art. 76, Art. 88 (Parliamentary rights) & Art. 105(4) (Privileges). Solicitor General (SGI) & Additional Solicitors General (ASGs): Non-constitutional — governed by the Law Officers (Conditions of Service) Rules, 1987 (G.S.R. 1(E), framed under Art. 309 proviso r/w Art. 76).",
+    "key_amendments": "Law Officers (Conditions of Service) Amendment Rules, 2026 (G.S.R. 110(E), notified 5 Feb 2026, w.e.f. 1 Feb 2026) revised monthly retainers and appearance/brief fees for AGI, SGI & ASGs.",
+    "nodal_ministry": "Ministry of Law & Justice (Department of Legal Affairs)",
+    "established_year": "1950 (28 Jan — first AGI appointed under Art. 76; 1987 Rules codified SGI/ASG service conditions)",
+    "headquarters": "Supreme Court of India / New Delhi (ASGs also attached to High Courts)",
+    "essential_summary": "Highest Union Law Officer (AGI, constitutional) and statutory/rule-based deputies (SGI & ASGs) advising the Government of India and representing the Union in courts and Art. 143 references."
+  },
+  "composition": {
+    "chairperson": "Attorney General for India (AGI) — apex Law Officer of the country; Solicitor General (SGI) is second-highest Law Officer assisting AGI (assisted by Additional Solicitors General).",
+    "members": "1 Attorney General (Art. 76) + 1 Solicitor General + multiple Additional Solicitors General (Rule 2, 1987 Rules; strength of ASGs fixed administratively by Central Govt).",
+    "eligibility_rules": "AGI (Art. 76(1)): Must be qualified to be appointed a Judge of the Supreme Court (Citizen of India + 5 yrs HC Judge OR 10 yrs HC Advocate OR distinguished jurist in President's opinion, Art. 124(3)). SGI & ASGs: 1987 Rules do NOT codify SC-Judge eligibility textually; by convention senior Supreme Court/HC advocates of eminence are appointed.",
+    "internal_wings": "Litigation wings & Central Agency Section under Dept. of Legal Affairs (Ministry of Law & Justice); ASGs designated for Supreme Court & regional High Courts."
+  },
+  "lifecycle": {
+    "appointing_authority": "AGI: President of India (Art. 76(1), on Union CoM advice). SGI & ASGs: Central Government via Appointments Committee of the Cabinet (ACC) under 1987 Rules.",
+    "selection_committee": "None (Executive selection by Union Cabinet / ACC; no Collegium or independent statutory Selection Panel).",
+    "selection_short": "President (AGI) / ACC (SGI & ASGs) on Union Govt advice",
+    "tenure": "Constitution fixes NO tenure for AGI (Art. 76(4): holds office during President's pleasure). Rule 3(1) of 1987 Rules provides a normal 3-year term for Law Officers (AGI/SGI/ASGs), subject to Presidential pleasure/termination and convention of resigning when Union CoM changes.",
+    "age_limit": "NO upper retirement age ceiling (unlike SC Judges at 65!).",
+    "reappointment_and_post_retirement": "Eligible for reappointment / extension without term cap; private practice permitted during & after tenure subject to Rule 8 restrictions.",
+    "reappointment_short": "Unlimited reappointment; no upper age limit",
+    "resignation_to": "President of India (Rule 4, 1987 Rules / Art. 76(4)).",
+    "removal_procedure": "Constitution specifies NO removal procedure or grounds for AGI—holds office during the pleasure of the President (Art. 76(4)). SGI/ASGs can be terminated at any time by President/ACC under 1987 Rules.",
+    "removal_short": "President's pleasure (no impeachment or fixed grounds)",
+    "funding_and_salary": "NO fixed civil service salary (Art. 76(4): remuneration as President determines). Under Rule 7 of 1987 Rules (as amended Feb 2026): monthly retainers are Rs 1,20,000 (AGI), Rs 96,000 (SGI), Rs 72,000 (ASG) plus daily appearance/drafting fees."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Legal Advice to Union Govt (Art. 76(2))", "text": "Advises the Government of India on legal matters referred by the President and performs legal duties assigned by the President or conferred by Constitution/law."},
+      {"label": "Court & Art. 143 Representation", "text": "Appears for the Government of India in all Supreme Court cases (and High Courts where required) in which Union Govt is concerned, and represents Union Govt in Art. 143 Presidential References (1987 Rules, Rule 5 / Govt notification)."},
+      {"label": "Parliamentary Participation (Art. 88 — AGI ONLY)", "text": "AGI has the constitutional right to speak in and take part in proceedings of EITHER House of Parliament, any Joint Sitting, and any Parliamentary Committee of which named a member—WITHOUT a right to vote (Art. 88)."},
+      {"label": "Parliamentary Privileges (Art. 105(4) — AGI ONLY)", "text": "Enjoys all privileges and immunities of an MP while participating in Parliament or its Committees under Art. 105(4)."}
+    ],
+    "power_nature": "Advisory Legal Counsel & Chief Litigator of the Union (Non-voting Parliamentary Participant for AGI only).",
+    "special_powers": "Right of audience in ALL courts in the territory of India in the performance of official duties (Art. 76(3) — AGI only). Contempt of Courts Act, 1971 (Sec. 15) requires consent of AGI (or SGI in specified circumstances) for private citizens to initiate criminal contempt proceedings before SC.",
+    "jurisdiction_limits_and_exclusions": "AGI/SGI/ASGs are NOT full-time government servants and NOT debarred from private legal/opinion practice, yet under Rule 8(1) of 1987 Rules they CANNOT: (a) hold court briefs for private parties (permitted only for GoI, State Govts, Universities, local authorities, PSCs, Port Trusts, Govt hospitals, or Govt companies/PSUs), (b) advise any party against GoI/PSUs or where likely to appear for GoI/PSUs, (c) defend criminal accused without GoI permission, or (d) accept any office in a company/corporation without GoI permission. AGI is NOT a member of the Union Cabinet.",
+    "reporting_chain": "Liaises administratively with Ministry of Law & Justice (Dept. of Legal Affairs) & Prime Minister/Cabinet.",
+    "appellate_pathway": "Advisory & representational role (not an adjudicatory tribunal); courts rule independently on submissions made by AGI/SGI."
+  },
+  "genesis": {
+    "founding_committee": "Constituent Assembly (Art. 76, modelled partly on Advocate-General under GOI Act 1935 while deliberately excluding UK-style Cabinet membership); Law Officers (Conditions of Service) Rules, 1987.",
+    "landmark_cases": [
+      {"label": "B.P. Singhal / Pleasure Doctrine Distinction", "text": "Unlike Governors or civil servants (Art. 311), Art. 76(4) gives AGI pure pleasure tenure with no security of term; by convention AGI/SGI resign upon change of Union Government."},
+      {"label": "S.K. Sarkar / Criminal Contempt Gatekeeping (Sec. 15, 1971 Act)", "text": "SC affirmed that AGI/SGI's statutory consent screen under Sec. 15 of Contempt of Courts Act filters frivolous private criminal contempt petitions (though SC retains suo motu Art. 129 power)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "AGI Constitutional vs SGI Non-Constitutional", "text": "ONLY the Attorney General (Art. 76) is a Constitutional post! Solicitor General (SGI) & ASGs are NOT mentioned anywhere in the Constitution—they are governed by the Law Officers (Conditions of Service) Rules, 1987."},
+      {"label": "Art. 88 Parliamentary Right = AGI ONLY", "text": "Only the AGI has the right under Art. 88 to speak in Lok Sabha, Rajya Sabha, Joint Sittings & Committees (without vote); Solicitor General & ASGs have NO Art. 88 right!"},
+      {"label": "Not a Full-Time Govt Servant / Private Practice Allowed", "text": "AGI is NOT barred from private practice and does NOT fall under civil-service/Cabinet categories—cannot appear against GoI or defend criminal accused without permission (Rule 8)."},
+      {"label": "No Fixed Tenure & No 65-Year Age Cap", "text": "Though eligible like an SC Judge, AGI does NOT share SC Judge's 65-year retirement cap or impeachment security—holds office purely during President's pleasure (3-yr normal term under 1987 Rules)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Attorney General of India (AGI)", "Solicitor General of India (SGI)", "Advocate General of State (Art. 165)"],
+      "rows": [
+        ["Legal Status", "Constitutional (Art. 76)", "Non-constitutional (1987 Rules under Art. 309/76)", "Constitutional (Art. 165)"],
+        ["Qualification", "Qualified to be SC Judge (Art. 124(3))", "1987 Rules silent; senior advocate by convention", "Qualified to be HC Judge (Art. 217(2))"],
+        ["Legislature Right", "Art. 88: Speak in Parliament/Committees (no vote)", "NO Art. 88 Parliamentary participation right", "Art. 177: Speak in State Legislature/Committees (no vote)"],
+        ["Tenure & Retainer (Feb 2026)", "President's pleasure (3-yr normal rule); Rs 1,20,000/mo", "3-yr rule / ACC pleasure; Rs 96,000/mo", "Governor's pleasure; remuneration fixed by Governor"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Advocate General of the State (Art. 165, #12) mirrors the AGI at the State level.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Part V (Art. 76, 88, 105); Law Officers (Conditions of Service) Rules, 1987 (2026 Amend.); Contempt of Courts Act, 1971; Advocate General (#12)."
+  }
+}

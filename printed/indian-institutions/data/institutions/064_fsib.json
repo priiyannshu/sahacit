@@ -1,0 +1,76 @@
+{
+  "id": "fsib",
+  "order": 64,
+  "part": 3,
+  "name": "Financial Services Institutions Bureau",
+  "acronym": "FSIB",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Constituted w.e.f. 1 July 2022 via Government of India Resolution F. No. 14/1/2022-BO-I (Ministry of Finance, Department of Financial Services), replacing the erstwhile Banks Board Bureau (BBB, est. 2016) after amending nationalised bank/insurance governance frameworks.",
+    "key_amendments": "Replaced BBB (which existed 2016–2022) following the October 2021 Delhi High Court judgment invalidating BBB's selection of public sector general insurance directors/GMs; transferred all BBB assets, liabilities, and functions to FSIB on 1 July 2022 and explicitly integrated insurance-sector experts & IRDAI representation.",
+    "nodal_ministry": "Ministry of Finance (Department of Financial Services — DFS)",
+    "established_year": "2022 (1 July — replacing BBB est. 2016)",
+    "headquarters": "Mumbai (Reserve Bank of India Central Office / World Trade Centre premises)",
+    "essential_summary": "Autonomous executive 'headhunter' and board-governance advisory body recommending Whole-Time Directors (MDs/CEOs/EDs) and Non-Executive Chairpersons for Public Sector Banks, All-India Financial Institutions (NABARD, SIDBI, EXIM, NaBFID), and Public Sector Insurers—excluding RBI and financial regulators."
+  },
+  "composition": {
+    "chairperson": "Part-time Chairperson — nominated by Central Government (retired banking/financial/regulatory official or eminent business/financial sector expert).",
+    "members": "11-member Bureau (2022 Resolution): 1 Part-time Chairperson + 4 Ex-officio Members (Secretary, DFS; Secretary, Department of Public Enterprises [DPE]; Chairperson, IRDAI; Deputy Governor, RBI) + 6 Part-time Domain Expert Members (3 experts in banking & financial institutions + 3 experts in the insurance sector).",
+    "eligibility_rules": "Part-time Chairperson and 6 domain experts must possess deep expertise in banking, financial institutions, or insurance, and must be retired or discontinue other active commercial work (with no conflicting commercial relationships); ex-officio members sit by virtue of office.",
+    "internal_wings": "Secretariat hosted in Mumbai (supported by RBI/DFS); separate functional assessment panels/processes for Public Sector Banks, Financial Institutions (AIFIs), and Public Sector Insurers (PSIs)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet — ACC, on proposal of DFS/MoF).",
+    "selection_committee": "Department of Financial Services / Government nomination → approved by ACC (no separate statutory selection panel).",
+    "selection_short": "DFS nomination → Central Govt (ACC)",
+    "tenure": "FSIB Chairperson & Part-time Members: fixed term specified in ACC appointment orders (3-year reconstituted terms, or until further orders; initial 2022 cohort received 2-yr term + 1-yr extensions). Recommended PSB/AIFI executives typically receive 3–5 yr terms.",
+    "age_limit": "DFS Resolution F. No. 14/1/2022-BO-I does NOT prescribe an explicit codified upper age cap for FSIB's own part-time Chairperson and 6 domain expert members (service tenure is governed by ACC appointment orders). By contrast, recommended executives face institutional superannuation caps (60 yrs for PSB/AIFI WTDs, 63 yrs for SBI Chair, 62 yrs for LIC CEO/MD).",
+    "reappointment_and_post_retirement": "FSIB Chairperson and part-time members ARE eligible for extension/reappointment by ACC; no statutory post-retirement bar.",
+    "reappointment_short": "ACC extensions/reappointments permitted",
+    "resignation_to": "Central Government (Department of Financial Services, MoF)",
+    "removal_procedure": "Executive / ACC pleasure and Resolution terms (non-statutory executive body).",
+    "removal_short": "Central Govt / ACC orders",
+    "funding_and_salary": "Secretariat & operational expenses supported through Department of Financial Services / RBI administrative arrangements; part-time Chairperson & non-official members receive sitting fees/honoraria fixed by Central Government."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Talent Selection for PSBs, FIs & PSIs", "text": "Recommends candidates for Whole-Time Directors (MDs, CEOs, Executive Directors) and Non-Executive Chairpersons on the boards of Public Sector Banks (PSBs), Financial Institutions (NABARD, SIDBI, NHB, EXIM Bank, NaBFID, IIFCL), and Public Sector Insurers (LIC, GIC Re, 4 PSU general insurers)."},
+      {"label": "General Managers & Directors of PSU Insurers", "text": "Frames guidelines and recommends selections for General Managers and Directors of public sector general insurance companies (curing the 2021 Delhi HC competence gap)."},
+      {"label": "Leadership Development & Board Governance", "text": "Advises DFS on board composition, succession planning, performance appraisal frameworks, codes of ethics, and training/mentorship for senior public financial executives."},
+      {"label": "Data Bank & Capacity Building", "text": "Maintains a central databank of board-level talent and promotes best-practice corporate governance across state-owned financial entities."}
+    ],
+    "power_nature": "Recommendatory / Advisory Executive Body (FSIB ONLY recommends panels; final appointment authority vests in the Appointments Committee of the Cabinet [ACC] / Central Government).",
+    "special_powers": "Structured, uniform executive-search interface covering banking, development finance, and insurance boards simultaneously under a single Bureau.",
+    "jurisdiction_limits_and_exclusions": "FSIB does NOT select or recommend: (1) RBI Governor or Deputy Governors (selected by Cabinet Secretary-led Financial Sector Regulatory Appointment Search Committee — FSRASC!), (2) Chairpersons/Members of SEBI, IRDAI, PFRDA, or IFSCA (also FSRASC / statutory search panels), (3) Private-sector bank MDs/CEOs (bank boards appoint with RBI approval), or (4) Non-financial CPSEs (PESB handles general CPSEs).",
+    "reporting_chain": "Submits selection recommendations directly to the Department of Financial Services (MoF) for placement before the Appointments Committee of the Cabinet (ACC).",
+    "appellate_pathway": "None (executive recommendatory body; selection/promotion challenges by aggrieved candidates lie before High Courts under Article 226 writ jurisdiction)."
+  },
+  "genesis": {
+    "founding_committee": "P.J. Nayak Committee (2014) recommended an independent Bank Investment Company / Banks Board Bureau (BBB, set up in 2016); following the October 2021 Delhi High Court ruling setting aside BBB's general-insurance selections, GoI replaced BBB with FSIB on 1 July 2022.",
+    "landmark_cases": [
+      {"label": "Delhi High Court Ruling on BBB & PSU General Insurers (Oct 2021)", "text": "Delhi HC ruled that the non-statutory Banks Board Bureau lacked legal competence to select General Managers and Directors of state-owned general insurance companies contrary to statutory seniority rules under the General Insurance Business (Nationalisation) framework, forcing GoI to amend schemes and constitute FSIB in July 2022."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "FSIB vs FSRASC (RBI/SEBI Chiefs) Trap", "text": "FSIB does NOT select the RBI Governor, RBI Deputy Governors, or SEBI/IRDAI/PFRDA Chairpersons! Those financial sector regulators are selected by the Cabinet Secretary-led FSRASC; FSIB selects WTDs/NECs of PSBs, AIFIs (NABARD/SIDBI/EXIM/NaBFID), and PSIs."},
+      {"label": "Advisory vs Appointing Authority Trap", "text": "FSIB ONLY RECOMMENDS candidates—it CANNOT issue final appointment orders! Final approval rests with the Appointments Committee of the Cabinet (ACC)."},
+      {"label": "FSIB vs PESB Trap", "text": "Public Enterprises Selection Board (PESB, under DoPT) recommends board appointments for general CPSEs (ONGC, NTPC, BHEL, etc.), whereas FSIB (under DFS/MoF) handles Public Sector Banks, FIs, and Public Sector Insurers."},
+      {"label": "11-Member Composition & Insurance Inclusion Trap", "text": "Unlike older BBB, FSIB explicitly includes the IRDAI Chairperson (ex-officio) and 3 insurance-sector domain experts alongside RBI Deputy Governor, DFS Secretary, DPE Secretary, and 3 banking experts."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "FSIB (#64)", "FSRASC (Financial Regulators Panel)"],
+      "rows": [
+        ["Mandate", "Selects WTDs/NECs of PSBs, AIFIs (NABARD/SIDBI/EXIM/NaBFID) & PSIs", "Selects heads/members of financial REGULATORS (RBI Gov/DGs, SEBI, IRDAI, PFRDA)"],
+        ["Chair / Composition", "Part-time Chair + 4 ex-officio (DFS, DPE, IRDAI, RBI DG) + 6 experts", "Chaired by Cabinet Secretary (plus DFS/DEA Secy, regulator/experts)"],
+        ["Final Approval", "Appointments Committee of the Cabinet (ACC)", "Appointments Committee of the Cabinet (ACC)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (central financial institutions bureau).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "RBI (#44 — FSRASC boundary); IRDAI (#46); NABARD (#51); SIDBI (#52); NHB (#53); EXIM Bank (#54); NaBFID (#55)."
+  }
+}

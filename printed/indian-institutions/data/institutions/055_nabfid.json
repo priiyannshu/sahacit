@@ -1,0 +1,88 @@
+{
+  "id": "nabfid",
+  "order": 55,
+  "part": 3,
+  "name": "National Bank for Financing Infrastructure and Development",
+  "acronym": "NaBFID",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The National Bank for Financing Infrastructure and Development Act, 2021 (Act No. 17 of 2021, enacted 28 March 2021) establishing NaBFID as India's principal Development Financial Institution (DFI) for long-term non-recourse infrastructure financing and bond/derivatives market development.",
+    "key_amendments": "Designated by RBI as the 5th All-India Financial Institution (AIFI) regulated and supervised under Secs. 45L and 45N of the RBI Act, 1934 (joining EXIM Bank, NABARD, NHB, and SIDBI), and brought under RBI's Master Direction – Prudential Regulations on Basel III Capital Framework for AIFIs (2023). Central Government notified Financial Services Institutions Bureau (FSIB) as the 'Bureau' under Sec. 2(c) of the Act.",
+    "nodal_ministry": "Ministry of Finance (Department of Financial Services — DFS)",
+    "established_year": "2021 (Act enacted 28 March 2021)",
+    "headquarters": "Mumbai, Maharashtra",
+    "essential_summary": "India's 5th and newest statutory All-India Financial Institution (AIFI)—capitalized with ₹20,000 crore equity and ₹5,000 crore grant—mandated with dual developmental and financial objectives to fund long-term infrastructure (NIP) while deepening India's corporate bond and credit-enhancement markets."
+  },
+  "composition": {
+    "chairperson": "Chairperson (Sec. 6(1)(a)) — appointed by Central Government in consultation with RBI (post-holders are non-executive financial/infrastructure veterans).",
+    "members": "Board of Directors (Sec. 6(1)): 1 Chairperson + 1 Managing Director (Sec. 6(1)(b)) + up to 3 Deputy Managing Directors (whole-time, Sec. 6(1)(c)) + 2 Central Govt Official Directors (Sec. 6(1)(d)) + up to 3 Shareholder-Elected Directors (Sec. 6(1)(e)) + Independent Directors (Sec. 6(1)(f) — not exceeding 3 or 1/3rd of total Board strength, whichever is higher).",
+    "eligibility_rules": "MD, DMDs, and Independent Directors must satisfy statutory 'fit and proper' criteria and clearances; Independent Directors are appointed by the Board on recommendations of its Nomination and Remuneration Committee (NRC). Sec. 10 disqualifies insolvents, persons of unsound mind, moral-turpitude convicts, and conflicted interests.",
+    "internal_wings": "Lending & Project Finance Vertical; Treasury & Market Development Vertical (bond/derivatives & credit enhancement); Risk & Credit Vertical; Board Nomination & Remuneration Committee (NRC); Audit & Risk Management Committees."
+  },
+  "lifecycle": {
+    "appointing_authority": "Chairperson: Central Government in consultation with RBI (Sec. 6(1)(a)). MD & DMDs: appointed by NaBFID Board on recommendations of the Bureau (FSIB) subject to Central Govt clearance procedures (Sec. 6(1)(b)–(c)). Independent Directors: Board on NRC recommendation.",
+    "selection_committee": "Chairperson: Central Govt in consultation with RBI. MD & DMDs: Financial Services Institutions Bureau (FSIB — notified under Sec. 2(c)) → Board appointment. Independent Directors: Nomination and Remuneration Committee (NRC).",
+    "selection_short": "Chair: Central Govt + RBI; MD/DMDs: FSIB → Board",
+    "tenure": "Chairperson, MD, DMDs & other eligible directors (Sec. 9(1)): term not exceeding 5 years, subject to a strict overall maximum cumulative cap of 10 years.",
+    "age_limit": "Strict STATUTORY upper age caps under Sec. 9(1) proviso: Managing Director shall NOT hold office after attaining age 65 years; Deputy Managing Directors shall NOT hold office after attaining age 62 years.",
+    "reappointment_and_post_retirement": "Eligible for reappointment up to an overall maximum tenure of 10 years (subject to 65-yr MD / 62-yr DMD statutory age caps under Sec. 9(1)).",
+    "reappointment_short": "Eligible up to 10 yrs total cap (65 yrs MD / 62 yrs DMD)",
+    "resignation_to": "Central Government (Chairperson) / NaBFID Board (MD, DMDs & Independent Directors) under Sec. 9/Sec. 11.",
+    "removal_procedure": "Asymmetric Sec. 11 removal framework (with mandatory reasonable opportunity of showing cause): (1) Chairperson removable by Central Government after consulting RBI (Sec. 11(1)(i)); (2) MD, DMDs, or Independent Directors removable by the Board after consulting the Bureau (FSIB) (Sec. 11(1)(ii)); (3) Non-GoI shareholder-elected directors removable by majority resolution of non-GoI shareholders holding >=50% of their equity (Sec. 11(1)(iii)). Sec. 10 governs statutory disqualifications.",
+    "removal_short": "Chair: Central Govt + RBI; MD/DMDs/Indep.: Board + FSIB (Sec. 11)",
+    "funding_and_salary": "Authorized share capital ₹1,00,000 crore (Sec. 5); initial Central Govt infusion = ₹20,000 crore paid-up equity + ₹5,000 crore grant (cash or marketable Govt securities under Sec. 21) to lower cost of funds. Central Govt may dilute stake down to a statutory minimum floor of 26% (Sec. 5(3); open to multilateral institutions, sovereign wealth funds, pension funds, insurers, banks & FIs). Enjoys 10-year income-tax exemption (Sec. 10(48D), Income-tax Act, 1961 via Finance Act, 2021) & concessional Central Govt guarantee fee capped at 0.1% on foreign borrowings (Sec. 22)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Dual Statutory Objectives (Sec. 4)", "text": "(1) Developmental Objective: facilitate development of deep and liquid markets for long-term infrastructure bonds, interest-rate/currency derivatives, and credit-enhancement instruments; (2) Financial Objective: directly or indirectly lend, invest, or attract investments for infrastructure projects located in India or partly outside India."},
+      {"label": "Long-Term Non-Recourse Infrastructure Finance", "text": "Extends long-tenor project finance, takeout financing, subordinate/mezzanine debt, and partial credit guarantees for greenfield & brownfield infrastructure under the National Infrastructure Pipeline (NIP) and PM Gati Shakti."},
+      {"label": "Licensing of Other DFIs (Sec. 29)", "text": "The NaBFID Act, 2021 also empowers RBI (in consultation with Central Govt) to license private/other Development Financial Institutions alongside NaBFID under Sec. 29."}
+    ],
+    "power_nature": "Statutory Development Financial Institution (5th AIFI) regulated & supervised by RBI under Secs. 45L & 45N of the RBI Act, 1934 and Basel III AIFI norms.",
+    "special_powers": "Prior Sanction Immunity Shield (Sec. 35): NO investigating agency (Police, CBI, SFIO, ED) can conduct inquiry/investigation—and no court can take cognizance—into official-duty offences by Chair/Directors without prior sanction of Central Govt, or by officers/employees without prior sanction of MD (except on-spot bribery arrests under Prevention of Corruption Act; 3+1 month decision timeline with NO deemed approval!).",
+    "jurisdiction_limits_and_exclusions": "Strictly focused on long-term INFRASTRUCTURE finance and market development—does NOT accept retail public deposits, does NOT provide short-term working capital/consumer loans, and does NOT finance non-infrastructure MSMEs (SIDBI) or rural agriculture (NABARD).",
+    "reporting_chain": "Lays Annual Report and audited financial statements before both Houses of Parliament via Central Government; submits regulatory returns to RBI as an AIFI.",
+    "appellate_pathway": "Regulated by RBI under Sec. 45L/45N RBI Act; commercial/insolvency recoveries route through DRT/NCLT (IBC); governance disputes lie before High Courts/Supreme Court."
+  },
+  "extra_tables": [
+    {
+      "title": "India's 5 All-India Financial Institutions (AIFIs) Regulated by RBI (Part III Master Matrix)",
+      "headers": ["AIFI", "Act & Year", "HQ", "Ownership & Key Anchor"],
+      "rows": [
+        ["EXIM Bank (#54)", "EXIM Bank Act, 1981 (1982)", "Mumbai", "100% GoI; export finance, Buyer's Credit, IDEAS LoCs"],
+        ["NABARD (#51)", "NABARD Act, 1981 (1982)", "Mumbai", "100% GoI (2018); rural refinance, RIDF, supervises RRBs/Rural Co-ops"],
+        ["NHB (#53)", "NHB Act, 1987 (1988)", "New Delhi", "100% GoI (2019); housing refinance, UIDF, RESIDEX (HFC reg. -> RBI 2019)"],
+        ["SIDBI (#52)", "SIDBI Act, 1989 (1990)", "Lucknow", "Mixed (GoI ~20.85%, SBI, LIC, NABARD); MSMEs, MUDRA, CGTMSE"],
+        ["NaBFID (#55)", "NaBFID Act, 2021 (2021)", "Mumbai", "100% GoI initially (min 26% floor); ₹20k cr equity + ₹5k cr grant; NIP infra"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Announced in Union Budget 2021–22 to finance the ₹111 lakh crore National Infrastructure Pipeline (NIP, formulated by the DEA Secretary-led High-Level Task Force); enacted via NaBFID Act, 2021.",
+    "landmark_cases": [
+      {"label": "Statutory Safeguard Design (Sec. 35)", "text": "To overcome commercial-judgment paralysis that hit earlier DFIs (IDBI, ICICI, IFCI), Parliament embedded Sec. 35 prior-sanction protection, 10-year tax exemption, and a 0.1% Govt guarantee fee."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "26% Floor vs 100% Ownership Trap", "text": "Unlike NABARD, NHB, and EXIM Bank (100% GoI), NaBFID starts 100% GoI-owned (₹20,000 cr equity + ₹5,000 cr grant) but can legally dilute GoI shareholding down to a statutory floor of 26% (inviting SWFs, multilaterals, pension funds)."},
+      {"label": "Appointment & Removal Split Trap", "text": "Chairperson is appointed/removed by Central Govt in consultation with RBI; MD & DMDs are appointed/removed by the NaBFID Board in consultation with FSIB (NOT solely by Central Govt!)."},
+      {"label": "Sec. 35 Prior Sanction & Deemed Approval Trap", "text": "Sec. 35 requires prior sanction before investigating NaBFID officials (except on-spot bribery arrests), and failure of the sanctioning authority to decide within 3–4 months does NOT result in 'deemed approval'!"},
+      {"label": "5th AIFI & Age Cap Trap", "text": "NaBFID is the 5th AIFI regulated by RBI (with statutory age caps: 65 yrs for MD, 62 yrs for DMDs, and 10-year cumulative tenure cap under Sec. 9(1))."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NaBFID (#55)", "IIFCL (Govt Company, 2006)", "NIIF (Sovereign-linked Fund, 2015)"],
+      "rows": [
+        ["Legal Status", "Statutory Body (NaBFID Act, 2021; 5th AIFI)", "CPSE / NBFC-IFC (Companies Act)", "Category-II Alternative Investment Fund (SEBI-reg.)"],
+        ["Capital / Funding", "₹20k cr equity + ₹5k cr grant; ₹1L cr auth. capital", "100% GoI-owned debt/takeout financier", "49% GoI + 51% domestic/foreign institutional investors"],
+        ["Dual Role", "Direct infra lending + bond/derivatives market dev.", "Infra lending & credit enhancement", "Equity/quasi-equity investment platform (Master/FoF/Strategic)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (operates nationwide alongside State Infrastructure Boards and PPP cells).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NaBFID Act 2021; RBI Act 1934 (Secs. 45L, 45N); National Infrastructure Pipeline (NIP); PM Gati Shakti; RBI (#44); FSIB (#64); NABARD (#51); SIDBI (#52); NHB (#53); EXIM Bank (#54)."
+  }
+}

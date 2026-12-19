@@ -1,0 +1,92 @@
+{
+  "id": "nclt-and-nclat",
+  "order": 121,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7a",
+  "verified_by": "verifier-7a",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Companies Act, 2013 (Act No. 18 of 2013), Secs. 408 & 410 (constituted 1 June 2016); Finance Act, 2017 (COMPAT merger); Companies (Amendment) Act, 2020 (omitted 11-member NCLAT cap); IBC (Amendment) Act, 2026 (Act No. 6 of 2026, assented 6 April 2026, w.e.f. 26 May 2026); Tribunals Reforms Act, 2026 (Act No. 17 of 2026, assented 13 Aug 2026, w.e.f. 25 Aug 2026; First Schedule Sl. No. 13 covers NCLAT & amends Sec. 417A while omitting NCLT).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Independently verified First Schedule Sl. No. 13 (NCLAT) and omission of NCLT under Tribunals Reforms Act, 2026 (Act 17 of 2026), and IBC (Amendment) Act, 2026 (Act 6 of 2026) alignment with 049_ibbi.json."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Corporate Affairs); NCLT 16 Benches (Principal Bench New Delhi + 15 Regional Benches incl. New Delhi Regional Bench); NCLAT Principal Bench New Delhi + Chennai Bench.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://nclt.gov.in/",
+        "https://nclat.nic.in/",
+        "https://www.mca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 16 operational NCLT benches (Principal Bench + 15 Regional Benches) on nclt.gov.in and clarified New Delhi Regional Bench wording."
+    },
+    "composition_and_eligibility": {
+      "citation": "Companies Act, 2013, Secs. 408–411 & Sec. 419 (2-member division bench norm); Companies (Amendment) Act, 2020 removing 11-member cap on NCLAT.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nclt.gov.in/",
+        "https://nclat.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 409(1) NCLT President HC Judge >=5 yrs qualification, Sec. 409(2)-(3) Judicial/Technical Member rules, and Sec. 411 NCLAT Chairperson (SC Judge or HC CJ) and Member eligibility."
+    },
+    "selection_and_appointment": {
+      "citation": "Companies Act, 2013, Sec. 412(1)–(2) (as amended by Companies Amendment Act, 2017 w.e.f. Feb 2018: NCLT President after CJI consultation; Members by 4-member Selection Committee chaired by CJI/nominee + senior SC Judge/HC CJ + MCA Secretary Convener + Law & Justice Secretary) & Sec. 417A as substituted by Tribunals Reforms Act, 2026 (NCLAT via judiciary-led NTC Search-cum-Selection Committee recommending 1 primary + 1 waitlist within 3 months).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified post-2017 4-member Sec. 412(2) Selection Committee for NCLT vs NTC Search-cum-Selection Committee for NCLAT under 2026 Act."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Companies Act, 2013, Sec. 413(1)–(2) (NCLT: 5 yrs, eligible for reappointment for another 5-year term; President 67 yrs, Members 65 yrs); Tribunals Reforms Act, 2026 (NCLAT: 5 yrs; Chair 70 yrs, Members 67 yrs; reappointment eligible); Madras Bar Association v. UoI (2025 INSC 1330).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact 67/65 NCLT vs 70/67 NCLAT upper age cap split and clarified Sec. 413(1) 'another 5-year term' phrasing."
+    },
+    "removal_and_salary": {
+      "citation": "Companies Act, 2013, Sec. 414, Sec. 416 & Sec. 417(1)–(2) (Central Govt removal after CJI consultation & SC Judge inquiry); Tribunals Reforms Act, 2026 Sec. 16 (NTC inquiry & service conditions for NCLAT).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 417 statutory grounds/SC Judge inquiry and Tribunals Reforms Act, 2026 Sec. 16 NTC inquiry procedure."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Companies Act, 2013, Secs. 132(5) (NFRA appeal), 230–245, 421 (45d), 423 (60d SC), 424–425 (contempt), 430; IBC 2016 Secs. 58A–58K (2026 CIIRP), 60–62, 179 (DRT individual insolvency), 220(7) (2026 IBBI appeal); Competition Act, 2002 Secs. 53A–53B (25% pre-deposit).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nclat.nic.in/",
+        "https://nclt.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Cross-verified with 049_ibbi.json, 065_nfra.json, and 066_cci.json appellate pathways."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Justice V. Balakrishna Eradi Committee (1999–2000); Union of India v. R. Gandhi (2010 & 2015); CoC of Essar Steel v. Satish Kumar Gupta (2019); Madras Bar Association v. UoI (2025 INSC 1330).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified foundational Eradi Committee and SC rulings."
+    }
+  },
+  "unresolved_flags": []
+}

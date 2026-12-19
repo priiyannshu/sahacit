@@ -1,0 +1,77 @@
+{
+  "id": "national-campa",
+  "order": 94,
+  "part": 5,
+  "name": "National CAMPA Authority",
+  "acronym": "CAMPA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Compensatory Afforestation Fund Act, 2016 (Act No. 38 of 2016, assented 3 August 2016; National Authority constituted w.e.f. 30 September 2018) — Sections 8–9 (National Authority) & Sections 10–11 (State Authorities), governed by CAF Rules, 2018 (notified 10 August 2018).",
+    "key_amendments": "Compensatory Afforestation Fund Rules, 2018 operationalized the 90:10 State:National fund utilization rules; Van (Sanrakshan Evam Samvardhan) Adhiniyam / Forest (Conservation) Amendment Act, 2023 (Act 15 of 2023, w.e.f. 1 December 2023) linked Net Zero 2070 carbon-stock goals and strategic/border forest-diversion exemptions to compensatory afforestation & mitigation obligations.",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "2018 (30 September 2018; replaced 2002 SC Ad-hoc CAMPA)",
+    "headquarters": "New Delhi (MoEFCC)",
+    "essential_summary": "Statutory authority managing the non-lapsable National Compensatory Afforestation Fund (10% share) and coordinating State CAMPAs (90% share) holding Compensatory Afforestation, Net Present Value (NPV), and catchment levies paid by user agencies diverting forest land."
+  },
+  "composition": {
+    "chairperson": "Governing Body Chairperson: Union Minister of Environment, Forest and Climate Change (ex-officio, Sec. 8(4)(i)). Executive Committee Chairperson: Director General of Forests & Special Secretary, MoEFCC (ex-officio, Sec. 9(2)(i)).",
+    "members": "Governing Body (Sec. 8(4)): Union Env Minister (Chair) + 10 Central Secretaries (Env/Forest/CC, Expenditure, Rural Dev, Land Resources, Agriculture, Panchayati Raj, Tribal Dev, S&T, Space, Earth Sciences) & CEO NITI Aayog + DGF&SS + ADGF(FC) + ADGF(WL) + Mission Director (Green India) + Financial Adviser (MoEFCC) + 5 Principal Chief Conservators of Forests (PCCFs, 1 per region on 2-yr rotation, Sec. 8(4)(viii)) + 5 non-official experts (environment, conservation, science, economics, social science) + CEO National Authority (ADGF rank, Member-Secretary, Sec. 8(5)). Executive Committee (Sec. 9(2)): DGF&SS (Chair) + ADGF(FC) + ADGF(WL) + Mission Director Green India + Financial Adviser MoEFCC + Heads of all MoEFCC Regional Offices + IGF(FC) + 1 ecologist + 3 non-official experts (forestry, tribal dev, forest economics) + CEO (Member-Secretary). Monitoring Group (Sec. 9(3)): DG FSI + 6 domain experts.",
+    "eligibility_rules": "5 non-official experts on Governing Body (Sec. 8(4)(x)) represent environmentalism, conservation, science, economics & social science; 3 Executive Committee experts cover forestry, tribal development & forest economic development; CEO must be an officer of rank of Additional Director General of Forests.",
+    "internal_wings": "Three-part National Architecture (Secs. 8–9): (1) Governing Body (policy & oversight), (2) Executive Committee (APO scrutiny, fund release & execution), and (3) Monitoring Group (independent remote-sensing, GIS & third-party audit); plus State CAMPAs (Sec. 10–11) in every State/UT."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC) appoints CEO, non-official experts & constitutes National Authority; State Govts constitute State Authorities.",
+    "selection_committee": "Ex-officio statutory designations plus Central Government nomination for non-official experts and CEO (no independent Selection Panel).",
+    "selection_short": "Ex-officio + Central Govt nomination (no independent panel)",
+    "tenure": "5 non-official experts & 5 rotating PCCFs on Governing Body hold office for 2 years (Sec. 8(4)(viii) & (x)); Executive Committee & Monitoring Group expert terms are 2 years under Sec. 12 read with CAF Rules, 2018; ex-officio members serve co-terminus with office.",
+    "age_limit": "No fixed statutory age limit in CAF Act, 2016 (officials governed by Central service retirement at 60 yrs).",
+    "reappointment_and_post_retirement": "Non-official expert members eligible for maximum 2 consecutive terms (2 + 2 years); no statutory post-retirement employment bar.",
+    "reappointment_short": "Max 2 consecutive 2-yr terms for experts; no post-tenure bar",
+    "resignation_to": "Central Government (in writing under CAF Rules, 2018).",
+    "removal_procedure": "Under Secs. 12–13 & CAF Rules, 2018, Central Govt may remove nominated members on statutory disqualifications (insolvency, unsound mind, moral turpitude conviction, conflict of interest, abuse of position) after giving reasonable opportunity of being heard.",
+    "removal_short": "Central Govt removal on Sec. 13 disqualifications (hearing required)",
+    "funding_and_salary": "National CAF (10% of diversion levies) & State CAFs (90%) sit in non-lapsable interest-bearing Public Accounts of India and the States (Secs. 3–4); administrative expenses met from fund interest/prescribed caps."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "90:10 Fund Architecture & Public Accounts (Secs. 3–5)", "text": "Receives Compensatory Afforestation (CA), Net Present Value (NPV), Catchment Area Treatment & Wildlife Management levies from user agencies diverting forest land: 90% retained in State CAF, 10% in National CAF (non-lapsable, interest-bearing)."},
+      {"label": "Permissible Ecological Utilization (Sec. 6 & 2018 Rules)", "text": "At least 80% of State CAF NPV monies must be used for core forestry/wildlife protection (assisted natural regeneration, artificial regeneration, forest fire prevention, soil/moisture conservation, wildlife habitats); max 20% for forest department capacity/infrastructure."},
+      {"label": "APO Approval & Independent Monitoring (Secs. 9 & 11)", "text": "Executive Committee scrutinizes & approves Annual Plans of Operation (APOs) submitted by State Steering Committees; Monitoring Group tracks physical/GIS outcomes via FSI and third-party audits."},
+      {"label": "Van Adhiniyam 2023 Linkage", "text": "Operationalizes compensatory plantations and Net Zero 2070 carbon-stock targets tied to forest clearances under Forest (Conservation) Act, 1980 as amended by Van (Sanrakshan Evam Samvardhan) Adhiniyam, 2023."}
+    ],
+    "power_nature": "Statutory Fund Management, APO Sanctioning & Technical Oversight Authority.",
+    "special_powers": "Can withhold release or suspend utilization of State CAF funds for non-compliance with Act/Rules; independent GIS/remote-sensing Monitoring Group audit.",
+    "jurisdiction_limits_and_exclusions": "Manages funds AFTER forest diversion is approved—does NOT grant forest clearances (that is MoEFCC's Forest Advisory Committee / Regional Empowered Committees under FCA 1980) or wildlife PA clearances (NBWL).",
+    "reporting_chain": "Accounts of National & State Authorities audited by Comptroller and Auditor General (CAG) under Sec. 27; Annual Reports & CAG audit reports laid before Parliament (Sec. 26/28) and State Legislatures.",
+    "appellate_pathway": "Fund/APO disputes subject to Central Govt supervisory directions or Writ Jurisdiction (Art. 226/32); underlying Forest (Conservation) Act diversion clearances are appealable to NGT (Schedule I Act)."
+  },
+  "genesis": {
+    "founding_committee": "Originated in Supreme Court's 30 October 2002 order in T.N. Godavarman Thirumulpad v. UoI establishing Ad-hoc CAMPA (2004/2006) to prevent user-agency NPV monies from lapsing; 2009 SC order released ₹1,000 crore/yr to States before Parliament enacted CAF Act, 2016.",
+    "landmark_cases": [
+      {"label": "T.N. Godavarman Thirumulpad v. UoI (2002 & 2009 Orders)", "text": "SC created Ad-hoc CAMPA (2002), mandated Net Present Value (NPV) recovery for forest diversion, and supervised ₹50,000+ crore corpus transfer until statutory CAF Act 2016 commenced in 2018."},
+      {"label": "Ashok Kumar Sharma v. Union of India (W.P.(C) 1164/2023, 2024–2026)", "text": "In pending challenges to Van (Sanrakshan Evam Samvardhan) Adhiniyam 2023, SC's interim order (19 Feb 2024) required States to maintain Godavarman dictionary-meaning forest protection pending Rule 16 identification and barred zoos/safaris in non-protected forests without prior SC approval (hearings continuing in 2025–2026)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "90:10 Split Direction Trap (Classic!)", "text": "90% of compensatory levies go to the respective STATE CAF and only 10% to the NATIONAL CAF (NOT 50:50 or 60:40)!"},
+      {"label": "Governing Body vs. Executive Committee Chair Trap", "text": "At the National level, the Union Environment Minister chairs the Governing Body (Sec. 8), whereas the Director General of Forests & Special Secretary chairs the Executive Committee (Sec. 9)! At State level, Chief Minister chairs the State Authority, Chief Secretary chairs Steering Committee, and PCCF chairs Executive Committee."},
+      {"label": "Clearance vs. Fund Manager Trap", "text": "CAMPA does NOT approve forest land diversion (FAC/MoEFCC does under Van Adhiniyam 1980/2023); CAMPA only collects, invests & releases the resulting compensatory funds!"},
+      {"label": "Public Account & CAG Audit Trap", "text": "Both National & State CAFs reside in non-lapsable interest-bearing Public Accounts (NOT Consolidated Fund) and are mandatorily audited by CAG (Sec. 27)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "National CAMPA (Sec. 8–9)", "State CAMPA (Sec. 10–11)", "FAC (FCA 1980 / 2023)"],
+      "rows": [
+        ["Chair", "Union Env Minister (GB) / DGF&SS (EC)", "Chief Minister (Auth) / Chief Secy (SC) / PCCF (EC)", "DGF&SS (advises MoEFCC on diversions)"],
+        ["Fund Share", "10% of CA/NPV levies (National CAF)", "90% of CA/NPV levies (State CAF)", "None (clearance advisory body only)"],
+        ["Core Role", "National guidelines, APO approval & GIS monitoring", "Field execution of afforestation & wildlife works", "Appraises proposals to divert forest land"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Compensatory Afforestation Fund Management and Planning Authorities (State CAMPAs, Secs. 10–11) in every State/UT.",
+    "upsc_categories": ["Environment and Ecology", "Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "CAF Act 2016 & CAF Rules 2018; Forest (Conservation) Act 1980 / Van (Sanrakshan Evam Samvardhan) Adhiniyam 2023; Green India Mission; CAG (#23); NGT (#88)."
+  }
+}

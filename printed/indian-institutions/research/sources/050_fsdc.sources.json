@@ -1,0 +1,82 @@
+{
+  "id": "fsdc",
+  "order": 50,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4a",
+  "verified_by": "verifier-4a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Cabinet / Ministry of Finance Executive Resolution dated 30 December 2010; reconstituted May 2018 (MoF notification); expanded August 2020 (IFSCA inclusion).",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Non-statutory, non-constitutional executive body replacing HLCCFM."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Finance (Department of Economic Affairs — FSDC Secretariat, New Delhi).",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Serviced by DEA, Ministry of Finance, New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "MoF Executive Resolution (Dec 2010), 2018 Reconstitution & Aug 2020 Expansion; FSDC Sub-Committee chaired by RBI Governor.",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Union FM chairs FSDC; RBI Governor chairs FSDC Sub-Committee. Ex-officio members include MoS (DEA), RBI Gov, Finance/DEA Secy, DFS Secy, Revenue Secy, MCA Secy, MeitY Secy, CEA, and Chairs of SEBI, IRDAI, PFRDA, IBBI & IFSCA."
+    },
+    "selection_and_appointment": {
+      "citation": "MoF Executive Resolution (2010) — strictly ex-officio membership.",
+      "sources": [
+        "https://dea.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No separate selection committee; membership follows underlying statutory/executive office."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "MoF Executive Resolution (2010) — coterminous with underlying office.",
+      "sources": [
+        "https://dea.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No fixed tenure, age limit, or post-retirement rule independent of parent office."
+    },
+    "removal_and_salary": {
+      "citation": "MoF Executive Resolution (2010) — executive discretion; serviced out of DEA budget.",
+      "sources": [
+        "https://dea.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No separate salary or statutory fund."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "MoF Executive Resolution (2010); PIB Releases on FSDC meetings (macro-financial stability, cyber resilience, KYC, unclaimed assets).",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Coordinating/advisory forum only; cannot override statutory independence of RBI/SEBI/IRDAI/PFRDA/IBBI/IFSCA; no appealable orders."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Raghuram Rajan Committee on Financial Sector Reforms (2008); MoF Executive Resolution (30 Dec 2010).",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive design deliberately preserves statutory regulator autonomy."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,88 @@
+{
+  "id": "national-ganga-council-nmcg",
+  "order": 100,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3b",
+  "verified_by": "verifier-3b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "River Ganga (Rejuvenation, Protection and Management) Authorities Order, 2016 (S.O. 3187(E), 7 Oct 2016) under Sec. 3(1)–(3) of EPA 1986; earlier NMCG registered 12 Aug 2011 under Societies Registration Act, 1860; E-Flow Notification (S.O. 5195(E), 9 Oct 2018); 2019 Ministry of Jal Shakti consequential amendments; Namami Gange II interim extension through 31 March 2027.",
+      "sources": [
+        "https://nmcg.nic.in/",
+        "https://jalshakti-dowr.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 2011 Society -> Oct 2016 Statutory Order transition and S.O. 5195(E) (9 Oct 2018) E-Flow citation; updated Namami Gange Mission-II status from 'through March 2026' to its interim extension through 31 March 2027 (FY 2026–27) pending Mission-III."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Ministry of Jal Shakti, DoWR, RD & GR); HQ: Major Dhyan Chand National Stadium, India Gate, New Delhi.",
+      "sources": [
+        "https://nmcg.nic.in/",
+        "https://jalshakti-dowr.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Ministry of Jal Shakti nodal ministry (NOT MoEFCC) and India Gate HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "2016 Authorities Order: 5-tier structure — (1) National Ganga Council (PM Chair + Jal Shakti Minister Vice-Chair + Union Ministers + Vice-Chair NITI Aayog + 5 basin CMs + Secy DoWR + DG NMCG Member-Secy), (2) Empowered Task Force (Union Jal Shakti Minister Chair), (3) NMCG 2-tier Governing Council & Executive Committee (both chaired by DG, NMCG), (4) State Ganga Committees (Chief Secretary Chair), (5) District Ganga Committees (DM Chair).",
+      "sources": [
+        "https://nmcg.nic.in/",
+        "https://www.pmindia.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified distinct Chairs across all 5 tiers and 2-tier NMCG internal structure."
+    },
+    "selection_and_appointment": {
+      "citation": "Ex-officio statutory designations in 2016 Order; DG NMCG (Addl. Secy/Secy rank) appointed by Appointments Committee of the Cabinet (ACC).",
+      "sources": [
+        "https://nmcg.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed ex-officio hierarchy and ACC appointment of DG NMCG."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Co-terminus with office held for ex-officio Chairs/Members; Central Staffing tenure & 60-yr superannuation for DG NMCG & Executive Directors.",
+      "sources": [
+        "https://nmcg.nic.in/",
+        "https://jalshakti-dowr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed co-terminus ex-officio terms and civil service tenure for DG/EDs."
+    },
+    "removal_and_salary": {
+      "citation": "Central Govt civil service / deputation rules; funded via Namami Gange grants, World Bank loans, and Clean Ganga Fund (Jan 2015, Indian Trusts Act, 1882).",
+      "sources": [
+        "https://nmcg.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Clean Ganga Fund trust and budgetary/multilateral funding."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "2016 Order: binding EPA Sec. 5 directions, prior approval for hydraulic/floodplain structures, E-Flow compliance, Executive Committee ₹1,000 cr project sanction limit; NGT Act 2010 Sec. 16(g) appeals.",
+      "sources": [
+        "https://nmcg.nic.in/",
+        "https://www.pmindia.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed ₹1,000 cr EC sanction cap, EPA Sec. 5 binding directions, and NGT appeals."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "M.C. Mehta v. UoI (Ganga Pollution Cases, 1985–1988); M.C. Mehta v. UoI (NGT 2017 Ganga Rejuvenation orders).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ganga Action Plan -> NGRBA -> NMCG evolution and M.C. Mehta jurisprudence."
+    }
+  },
+  "unresolved_flags": []
+}

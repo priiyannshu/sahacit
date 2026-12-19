@@ -1,0 +1,119 @@
+{
+  "id": "aft-and-cat",
+  "order": 123,
+  "part": 7,
+  "name": "Armed Forces Tribunal & Central Administrative Tribunal",
+  "acronym": "AFT / CAT",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional-Derived / Statutory",
+    "basis": "CAT: Constitution Part XIV-A, Article 323A (inserted by 42nd Constitutional Amendment Act, 1976) + Administrative Tribunals Act, 1985 (Act 13 of 1985; CAT established 1 Nov 1985). AFT: Purely Statutory under Armed Forces Tribunal Act, 2007 (Act 55 of 2007; AFT inaugurated 8 Aug 2009) — NOT enacted under Art. 323A (which covers civil services, excluding armed forces).",
+    "key_amendments": "Administrative Tribunals (Amendment) Act, 2006 (abolished Vice-Chairman posts except pending transitions, modified qualifications & removed statutory SAT abolition hurdles). Tribunals Reforms Act, 2026 (Act No. 17 of 2026; assented 13 Aug 2026, w.e.f. 25 Aug 2026) placed BOTH CAT and AFT in its First Schedule, bringing appointments, 5-yr tenure, 70/67 age limits, reappointment & disciplinary inquiries under the judiciary-led National Tribunals Commission (NTC).",
+    "nodal_ministry": "CAT: Ministry of Personnel, Public Grievances and Pensions (DoPT) | AFT: Ministry of Defence (MoD) [Both under NTC selection/service governance per 2026 Act]",
+    "established_year": "CAT: 1985 (1 November) | AFT: 2009 (8 August; Act 2007)",
+    "headquarters": "CAT: Principal Bench New Delhi + 18 Regular Benches (19 total + circuit sittings) | AFT: Principal Bench New Delhi + 10 Regional Benches (11 total)",
+    "essential_summary": "Paired public-service adjudicators split cleanly between civil and military domains: CAT (Art. 323A) adjudicates recruitment and service grievances of All-India & Central civil servants, whereas AFT (AFT Act 2007) adjudicates service disputes and court-martial appeals of the Army, Navy, and Air Force."
+  },
+  "composition": {
+    "chairperson": "CAT (AT Act Sec. 5–6): 1 Chairman (sitting or retired Judge of a High Court, or qualified under NTC/2026 Act). AFT (AFT Act Sec. 5–6): 1 Chairperson (strictly a RETIRED Judge of the Supreme Court OR RETIRED Chief Justice of a High Court under Sec. 6(1)).",
+    "members": "CAT: 1 Chairman + sanctioned strength of 69 Members (34 Judicial Members + 35 Administrative Members) across 19 Benches (Sec. 5: standard bench = 1 Judicial + 1 Administrative). AFT: 1 Chairperson + Judicial and Administrative Members (Sec. 5: standard bench = 1 Judicial + 1 Administrative).",
+    "eligibility_rules": "CAT (Sec. 6): Judicial Member = sitting/retired HC Judge, or District Judge/Advocate meeting statutory thresholds; Administrative Member = Secretary or Additional Secretary to GoI (or equivalent pay scale with specified service). AFT (Sec. 6): Judicial Member = sitting or retired Judge of a High Court (Sec. 6(2)); Administrative Member = held rank of Major General (Army) or equivalent in Navy/Air Force for ≥3 years, OR served ≥1 year as Judge Advocate General (JAG) not below Major General/Commodore/Air Commodore (must retire prior to assuming office, Sec. 6(3) Explanation).",
+    "internal_wings": "CAT: 19 Regular Benches (Principal Bench New Delhi + Ahmedabad, Allahabad, Bengaluru, Chandigarh, Chennai, Cuttack, Ernakulam, Guwahati, Hyderabad, Jabalpur, Jaipur, Jammu, Jodhpur, Kolkata, Lucknow, Mumbai, Patna, Srinagar) plus Circuit Benches. AFT: Principal Bench New Delhi + 10 Regional Benches (Chandigarh, Chennai, Guwahati, Jabalpur, Jaipur, Jammu/Srinagar circuit, Kochi, Kolkata, Lucknow, Mumbai)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (DoPT for CAT; MoD for AFT), on Search-cum-Selection Committee recommendations constituted by the National Tribunals Commission (NTC) under Tribunals Reforms Act, 2026",
+    "selection_committee": "Under Tribunals Reforms Act, 2026 (Act 17 of 2026, First Schedule coverage for both CAT & AFT), Central Govt appoints within 3 months from a 1 primary + 1 waitlist panel recommended by Search-cum-Selection Committees constituted by the judiciary-led National Tribunals Commission (NTC) (NTC Chair & Judicial Members appointed in consultation with CJI).",
+    "selection_short": "NTC Search-cum-Selection Committee (1 + waitlist, 2026 Act) → Central Govt",
+    "tenure": "5 years for Chairman/Chairperson and Members of BOTH CAT and AFT (standardized by Tribunals Reforms Act, 2026).",
+    "age_limit": "CAT & AFT (Tribunals Reforms Act, 2026): Chairman / Chairperson: 70 yrs | Judicial & Administrative Members: 67 yrs (50-yr minimum floor struck down in Madras Bar Association 2025).",
+    "reappointment_and_post_retirement": "Eligible for reappointment under Tribunals Reforms Act, 2026 subject to performance evaluation within the 70/67 age ceilings. Post-retirement: AT Act Sec. 11 and AFT Act Sec. 11 restrict appearance/pleading before the respective Tribunal and impose statutory bars on further Central/State Govt or other specified offices as applicable.",
+    "reappointment_short": "5 yrs; reappointment allowed (70/67 caps under 2026 Act); post-ret. pleading bar",
+    "resignation_to": "President of India / Central Government (written notice; 3-month notice / successor continuity under AT Act Sec. 9 & AFT Act Sec. 9)",
+    "removal_procedure": "Under AT Act Sec. 9(2) and AFT Act Sec. 9(2) read with Tribunals Reforms Act, 2026, removal on grounds of proved misbehaviour or incapacity (and statutory insolvency/moral-turpitude grounds) requires an inquiry conducted by a Judge of the Supreme Court on Presidential/Central Govt reference alongside NTC disciplinary screening.",
+    "removal_short": "President / CG after Supreme Court Judge inquiry + NTC oversight (2026 Act)",
+    "funding_and_salary": "CAT funded via DoPT grants; AFT funded via Ministry of Defence grants. Salaries & service terms standardized under Tribunals Reforms Act, 2026 (cannot be varied to disadvantage after appointment)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "CAT: All-India & Central Civil Services Adjudication (AT Act Sec. 14)",
+        "text": "Exercises original jurisdiction over recruitment and service conditions (promotions, seniority, disciplinary penalties, pensions) of All-India Services (IAS, IPS, IFoS), Central Civil Services/posts, civilians in defence services, and notified Central PSUs/societies (Sec. 14(2)–(3))."
+      },
+      {
+        "label": "AFT: Armed Forces Service Disputes (AFT Act Sec. 14)",
+        "text": "Adjudicates disputes and complaints regarding commission, appointment, enrolment, and conditions of service (pay, pension, disability pension, promotions) of personnel subject to Army Act 1950, Navy Act 1957, and Air Force Act 1950."
+      },
+      {
+        "label": "AFT: Court-Martial Appeals (AFT Act Sec. 15)",
+        "text": "Hears appeals against orders, findings, or sentences of Courts-Martial (with power to grant bail, suspend sentences, substitute findings, or enhance/reduce punishments)."
+      }
+    ],
+    "power_nature": "Quasi-Judicial Statutory Tribunals with Civil Court powers for summoning/discovery and contempt powers (AT Act Sec. 17; AFT Act Sec. 19), following Principles of Natural Justice rather than strict CPC 1908 (AT Act Sec. 22; AFT Act Sec. 23).",
+    "special_powers": "CAT exercises contempt power identical to a High Court (Sec. 17 AT Act); AFT exercises appellate criminal-review powers over court-martial verdicts (Sec. 15 AFT Act) and Civil Court discovery/summoning powers.",
+    "jurisdiction_limits_and_exclusions": "CAT EXCLUSIONS (AT Act Sec. 2): EXPRESSLY excludes (1) members of Naval, Military, Air Force, or any other Armed Forces of the Union, (2) officers/servants of the Supreme Court or any High Court, and (3) secretarial staff of Parliament or any State Legislature! Also excludes CAPFs/paramilitary if governed as armed forces of the Union (subject to Art. 226 HC). AFT EXCLUSIONS (Sec. 3(o)): excludes transfers, postings, leave, and Summary Court-Martial trials UNLESS punishment awarded is dismissal or imprisonment >3 months; also excludes civilians in defence services (they go to CAT!).",
+    "reporting_chain": "CAT reports administratively to DoPT; AFT reports administratively to Ministry of Defence; NTC oversees appointments, performance & National Tribunals Data Grid (2026 Act).",
+    "appellate_pathway": "CAT: NO direct statutory appeal to SC — under L. Chandra Kumar (1997), orders of CAT MUST first be challenged before a Division Bench of the concerned High Court under Art. 226/227, and thence to SC under Art. 136. AFT: Statutory appeal to Supreme Court within 30 days on a point of law of general public importance ONLY with leave/certificate of AFT or SC (Secs. 30–31 AFT Act; Art. 136(2) bars routine SLP) — PLUS High Courts retain limited Art. 226 writ jurisdiction (UoI v. Parashotam Dass 2023), though Art. 227(4) bars HC administrative superintendence over armed forces tribunals!"
+  },
+  "extra_tables": [
+    {
+      "title": "CAT vs. AFT — Constitutional Root, Exclusions & Judicial Review Contrast",
+      "headers": ["Dimension", "CAT (Civil Services)", "AFT (Armed Forces)"],
+      "rows": [
+        ["Constitutional / Statutory Root", "Art. 323A (42nd Amend 1976) + AT Act 1985", "Purely Statutory: AFT Act 2007 (NOT Art. 323A)"],
+        ["Nodal Ministry & Benches", "DoPT (Personnel); 19 Regular Benches + Circuits", "Ministry of Defence; Principal Bench + 10 Regional Benches"],
+        ["Key Exclusions", "Armed Forces, SC/HC staff, Parliament/State Legislature staff", "Civilians in Defence (go to CAT!), postings/leave, minor SCMs"],
+        ["High Court Route", "Mandatory Division Bench HC under Art. 226/227 (L. Chandra Kumar)", "Art. 227(4) bars HC superintendence; Art. 226 writ kept open (Parashotam Dass 2023) + Sec. 30 SC appeal"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Swaran Singh Committee (1976) led to 42nd Constitutional Amendment inserting Part XIV-A (Art. 323A–323B) and Administrative Tribunals Act, 1985; 169th Law Commission Report (1999) recommended creating the Armed Forces Tribunal enacted in 2007.",
+    "landmark_cases": [
+      {
+        "label": "L. Chandra Kumar v. Union of India (7-Judge SC, 1997)",
+        "text": "Struck down Art. 323A(2)(d), Art. 323B(3)(d), and AT Act Sec. 28 insofar as they excluded High Courts' Art. 226/227 judicial review — holding tribunals are supplementary courts of first instance whose decisions MUST go to a Division Bench of the High Court before SC."
+      },
+      {
+        "label": "Union of India v. Parashotam Dass (3-Judge SC, March 2023)",
+        "text": "Distinguished Art. 227(4) (which bars HC superintendence over armed forces tribunals) from Art. 226, ruling that High Courts retain Art. 226 writ review over AFT orders (exercised with judicial self-restraint)."
+      },
+      {
+        "label": "Madras Bar Association v. UoI (2025 INSC 1330) & 2026 Act",
+        "text": "Struck down 2021 Tribunal Reforms Act; Tribunals Reforms Act, 2026 placed both CAT & AFT under NTC with 5-yr terms and 70/67 age limits."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "4-Way CAT Exclusion Trap (AT Act Sec. 2)",
+        "text": "CAT does NOT cover: (1) **Armed Forces** of the Union, (2) **Supreme Court & High Court** officers/servants, and (3) **Secretarial staff of Parliament & State Legislatures**! (Meanwhile, **civilians paid from Defence estimates** ARE covered by CAT, NOT AFT!)"
+      },
+      {
+        "label": "Art. 323A vs Purely Statutory AFT Trap",
+        "text": "**CAT** is derived from **Article 323A** (42nd Amendment 1976); **AFT** is NOT under Art. 323A — it is purely statutory under the **AFT Act, 2007**!"
+      },
+      {
+        "label": "Art. 226 vs Art. 227(4) AFT Review Trap",
+        "text": "For CAT, appeals MUST go to a **High Court Division Bench** under Art. 226/227 before SC (L. Chandra Kumar). For AFT, **Art. 227(4)** bars HC administrative superintendence, yet **UoI v. Parashotam Dass (2023)** held **Art. 226 writ review** STILL applies alongside Sec. 30–31 SC appeals!"
+      },
+      {
+        "label": "AFT Retired-Only Chairperson Trap",
+        "text": "Under AFT Act Sec. 6(1), AFT Chairperson must be a **retired** SC Judge or **retired** HC Chief Justice (cannot be sitting, unlike SAT/TDSAT/NGT)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "CAT", "AFT", "SAT (#122)"],
+      "rows": [
+        ["Legal Origin", "Art. 323A + AT Act, 1985", "AFT Act, 2007 (Statutory)", "SEBI Act, 1992 Sec. 15K (Statutory)"],
+        ["Nodal Ministry", "Ministry of Personnel (DoPT) [via NTC]", "Ministry of Defence (MoD) [via NTC]", "Ministry of Finance (DEA) [via NTC]"],
+        ["Primary Review", "High Court Division Bench (Art. 226/227) → SC", "SC (Sec. 30–31, leave reqd) & HC Art. 226 (Parashotam Dass)", "Supreme Court directly within 60d (Sec. 15Z)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Administrative Tribunals (SATs) & Joint Administrative Tribunals (JATs) may be established by Central Govt on State request under Art. 323A / Sec. 4 AT Act, 1985 (several States have abolished SATs, leaving HC Art. 226). No State AFTs exist.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Part XIV-A (Arts. 323A–323B), Art. 226, Art. 227(4), Art. 136(2); Administrative Tribunals Act 1985; Armed Forces Tribunal Act 2007; Tribunals Reforms Act 2026 (Act 17 of 2026); UPSC (#25); CDS/DMA (#108)."
+  }
+}

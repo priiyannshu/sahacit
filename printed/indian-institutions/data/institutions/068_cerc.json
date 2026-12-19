@@ -1,0 +1,111 @@
+{
+  "id": "cerc",
+  "order": 68,
+  "part": 4,
+  "name": "Central Electricity Regulatory Commission",
+  "acronym": "CERC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Electricity Act, 2003 (Act No. 36 of 2003, Secs. 76–91; originally established on 24 July 1998 under the Electricity Regulatory Commissions Act, 1998, and deemed continued under Sec. 76(1) proviso of the 2003 Act).",
+    "key_amendments": "Electricity (Amendment) Act, 2007; Energy Conservation (Amendment) Act, 2022 & Carbon Credit Trading Scheme, 2023 (S.O. 2825(E), 28 June 2023: designated CERC as regulator for carbon credit certificate trading); Jan Vishwas (Amendment of Provisions) Act, 2026 (Act No. 8 of 2026, Serial No. 58, w.e.f. 1 June 2026 for Electricity Act): amended Sec. 142 (expanded to 'any order or direction issued under the Act' and raised Commission non-compliance penalty from max ₹1 lakh + ₹6,000/day to ₹10,000–₹5 lakh + ₹1,000–₹10,000/day) and decriminalized/omitted Secs. 139, 141, 146 & 152; Electricity Rules & Power Market Reforms (2023–2026): CERC Market Coupling shadow pilots (Feb 2024 RTM/DAM & July 2025 directives) & Draft Power Market (Second Amendment) Regulations, 2026 (designating Grid-India as Market Coupling Operator). Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026) governs APTEL via the National Tribunals Commission (NTC).",
+    "nodal_ministry": "Ministry of Power",
+    "established_year": "1998 (24 July; continued under 2003 Act)",
+    "headquarters": "New Delhi",
+    "essential_summary": "India's apex statutory electricity regulator governing inter-state generation and transmission tariffs, open access, inter-state trading licences, power exchanges, grid discipline, and trading under India's Carbon Credit Trading Scheme."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 76(2)(a)); exercises general superintendence and direction over CERC's affairs.",
+    "members": "5-member Commission (Sec. 76(2)): 1 Chairperson + 3 whole-time Members (Sec. 76(2)(b)) + Chairperson of the Central Electricity Authority (CEA) ex-officio (Sec. 76(2)(c)). Note: While Sec. 77(2) permits Central Govt to appoint a sitting/retired SC Judge or HC CJ/Judge as Chairperson, the post is not restricted solely to judges.",
+    "eligibility_rules": "Sec. 77(1): Chairperson and 3 whole-time Members must be persons of ability, integrity and standing with adequate knowledge/experience in engineering, finance, commerce, economics, law, or management—specifically: 1 with experience in electricity generation/transmission/distribution, 1 with experience in law, and 2 with experience in finance/economics/commerce/management (with non-official independence rules; Sec. 77(2) provides an alternative judicial qualification for Chairperson).",
+    "internal_wings": "Divisions for Engineering, Regulatory Affairs, Economics & Tariffs, Power Markets & Exchanges, Legal, and Administration; Secretariat led by Secretary (Sec. 91). Works closely with CEA (technical), Grid-India / NLDC (system operator), and Forum of Regulators (FoR, Sec. 166, chaired by CERC Chairperson)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Power / ACC), on recommendation of the statutory Selection Committee (Sec. 78)",
+    "selection_committee": "Statutory Selection Committee under Sec. 78(1) & (4): (a) Member of the Planning Commission in charge of the energy sector (functionally NITI Aayog Member post-2015) — Chairperson; (b) Secretary-in-charge of Ministry dealing with Power (Convenor, Sec. 78(4)); (c) Chairperson of Public Enterprises Selection Board (PESB); (d) Secretary-in-charge of Department of Legal Affairs (Ministry of Law & Justice); (e) two heads of research/technical/management institutions of repute nominated by Central Govt (Sec. 78(3)). Recommends panel of 2 names per vacancy (Sec. 78(6)).",
+    "selection_short": "Sec. 78 Panel (Planning Comm./NITI Member + Power Sec + PESB + Law + 2 Inst. Heads) → CG",
+    "tenure": "5 years (Sec. 89(1))",
+    "age_limit": "65 years upper age ceiling (Sec. 89(1) proviso)",
+    "reappointment_and_post_retirement": "Chairperson and Members are strictly NOT eligible for reappointment in the same capacity in the Commission (Sec. 89(1); a Member may be appointed Chairperson within age/term rules). Post-retirement (Sec. 89(5)): barred for 2 years from accepting ANY 'commercial employment' (defined broadly to include parties before Commission, electricity trading/industry entities, or advisory/consultancy practice) and barred from representing any person before CERC or any SERC.",
+    "reappointment_short": "NOT eligible for reappointment (Sec. 89(1)); 2-yr electricity commercial-employment bar",
+    "resignation_to": "Central Government (written notice under Sec. 89(4)(a))",
+    "removal_procedure": "Under Sec. 90(2), Central Govt may remove a Member/Chairperson on 6 grounds: (a) adjudged insolvent; (b) convicted of moral turpitude offence; (c) physical/mental incapacity; (d) acquired prejudicial financial/other interest; (e) abused position; or (f) proved misbehaviour. Under the PROVISO to Sec. 90(2), removal on grounds (d), (e), or (f) requires an inquiry and report by the CHAIRPERSON OF APTEL on a Central Govt reference (NOT a Supreme Court inquiry!). Under Sec. 90(3), Central Govt may suspend a Member pending inquiry in consultation with the APTEL Chairperson; the further proviso to Sec. 90(3) exempts a Chairperson who, at the time of appointment, was a SITTING SC Judge, HC Chief Justice, or HC Judge.",
+    "removal_short": "Central Govt (Sec. 90); APTEL Chairperson inquiry for bias/abuse/misbehaviour (Sec. 90(2) proviso)",
+    "funding_and_salary": "CERC Fund (Sec. 99: Central Govt grants, tariff/licence fees & charges; accounts audited by CAG under Sec. 104). Salaries/conditions fixed by Central Govt Rules (Sec. 89(2)–(3), cannot be varied to disadvantage)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Inter-State Tariff & Transmission Regulation (Sec. 79(1)(a)–(d))",
+        "text": "Regulates tariff of central generating companies (e.g., NTPC, NHPC) and multi-state composite generation schemes; regulates inter-state transmission of electricity and determines inter-state transmission tariffs."
+      },
+      {
+        "label": "Licensing & Power Market Oversight (Sec. 79(1)(e)–(f) & Sec. 66)",
+        "text": "Issues licences for inter-state electricity transmission and trading; regulates power exchanges (IEX, PXIL, HPX), open access, Grid Code, and Market Coupling rollout (2024–2026 shadow pilots & Draft Power Market Regulations 2026 designating Grid-India as MCO)."
+      },
+      {
+        "label": "Adjudication & Advisory Role (Sec. 79(1)(f) & Sec. 79(2))",
+        "text": "Adjudicates disputes involving central generating companies or inter-state transmission licensees (or refers to arbitration), and advises Central Govt on National Electricity Policy, Tariff Policy, and market competition."
+      },
+      {
+        "label": "Carbon Market Trading Regulator (2023)",
+        "text": "Designated under the Carbon Credit Trading Scheme, 2023 (notified 28 June 2023 under Energy Conservation Act) as the regulator for trading of Carbon Credit Certificates on power exchanges (with BEE as administrator and Grid-India as registry)."
+      }
+    ],
+    "power_nature": "Quasi-Judicial, Tariff-Setting, Licensing & Market-Regulatory Authority (Sec. 178 legislative regulations; binding tariff orders, Grid Code compliance & civil penalties of ₹10,000–₹5 lakh + ₹1,000–₹10,000/day under Sec. 142 as amended by Jan Vishwas Act, 2026).",
+    "special_powers": "Civil Court powers (Sec. 94: summoning, discovery, commissions, interim orders); Sec. 142 penalty powers (updated w.e.f. 1 June 2026 under Jan Vishwas Act, 2026) for non-compliance with orders/directions under the Act; suo motu tariff/market intervention; chairs the statutory Forum of Regulators (FoR, Sec. 166) coordinating CERC & SERCs.",
+    "jurisdiction_limits_and_exclusions": "Does NOT fix retail consumer tariffs within a State or regulate intra-state distribution/discoms (done by State Electricity Regulatory Commissions — SERCs / JERCs under Sec. 86). Does NOT handle nuclear safety (AERB) or upstream coal/fuel mining. Central Govt may issue policy directions in public interest under Sec. 107.",
+    "reporting_chain": "Submits Annual Report to Central Government (Ministry of Power), laid before Parliament (Sec. 101); accounts audited by CAG (Sec. 104).",
+    "appellate_pathway": "Orders of CERC or Adjudicating Officer → Appellate Tribunal for Electricity (APTEL) within 45 days (Sec. 111; APTEL governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC: 5-yr term, 70/67 caps) → Supreme Court of India within 60 days (Sec. 125). Note: CERC legislative regulations under Sec. 178 cannot be appealed to APTEL and must be challenged via High Court Art. 226 writ (PTC India 2010)."
+  },
+  "genesis": {
+    "founding_committee": "1996 Chief Ministers' Conference Common Minimum National Action Plan for Power & Electricity Regulatory Commissions Act, 1998 established CERC to depoliticize tariffs and enable competitive power markets, later consolidated in the Electricity Act, 2003.",
+    "landmark_cases": [
+      {
+        "label": "PTC India Ltd. v. CERC (2010)",
+        "text": "SC Constitution Bench upheld CERC's trading-margin caps and held that regulations framed under Sec. 178 are subordinate legislation beyond APTEL's Sec. 111 appellate jurisdiction (reviewable only under HC Art. 226)."
+      },
+      {
+        "label": "Energy Watchdog v. CERC (2017)",
+        "text": "SC clarified CERC's Sec. 79(1)(b) jurisdiction over multi-state competitive-bid tariffs (Sec. 63), ruling foreign coal price hikes do not constitute force majeure but domestic law/policy shifts qualify as 'Change in Law'."
+      },
+      {
+        "label": "IEX v. CERC (APTEL, 13 Feb 2026)",
+        "text": "Dismissing IEX's Appeal No. 298 of 2025 against CERC's July 2025 market-coupling directions (clarified via Jan 2026 corrigendum) as premature, APTEL clarified Sec. 111 maintainability boundaries—holding preliminary administrative directions that have not yet crystallized into binding Sec. 178 regulations or final orders are not appealable."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "APTEL Chairperson Removal Inquiry Trap",
+        "text": "Unlike CCI (Supreme Court inquiry), CERC Member removal for bias, abuse, or proved misbehaviour under Sec. 90(2) proviso is inquired into by the CHAIRPERSON OF APTEL—with Sec. 90(3)'s further proviso exempting a Chairperson who was a SITTING SC Judge, HC Chief Justice, or HC Judge at appointment (note Sec. 77(2) allows sitting or retired SC Judges/HC CJs)!"
+      },
+      {
+        "label": "CEA Ex-Officio Member & Reappointment Trap",
+        "text": "CERC has 1 Chair + 3 Members + 1 ex-officio Member (Chairperson, Central Electricity Authority — CEA). CERC Chair & Members are STRICTLY BARRED from reappointment in the same capacity (Sec. 89(1))."
+      },
+      {
+        "label": "CERC vs SERC Jurisdiction Split",
+        "text": "CERC regulates inter-state generation/transmission and power exchanges, NOT state retail electricity tariffs or discom consumer billing (SERCs/JERCs handle intra-state retail tariffs)."
+      },
+      {
+        "label": "Carbon Market Regulator Trap",
+        "text": "Under India's Carbon Credit Trading Scheme (2023), BEE is the administrator and Grid-India is the registry, while CERC is the trading market regulator!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "CERC", "CEA (Central Electricity Authority)", "PNGRB"],
+      "rows": [
+        ["Core Role", "Inter-state Tariff, Licensing & Power Market Regulator", "Technical & Grid Planning Advisor (Electricity Act Sec. 70)", "Downstream Petroleum, Natural Gas & CGD Regulator"],
+        ["Composition", "1 Chair + 3 Members + CEA Chair (ex-officio)", "1 Chair + up to 14 Members (max 8 full-time)", "1 Chair + 1 Member (Legal) + 3 other Members"],
+        ["Appellate Body", "APTEL (45 days, Sec. 111) → SC (60 days)", "Technical/advisory body (no tribunal appeals)", "APTEL (30 days, Sec. 33) → SC (90 days)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Electricity Regulatory Commissions (SERCs, Sec. 82) & Joint Electricity Regulatory Commissions (JERCs, Sec. 83) for States/UTs; Forum of Regulators (Sec. 166) chaired by CERC Chairperson.",
+    "upsc_categories": ["Economics", "Polity", "Environment and Ecology", "Current Affairs"],
+    "linked_acts_and_missions": "Electricity Act 2003; Energy Conservation Act 2001 (2022 Amend.); Carbon Credit Trading Scheme 2023; Tribunals Reforms Act 2026; BEE (#86); PNGRB (#69); APTEL."
+  }
+}

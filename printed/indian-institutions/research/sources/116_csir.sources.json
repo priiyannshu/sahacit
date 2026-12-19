@@ -1,0 +1,83 @@
+{
+  "id": "csir",
+  "order": 116,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6b",
+  "verified_by": "verifier-6b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Registered Society (26 September 1942) under the Societies Registration Act, 1860 (Act XXI of 1860); placed under Department of Scientific and Industrial Research (DSIR, created 1985) in Ministry of Science and Technology; linked to AcSIR Act, 2011.",
+      "sources": [
+        "https://www.csir.res.in/",
+        "https://www.dsir.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 26 Sep 1942 Society status and DSIR linkage."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Science and Technology (Department of Scientific and Industrial Research — DSIR); HQ: Anusandhan Bhawan, 2 Rafi Marg, New Delhi.",
+      "sources": [
+        "https://www.csir.res.in/",
+        "https://www.dsir.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Anusandhan Bhawan HQ and DSIR parent department."
+    },
+    "composition_and_eligibility": {
+      "citation": "CSIR Society: Prime Minister (ex-officio President), Union S&T Minister (ex-officio Vice-President), Ministers & scientists. Governing Body: DG CSIR (concurrently Secy DSIR, ex-officio Chair), Member-Finance, eminent scientists/industrialists & rotational CSIR Lab Directors; 37 national laboratories.",
+      "sources": [
+        "https://www.csir.res.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified PM Presidency, DG=Secy DSIR dual role, and 37-lab network."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government / ACC executive appointment on recommendation of Search-cum-Selection Committee approved by PM (President of CSIR Society).",
+      "sources": [
+        "https://www.csir.res.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive ACC selection verified."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "DG CSIR / Secy DSIR: fixed 2–3 year term (extendable by ACC); scientific superannuation at 60 years (extendable by ACC); Governing Body nominated members typically 3 yrs.",
+      "sources": [
+        "https://www.csir.res.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified ACC tenure/extension framework."
+    },
+    "removal_and_salary": {
+      "citation": "Executive order of Central Government / ACC; Parliamentary grant-in-aid via DSIR Demands for Grants (CFI, votable) + external contract R&D/royalties; audited by CAG.",
+      "sources": [
+        "https://www.csir.res.in/",
+        "https://www.dsir.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Votable DSIR grant-in-aid verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "37 national labs (aerospace, chemicals, genomics, leather, food, oceanography, NPL metrology/IST); TKDL; Aroma Mission; CSIR-UGC NET & Vigyan Yuva-SSB secretariat; staff disputes to CAT (#123), Art. 226/32 Writs.",
+      "sources": [
+        "https://www.csir.res.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified non-military civilian R&D scope and Vigyan Yuva-SSB role."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Board of Scientific & Industrial Research (1940) -> CSIR (26 Sep 1942, Sir A.R. Mudaliar & Dr. S.S. Bhatnagar); Pradeep Kumar Biswas v. IICB (7-Judge SC, 2002) holding CSIR is 'State' under Art. 12.",
+      "sources": [
+        "https://www.csir.res.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Pradeep Kumar Biswas (2002) Art. 12 Constitution Bench holding verified."
+    }
+  },
+  "unresolved_flags": []
+}

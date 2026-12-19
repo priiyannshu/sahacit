@@ -1,8 +1,8 @@
-# vu — Virtual University
+# sahacit — Symbiotic Cognition (सहचित्)
 
-A personal learning system built on the university metaphor. Library → Courses → Daily cycle → Nightly AI processing.
+A personal cognitive engine built on the university metaphor. Library → Courses → Daily cycle → Nightly AI processing.
 
-See [`docs/FOUNDATION.md`](docs/FOUNDATION.md) for the architectural seed.
+See [`docs/FOUNDATION.md`](docs/FOUNDATION.md) for the philosophical charter and [`docs/MASTER_PLAN.md`](docs/MASTER_PLAN.md) for the active engineering blueprint.
 
 ## Archived predecessors
 

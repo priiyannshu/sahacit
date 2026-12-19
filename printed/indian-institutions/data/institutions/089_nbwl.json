@@ -1,0 +1,78 @@
+{
+  "id": "nbwl",
+  "order": 89,
+  "part": 5,
+  "name": "National Board for Wildlife",
+  "acronym": "NBWL",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Wild Life (Protection) Act, 1972 — Sections 5A, 5B & 5C, inserted via the Wild Life (Protection) Amendment Act, 2002 (Act 16 of 2003, w.e.f. 1 April 2003), replacing the non-statutory Indian Board for Wild Life (established 1952).",
+    "key_amendments": "Wild Life (Protection) Amendment Act, 2002 (w.e.f. 1 April 2003) created statutory NBWL (Sec. 5A), Standing Committee (Sec. 5B) & functions (Sec. 5C); NITI Aayog replaced Planning Commission in Sec. 5A(1)(d) via administrative substitution; Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, w.e.f. 1 April 2023) rationalized Schedules I–IV and inserted Chapter VB (CITES) without altering Secs. 5A–5C directly.",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "2003 (statutory NBWL under 2002 Amendment; succeeded 1952 IBWL)",
+    "headquarters": "New Delhi (MoEFCC Wildlife Division Secretariat)",
+    "essential_summary": "Apex statutory wildlife body chaired by the Prime Minister that frames national wildlife conservation policy and (chiefly through its Standing Committee) grants mandatory clearances for boundary alterations and projects affecting National Parks, Wildlife Sanctuaries, and Tiger Reserves."
+  },
+  "composition": {
+    "chairperson": "Prime Minister of India — ex-officio Chairperson (Sec. 5A(1)(a)); Union Minister in-charge of Forests and Wild Life is ex-officio Vice-Chairperson (Sec. 5A(1)(b)).",
+    "members": "47 members total across bare-act sub-clauses Sec. 5A(1)(a)–(w): (a) Prime Minister (Chair, 1); (b) Union Env Minister (Vice-Chair, 1); (c) 3 MPs (2 Lok Sabha + 1 Rajya Sabha); (d) Member, NITI Aayog (1); (e) 5 NGO representatives; (f) 10 eminent conservationists, ecologists & environmentalists; (g) Secretary, MoEFCC (1); (h) Chief of Army Staff (1); (i) Secretary, Defence (1); (j) Secretary, I&B (1); (k) Secretary, Dept. of Expenditure, Finance (1); (l) Secretary, Tribal Welfare (1); (m) Director-General of Forests (1); (n) DG Tourism (1); (o) DG ICFRE, Dehradun (1); (p) Director, WII, Dehradun (1); (q) Director, ZSI (1); (r) Director, BSI (1); (s) Director, IVRI (1); (t) Member-Secretary, CZA (1); (u) Director, National Institute of Oceanography (1); (v) 10 State/UT representatives by rotation; (w) Director of Wild Life Preservation (Member-Secretary, 1).",
+    "eligibility_rules": "Non-official quotas under Sec. 5A(1)(e)–(f) require NGO representation (5) and eminence in wildlife conservation, ecology & environment (10); official seats are ex-officio designations; Sec. 5A(1)(v) rotates across 10 States/UTs.",
+    "internal_wings": "Standing Committee of NBWL (Sec. 5B): Vice-Chairperson (Union Env Minister) as Chair + Member-Secretary (Director of Wild Life Preservation) + up to 10 members nominated by the Vice-Chairperson from among NBWL members; handles day-to-day Protected Area clearances."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC) constitutes Board; Chairperson (PM) & Vice-Chairperson (Env Minister) sit ex-officio.",
+    "selection_committee": "Ex-officio statutory posts plus Central Govt nomination for NGOs, 10 experts & 10 rotating States/UTs (2 LS MPs + 1 RS MP elected/nominated per parliamentary rules; no independent Selection Committee).",
+    "selection_short": "Ex-officio + Central Govt nomination (no independent panel)",
+    "tenure": "Non-official members under Sec. 5A(1)(e), (f) & (v) serve 3 years (NBWL Rules, 2003, Rule 3(2)); MPs serve until ceasing to be MPs; ex-officio members hold office co-terminus with substantive posts.",
+    "age_limit": "No statutory upper age cap in WPA 1972 or NBWL Rules, 2003.",
+    "reappointment_and_post_retirement": "No statutory bar on re-nomination of non-official experts/NGOs or post-tenure employment.",
+    "reappointment_short": "No statutory bar on re-nomination or post-tenure work",
+    "resignation_to": "Chairperson / Vice-Chairperson (Central Government) in writing.",
+    "removal_procedure": "Under Rule 5 of NBWL Rules, 2003 (framed under Sec. 5A(2)–(3)), Central Govt may, with prior approval of the Chairperson (PM), remove a non-official member on 4 grounds: (1) unsound mind declared by competent court, (2) undischarged insolvent, (3) conviction involving moral turpitude, or (4) conduct unbecoming of a member.",
+    "removal_short": "Central Govt with PM approval (NBWL Rules 2003, Rule 5)",
+    "funding_and_salary": "Serviced through MoEFCC budgetary grants; non-official members receive TA/DA & sitting allowances as prescribed under NBWL Rules, 2003."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "National Policy & Advisory Role (Sec. 5C)", "text": "Frames policies and advises Central & State Governments on promoting wildlife conservation and effectively controlling poaching and illegal wildlife trade."},
+      {"label": "Protected Area Clearances (Secs. 26A, 35, 38W)", "text": "Mandatory prior recommendation/approval (exercised primarily via Standing Committee) for altering boundaries of National Parks & Wildlife Sanctuaries, projects inside Protected Areas/notified ESZs, and Tiger Reserve boundary changes/denotification (jointly with NTCA)."},
+      {"label": "Impact Assessment & Status Reporting (Sec. 5C(2))", "text": "Carries out or causes wildlife impact assessments of projects/activities and reviews conservation progress nationwide, publishing a status report at least once every two years."},
+      {"label": "Protected Area Network Guidance", "text": "Makes recommendations on setting up and managing National Parks, Sanctuaries, Conservation Reserves & Community Reserves and on activities restricted under the Act."}
+    ],
+    "power_nature": "Statutorily Advisory (Sec. 5C)—HOWEVER, prior NBWL/Standing Committee recommendation is a mandatory statutory condition precedent for Protected Area boundary changes, diversions & Tiger Reserve denotifications (reinforced by SC orders).",
+    "special_powers": "Can constitute Standing Committee (Sec. 5B) & expert sub-committees; exercises statutory veto/gatekeeping over Protected Area boundary alterations & Eco-Sensitive Zone clearances.",
+    "jurisdiction_limits_and_exclusions": "Does NOT enforce criminal wildlife seizures/investigations (WCCB/Forest Dept), regulate captive zoos (CZA), or manage CAMPA funds; WPA 1972 disputes are excluded from NGT Schedule I.",
+    "reporting_chain": "Apex advisory body under MoEFCC; status report published biennially; Standing Committee reports actions to full Board.",
+    "appellate_pathway": "NBWL/Standing Committee clearance decisions are challenged via Writ Petition before High Courts (Art. 226) or Supreme Court (Art. 32 / IA in T.N. Godavarman)—NOT before NGT (WPA 1972 is outside NGT Schedule I)."
+  },
+  "genesis": {
+    "founding_committee": "Replaced the non-statutory Indian Board for Wild Life (IBWL, set up 1952) following the 2002 Wildlife Conservation Strategy and Wild Life (Protection) Amendment Act, 2002.",
+    "landmark_cases": [
+      {"label": "Goa Foundation v. Union of India (2006 / 2014)", "text": "SC mandated Standing Committee of NBWL clearance for projects requiring EC within 10 km of National Parks/Sanctuaries pending final ESZ notifications."},
+      {"label": "Centre for Environmental Law, WWF-I v. UoI (2013)", "text": "SC directed relocation of Asiatic lions to Kuno Palpur & criticized non-convening of full NBWL, underscoring statutory conservation duties."},
+      {"label": "In Re: T.N. Godavarman Thirumulpad v. UoI (June 2022 & April 2023)", "text": "SC directed a minimum 1-km Eco-Sensitive Zone around every National Park & Sanctuary (2022) and later clarified exemptions/regulatory continuity for notified ESZs and pending NBWL clearances (2023)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Full Board vs. Standing Committee Chair Swap", "text": "Full NBWL (47 members) is chaired by the Prime Minister (Sec. 5A), whereas the Standing Committee (Sec. 5B, which clears almost all projects) is chaired by the Union Environment Minister!"},
+      {"label": "NGT Appeal Trap", "text": "NBWL clearances under WPA 1972 CANNOT be appealed before NGT because WPA 1972 is excluded from NGT Schedule I—challenges go to HC (Art. 226) or SC."},
+      {"label": "Exact Member Count & Army Chief Trap", "text": "NBWL has 47 members across Sec. 5A(1)(a)–(w) (there is NO clause (x)), and explicitly includes the Chief of Army Staff (Sec. 5A(1)(h)) and Secretaries of Defence, I&B & Expenditure!"},
+      {"label": "SBWL vs. NBWL Chair Trap", "text": "At the national level PM chairs NBWL; at the State level, the Chief Minister chairs the State Board for Wild Life (SBWL, Sec. 6)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NBWL (Sec. 5A)", "SBWL (Sec. 6)", "NTCA (Sec. 38L)"],
+      "rows": [
+        ["Chairperson", "Prime Minister (statutory)", "Chief Minister (statutory)", "Union Environment Minister (statutory)"],
+        ["Vice-Chair", "Union Environment Minister", "State Forest/Wildlife Minister", "MoS Environment (statutory)"],
+        ["Core Mandate", "Apex wildlife policy & PA clearances (Standing Comm.)", "State PA advice, Sanctuary/NP selection & state policy", "Project Tiger governance, TCP approval & reserve funding"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Boards for Wild Life (SBWL, Sec. 6 of WPA 1972), chaired by the Chief Minister of each State (or Administrator in UTs).",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "WPA 1972 (2002 & 2022 Amendments); Eco-Sensitive Zones (ESZs); NTCA (#90); CZA (#91); WCCB (#92); NGT (#88)."
+  }
+}

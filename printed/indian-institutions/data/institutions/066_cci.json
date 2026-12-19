@@ -1,0 +1,124 @@
+{
+  "id": "cci",
+  "order": 66,
+  "part": 4,
+  "name": "Competition Commission of India",
+  "acronym": "CCI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Competition Act, 2002 (Act No. 12 of 2003, assented 13 Jan 2003; Commission established Oct 2003; substantive anti-competitive & abuse provisions enforced May 2009 and combinations June 2011). Replaced the Monopolies and Restrictive Trade Practices (MRTP) Act, 1969.",
+    "key_amendments": "Competition (Amendment) Act, 2007 (created COMPAT & Director General framework); Finance Act, 2017 (merged COMPAT into NCLAT); Competition (Amendment) Act, 2023 (Act No. 9 of 2023, assented 11 Apr 2023; phased commencement across 18 May 2023, 6 Mar 2024 [Settlement & Commitment], and 10 Sept 2024 [merger rules]): introduced Deal Value Threshold (₹2,000 crore + substantial business operations in India), shortened overall combination review from 210 to 150 days (30-day prima facie view), allowed global turnover penalties under Sec. 27, added Settlement (Sec. 48A) & Commitment (Sec. 48B) frameworks, brought hub-and-spoke cartels under Sec. 3(3), added Leniency Plus, empowered CCI to appoint DG with prior Central Govt approval (Sec. 16(1)), and mandated 25% pre-deposit for NCLAT penalty appeals (Sec. 53B(2)). Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026) governs NCLAT appointments/service via NTC.",
+    "nodal_ministry": "Ministry of Corporate Affairs (MCA)",
+    "established_year": "2003 (14 October; functional enforcement 2009)",
+    "headquarters": "New Delhi; Regional Offices in Mumbai, Chennai & Kolkata",
+    "essential_summary": "India's statutory antitrust and competition market regulator eliminating practices having an appreciable adverse effect on competition (AAEC), curbing abuse of dominance, regulating mergers/combinations (incl. ₹2,000 cr digital deals), and promoting competition advocacy."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 8(1)); holds powers of general superintendence, direction, and administration (Sec. 13).",
+    "members": "Not less than 2 and not more than 6 whole-time Members appointed by the Central Government (Sec. 8(1), as amended in 2007).",
+    "eligibility_rules": "Chairperson and Members must be persons of ability, integrity and standing who have been, or are qualified to be, a Judge of a High Court, OR have special knowledge and at least 15 years of professional experience in international trade, economics, business, commerce, law, finance, accountancy, management, industry, technology, public affairs, or competition matters ('technology' added by 2023 Amendment, Sec. 8(2)).",
+    "internal_wings": "Director General (DG) investigative wing (Sec. 16(1): since 2023 Amendment, appointed by CCI with prior approval of Central Govt); Antitrust, Combination, Advocacy, Economics, Legal, and Settlement/Commitment divisions; 3 Regional Offices."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Corporate Affairs / ACC), from a panel recommended by the statutory Selection Committee (Sec. 9)",
+    "selection_committee": "Statutory Selection Committee under Sec. 9(1): (a) Chief Justice of India or nominee (Chairperson); (b) Secretary, Ministry of Corporate Affairs (Member); (c) Secretary, Ministry of Law and Justice (Member); and (d) two experts of repute with special knowledge and professional experience in international trade, economics, business, commerce, law, finance, accountancy, management, industry, technology, public affairs, or competition matters ('technology' added in 2023).",
+    "selection_short": "CJI/nominee-chaired Selection Committee (Sec. 9) → Central Govt",
+    "tenure": "5 years (Sec. 10(1))",
+    "age_limit": "65 years upper age ceiling (Sec. 10(1) proviso)",
+    "reappointment_and_post_retirement": "Chairperson and Members ARE eligible for reappointment within the 65-year age limit (Sec. 10(1)). Post-retirement (Sec. 12, as revised by 2023 Amendment): barred for 2 years from accepting employment, consultancy, or advisory roles with any enterprise that was a party to proceedings before CCI or appeared under Sec. 35, and barred from representing anyone before CCI; EXCEPTIONS apply for employment under Central/State Governments, local authorities, statutory authorities/corporations, or Government companies.",
+    "reappointment_short": "Eligible for reappointment (up to 65); 2-yr bar on CCI-party/counsel roles (Govt exempt)",
+    "resignation_to": "Central Government (written notice; remains until successor assumes office or 3 months expire or permitted earlier under Sec. 11(1))",
+    "removal_procedure": "Under Sec. 11(2), Central Govt may remove Chairperson/Member on 6 grounds: (a) adjudged insolvent; (b) engaged in other paid employment during tenure; (c) convicted of offence involving moral turpitude; (d) acquired prejudicial financial/other interest; (e) abused position so as to render continuance prejudicial to public interest; or (f) become physically or mentally incapable of acting as a Member. Under Sec. 11(3), removal on clauses (d) or (e) requires a formal inquiry and report by the Supreme Court of India on a reference made by the Central Government.",
+    "removal_short": "Central Govt (Sec. 11); Supreme Court inquiry mandatory for bias/abuse (Sec. 11(3))",
+    "funding_and_salary": "Competition Fund (Sec. 51: Central Govt grants, filing fees, interest; monetary penalties realized are credited to the Consolidated Fund of India under Sec. 47). Salaries/allowances fixed by Central Govt Rules."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Anti-Competitive Agreements (Sec. 3)",
+        "text": "Prohibits horizontal agreements (cartels, bid-rigging, price-fixing—presumed to cause AAEC, expanded in 2023 to cover non-competing hub-and-spoke facilitators) and vertical agreements (tie-in, exclusive supply/distribution, resale price maintenance) tested under rule of reason."
+      },
+      {
+        "label": "Abuse of Dominant Position (Sec. 4)",
+        "text": "Prohibits predatory pricing, unfair/discriminatory conditions, limiting production/technical development, denial of market access, and leveraging dominance across relevant markets."
+      },
+      {
+        "label": "Regulation of Combinations (Secs. 5–6 & 2023 DVT)",
+        "text": "Ex-ante merger control via asset/turnover thresholds PLUS the 2023 Deal Value Threshold (₹2,000 crore if target has substantial business operations in India). Outer deemed-approval window reduced from 210 to 150 days (30-day prima facie view; Green Channel automatic approval route for non-overlapping deals)."
+      },
+      {
+        "label": "Settlement, Commitments & Competition Advocacy",
+        "text": "2023 Amendment inserted Sec. 48A (Settlement after DG report, before final order; non-cartel) and Sec. 48B (Commitments before DG report completion) plus Leniency Plus (Sec. 46). Sec. 49 mandates competition advocacy and policy opinions (non-binding) to Central/State Governments."
+      }
+    ],
+    "power_nature": "Quasi-Judicial, Regulatory & Penal Authority (cease-and-desist, structural demerger under Sec. 28, penalties up to 10% of average 3-year global turnover—or 3x profit / 10% turnover per year for cartels—under amended Sec. 27).",
+    "special_powers": "Civil Court powers under Sec. 36(2) (summoning, discovery, commissions); DG search & seizure powers (dawn raids with Chief Metropolitan Magistrate warrant under Sec. 41(3)); suo motu inquiry power (Sec. 19(1)); extraterritorial effects doctrine (Sec. 32) over foreign acts causing AAEC in India; Leniency / Lesser Penalty & Leniency Plus.",
+    "jurisdiction_limits_and_exclusions": "Does NOT adjudicate individual consumer disputes (Consumer Commissions / CCPA) or exercise primary fact-finding over technical sectoral rules before a sectoral regulator decides jurisdictional facts (CCI v. Bharti Airtel 2018). Central Govt can exempt enterprises/agreements in public interest/security/sovereign functions (Sec. 54); IPR protection carve-out for reasonable conditions under Sec. 3(5) (does NOT shield abuse of dominance under Sec. 4).",
+    "reporting_chain": "Submits Annual Report to Central Government (MCA), laid before both Houses of Parliament (Sec. 53); accounts audited by CAG (Sec. 52).",
+    "appellate_pathway": "Orders of CCI (listed in Sec. 53A) → National Company Law Appellate Tribunal (NCLAT) within 60 days (Sec. 53B; mandatory 25% pre-deposit of penalty under 2023 Amendment Sec. 53B(2); NCLAT governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC) → Supreme Court of India within 60 days (Sec. 53T). Note: Sec. 26(1) prima facie investigation directions are administrative and NOT appealable to NCLAT (CCI v. SAIL 2010)."
+  },
+  "extra_tables": [
+    {
+      "title": "Competition (Amendment) Act, 2023 (Act 9 of 2023) — High-Yield Prelims Overhaul",
+      "headers": ["Reform Pillar", "Old 2002 / 2007 Rule", "2023 Amendment Change", "Statutory Anchor"],
+      "rows": [
+        ["Deal Value Threshold", "Asset & turnover tests only", "Combinations > ₹2,000 cr with substantial India operations require notification", "Sec. 5(d)"],
+        ["Merger Timelines", "210 days outer ceiling", "150 days outer ceiling (30 days for prima facie view)", "Secs. 6 & 31"],
+        ["Penalty Base", "Relevant turnover (Excel Crop Care 2017)", "Global turnover from all products & services", "Sec. 27 Expln."],
+        ["Settlement & Commitments", "No statutory settlement mechanism", "Commitments (pre-DG report) & Settlements (post-DG report, non-cartels)", "Secs. 48A & 48B"],
+        ["DG Appointment & NCLAT Deposit", "DG appointed by CG; discretionary deposit", "CCI appoints DG (with CG prior approval); mandatory 25% NCLAT pre-deposit", "Secs. 16(1) & 53B(2)"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "High Level Committee on Competition Policy and Law chaired by S.V.S. Raghavan (Raghavan Committee Report, 2000), recommending repeal of the MRTP Act, 1969 and shift from curbing 'size/monopoly' to preventing 'abuse/AAEC'.",
+    "landmark_cases": [
+      {
+        "label": "CCI v. Steel Authority of India Ltd. (SAIL) (2010)",
+        "text": "SC held that a CCI order under Sec. 26(1) directing a DG investigation is merely administrative/departmental, requires no prior hearing to the opposite party, and is NOT appealable to the Appellate Tribunal."
+      },
+      {
+        "label": "Excel Crop Care Ltd. v. CCI (2017)",
+        "text": "SC applied proportionality to hold that Sec. 27 penalty must be computed on 'relevant turnover' (affected product) rather than total multi-product turnover—subsequently overridden by Parliament via the 2023 Amendment inserting 'global turnover'."
+      },
+      {
+        "label": "CCI v. Bharti Airtel Ltd. (2018)",
+        "text": "SC harmonized sector-regulator and antitrust overlap, ruling that TRAI must first determine technical/telecom jurisdictional facts before CCI exercises antitrust jurisdiction over incumbent operators."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Global Turnover Override Trap",
+        "text": "Excel Crop Care (2017) capped penalties at 'relevant turnover', NOT total turnover—HOWEVER, the Competition (Amendment) Act, 2023 amended Sec. 27 to explicitly allow penalties based on GLOBAL turnover across all products and services!"
+      },
+      {
+        "label": "DG Appointment & Selection Panel Trap",
+        "text": "Under the 2023 Amendment (Sec. 16(1)), the Director General (DG) is now appointed by CCI with prior Central Govt approval (NOT unilaterally by Central Govt). Meanwhile, CCI Chair/Members are chosen by a CJI/nominee-chaired Selection Committee (Sec. 9)."
+      },
+      {
+        "label": "Settlement vs Commitment & Cartel Exclusion",
+        "text": "Commitments (Sec. 48B) come BEFORE the DG report; Settlements (Sec. 48A) come AFTER the DG report—and NEITHER is available to cartels under Sec. 3(3)!"
+      },
+      {
+        "label": "Appeals & 25% Pre-Deposit Trap",
+        "text": "COMPAT was merged into NCLAT in 2017; Sec. 53B(2) (2023 Amend) requires 25% penalty pre-deposit for NCLAT appeals, and Sec. 26(1) investigation orders cannot be appealed."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "CCI", "CCPA (Consumer)", "NCLAT"],
+      "rows": [
+        ["Enabling Act", "Competition Act, 2002 (2023 Amend.)", "Consumer Protection Act, 2019", "Companies Act, 2013 Sec. 410 (Finance Act 2017)"],
+        ["Nodal Ministry", "Ministry of Corporate Affairs (MCA)", "Ministry of Consumer Affairs", "MCA (Tribunal governance under NTC / 2026 Act)"],
+        ["Core Mandate", "Market-wide AAEC, cartels, dominance, mergers", "Unfair trade practices, misleading ads, product recalls", "Appellate Tribunal for NCLT, CCI & IBBI"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Competition law is exclusively Union domain; no State Competition Commissions; CCI maintains 3 Regional Offices).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Competition Act 2002 (2023 Amend.); Companies Act 2013; Tribunals Reforms Act 2026; NCLT/NCLAT (#121); CCPA (#76); TRAI (#67)."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "controller-general-of-accounts",
+  "order": 24,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2a",
+  "verified_by": "verifier-2a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Dept. of Expenditure, MoF); Departmentalisation of Union Accounts (Transfer of Personnel) Act, 1976 (Act No. 59 of 1976) & CAG (DPC) Amendment Act, 1976 (w.e.f. 1 Mar 1976).",
+      "sources": [
+        "https://cga.nic.in/",
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "CGA is a non-constitutional, non-statutory Executive office created in 1976."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Finance, Department of Expenditure (GoI Allocation of Business Rules, 1961); HQ Mahalekha Niyantrak Bhawan, INA, New Delhi.",
+      "sources": [
+        "https://cga.nic.in/",
+        "https://cabsec.gov.in/rules-of-business/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Principal Accounting Adviser to GoI within Dept. of Expenditure."
+    },
+    "composition_and_eligibility": {
+      "citation": "Single Executive head (Secretary-rank ICAS officer), supported by Addl./Joint CGAs, CCAs/CAs, CPAO, INGAF, and PFMS Directorate.",
+      "sources": [
+        "https://cga.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Administers Indian Civil Accounts Service (ICAS)."
+    },
+    "selection_and_appointment": {
+      "citation": "Appointments Committee of the Cabinet (ACC) / Ministry of Finance (Executive civil service posting).",
+      "sources": [
+        "https://cga.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No statutory selection panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Central Civil Service superannuation rules (60 years under FR 56; no fixed statutory tenure or post-retirement bar).",
+      "sources": [
+        "https://cga.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Standard Central Govt civil service tenure."
+    },
+    "removal_and_salary": {
+      "citation": "CCS (CCA) Rules & Constitution Art. 311 civil service protections; Secretary-level pay voted under Ministry of Finance grants (not charged on CFI).",
+      "sources": [
+        "https://cga.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive posting under MoF."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "GoI Allocation of Business Rules, 1961 (Dept. of Expenditure); Central Govt Account (Receipts & Payments) Rules; PFMS; excludes State accounts (CAG), Railways, Defence, and Posts.",
+      "sources": [
+        "https://cga.nic.in/",
+        "https://cabsec.gov.in/rules-of-business/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Art. 150 advice on form of accounts belongs constitutionally to CAG, while CGA manages Union accounting rules and PFMS."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1976 Departmentalisation of Union Accounts (Act No. 59 of 1976 & CAG DPC Amendment Act, 1976).",
+      "sources": [
+        "https://cga.nic.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive office; no landmark SC case altering constitutional status."
+    }
+  },
+  "unresolved_flags": []
+}

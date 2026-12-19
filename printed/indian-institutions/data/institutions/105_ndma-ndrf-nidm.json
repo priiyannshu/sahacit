@@ -1,0 +1,92 @@
+{
+  "id": "ndma-ndrf-nidm",
+  "order": 105,
+  "part": 5,
+  "name": "National Disaster Management Authority, NDRF & NIDM",
+  "acronym": "NDMA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Disaster Management Act, 2005 (Act No. 53 of 2005, assented 23 December 2005): NDMA (Secs. 3–7), National Executive Committee (NEC, Secs. 8–11), SDMAs (Sec. 14), DDMAs (Sec. 25), NIDM (Secs. 42–43), NDRF (Secs. 44–45), and National Disaster Response & Mitigation Funds (Secs. 46–47).",
+    "key_amendments": "Disaster Management (Amendment) Act, 2025 (Act No. 10 of 2025; assented 29 March 2025, w.e.f. 9 April 2025): (1) Granted statutory backing to National Crisis Management Committee (NCMC, Sec. 8A) & High Level Committee (HLC, Sec. 8B); (2) Inserted Sec. 41A enabling State Govts to create Urban Disaster Management Authorities (UDMAs) in State capitals & Municipal Corporation cities (excl. NCT Delhi & Chandigarh); (3) Shifted National & State Plan preparation directly to NDMA & SDMAs; (4) Mandated National & State Disaster Databases; (5) Substituted Sec. 5 for NDMA staffing/expert hiring flexibility; (6) Enabled States to constitute State Disaster Response Forces (SDRFs); (7) Clarified 'man-made causes' excludes law-and-order situations.",
+    "nodal_ministry": "Ministry of Home Affairs (MHA) — NOT MoEFCC",
+    "established_year": "2005–2006 (Act 2005; NDMA & NDRF 2006; NIDM statutory 2006 from 1995 NCDM)",
+    "headquarters": "New Delhi (NDMA Bhawan, Safdarjung Enclave; NDRF HQ New Delhi; NIDM Rohini, New Delhi + Southern Campus Vijayawada)",
+    "essential_summary": "Three-pillar statutory disaster governance architecture under MHA comprising the apex policy-and-plan authority (NDMA, chaired by PM), the specialized 16-battalion response force (NDRF), and the training/research apex (NIDM, headed by Union Home Minister), modernized by the 2025 Amendment Act."
+  },
+  "composition": {
+    "chairperson": "NDMA: Prime Minister of India (ex-officio Chairperson, Sec. 3(2)(a)); one nominated member designated Vice-Chairperson (Cabinet Minister rank). NEC (Sec. 8): Union Home Secretary (ex-officio Chair). NCMC (Sec. 8A): Cabinet Secretary (Chair). HLC (Sec. 8B): Union Home Minister (Chair). NIDM (Sec. 42): Union Home Minister (ex-officio President) & NDMA Vice-Chairperson (ex-officio Vice-President).",
+    "members": "NDMA (Sec. 3(2)): PM + up to 9 nominated members (MoS rank; Vice-Chair holds Cabinet Minister rank). NEC (Sec. 8): Union Home Secretary + Secretaries of Agriculture, Atomic Energy, Defence, Drinking Water & Sanitation, Environment, Finance (Expenditure), Health, Power, Rural Development, Science & Tech, Space, Telecom, Urban Affairs, Water Resources + Chief of Integrated Defence Staff. NDRF (Sec. 44–45): 16 specialist battalions drawn from CAPFs (BSF, CRPF, CISF, ITBP, SSB, Assam Rifles), led by DG NDRF under NDMA's general superintendence, direction & control. NIDM: Governing Body + Institute Body + Executive Director.",
+    "eligibility_rules": "NDMA members possess proven expertise in disaster management, administration, science, engineering, or public affairs; NDRF battalions draw trained CAPF personnel equipped for CBRN, flood, collapse & landslide rescue.",
+    "internal_wings": "NDMA (Policy, Mitigation, Ops & Database wings + Advisory Committee Sec. 7); NEC (implementing/coordinating arm); NCMC (Sec. 8A, serious national crises); HLC (Sec. 8B, NDRF/NDMF financial grants); NDRF (16 Battalions across India); NIDM (New Delhi & Vijayawada campuses)."
+  },
+  "lifecycle": {
+    "appointing_authority": "NDMA Members nominated by the Prime Minister (Sec. 3(2)(b)); DG NDRF & NIDM Executive Director appointed by Central Govt (MHA).",
+    "selection_committee": "Prime Minister nominates up to 9 NDMA members directly under Sec. 3(2)(b) (no multi-party statutory selection panel).",
+    "selection_short": "Prime Minister nomination (NDMA); Central Govt/MHA (NDRF/NIDM)",
+    "tenure": "NDMA Members: 5 years from assumption of office (DM Removal of Difficulties Order, 2006 S.O. 1619(E) & DM Terms of Office Rules, 2006 G.S.R. 598(E)).",
+    "age_limit": "No fixed statutory upper age limit prescribed in DM Act, 2005 or DM (Term of Office...) Rules, 2006 (G.S.R. 598(E)); NDRF/NIDM regular officials governed by Central service retirement (60 yrs).",
+    "reappointment_and_post_retirement": "Eligible for reappointment; no statutory upper age cap or post-retirement bar on government service.",
+    "reappointment_short": "Reappointment allowed; no statutory age cap or post-retirement bar",
+    "resignation_to": "Chairperson of the National Authority (in writing, Rule 5 of 2006 Rules; effective upon acceptance by Chairperson)",
+    "removal_procedure": "Under DM Terms of Office Rules, 2006 (Rule 4 disqualifications: insolvency, unsound mind, incapacity, moral turpitude, govt dismissal) & Rule 5A (inserted by G.S.R. 544(E) dated 30 July 2014), Central Government may remove any NDMA member from office at any time if it deems it expedient so to do (no statutory requirement to record reasons in writing).",
+    "removal_short": "Central Govt removal at any time if expedient (Rule 5A, 2014)",
+    "funding_and_salary": "National Disaster Response Fund (NDRF, Sec. 46) & National Disaster Mitigation Fund (NDMF, Sec. 47) — plus 15th/16th Finance Commission grants; NDMA Vice-Chair receives Cabinet Minister pay & Members receive MoS pay."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "NDMA — National Policy, Plans & Databases (Sec. 6 & 2025 Amend)", "text": "Lays down National Disaster Management Policy and directly prepares the National Disaster Management Plan (shifted from NEC to NDMA by 2025 Act); approves Ministry/Dept plans; oversees National Disaster Database; prescribes minimum relief standards & guidelines."},
+      {"label": "NDRF — Specialist Disaster & CBRN Response (Secs. 44–45)", "text": "16 specialized battalions providing specialist response to threatening disasters (cyclones, earthquakes, floods, landslides, chemical/biological/radiological/nuclear [CBRN] emergencies) under NDMA's general superintendence and DG NDRF's operational command."},
+      {"label": "NIDM — Capacity Building & Research (Sec. 42)", "text": "Develops national disaster training modules, conducts research/documentation, trains civil/police/municipal officers, and builds national disaster knowledge databases under NDMA policy guidelines."},
+      {"label": "NCMC, HLC & UDMA Ecosystem (2025 Amendments)", "text": "NCMC (Sec. 8A, Cabinet Secretary) coordinates central response for grave national crises; HLC (Sec. 8B, Home Minister) approves NDRF/NDMF financial assistance to States; States may establish UDMAs (Sec. 41A) and SDRFs."}
+    ],
+    "power_nature": "Statutory Policy-Making, Plan-Approval, Coordination & Specialist Emergency Deployment Framework.",
+    "special_powers": "NDMA exercises general superintendence, direction & control over NDRF (Sec. 44(2)); can direct Central Ministries/Depts on disaster plans (Sec. 6); DM Act Secs. 51–60 prescribe penalties for obstruction, false claims, or dereliction of duty; Act enjoys overriding effect (Sec. 72).",
+    "jurisdiction_limits_and_exclusions": "Covers natural & man-made disasters (including pandemics/CBRN), but 2025 Amendment expressly clarifies 'man-made causes' EXCLUDES law-and-order situations; UDMAs under Sec. 41A exclude NCT of Delhi and UT of Chandigarh.",
+    "reporting_chain": "NDMA chaired by PM with annual report laid before Parliament; administratively serviced by MHA (unlike routine MoEFCC agencies); NIDM reports to MHA/NDMA.",
+    "appellate_pathway": "Statutory offences tried by Magistrate Courts (cognizance on complaint by Authority/authorized officer, Sec. 60); executive actions subject to Art. 226/32 writ review."
+  },
+  "extra_tables": [
+    {
+      "title": "Disaster Governance Organs under DM Act, 2005 & 2025 Amendment (Act No. 10 of 2025)",
+      "headers": ["Body & Section", "Chair / Head", "Core Statutory Role"],
+      "rows": [
+        ["NDMA (Sec. 3)", "Prime Minister (ex-officio) + Vice-Chair", "Apex policy, National Plan (2025 Act) & NDRF superintendence"],
+        ["NEC (Sec. 8)", "Union Home Secretary", "Coordinates Central Ministries & implements NDMA guidelines"],
+        ["NCMC (Sec. 8A, 2025)", "Cabinet Secretary", "Apex crisis coordination for disasters with national ramifications"],
+        ["HLC (Sec. 8B, 2025)", "Union Home Minister", "Approves financial aid from NDRF/NDMF to States"],
+        ["NDRF (Secs. 44–45)", "DG NDRF (under NDMA control)", "16 specialist CAPF-drawn battalions for field/CBRN rescue"],
+        ["NIDM (Sec. 42)", "Union Home Minister (ex-officio President)", "National training, research & capacity-building institute"],
+        ["UDMA (Sec. 41A, 2025)", "Municipal Commissioner (State-constituted)", "Urban disaster plans for State capitals & Municipal Corp cities"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "High Powered Committee on Disaster Management (J.C. Pant Committee, 1999) + post-2001 Bhuj Earthquake & 2004 Indian Ocean Tsunami consensus enacted into DM Act, 2005 (notably, NIDM originated in 1995 as NCDM at IIPA before statutory elevation in 2005/2006).",
+    "landmark_cases": [
+      {"label": "Gaurav Kumar Bansal v. UoI (SC, 2017 & 2021 COVID-19 Ex-Gratia)", "text": "SC enforced NDMA's statutory duty under Sec. 12 to frame minimum standards of relief and ex-gratia compensation guidelines for COVID-19 fatalities."},
+      {"label": "2025 Amendment Structural Overhaul (Act 10 of 2025)", "text": "Gave statutory status to NCMC & HLC, shifted National/State Plan drafting from NEC/SEC directly to NDMA/SDMA, created National/State Disaster Databases, and added Sec. 41A UDMAs."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Home Minister vs Prime Minister Chair Trap (Classic!)", "text": "Nodal ministry is MHA, and the Union Home Minister chairs HLC (Sec. 8B) and is President of NIDM (Sec. 42)—yet NDMA is chaired by the PRIME MINISTER (Sec. 3), NEC by the Union Home Secretary (Sec. 8), and NCMC by the Cabinet Secretary (Sec. 8A)!"},
+      {"label": "2025 Plan-Drafting & UDMA Exclusion Trap", "text": "Under the 2025 Amendment Act, National/State Plans are now prepared directly by NDMA/SDMA (NOT NEC/SEC), and Sec. 41A UDMAs apply to State capitals & Municipal Corporations EXCEPT NCT of Delhi & Chandigarh!"},
+      {"label": "Law & Order Exclusion Trap (2025 Act)", "text": "The 2025 Amendment expressly clarified via an Explanation to Sec. 2(d) that 'man-made causes' under the DM Act do NOT include any law-and-order related matter or situation."}
+    ],
+    "twin_comparison": {
+      "headers": ["Tier", "Authority & Section", "Ex-Officio Chairperson"],
+      "rows": [
+        ["National", "NDMA (Sec. 3)", "Prime Minister of India"],
+        ["State", "SDMA (Sec. 14)", "Chief Minister of the State"],
+        ["District", "DDMA (Sec. 25)", "District Collector / Magistrate (Co-Chair: Zila Parishad Chair)"],
+        ["Urban (2025)", "UDMA (Sec. 41A)", "Municipal Commissioner (excl. Delhi & Chandigarh)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Disaster Management Authorities (SDMAs, chaired by CM, Sec. 14), District DMAs (DDMAs, chaired by Collector, Sec. 25), Urban DMAs (UDMAs, Sec. 41A, 2025 Act), and State Disaster Response Forces (SDRFs).",
+    "upsc_categories": ["Environment and Ecology", "Geography", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "DM Act 2005 & DM (Amendment) Act 2025 (Act 10 of 2025); Sendai Framework 2015–2030; CDRI (Coalition for Disaster Resilient Infrastructure); IMD; CWC (#99); CAPFs (#111)."
+  }
+}

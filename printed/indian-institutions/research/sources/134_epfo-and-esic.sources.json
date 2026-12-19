@@ -1,0 +1,92 @@
+{
+  "id": "epfo-and-esic",
+  "order": 134,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7a",
+  "verified_by": "verifier-7a",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Code on Social Security, 2020 (Act No. 36 of 2020), Sec. 4 (Central Board of Trustees) & Sec. 5 (ESIC), commenced 21 Nov 2025 via S.O. 5319(E) (Sec. 164(1) repealed EPF & MP Act 1952 & ESI Act 1948 while Secs. 153 & 164(2) preserved continuity); Social Security (Central) Rules, 2026 notified 8 May 2026 via G.S.R. 344(E).",
+      "sources": [
+        "https://egazette.gov.in/",
+        "https://labour.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact S.O. 5319(E) (21 Nov 2025) commencement and G.S.R. 344(E) (8 May 2026) Social Security (Central) Rules, 2026."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Labour and Employment); HQs in New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.epfindia.gov.in/",
+        "https://www.esic.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoLE nodal ministry and New Delhi HQs (distinct from PFRDA under MoF)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Code on Social Security, 2020, Sec. 4(1) & 4(3) (CBT max 43 incl. <=5 Central Govt, <=15 States, 10 Employers, 10 Employees, CPFC + Executive Committee) and Sec. 5(1), 5(3), 5(5) (ESIC incl. <=5 Central Govt, 1 rep per active State, ONE person representing all Union territories [Sec. 5(1)(e)], 10 Employers, 10 Employees, 2 Medical reps, 3 MPs [2 LS + 1 RS], DG + Standing Committee + Medical Benefit Council).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://labour.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected ESIC Sec. 5(1)(e) UT representation: statute provides ONE person appointed by Central Govt to represent all Union territories combined, NOT 1 rep per UT."
+    },
+    "selection_and_appointment": {
+      "citation": "Code on Social Security, 2020 Secs. 4–5 (Central Govt tripartite appointments + LS/RS election of 3 ESIC MPs) & Social Security (Central) Rules, 2026 (G.S.R. 344(E)).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://labour.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified tripartite appointment mechanics and May 2026 Central Rules."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Social Security (Central) Rules, 2026 (G.S.R. 344(E), 8 May 2026): 4-yr Board/Corporation member tenure (2-yr Executive/Standing Committee), capped at max 2 terms.",
+      "sources": [
+        "https://labour.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 4-yr / 2-yr / max 2 terms under May 2026 Central Rules."
+    },
+    "removal_and_salary": {
+      "citation": "Code on Social Security, 2020 Secs. 7–8 & Social Security (Central) Rules, 2026 (insolvency, moral turpitude, 3 consecutive absences, constituency loss); CAG audit & self-sustaining statutory funds.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.epfindia.gov.in/",
+        "https://www.esic.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified statutory disqualification grounds and CAG audit."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Code on Social Security, 2020 Chapters III (EPF/EPS/EDLI: >=20 staff, Rs 15,000 ceiling, Sec. 23 CGIT appeal 60+60d with fixed 25% pre-deposit u/s 23(3)), IV (ESI: >=10/>=1 haz., Rs 21,000/Rs 25,000 ceiling, Secs. 48–52 EI Court -> HC 60d), IX (Sec. 141 Social Security Fund), Sec. 127 (12% interest); 047_pfrda.json cross-check.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://labour.gov.in/",
+        "https://www.epfindia.gov.in/",
+        "https://www.esic.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Sec. 23(3) pre-deposit for CGIT appeals from legacy '25-75%' to statutory 25% under Code on Social Security, 2020 (with 60d+60d filing window)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Prof. B.P. Adarkar Report (1944); Second National Commission on Labour (2002); S.O. 5319(E) (21 Nov 2025) & G.S.R. 344(E) (8 May 2026); EPFO v. Official Liquidator (2011) & IBC Sec. 36(4)(a)(iii).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://egazette.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Adarkar Report genesis and EPF priority / IBC liquidation estate exclusion."
+    }
+  },
+  "unresolved_flags": []
+}

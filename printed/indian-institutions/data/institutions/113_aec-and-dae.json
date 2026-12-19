@@ -1,0 +1,107 @@
+{
+  "id": "aec-and-dae",
+  "order": 113,
+  "part": 6,
+  "name": "Atomic Energy Commission & Department of Atomic Energy",
+  "acronym": "AEC / DAE",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "DAE: Presidential Order dated 3 August 1954 creating Department of Atomic Energy directly under the Prime Minister (Allocation of Business Rules, 1961 under Art. 77(3)). AEC: Originally constituted Aug 1948 under DSR; formally reconstituted within DAE via Government Resolution dated 1 March 1958 (laid in Lok Sabha 24 March 1958). Currently in-force statutory nuclear framework: Atomic Energy Act, 1962 (Act No. 33 of 1962) & Civil Liability for Nuclear Damage (CLND) Act, 2010 — enacted replacement SHANTI Act, 2025 (Act No. 39 of 2025) repeals both upon Sec. 1(2) Gazette commencement (caveat: commencement & final Rules 2026 remain pending notification as of Nov 2026).",
+    "key_amendments": "1948 (first AEC); 1954 (DAE under PM); 1 Mar 1958 (AEC reconstituted with full executive & financial powers); 1962 (Atomic Energy Act); 1987 (NPCIL corporatized); 2010 (CLND Act); Dec 2025 — SHANTI Act, 2025 (Act No. 39 of 2025; assented 20 Dec 2025, gazetted 21 Dec 2025) opens civil nuclear power generation to eligible Indian companies/JVs under composite licences, retains sensitive fuel-cycle ops under sovereign control, elevates AERB (#106) to statutory status with AEC constituting AERB's Search-cum-Selection Committee (Sec. 17(4)), creates AERAC (Sec. 47) & APTEL appellate route (Sec. 49), and restructures graded liability. On 14 Aug 2026, DAE/AERB released Draft SHANTI Rules & Regulations, 2026 (consultation closed 4 Sep 2026); caveat: pending Sec. 1(2) commencement & final Rules Gazette notification as of Nov 2026, the Atomic Energy Act, 1962, CLND Act, 2010 & 1983 AERB Presidential Order remain in force.",
+    "nodal_ministry": "Department of Atomic Energy (DAE) — directly under the Prime Minister (AoB Rules, 1961)",
+    "established_year": "1948 (Aug, first AEC) | 1954 (3 Aug, DAE) | 1958 (1 Mar, reconstituted AEC)",
+    "headquarters": "Mumbai, Maharashtra (Anushakti Bhavan, Chhatrapati Shivaji Maharaj Marg)",
+    "essential_summary": "India's apex nuclear policy and executive complex directly under the Prime Minister: AEC wields full policy and financial authority over the atomic programme while DAE executes nuclear power, fuel-cycle, research, and strategic programmes—currently operating under the Atomic Energy Act, 1962 & CLND Act, 2010 pending Sec. 1(2) commencement & final Rules 2026 notification for the enacted SHANTI Act, 2025."
+  },
+  "composition": {
+    "chairperson": "Secretary to the Government of India in the Department of Atomic Energy (DAE) serves as ex-officio Chairperson of the Atomic Energy Commission (1 March 1958 Resolution).",
+    "members": "Amended 1 March 1958 Resolution (para 3(a), amended to not less than 3 and not more than 11 full-time and part-time members): Chairperson (Secy DAE), Member for Finance (ex-officio Secy to GoI in DAE in financial matters), Principal Secretary to PM, Cabinet Secretary, Foreign Secretary, National Security Advisor, Secretary (Expenditure), Director BARC (ex-officio), Scientific Secretary DAE, plus eminent scientists/experts appointed for each calendar year.",
+    "eligibility_rules": "Governed by 1 March 1958 Resolution and executive ACC appointments (senior nuclear scientists/administrators plus ex-officio apex secretaries); no separate statutory qualification statute for AEC/DAE.",
+    "internal_wings": "R&D Centres: BARC (Mumbai), IGCAR (Kalpakkam), RRCAT (Indore), VECC (Kolkata), AMD (Hyderabad), GCNEP (Haryana) | PSUs: NPCIL, BHAVINI, UCIL, IREL (India) Ltd., ECIL | Industrial Units: Heavy Water Board (HWB), Nuclear Fuel Complex (NFC), BRIT | Aided Institutions: TIFR, SINP, TMC, Homi Bhabha National Institute (HBNI), IoP, IMSc, NISER."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government / Appointments Committee of the Cabinet (ACC) headed by the Prime Minister.",
+    "selection_committee": "ACC (no statutory selection committee for AEC/DAE; note that conversely under SHANTI Act 2025 Sec. 17(4), AEC constitutes AERB's Search-cum-Selection Committee).",
+    "selection_short": "Executive appointment by ACC / PM (1958 Resolution)",
+    "tenure": "Ex-officio members hold office co-terminus with substantive posts; eminent non-official/part-time AEC members are appointed for each calendar year (renewable); Secy DAE/Chair AEC serves per ACC tenure orders.",
+    "age_limit": "No statutory upper age cap (civil-service superannuation rules apply; ACC extensions permissible in public interest).",
+    "reappointment_and_post_retirement": "Annual renewal / ACC extension permitted at Central Government discretion; no statutory bar beyond civil service conduct rules.",
+    "reappointment_short": "Calendar-year / ACC extensions permitted",
+    "resignation_to": "Prime Minister / Department of Atomic Energy.",
+    "removal_procedure": "Executive order of the Prime Minister / ACC (pleasure doctrine / service rules; no statutory inquiry threshold).",
+    "removal_short": "Executive pleasure of PM / ACC",
+    "funding_and_salary": "Voted by Parliament through DAE Demands for Grants (Consolidated Fund of India — NOT charged). Under 1958 Resolution, AEC exercises full financial powers of GoI within approved budget; Member for Finance may refer disagreements with Chair directly to PM and Finance Minister."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Atomic Energy Policy & Budgetary Governance",
+        "text": "AEC formulates national atomic energy policy, directs DAE's three-stage nuclear power programme, and approves R&D and industrial budgets under delegated powers of the 1958 Resolution."
+      },
+      {
+        "label": "Sovereign Fuel Cycle, Strategic & Research Execution",
+        "text": "DAE manages uranium exploration/mining (AMD/UCIL), heavy water (HWB), fuel fabrication (NFC), reprocessing, radioisotopes (BRIT), cancer care (TMC), and frontier research (BARC/IGCAR/RRCAT)."
+      },
+      {
+        "label": "Civil Nuclear Expansion & SHANTI Act Transition",
+        "text": "Steers the Nuclear Energy Mission (100 GW target by 2047); currently operates state nuclear generation via NPCIL/BHAVINI under the Atomic Energy Act, 1962, and transitions to regulated public/private/JV civil nuclear generation upon Sec. 1(2) commencement of SHANTI Act, 2025 (caveat: pending notification as of Nov 2026; enrichment, spent-fuel reprocessing & high-level waste stay sovereign)."
+      },
+      {
+        "label": "Constituting AERB Selection Panel (SHANTI Act Sec. 17(4))",
+        "text": "Currently oversees AERB under the 1983 Presidential Order; once SHANTI Act, 2025 Sec. 1(2) commences (pending notification), AEC constitutes the Search-cum-Selection Committee for appointing the statutory AERB's Chairperson and Members."
+      }
+    ],
+    "power_nature": "Executive Policy, Financial & Operational Complex (currently exercising delegated sovereign powers under Atomic Energy Act, 1962 & CLND Act, 2010; transitioning to SHANTI Act, 2025 upon Sec. 1(2) Gazette commencement).",
+    "special_powers": "Under 1958 Resolution, AEC exercises full executive and financial powers of the Government of India within DAE's sanctioned grant; DAE/Central Govt holds exclusive sovereign authority over prescribed substances, uranium enrichment, spent-fuel reprocessing, and strategic facilities.",
+    "jurisdiction_limits_and_exclusions": "Civilian nuclear & radiological safety regulation belongs to AERB (#106), NOT DAE/NPCIL operations; currently under 1983 Order/1962 Act (and independently as a statutory body corporate upon SHANTI Act 2025 commencement), civilian safety licensing & enforcement rest with AERB while defence/strategic installations remain outside civilian regulatory purview.",
+    "reporting_chain": "AEC & DAE report directly to the Prime Minister; DAE lays Annual Reports & Demands for Grants before Parliament.",
+    "appellate_pathway": "Currently (under 1962 Act / 1958 Resolution): executive DAE orders are subject to Art. 226 / Art. 32 Writ review. Post-SHANTI Act, 2025 Sec. 1(2) commencement (caveat: pending notification as of Nov 2026): statutory reviews go to Atomic Energy Redressal Advisory Council (AERAC, Sec. 47) → appeals against Central Govt/AERB/AERAC orders go to APTEL (Sec. 49) → Supreme Court (Sec. 52)."
+  },
+  "genesis": {
+    "founding_committee": "Dr. Homi J. Bhabha's 1948 proposal led to India's first AEC (Aug 1948) under DSR, creation of DAE (3 Aug 1954) under PM, and reconstitution of AEC (1 Mar 1958) with unprecedented executive and financial autonomy.",
+    "landmark_cases": [
+      {
+        "label": "People's Union for Civil Liberties v. Union of India (SC, 2004)",
+        "text": "Supreme Court upheld Section 18 of the Atomic Energy Act, 1962 restricting disclosure of nuclear installation safety reports for national security, balancing right to information with strategic secrecy."
+      },
+      {
+        "label": "E.A.S. Sarma & Ors. v. Union of India (SC PIL, 2026 — SHANTI Act Challenge)",
+        "text": "Public interest challenge to SHANTI Act, 2025 (Act 39 of 2025) questioning regulatory independence on the ground that Sec. 17(4) empowers the Atomic Energy Commission (AEC) to constitute AERB's Search-cum-Selection Committee."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Mumbai HQ & Direct PM Charge Trap",
+        "text": "Unlike most Central Ministries in New Delhi, DAE and AEC are headquartered in MUMBAI (Anushakti Bhavan) and report DIRECTLY to the Prime Minister—NOT to the Ministry of Power or Ministry of Science & Technology."
+      },
+      {
+        "label": "SHANTI Act, 2025 Commencement & Sovereign Core Trap",
+        "text": "SHANTI Act, 2025 (assented 20 Dec 2025) opens civil nuclear power plants to eligible Indian companies/JVs (excluding foreign-incorporated entities) and repeals the 1962 Act & CLND Act 2010 UPON Sec. 1(2) Gazette commencement (still awaiting commencement & final 2026 Rules notification as of Nov 2026), while keeping enrichment, reprocessing & high-level waste sovereign."
+      },
+      {
+        "label": "AEC Selection Role over Statutory AERB",
+        "text": "Even though SHANTI Act 2025 elevates AERB (#106) to an independent statutory body corporate, Sec. 17(4) leaves constitution of AERB's Search-cum-Selection Committee with the AEC (a point challenged in a 2026 SC PIL)."
+      },
+      {
+        "label": "AEC vs AERB Mandate Trap",
+        "text": "AEC/DAE drive policy, research (BARC), fuel cycle & power expansion; AERB (#106) handles civilian radiological/nuclear safety regulation."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "AEC & DAE (#113)", "AERB (#106)", "Space Commission & DoS (#112)"],
+      "rows": [
+        ["Legal Status", "Executive Commission (1958 Res.) & Dept. (1954) under PM", "Statutory (SHANTI Act 2025, pending Sec. 1(2) commencement; in force: 1983 Order)", "Executive Commission & Dept. (1972) under PM"],
+        ["Headquarters", "Mumbai (Anushakti Bhavan)", "Mumbai (Niyamak Bhavan)", "Bengaluru (Antariksh Bhavan)"],
+        ["Core Role", "Atomic policy, R&D (BARC), fuel cycle, NPCIL/BHAVINI", "Civilian nuclear & radiation safety licensing/inspection", "Space policy, R&D (ISRO), private NGEs (IN-SPACe), NSIL"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Atomic energy & mineral resources required for it are Union List Entry 6).",
+    "upsc_categories": ["Science and Technology", "Polity", "Environment and Ecology", "Current Affairs"],
+    "linked_acts_and_missions": "SHANTI Act, 2025 (Act 39 of 2025); Draft SHANTI Rules 2026; Atomic Energy Act 1962 & CLND Act 2010 (repealed on commencement); Nuclear Energy Mission (100 GW by 2047); AERB (#106); CERC/APTEL (#68); ISRO/DoS (#112)."
+  }
+}

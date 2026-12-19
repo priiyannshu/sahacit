@@ -1,0 +1,92 @@
+{
+  "id": "irdai",
+  "order": 46,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4a",
+  "verified_by": "verifier-4a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Insurance Regulatory and Development Authority Act, 1999 (Act 41 of 1999, assented 29 Dec 1999); Insurance Act, 1938; Insurance Laws (Amendment) Act, 2015; Insurance (Amendment) Act, 2021; Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 (Act 40 of 2025, assented 20 Dec 2025, w.e.f. 5 Feb 2026 via S.O. 490(E) dated 3 Feb 2026, keeping Sec. 25 in abeyance).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Act 40 of 2025 commenced 5 Feb 2026 (except Sec. 25 kept in abeyance): raised FDI to 100% automatic route (clarified at least one of Chairperson, MD, or CEO must be a resident Indian citizen), lowered foreign reinsurer NOF ₹5,000 cr→₹1,000 cr, raised share-transfer approval threshold 1%→5%, created Policyholders' Education & Protection Fund, and unified Sec. 5(1) age cap at 65 yrs."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Finance — Department of Financial Services); IRDA Act, 1999 Sec. 3(4) (Head Office shifted from New Delhi to Hyderabad in 2001).",
+      "sources": [
+        "https://financialservices.gov.in/",
+        "https://www.irdai.gov.in/",
+        "https://cabsec.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "DFS (MoF) nodal department; HQ in Hyderabad, Telangana."
+    },
+    "composition_and_eligibility": {
+      "citation": "IRDA Act, 1999 Sec. 4(a)–(c) & proviso, as amended by Sabka Bima Sabki Raksha Act, 2025 (Act 40 of 2025).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.irdai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "10-member Board (1 Chair + ≤5 WTM + ≤4 PTM); Act 40 of 2025 explicitly added 'information technology' to Sec. 4 professional disciplines."
+    },
+    "selection_and_appointment": {
+      "citation": "IRDA Act, 1999 Sec. 4; Financial Sector Regulatory Appointment Search Committee (FSRASC) → ACC.",
+      "sources": [
+        "https://financialservices.gov.in/",
+        "https://www.irdai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "FSRASC headed by Cabinet Secretary recommends Chair and Whole-Time Members for ACC approval."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "IRDA Act, 1999 Sec. 5(1)–(3) as substituted by Sabka Bima Sabki Raksha Act, 2025 (Act 40 of 2025); Sec. 8 (bar on future employment).",
+      "sources": [
+        "https://prsindia.org/",
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Act 40 of 2025 unified Sec. 5(1) age cap for BOTH Chair and Whole-Time Members at 65 years (raising WTMs from earlier 62 yrs), 5-yr term, eligible for reappointment; Sec. 8 imposes 2-yr bar on Govt and insurance-sector employment."
+    },
+    "removal_and_salary": {
+      "citation": "IRDA Act, 1999 Sec. 6(a)–(e) & proviso, Sec. 7(2), Sec. 16, Sec. 17, Sec. 18 & Sec. 19.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.irdai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 6 enumerated removal grounds with mandatory hearing for conflict/abuse; Sec. 7(2) protects salary against adverse variation."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "IRDA Act, 1999 Sec. 14 & Sec. 20; Insurance Act, 1938 Secs. 52A–52H & Sec. 110 (SAT appeal); IFSCA Act, 2019 Sec. 13; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.irdai.gov.in/",
+        "https://sat.gov.in/",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "45-day appeal to SAT under Insurance Act Sec. 110; IFSC insurance units governed by IFSCA."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Malhotra Committee Report (1994); Sahara India Life Insurance Co. Ltd. v. IRDAI (SAT 2018 / SC & SAT 2023).",
+      "sources": [
+        "https://www.irdai.gov.in/",
+        "https://indiankanoon.org/",
+        "https://sat.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "SC vacated SAT interim stay in 2023 to allow transfer of Sahara Life policy portfolio to SBI Life in policyholder interest."
+    }
+  },
+  "unresolved_flags": []
+}

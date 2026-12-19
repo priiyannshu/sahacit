@@ -1,0 +1,116 @@
+{
+  "id": "nmc",
+  "order": 125,
+  "part": 7,
+  "name": "National Medical Commission",
+  "acronym": "NMC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "National Medical Commission Act, 2019 (Act No. 30 of 2019, assented 8 August 2019; came into full force on 25 September 2020, repealing the Indian Medical Council Act, 1956 and dissolving the Medical Council of India [MCI]).",
+    "key_amendments": "NMC (Amendment) notifications & regulations 2023–2026: Graduate Medical Education Regulations (GMER) 2023; Post-Graduate Medical Education Regulations (PGMER) 2023; NMC earned 10-year World Federation for Medical Education (WFME) Recognition Status (Sept 2023); National Exit Test (NExT, Sec. 15) deferred beyond 2025–2026 cohorts (NEET-PG & FMGE retained temporarily); 2025–2026 Medical Institutions (Qualifications of Faculty) & Minimum Standard Requirements (MSR) updates fixed Senior Resident age limits at 45 yrs (broad specialties) / 50 yrs (non-clinical) and expanded CBME/UG-PG seat approvals.",
+    "nodal_ministry": "Ministry of Health and Family Welfare (MoHFW)",
+    "established_year": "2020 (25 September; Act 2019)",
+    "headquarters": "New Delhi (Pocket-14, Sector-8, Dwarka)",
+    "essential_summary": "India's 33-member statutory apex regulator of modern (allopathic) medical education and practice—operating through 4 specialized Autonomous Boards and a federal Medical Advisory Council—replacing the elected Medical Council of India."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government — medical professional of outstanding ability, proven administrative capacity and integrity with a postgraduate medical degree and ≥20 years experience (incl. ≥10 years as leader in medical education, Sec. 4(2)).",
+    "members": "33-member Commission (Sec. 4(1)): 1 Chairperson + 10 ex-officio Members (Sec. 4(3): 4 Autonomous Board Presidents + DGHS + DG ICMR + 1 AIIMS Director + 2 Directors rotated from PGIMER/JIPMER/TMC/NEIGRIHMS/AIIH&PH + 1 MoHFW officer ≥Additional Secretary) + 22 part-time Members (Sec. 4(4): 3 non-medical domain experts + 10 State/UT MAC nominees + 9 State Medical Council MAC nominees, rotated for 2-yr terms).",
+    "eligibility_rules": "Sec. 4(2)/(4): Chairperson must be a postgraduate medical practitioner (≥20 yrs exp / ≥10 yrs leadership); 3 part-time experts must possess special knowledge/experience in management, law, medical ethics, health research, consumer/patient rights advocacy, science & technology, or economics; 19 State/SMC part-time seats come strictly from Medical Advisory Council nominees.",
+    "internal_wings": "4 Autonomous Boards (Sec. 16–17; each with 1 President + 2 Whole-Time Members + 2 Part-Time Members = 5 members): (1) Under-Graduate Medical Education Board [UGMEB], (2) Post-Graduate Medical Education Board [PGMEB], (3) Medical Assessment and Rating Board [MARB], and (4) Ethics and Medical Registration Board [EMRB]; plus federal Medical Advisory Council [MAC] (Sec. 11)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoHFW / ACC), on recommendation of the statutory Search Committee (Sec. 5)",
+    "selection_committee": "Statutory 7-member Search Committee (Sec. 5(1)): (a) Cabinet Secretary — Chairperson; (b) 3 experts in medical education/public health/health research (≥25 yrs exp) nominated by CG; (c) 1 expert from NMC part-time members nominated by CG; (d) 1 expert in management/law/economics/S&T (≥25 yrs exp) nominated by CG; and (e) Secretary, MoHFW — Convenor & Member.",
+    "selection_short": "Cabinet Sec.-chaired 7-member Search Committee (Sec. 5) → Central Govt",
+    "tenure": "Chairperson & Autonomous Board Presidents/WTMs: NOT exceeding 4 years (Sec. 6(1) & Sec. 19). Rotational State/UT & SMC part-time members serve 2-year terms (Sec. 4(4)).",
+    "age_limit": "70 years upper age ceiling for Chairperson and Members (Sec. 6(1) proviso).",
+    "reappointment_and_post_retirement": "Chairperson and Members are STRICTLY NOT eligible for any extension or reappointment (Sec. 6(1)). Post-retirement (Sec. 6(7)): barred for 2 years after demitting office from accepting ANY employment (incl. consultant/expert) in any private medical institution whose matters they handled directly or indirectly.",
+    "reappointment_short": "4 yrs (max age 70); NO extension/reappointment; 2-yr private-college bar",
+    "resignation_to": "Central Government (written notice of not less than 3 months under Sec. 6(4))",
+    "removal_procedure": "Under Sec. 7(1), Central Govt may remove Chairperson or any Member on 6 grounds: (a) adjudged insolvent; (b) convicted of offence involving moral turpitude; (c) physical/mental incapacity; (d) unsound mind declared by competent court; (e) acquired prejudicial financial/other interest; or (f) abused position rendering continuance prejudicial to public interest. Reasonable opportunity of being heard mandatory for (e) & (f) (Sec. 7(2)). Sec. 45 empowers binding Central Govt policy directions.",
+    "removal_short": "Central Govt on Sec. 7(1)(a)–(f) grounds (hearing for conflict/abuse)",
+    "funding_and_salary": "National Medical Commission Fund (Sec. 41: Central Govt grants, MARB/EMRB fees, penalties & endowments); accounts audited by CAG (Sec. 43). Salaries/allowances fixed by Central Govt Rules (Sec. 6(2)–(3))."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "UG & PG Medical Standards & Seat Regulation (UGMEB / PGMEB / MARB)",
+        "text": "Frames competency-based UG/PG curricula, regulates minimum faculty/infrastructure standards, grants/withdraws permission for new medical colleges or seat increases (MARB, Sec. 26), and regulates fees for 50% of seats in private medical institutions & deemed universities (Sec. 10(1)(i))."
+      },
+      {
+        "label": "National Registers & Medical Ethics (EMRB, Secs. 27 & 31)",
+        "text": "Maintains the National Medical Register for licensed doctors and Community Health Providers (Sec. 32), enforces professional ethics, and hears disciplinary appeals from State Medical Councils (Sec. 30)."
+      },
+      {
+        "label": "Common Entrance & National Exit Test (NEET-UG & NExT, Secs. 14–15)",
+        "text": "Mandates uniform NEET-UG for MBBS admissions and provides for NExT (Sec. 15) as a common final-year licentiate & PG-entrance exam (NExT implementation deferred beyond 2025–2026 while NEET-PG/FMGE continue)."
+      }
+    ],
+    "power_nature": "Statutory Regulatory, Accreditation, Fee-Guideline & Quasi-Judicial Appellate Authority (MARB can levy monetary penalties & stop admissions; EMRB hears ethics appeals).",
+    "special_powers": "MARB can conduct surprise inspections, assess/rate medical colleges, impose monetary penalties, or withdraw recognition (Sec. 26); NMC approves Community Health Providers (limited primary/preventive mid-level practice up to one-third of licensed doctors, Sec. 32).",
+    "jurisdiction_limits_and_exclusions": "Governs ONLY modern scientific (allopathic) medicine — does NOT regulate Ayurveda, Yoga, Unani, Siddha & Homoeopathy (NCISM & NCH under Ministry of Ayush), Dental colleges (DCI/NDC), or Nursing (INC/NNC). Does NOT conduct NEET-UG itself (NTA conducts NEET-UG).",
+    "reporting_chain": "Submits Annual Report & CAG-audited accounts to Central Government (MoHFW), laid before Parliament (Secs. 43–44).",
+    "appellate_pathway": "Split two-tier statutory appeal structure: (1) College/seat permissions (Sec. 28): MARB order/inaction → NMC (within 15 days under Sec. 28(5)) → Central Government (MoHFW) as final statutory appellate authority within 30 days (Sec. 28(6)). (2) Medical ethics/discipline (Sec. 30): State Medical Council order → Ethics and Medical Registration Board (EMRB, Sec. 30(3)) → NMC within 60 days (Sec. 30(4))! General Autonomous Board appeals (Secs. 22/24/25) also go to NMC (60 days) and thence Central Govt (30 days). Constitutional challenges go to High Court (Art. 226)."
+  },
+  "extra_tables": [
+    {
+      "title": "NMC Architecture: Commission + 4 Autonomous Boards + MAC",
+      "headers": ["Organ (NMC Act 2019)", "Strength & Composition", "Core Role"],
+      "rows": [
+        ["Commission (Sec. 4)", "33 Members: 1 Chair + 10 ex-officio + 22 part-time", "Apex policy, 50% private fee guidelines, board appeals"],
+        ["UGMEB & PGMEB (Secs. 24–25)", "5 Members each (1 Pres + 2 WTM + 2 PTM)", "UG & PG curricula, competency & course recognition"],
+        ["MARB (Sec. 26)", "5 Members (1 Pres + 2 WTM + 2 PTM)", "New medical college permissions, seat caps, ratings, fines"],
+        ["EMRB (Sec. 27)", "5 Members (1 Pres + 2 WTM + 2 PTM)", "National Medical Register, ethics, State Council appeals"],
+        ["MAC (Sec. 11)", "NMC Chair + all State/UT nominees + SMC reps + ex-officio", "Federal consultative body advising NMC on minimum standards"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Parliamentary Standing Committee on Health & Family Welfare (92nd Report, 2016) and NITI Aayog Committee chaired by Arvind Panagariya (2016) recommended replacing the corruption-plagued Medical Council of India (MCI) with a selected 4-board NMC.",
+    "landmark_cases": [
+      {
+        "label": "Modern Dental College & Research Centre v. State of MP (5-Judge SC, 2016)",
+        "text": "Upheld central legislative competence under Entry 66 List I for uniform national medical entrance standards (NEET) over private/state colleges."
+      },
+      {
+        "label": "Christian Medical College Vellore Assoc. v. UoI (2020)",
+        "text": "SC upheld uniform NEET admissions even for minority-run medical institutions as a proportionate regulation under Art. 19(6) & Art. 30."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "33-Member Selected Commission (NOT Elected MCI!) Trap",
+        "text": "Unlike the repealed MCI (which was largely elected by doctors), NMC is a **33-member** body (1 Chair + 10 ex-officio + 22 part-time) selected via a **Cabinet Secretary-chaired Search Committee** (Sec. 5)!"
+      },
+      {
+        "label": "4-Year Term & Zero Reappointment Trap",
+        "text": "NMC Chair & Autonomous Board heads serve **4 years** (up to age **70**) and are **STRICTLY NOT eligible for reappointment or extension** (Sec. 6(1)), plus a **2-yr bar** on private medical college jobs (Sec. 6(7))!"
+      },
+      {
+        "label": "Final Statutory Appeal Goes to MoHFW (NOT a Tribunal!) Trap",
+        "text": "Appeals against Autonomous Boards go first to **NMC**, and SECOND appeal lies to the **Central Government (MoHFW)** — there is NO independent Medical Appellate Tribunal!"
+      },
+      {
+        "label": "50% Private Seat Fee Regulation & Ayush Exclusion Trap",
+        "text": "NMC frames guidelines for fees of **50% of seats** in private/deemed medical colleges (Sec. 10(1)(i)), covers ONLY modern medicine (NOT Ayush/NCISM/NCH), and NExT (Sec. 15) remains deferred beyond 2025–2026."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "NMC", "Bar Council of India (#124)", "UGC (#127)"],
+      "rows": [
+        ["Nodal Ministry & Act", "MoHFW; NMC Act, 2019", "Law & Justice; Advocates Act, 1961", "Education; UGC Act, 1956"],
+        ["Selection Model", "Cabinet Sec. Search Panel → Central Govt (Selected)", "Elected by State Bar Councils + AGI/SGI ex-officio", "Central Govt (ACC) appointment"],
+        ["Term & Reappointment", "4 yrs / 70 yrs cap; NO reappointment", "2-yr Chair/VP; 5-yr SBC cycle; re-election allowed", "5 yrs / 65 yrs (Chair)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Medical Councils (SMCs) maintain State medical registers, handle primary doctor ethics inquiries, and nominate 9 rotational part-time seats on NMC via the Medical Advisory Council.",
+    "upsc_categories": ["Polity", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "NMC Act 2019 (Act 30 of 2019); NEET-UG / NExT; National Commission for Indian System of Medicine (NCISM) Act 2020; National Commission for Homoeopathy (NCH) Act 2020; ICMR (#117); BCI (#124); UGC (#127)."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "nbwl",
+  "order": 89,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3a",
+  "verified_by": "verifier-3a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Wild Life (Protection) Act, 1972 (Act 53 of 1972), Secs. 5A, 5B & 5C (inserted by Wild Life (Protection) Amendment Act, 2002, Act 16 of 2003, w.e.f. 1 April 2003); Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, w.e.f. 1 April 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2022/The%20Wild%20Life%20(Protection)%20Amendment%20Act,%202022.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Secs. 5A–5C inserted by 2002 Amendment replacing 1952 non-statutory IBWL; NITI Aayog replaced Planning Commission in Sec. 5A(1)(d)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 5A(1)(b) & (g); Government of India (Allocation of Business) Rules, 1961 (MoEFCC).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://moef.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "MoEFCC Wildlife Division services NBWL in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 5A(1)(a)–(w) (47 members total) & Sec. 5B(1)–(2) (Standing Committee).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://indiankanoon.org/doc/183970319/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified bare act Sec. 5A(1) ends at clause (w) (Director of Wild Life Preservation, Member-Secretary), NOT (x); the 23 clauses (a)–(w) sum exactly to 47 members (1+1+3+1+5+10+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+10+1=47)."
+    },
+    "selection_and_appointment": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 5A(1)(a)–(w) & Sec. 5B(2).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706"
+      ],
+      "status": "VERIFIED",
+      "notes": "Ex-officio seats + Central Govt nominations for NGOs (5), experts (10) & States/UTs (10); 3 MPs (2 LS + 1 RS); Standing Committee members (up to 10) nominated by Vice-Chairperson."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "National Board for Wild Life Rules, 2003 (framed under WPA 1972 Sec. 5A(2)–(3)), Rule 3(2); WPA 1972 Sec. 5A(2)–(3).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://indiankanoon.org/doc/183970319/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Non-official members under Sec. 5A(1)(e), (f) & (v) hold 3-year term; MPs serve until ceasing to be MPs; no statutory age cap or re-nomination bar."
+    },
+    "removal_and_salary": {
+      "citation": "National Board for Wild Life Rules, 2003, Rule 5 (removal of non-official members with prior approval of PM/Chairperson); WPA 1972 Sec. 5A(3).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://moef.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "4 grounds under Rule 5: unsound mind, undischarged insolvent, moral turpitude conviction, or conduct unbecoming of a member (with prior approval of PM as Chairperson)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Wild Life (Protection) Act, 1972, Secs. 5B, 5C, 26A, 35 & 38W; National Green Tribunal Act, 2010, Schedule I (WPA 1972 excluded).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://www.indiacode.nic.in/handle/123456789/2129?view_type=browse"
+      ],
+      "status": "VERIFIED",
+      "notes": "WPA 1972 is excluded from NGT Schedule I, matching 088_ngt.json."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "IBWL (1952); Wildlife Conservation Strategy 2002; Goa Foundation v. UoI (W.P.(C) 460/2004); Centre for Environmental Law, WWF-I v. UoI (2013); In Re: T.N. Godavarman Thirumulpad v. UoI (3 June 2022 & 26 April 2023).",
+      "sources": [
+        "https://sci.gov.in",
+        "https://indiankanoon.org/doc/183970319/"
+      ],
+      "status": "VERIFIED",
+      "notes": "2022–2023 Godavarman ESZ orders verified alongside 2006 Goa Foundation 10-km NBWL Standing Committee clearance mandate."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,119 @@
+{
+  "id": "nclt-and-nclat",
+  "order": 121,
+  "part": 7,
+  "name": "National Company Law Tribunal & NCLAT",
+  "acronym": "NCLT / NCLAT",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Companies Act, 2013 (Act No. 18 of 2013), Chapter XXVII — Section 408 (NCLT) and Section 410 (NCLAT), both constituted on 1 June 2016 (replacing Company Law Board [CLB], BIFR & AAIFR). Both serve as the Adjudicating Authority (Sec. 60) and Appellate Authority (Sec. 61) under the Insolvency and Bankruptcy Code, 2016 (IBC).",
+    "key_amendments": "Finance Act, 2017 merged Competition Appellate Tribunal (COMPAT) into NCLAT (Competition Act Sec. 53A). Companies (Amendment) Act, 2020 removed the 11-member statutory cap on NCLAT (Sec. 410) & enabled regional benches. Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act No. 6 of 2026; assented 6 April 2026, majority provisions w.e.f. 26 May 2026) introduced Creditor-Initiated Insolvency Resolution Process (CIIRP, Secs. 58A–58K), enabled group/cross-border insolvency frameworks (awaiting separate commencement notifications), and inserted Sec. 220(7)–(8) routing appeals against IBBI Disciplinary Committee orders directly to NCLAT. Tribunals Reforms Act, 2026 (Act No. 17 of 2026; assented 13 Aug 2026, w.e.f. 25 Aug 2026) brought NCLAT (First Schedule Sl. No. 13, amending Sec. 417A) under the National Tribunals Commission (NTC) — while OMITTING NCLT from the First Schedule (leaving NCLT governed by Companies Act Secs. 408–409, 412–413 & 417).",
+    "nodal_ministry": "Ministry of Corporate Affairs (MCA) [NCLAT governance & selection also overseen by independent National Tribunals Commission (NTC) under 2026 Act]",
+    "established_year": "2016 (1 June)",
+    "headquarters": "NCLT: Principal Bench at New Delhi + 15 other Benches (16 total nationwide) | NCLAT: Principal Bench at New Delhi + Chennai Bench",
+    "essential_summary": "Paired corporate and insolvency adjudicatory bodies: NCLT acts as the court of first instance for Companies Act disputes, mergers/compromises, and corporate insolvency (IBC), while NCLAT hears appeals from NCLT, CCI, NFRA, and IBBI Disciplinary Committees."
+  },
+  "composition": {
+    "chairperson": "NCLT: 1 President (must be a person who is or has been a Judge of a High Court for at least 5 years under Sec. 409(1)) | NCLAT: 1 Chairperson (must be a person who is or has been a Judge of the Supreme Court OR Chief Justice of a High Court under Sec. 411(1)).",
+    "members": "NCLT (Sec. 408): President + such number of Judicial and Technical Members as Central Govt deems necessary (no statutory upper cap). NCLAT (Sec. 410): Chairperson + such number of Judicial and Technical Members as Central Govt deems necessary (the original cap of 11 members was omitted by Companies (Amendment) Act, 2020).",
+    "eligibility_rules": "NCLT (Sec. 409): Judicial Member = sitting/retired HC Judge, or District Judge for ≥5 yrs, or Advocate for ≥10 yrs; Technical Member = ≥15 yrs Group-A Indian Corporate Law Service/ICLS or Indian Legal Service, or ≥15 yrs practicing CA/CMA/CS, or ≥15 yrs proven expertise in law/finance/corporate affairs, or Labour Court/Industrial Tribunal Presiding Officer ≥5 yrs. NCLAT (Sec. 411): Judicial Member = sitting/retired HC Judge OR Judicial Member of NCLT for ≥5 yrs; Technical Member = ≥25 yrs special knowledge and experience in law, industrial finance, industrial management/administration, investment, accountancy, labour matters, or competition law/policy.",
+    "internal_wings": "NCLT operates 16 Benches (Principal Bench New Delhi + 15 Regional Benches: Ahmedabad, Allahabad, Amaravati, Bengaluru, Chandigarh, Chennai, Cuttack, Guwahati, Hyderabad, Indore, Jaipur, Kochi, Kolkata, Mumbai, New Delhi Regional Bench) normally sitting in 2-member division benches (1 Judicial + 1 Technical; Sec. 419). NCLAT operates Principal Bench (New Delhi) + Chennai Bench (southern states)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MCA / ACC): for NCLT under Companies Act Sec. 412; for NCLAT under Tribunals Reforms Act, 2026 (amended Sec. 417A) & NTC recommendations",
+    "selection_committee": "Asymmetric statutory split post-Aug 2026: NCLT (omitted from 2026 Act First Schedule) follows Companies Act Sec. 412 — President appointed after CJI consultation (Sec. 412(1)), Members recommended by a Selection Committee chaired by CJI or nominee + senior SC Judge/HC CJ + MCA Secretary (Convener) + Law & Justice Secretary (Sec. 412(2)). NCLAT (First Schedule Sl. No. 13, Tribunals Reforms Act, 2026) is appointed by Central Govt within 3 months on recommendation of Search-cum-Selection Committees constituted by the judiciary-led National Tribunals Commission (NTC) submitting 1 primary + 1 waitlisted candidate per vacancy.",
+    "selection_short": "NCLT: CJI-chaired Sec. 412 Panel → CG | NCLAT: NTC Search Panel (2026 Act) → CG",
+    "tenure": "5 years for both NCLT (Sec. 413(1)) and NCLAT (Tribunals Reforms Act, 2026).",
+    "age_limit": "NCLT (Sec. 413(2)): President 67 yrs | Members 65 yrs. NCLAT (Tribunals Reforms Act, 2026): Chairperson 70 yrs | Members 67 yrs (50-yr minimum floor struck down in Madras Bar Association 2025).",
+    "reappointment_and_post_retirement": "Both NCLT (Sec. 413(1): eligible for reappointment for another 5-year term) and NCLAT (Tribunals Reforms Act, 2026, subject to performance evaluation) Members/Heads are eligible for reappointment within their respective age ceilings. Post-retirement: under Companies Act Sec. 418/417A rules & NTC norms, restricted from appearing/practicing before the respective Tribunal/Appellate Tribunal.",
+    "reappointment_short": "Reappointment eligible; NCLT 67/65 vs NCLAT 70/67 age ceilings",
+    "resignation_to": "Central Government (in writing; continues up to 3 months or until successor assumes office/permitted earlier under Sec. 416)",
+    "removal_procedure": "NCLT (Companies Act Sec. 417(1)): Central Govt may remove President or any Member after consultation with CJI on 5 grounds (insolvency, moral turpitude conviction, physical/mental incapacity, prejudicial financial/other interest, abuse of position), with inquiry by a Supreme Court Judge for bias/abuse (Sec. 417(2)). NCLAT (Tribunals Reforms Act, 2026): governed by NTC complaint screening & disciplinary inquiry safeguards alongside Sec. 417 grounds.",
+    "removal_short": "CG in consultation with CJI + SC Judge inquiry (Sec. 417) / NTC oversight (NCLAT)",
+    "funding_and_salary": "Funded via MCA budgetary grants; salaries/allowances cannot be varied to disadvantage after appointment (Sec. 414; NCLAT governed by Tribunals Reforms Act, 2026 rules)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Company Law Adjudication (NCLT — Companies Act 2013)",
+        "text": "Adjudicates oppression & mismanagement petitions (Secs. 241–242), schemes of compromise, arrangement, mergers & amalgamations (Secs. 230–232), reduction of share capital, class action suits (Sec. 245), winding up, and LLP Act 2008 insolvencies."
+      },
+      {
+        "label": "Insolvency Adjudicating Authority (NCLT — IBC 2016 & 2026 Amend.)",
+        "text": "Acts as Adjudicating Authority under Sec. 60 IBC for Corporate Insolvency Resolution Process (CIRP), Pre-packaged Insolvency (MSMEs), Liquidation, and the Creditor-Initiated Insolvency Resolution Process (CIIRP) inserted by IBC (Amendment) Act, 2026 (Act 6 of 2026)."
+      },
+      {
+        "label": "Multi-Statute Appellate Jurisdiction (NCLAT)",
+        "text": "Hears statutory appeals from: (1) NCLT orders under Companies Act (Sec. 421, 45 days) and IBC (Sec. 61, 30+15 days); (2) Competition Commission of India [CCI] orders (Competition Act Sec. 53A, 60 days, mandatory 25% pre-deposit since 2023); (3) National Financial Reporting Authority [NFRA] orders (Sec. 132(5)); and (4) IBBI Disciplinary Committee orders (Sec. 220(7), 30+15 days, added by IBC Amendment Act 2026)."
+      }
+    ],
+    "power_nature": "Quasi-Judicial Statutory Tribunal & Appellate Authority (binding orders executable as Civil Court decrees under Sec. 424; power to punish for contempt under Sec. 425 on par with High Courts).",
+    "special_powers": "Civil Court powers under CPC 1908 (summoning, discovery, inspection, commissions under Sec. 424(2)) without being bound by strict CPC procedure (guided by Natural Justice); contempt jurisdiction under Contempt of Courts Act, 1971 (Sec. 425); bar of Civil Court jurisdiction (Sec. 430).",
+    "jurisdiction_limits_and_exclusions": "NCLT handles corporate/LLP insolvency—NOT individual & partnership-firm insolvency (handled by Debt Recovery Tribunals — DRT under IBC Sec. 179). NCLAT does NOT hear securities/insurance/pension appeals (SAT #122) or telecom/data-protection appeals (TDSAT #122). Under Swiss Ribbons & Essar Steel, NCLT/NCLAT cannot override the Committee of Creditors' 'commercial wisdom' beyond Sec. 30(2) statutory compliance.",
+    "reporting_chain": "Administrative ministry is MCA (NCLAT selection/performance/discipline overseen by independent NTC under 2026 Act); orders carry statutory finality subject to appeal.",
+    "appellate_pathway": "NCLT → NCLAT (45 days under Companies Act Sec. 421; 30 days + 15 days grace under IBC Sec. 61) → Supreme Court of India within 60 days on a question of law only (Companies Act Sec. 423; IBC Sec. 62: 45 days + 15 days condonable). High Courts retain constitutional Art. 226 writ review in exceptional jurisdictional-error cases despite statutory SC appeals (Embassy Property 2019; L. Chandra Kumar 1997)."
+  },
+  "extra_tables": [
+    {
+      "title": "NCLT vs. NCLAT Structural & 2026 Reform Comparison",
+      "headers": ["Dimension", "NCLT (First Instance)", "NCLAT (Appellate Tier)"],
+      "rows": [
+        ["Companies Act Anchor", "Sec. 408 (16 Benches incl. Principal Bench Delhi)", "Sec. 410 (Principal Bench Delhi + Chennai Bench)"],
+        ["Tribunals Reforms Act 2026", "OMITTED from First Schedule (stays under Secs. 412–413)", "INCLUDED at Sl. No. 13 (governed by NTC & Sec. 417A)"],
+        ["Head & Member Age Cap", "President: 67 yrs | Members: 65 yrs (5-yr term)", "Chair: 70 yrs | Members: 67 yrs (5-yr term)"],
+        ["Jurisdiction Scope", "Companies Act 2013, LLP Act 2008, IBC CIRP/CIIRP (Corporates)", "Appeals from NCLT, CCI (2017), NFRA (2018), IBBI DC (2026)"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Justice V. Balakrishna Eradi Committee (1999–2000) recommended consolidating CLB, BIFR, AAIFR, and HC winding-up powers into a single NCLT/NCLAT; enacted in Companies Act 2002 (stayed due to Union of India v. R. Gandhi 2010), re-enacted in Companies Act 2013 and operationalized 1 June 2016 alongside IBC 2016.",
+    "landmark_cases": [
+      {
+        "label": "Union of India v. R. Gandhi, President, Madras Bar Association (2010 & 2015)",
+        "text": "SC upheld Parliament's competence to create NCLT/NCLAT while striking down executive-heavy selection panels and low technical-member qualifications, mandating judicial primacy."
+      },
+      {
+        "label": "CoC of Essar Steel India Ltd. v. Satish Kumar Gupta (2019)",
+        "text": "SC held NCLT/NCLAT have limited judicial review under IBC and cannot substitute their own equity/commercial views for the Committee of Creditors' commercial wisdom."
+      },
+      {
+        "label": "Madras Bar Association v. Union of India (Nov 2025, 2025 INSC 1330)",
+        "text": "Struck down the 2021 Tribunal Reforms Act's 4-yr terms, 50-yr minimum age floor & 2-name panels and directed creating the National Tribunals Commission (enacted via Tribunals Reforms Act, 2026)."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "2026 Act Asymmetry: NCLAT Included, NCLT Omitted!",
+        "text": "Tribunals Reforms Act, 2026 (Act 17 of 2026) places **NCLAT** in its First Schedule (Sl. No. 13: NTC selection, **70/67** caps) while **OMITTING NCLT** (which remains under Companies Act Secs. 412–413 with **67/65** caps)!"
+      },
+      {
+        "label": "Four-Statute Appellate Hub Trap (NCLAT)",
+        "text": "NCLAT hears appeals not just from **NCLT**, but also from **CCI** (since Finance Act 2017), **NFRA** (Companies Act Sec. 132(5)), AND since **IBC (Amendment) Act, 2026 (Sec. 220(7))**, from **IBBI Disciplinary Committees**!"
+      },
+      {
+        "label": "NCLT vs DRT Insolvency Split Trap",
+        "text": "**NCLT** is Adjudicating Authority ONLY for companies & LLPs (Sec. 60 IBC); individual & partnership-firm insolvency goes to **Debt Recovery Tribunals (DRT)**!"
+      },
+      {
+        "label": "NCLAT 11-Member Cap Removed Trap",
+        "text": "Original Sec. 410 capped NCLAT at 11 members; the **Companies (Amendment) Act, 2020** deleted that statutory cap to clear IBC backlogs and allow the Chennai Bench."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "NCLT / NCLAT", "IBBI (#49)", "SAT (#122)"],
+      "rows": [
+        ["Core Role", "Adjudicates company law & IBC cases / hears NCLT, CCI, NFRA & IBBI appeals", "Regulates IPs, IPAs, IUs & writes IBC regulations (no case adjudication)", "Appellate tribunal for SEBI, IRDAI, PFRDA & IFSCA"],
+        ["Nodal Ministry", "Ministry of Corporate Affairs (NCLAT via NTC)", "Ministry of Corporate Affairs (MCA)", "Ministry of Finance (DEA; via NTC)"],
+        ["SC Appeal Window", "60d (Companies Act Sec. 423) / 45+15d (IBC Sec. 62)", "Via NCLAT (Sec. 220(7), 2026 Act) → SC", "60 days + 60d condonable (SEBI Act Sec. 15Z)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (No State Company Law Tribunals; NCLT operates 16 Benches nationwide and NCLAT sits at New Delhi & Chennai).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Companies Act 2013 (Secs. 408–434); IBC 2016 & IBC (Amendment) Act 2026 (Act 6 of 2026); Competition Act 2002; Tribunals Reforms Act 2026 (Act 17 of 2026); IBBI (#49); NFRA (#65); CCI (#66); SAT (#122)."
+  }
+}

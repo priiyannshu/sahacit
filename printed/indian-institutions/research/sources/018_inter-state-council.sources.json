@@ -1,0 +1,84 @@
+{
+  "id": "inter-state-council",
+  "order": 18,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1b",
+  "verified_by": "verifier-1b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part XI Ch. II Article 263; Presidential Order dated 28 May 1990 (establishing permanent Inter-State Council); Standing Committee setup (1996); May 2022 Full Council Reconstitution; 11 Nov 2024 Standing Committee Reconstitution Notification.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-263/",
+        "https://interstatecouncil.gov.in/",
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated Standing Committee reconstitution date from May 2022 to 11 November 2024 (full Council reconstituted May 2022; Standing Committee superseded on 11 Nov 2024)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Home Affairs); Inter-State Council Secretariat (ISCS, est. 1991, Vigyan Bhawan Annexe, New Delhi; also supports Zonal Councils since April 2011).",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://cabsec.gov.in/report_document/allocationbusinessrule/completeaobrules/english/1_Upload_4265.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MHA administrative control and ISCS dual secretariat role for ISC and Zonal Councils since April 2011."
+    },
+    "composition_and_eligibility": {
+      "citation": "Presidential Order 1990 (as amended; May 2022 full Council reconstitution: PM [Chair] + all State CMs + UT CMs + UT Administrators + Governors under Art. 356 + 6 Union Cabinet Ministers + 10 Permanent Invitees); Standing Committee (11 Nov 2024 reconstitution): Union Home Minister [Chair] + 5 Union Ministers + 7 CMs (13 total).",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Standing Committee size & split from erroneous '15-member (5 Union Cabinet Ministers + 9 CMs)' in May 2022 (actual May 2022 Standing Committee had 1 Chair + 4 Union Ministers + 8 CMs = 13) to current 11 Nov 2024 reconstitution: 13 total (Union Home Minister [Chair] + 5 Union Ministers + 7 Chief Ministers)."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 263; Presidential Order 1990 (ex-officio executive heads + PM-nominated Union Ministers).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-263/",
+        "https://interstatecouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed ex-officio membership + PM nomination of 6 Union Cabinet Ministers & Permanent Invitees."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Presidential Order 1990 (permanent institutional setup; periodic reconstitutions: full Council May 2022, Standing Committee Nov 2024; ex-officio membership).",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated periodic reconstitution reference to reflect May 2022 (full Council) and Nov 2024 (Standing Committee)."
+    },
+    "removal_and_salary": {
+      "citation": "Ex-officio political executives; ISCS funded under Ministry of Home Affairs budget.",
+      "sources": [
+        "https://interstatecouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified MHA budgetary funding of Secretariat and absence of separate ISC remuneration."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 263(a)–(c) (advisory inquiry/discussion/coordination); contrasted with Art. 131 (SC binding original federal jurisdiction), Art. 262 (River Water Tribunals), and Art. 279A (GST Council).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-263/",
+        "https://interstatecouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified strictly advisory/non-binding mandate under Art. 263."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Sarkaria Commission (1983–1988); Presidential Order (28 May 1990); Standing Committee (1996); Punchhi Commission (2010); 11th ISC Meeting (16 July 2016).",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sarkaria genesis, 1996 Standing Committee creation, Punchhi recommendations, and 11th meeting (July 2016)."
+    }
+  },
+  "unresolved_flags": []
+}

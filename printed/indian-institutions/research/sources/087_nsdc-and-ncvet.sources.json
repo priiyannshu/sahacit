@@ -1,0 +1,90 @@
+{
+  "id": "nsdc-and-ncvet",
+  "order": 87,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5c",
+  "verified_by": "verifier-5c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "NSDC: Companies Act, 1956 Sec. 25 / Companies Act, 2013 Sec. 8 (incorporated 31 July 2008; 49% GoI / 51% Private). NCVET: MSDE Gazette Resolution No. SD-17/113/2017-E&PW dated 5 Dec 2018 (operational 1 Aug 2020), merging NCVT and NSDA.",
+      "sources": [
+        "https://nsdcindia.org",
+        "https://ncvet.gov.in",
+        "https://msde.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed neither is statutory; NCVET merged NCVT + NSDA (NOT NSDC)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Skill Development and Entrepreneurship (MSDE); HQ New Delhi (both).",
+      "sources": [
+        "https://msde.gov.in",
+        "https://nsdcindia.org",
+        "https://ncvet.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "NSDC initially set up under MoF in 2008, later transferred to MSDE."
+    },
+    "composition_and_eligibility": {
+      "citation": "NCVET 5 Dec 2018 Resolution (min 6, max 10 members: Chair + >=2 Executive Members [<=50%] + >=2 Non-Executive Members + 1 GoI nominee); NSQC includes rotating State Mission Directors (1-yr) & CEO NSDC; NSDC Board reflects 49:51 equity.",
+      "sources": [
+        "https://ncvet.gov.in",
+        "https://msde.gov.in",
+        "https://nsdcindia.org"
+      ],
+      "status": "VERIFIED",
+      "notes": "Exact 6–10 member NCVET range and <=50% Executive Member cap verified."
+    },
+    "selection_and_appointment": {
+      "citation": "NCVET: Central Government (MSDE/ACC) via Executive Search-cum-Selection; NSDC: Board of Directors & MSDE nominations under AoA.",
+      "sources": [
+        "https://ncvet.gov.in",
+        "https://msde.gov.in",
+        "https://nsdcindia.org"
+      ],
+      "status": "VERIFIED",
+      "notes": "Non-statutory Executive & corporate appointments."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NCVET 2018 Resolution & recruitment guidelines: Executive Members/Chair 5 years or age 65 (entry cap 62 yrs; max cumulative 10 yrs as Member); NSQC State Mission Directors 1-year rotation.",
+      "sources": [
+        "https://ncvet.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Exact 5-yr / 65-yr cap and 10-yr cumulative ceiling verified from NCVET circulars."
+    },
+    "removal_and_salary": {
+      "citation": "NCVET: Central Govt (MSDE) termination conditions & MSDE grants/fees; NSDC: Companies Act 2013 & NSDF/MSDE funding.",
+      "sources": [
+        "https://ncvet.gov.in",
+        "https://msde.gov.in",
+        "https://nsdcindia.org"
+      ],
+      "status": "VERIFIED",
+      "notes": "Non-statutory governance."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NCVET: recognizes/regulates Awarding Bodies (incl. NSDC-incubated SSCs & DGT) & Assessment Agencies, NSQF & NCrF alignment; NSDC: PMKVY, SIDH, SSC incubation, NSDC International.",
+      "sources": [
+        "https://ncvet.gov.in",
+        "https://nsdcindia.org",
+        "https://msde.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Clarified NCVET regulates SSCs/Awarding Bodies while NSDC catalyzes/funds delivery."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Union Budget 2008–09 (NSDC); Sharda Prasad Committee & Oct 2018 Union Cabinet approval (NCVET); NEP 2020 & National Credit Framework (NCrF, 2023).",
+      "sources": [
+        "https://msde.gov.in",
+        "https://ncvet.gov.in",
+        "https://www.pib.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Historical genesis and NCrF integration verified."
+    }
+  },
+  "unresolved_flags": []
+}

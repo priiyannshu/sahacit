@@ -1,0 +1,100 @@
+{
+  "id": "national-ganga-council-nmcg",
+  "order": 100,
+  "part": 5,
+  "name": "National Ganga Council & National Mission for Clean Ganga",
+  "acronym": "NMCG",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "River Ganga (Rejuvenation, Protection and Management) Authorities Order, 2016 (S.O. 3187(E), dated 7 October 2016) notified under Sec. 3(1), (2) & (3) of the Environment (Protection) Act, 1986—replacing the 2009 National Ganga River Basin Authority (NGRBA) with the National Ganga Council and converting NMCG (originally registered on 12 August 2011 under the Societies Registration Act, 1860) into a Statutory Authority.",
+    "key_amendments": "Environmental Flow (E-Flow) Notification (S.O. 5195(E), 9 October 2018) mandated minimum ecological flows across the Upper Ganga; 2019 consequential amendments aligned references to the newly created Ministry of Jal Shakti; Namami Gange Programme Mission-II concluded on 31 March 2026 and received an interim extension through 31 March 2027 (FY 2026–27) pending Mission-III approvals.",
+    "nodal_ministry": "Ministry of Jal Shakti (Department of Water Resources, River Development & Ganga Rejuvenation)",
+    "established_year": "NMCG Society: 2011 (12 Aug) | Statutory 5-Tier Architecture: 2016 (7 Oct)",
+    "headquarters": "New Delhi (Major Dhyan Chand National Stadium, India Gate)",
+    "essential_summary": "5-tier statutory river-basin governance architecture under EPA 1986 and Ministry of Jal Shakti—led by the Prime Minister-chaired National Ganga Council and executed by NMCG—to ensure Aviral Dhara (continuous flow) and Nirmal Dhara (unpolluted flow) in the Ganga and its tributaries."
+  },
+  "composition": {
+    "chairperson": "Tier-wise distinct Chairs: National Ganga Council is chaired ex-officio by the Prime Minister of India (with Union Jal Shakti Minister as Vice-Chair); Empowered Task Force (ETF) is chaired by the Union Minister for Jal Shakti; NMCG Governing Council & Executive Committee are chaired by Director General, NMCG.",
+    "members": "5-Tier Institutional Architecture under the 2016 Order: (1) National Ganga Council (PM Chair + Union Jal Shakti Minister Vice-Chair + Union Ministers of EFCC, Finance, Power, MoHUA, S&T, Rural Dev, MoS Tourism, Ports/Shipping & Waterways + Vice-Chairman NITI Aayog + CMs of 5 basin States [Uttarakhand, UP, Bihar, Jharkhand, West Bengal] + Secy DoWR + DG NMCG as Member-Secretary); (2) Empowered Task Force (Union Jal Shakti Minister Chair + Central Ministries + State reps); (3) NMCG (2-tier: Governing Council + Executive Committee with DG [Addl. Secy rank], Executive Directors for Projects/Admin/Finance/Technical & JS-FA DoWR); (4) State Ganga Committees (chaired by State Chief Secretary); (5) District Ganga Committees (chaired by District Magistrate/Collector).",
+    "eligibility_rules": "Mix of constitutional/ministerial ex-officio officeholders (PM, Union Ministers, CMs, Chief Secretaries, District Magistrates) and senior civil/technical officers (DG NMCG at Additional Secretary/Secretary rank; Executive Directors).",
+    "internal_wings": "NMCG operates through a 2-tier internal management structure: (a) Governing Council (policy & supervision) and (b) Executive Committee (project appraisal & financial sanction up to ₹1,000 crore), backed by thematic wings (Projects, Technical, Finance, Administration) and State Project Management Groups (SPMGs)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (ACC appoints Director General, NMCG; ex-officio roles follow office held)",
+    "selection_committee": "Ex-officio statutory designations in 2016 Order; DG NMCG & Executive Directors appointed via Central Staffing / Appointments Committee of the Cabinet (ACC).",
+    "selection_short": "Ex-officio statutory Chairs; DG NMCG appointed via ACC",
+    "tenure": "Governed by Central Staffing / deputation tenure for DG & Executive Directors (ex-officio Council/Committee members serve co-terminus with office).",
+    "age_limit": "60 years (Central civil service superannuation for serving officers).",
+    "reappointment_and_post_retirement": "Standard Central civil service / deputation rules; no statutory post-retirement bar.",
+    "reappointment_short": "Co-terminus / Central deputation rules",
+    "resignation_to": "Central Government (Ministry of Jal Shakti)",
+    "removal_procedure": "Central Government civil service / deputation recall rules (2016 Order may be amended by Central Govt under EPA 1986).",
+    "removal_short": "Central Govt service / EPA notification rules",
+    "funding_and_salary": "Namami Gange Central Sector grants under Ministry of Jal Shakti, World Bank/multilateral loans, and the Clean Ganga Fund (charitable trust set up Jan 2015 under Indian Trusts Act, 1882)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Aviral & Nirmal Dhara Enforcement",
+        "text": "Ensures continuous ecological flow (2018 E-Flow Notification) and pollution abatement (sewage treatment, industrial effluent control, ghats, rural sanitation, afforestation, biodiversity & Arth Ganga) across River Ganga and its tributaries."
+      },
+      {
+        "label": "Regulatory & Prior-Approval Powers",
+        "text": "NMCG issues binding directions under EPA Sec. 5 to industries, urban local bodies, SGCs, and DGCs; grants prior approval for major bridges, barrages, diversions & permanent floodplain structures; regulates floodplain zoning and groundwater abstraction."
+      },
+      {
+        "label": "Project Appraisal & Grassroots Audits",
+        "text": "NMCG Executive Committee sanctions projects up to ₹1,000 crore; District Ganga Committees conduct local pollution mapping, anti-encroachment drives & Ganga safety audits."
+      }
+    ],
+    "power_nature": "Statutory Authority with Binding Regulatory, Financial Sanction & EPA Sec. 5 Enforcement Powers.",
+    "special_powers": "Power to issue binding directions (closure/prohibition/regulation of polluting units & local bodies) under EPA 1986, approve floodplain interventions, and enforce mandatory minimum E-Flows on hydropower/irrigation barrages.",
+    "jurisdiction_limits_and_exclusions": "Geographically restricted to the River Ganga and its tributaries/basin states (primarily Uttarakhand, UP, Bihar, Jharkhand, West Bengal + basin tributaries in Delhi, Haryana, HP, MP, Rajasthan, Chhattisgarh)—NOT a pan-India river authority for southern/peninsular basins.",
+    "reporting_chain": "NMCG & ETF report to National Ganga Council; administered by DoWR, RD & GR, Ministry of Jal Shakti.",
+    "appellate_pathway": "Binding directions issued under EPA Sec. 5 / 2016 Order are appealable to the National Green Tribunal (NGT) under Sec. 16(g) of the NGT Act, 2010."
+  },
+  "genesis": {
+    "founding_committee": "Ganga Action Plan (1985) -> NGRBA (2009) -> NMCG registered as Society (12 Aug 2011) -> Namami Gange launched (June 2014) -> Statutory 5-Tier 2016 Authorities Order (7 Oct 2016).",
+    "landmark_cases": [
+      {
+        "label": "M.C. Mehta v. Union of India (Ganga Pollution Cases, 1985–1988)",
+        "text": "Landmark SC series enforcing industrial tannery & municipal accountability in Kanpur/Ganga basin, establishing foundational Polluter Pays & Public Trust principles."
+      },
+      {
+        "label": "M.C. Mehta v. UoI (NGT Ganga Rejuvenation Orders, 2017)",
+        "text": "NGT delineated 100m no-development zones and strict tannery/STP compliance along Haridwar–Unnao stretch, reinforcing statutory basin enforcement."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "5-Tier Chairperson Swap Trap (High-Yield!)",
+        "text": "Each tier has a DIFFERENT Chair: National Ganga Council = Prime Minister; Empowered Task Force = Union Jal Shakti Minister; NMCG (GC & EC) = DG, NMCG; State Ganga Committee = Chief Secretary (NOT CM!); District Ganga Committee = District Magistrate."
+      },
+      {
+        "label": "Ministry of Jal Shakti vs MoEFCC Trap",
+        "text": "Constituted under MoEFCC's Environment (Protection) Act, 1986, YET administered by the MINISTRY OF JAL SHAKTI (DoWR, RD & GR)—NOT MoEFCC!"
+      },
+      {
+        "label": "Society -> Statutory Transition Trap",
+        "text": "NMCG started as a registered Society (12 Aug 2011) before being converted into a STATUTORY Authority by the 7 Oct 2016 Authorities Order."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Tier (2016 Order)", "Chairperson", "Primary Role"],
+      "rows": [
+        ["National Ganga Council (NGC)", "Prime Minister (ex-officio)", "Apex policy, superintendence & inter-state direction (replaced NGRBA)"],
+        ["Empowered Task Force (ETF)", "Union Minister for Jal Shakti", "Time-bound inter-ministerial & State action-plan monitoring"],
+        ["NMCG (Governing Council & EC)", "Director General, NMCG", "Statutory implementation arm; EC approves projects up to ₹1,000 cr"],
+        ["State / District Ganga Committees", "State Chief Secretary / District Magistrate", "State-level execution & district-level pollution/encroachment audits"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Ganga Committees (Chief Secretary-chaired) & District Ganga Committees (DM-chaired) across Ganga basin States.",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Geography", "Current Affairs"],
+    "linked_acts_and_missions": "EPA 1986; 2016 Authorities Order; 2018 E-Flow Notification; Namami Gange Programme; Clean Ganga Fund; CWC (#99); CPCB (#95); NGT (#88)."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "dgft",
+  "order": 80,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5c",
+  "verified_by": "verifier-5c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Foreign Trade (Development and Regulation) Act, 1992 (Act No. 22 of 1992), Secs. 3, 5, 6; FTDR (Amendment) Act, 2010 (Act No. 25 of 2010); Foreign Trade Policy 2023 (w.e.f. 1 April 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://www.dgft.gov.in",
+        "https://commerce.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified attached-office status under Dept of Commerce with statutory Director General office under Sec. 6 FTDR Act 1992; FTP 2023 has no fixed end date."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Allocation of Business Rules (Department of Commerce, Ministry of Commerce and Industry); DGFT HQ Vanijya Bhawan, New Delhi; 24 active Regional Authorities listed by DGFT.",
+      "sources": [
+        "https://www.dgft.gov.in",
+        "https://commerce.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected '24+ Regional Authorities' to exact 24 active Regional Authorities as enumerated on dgft.gov.in."
+    },
+    "composition_and_eligibility": {
+      "citation": "FTDR Act, 1992, Sec. 6(1) (appointment of Director General) & Sec. 13 (Adjudicating Authorities); Central Staffing Scheme / ITS & IAS cadre rules.",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://www.dgft.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Single-head attached directorate headed by DGFT (Addl./Special Secretary rank) supported by Addl./Joint/Deputy/Assistant DGFTs."
+    },
+    "selection_and_appointment": {
+      "citation": "FTDR Act, 1992, Sec. 6(1); Appointments Committee of the Cabinet / Department of Commerce posting orders.",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://www.dgft.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "No independent statutory selection panel; senior civil service posting."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "FTDR Act, 1992, Sec. 6 (no fixed statutory tenure); Central Civil Services / All India Services retirement & deputation rules.",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://www.dgft.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "60-year Central Government service retirement applies; no special statutory post-retirement bar."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Services / All India Services rules; Department of Commerce budgetary grant.",
+      "sources": [
+        "https://commerce.gov.in",
+        "https://www.dgft.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive transfer/repatriation under civil service rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "FTDR Act, 1992, Secs. 6(2)–(3) (non-delegable Secs. 3, 5, 15, 16, 19), Sec. 7 (IEC), Sec. 8, Sec. 9A (Safeguard QRs), Sec. 11 (penalties), Sec. 15 (45+30 day appeals & pre-deposit).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://www.dgft.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 6(3) non-delegable powers (Secs. 3, 5, 15, 16, 19) and Sec. 15 appeal timeline (45 days + 30 days condonation + mandatory pre-deposit unless undue hardship) directly from FTDR Act, 1992."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "FTDR Act, 1992 (replacing Imports & Exports [Control] Act, 1947); Union of India v. Agricas LLP (2020); DGFT v. Kanak Exports (2015).",
+      "sources": [
+        "https://www.indiacode.nic.in",
+        "https://www.sci.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Agricas LLP (2020) upheld Sec. 3 FTDR restrictions; Kanak Exports (2015) clarified policy nature of FTP export incentives."
+    }
+  },
+  "unresolved_flags": []
+}

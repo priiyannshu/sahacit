@@ -1,0 +1,89 @@
+{
+  "id": "ugc-and-aicte",
+  "order": 127,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7b",
+  "verified_by": "verifier-7b",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "UGC Act, 1956 (Act 3 of 1956, Secs. 3, 4, 5, 6, 12, 22–24) as amended by UGC (Amendment) Act, 1985 (Act 70 of 1985); AICTE Act, 1987 (Act 52 of 1987, Secs. 3, 4, 10, 12, 14, 21); Entry 66 List I; UGC (Promotion of Equity in HEIs) Regulations, 2026 (notified 13 Jan 2026; stayed by SC on 29 Jan 2026 under Art. 142); Viksit Bharat Shiksha Adhishthan Bill, 2025 (introduced LS 15 Dec 2025, referred to 31-member JPC 16 Dec 2025, unenacted).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ugc.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verifier-7B added exact SC stay date (29 Jan 2026 under Art. 142, distinguishing it from 13 Jan 2026 notification date) and 31-member JPC detail; confirmed VBSA Bill 2025 remains unenacted."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Education (Department of Higher Education); UGC HQ Bahadur Shah Zafar Marg, New Delhi; AICTE HQ Nelson Mandela Marg, New Delhi.",
+      "sources": [
+        "https://www.ugc.gov.in/",
+        "https://www.aicte-india.org/",
+        "https://www.education.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Education (Higher Education) and New Delhi HQs."
+    },
+    "composition_and_eligibility": {
+      "citation": "UGC Act Sec. 5(1) (1+1+10=12), Sec. 5(2) (Chairman non-govt officer), Sec. 5(3)(a)–(c) (2 Central Govt officers, >=4 Univ teachers, remainder non-official/professional quotas); AICTE Act Sec. 3(4) (51-member Council + Member-Secretary; Executive Committee Sec. 12; 4 Regional Committees Sec. 14).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ugc.gov.in/",
+        "https://www.aicte-india.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verifier-7B separated UGC Sec. 5(1) total strength from Sec. 5(3)(a)–(c) 10-member quotas and verified 51-member AICTE Council u/s 3(4)."
+    },
+    "selection_and_appointment": {
+      "citation": "UGC Act Sec. 5 & AICTE Act Sec. 3: Appointed by Central Government (Ministry of Education) via executive Search-cum-Selection Committees under recruitment rules.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ugc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed neither Act establishes a PM/LoP/CJI statutory panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "UGC Act Sec. 6(1)–(4) (Chairman 5 yrs / 65 yrs; Vice-Chairman 3 yrs / 65 yrs; other members 3 yrs; casual vacancy fresh 3-yr term; max 2 terms in any capacity u/s 6(1) second proviso excluding Sec. 5(3)(a) Govt officers); AICTE Act Sec. 4 (3 yrs non-ex-officio, 5 yrs initial; casual vacancy remainder; silent on upper age cap).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ugc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact UGC Sec. 6(1) second proviso exemption for Sec. 5(3)(a) members, Sec. 6(4) casual vacancy, and AICTE Sec. 4."
+    },
+    "removal_and_salary": {
+      "citation": "UGC Act Sec. 25 & UGC (Disqualification, Retirement and Conditions of Service of Members) Rules, 1992; AICTE Act Sec. 21 (supersession of Council) & service rules; Parliamentary grants via Ministry of Education.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ugc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed UGC 1992 Rules and AICTE Sec. 21 supersession power."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "UGC Act Secs. 3, 12, 22, 23, 24; AICTE Act Sec. 10; Entry 66 List I; exclusions for NMC (Medical) & BCI (Legal) and Bharathidasan Univ. exclusion for statutory universities.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ugc.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed UGC degree monopoly (Sec. 22), grant disbursal, and AICTE non-university approval boundaries."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Radhakrishnan Commission (1948–49); Sargent Plan (1944); Prof. Yashpal v. State of Chhattisgarh (2005) 5 SCC 420; Bharathidasan University v. AICTE (2001) 8 SCC 676; Annamalai University v. Secy. to Govt (2009); Praneeth K. v. UGC (2020).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.ugc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed all four SC landmark cases and Entry 66 List I jurisprudence."
+    }
+  },
+  "unresolved_flags": []
+}

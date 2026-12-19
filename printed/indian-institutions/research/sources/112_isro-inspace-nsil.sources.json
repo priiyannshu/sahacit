@@ -1,0 +1,88 @@
+{
+  "id": "isro-inspace-nsil",
+  "order": 112,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6b",
+  "verified_by": "verifier-6b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Art. 77(3)); Cabinet Secretariat Resolution (June 1972) establishing Space Commission & DoS (ISRO brought under DoS Sept 1972); Cabinet approval (24 June 2020) for IN-SPACe; NSIL incorporated (6 Mar 2019) under Companies Act, 2013; Indian Space Policy, 2023; Feb 2024 Space FDI Policy amendment; draft Space Activities Bill.",
+      "sources": [
+        "https://www.isro.gov.in/",
+        "https://www.inspace.gov.in/",
+        "https://www.nsilindia.co.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed executive/non-statutory basis of ISRO/DoS/Space Commission/IN-SPACe and CPSE status of NSIL."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department of Space (DoS) directly under the Prime Minister (AoB Rules, 1961); ISRO & DoS HQ: Antariksh Bhavan, Bengaluru; NSIL HQ: Bengaluru; IN-SPACe HQ: Bopal, Ahmedabad.",
+      "sources": [
+        "https://www.isro.gov.in/",
+        "https://www.inspace.gov.in/",
+        "https://www.nsilindia.co.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Bengaluru HQ for ISRO/DoS/NSIL and Ahmedabad HQ for IN-SPACe."
+    },
+    "composition_and_eligibility": {
+      "citation": "Space Commission (originally 4–7 members under 1 June 1972 Res. No. 83/1/1/72-CF; expanded to ~13 members on isro.gov.in): Secy DoS (Chair, concurrently Chairman ISRO), Principal Secy to PM, Cabinet Secy, NSA, Foreign Secy, PSA, Chair IN-SPACe, Secy Expenditure, Secy DPIIT, Member (Finance), plus eminent scientists; IN-SPACe Directorates (PD, TD, PMAD, Monitoring); NSIL Board.",
+      "sources": [
+        "https://www.isro.gov.in/",
+        "https://www.inspace.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Resolved internal contradiction: distinguished original 1972 4–7 range from current ~13-member Space Commission composition (including Secy Expenditure & Secy DPIIT per isro.gov.in)."
+    },
+    "selection_and_appointment": {
+      "citation": "Appointments Committee of the Cabinet (ACC) / Central Government executive appointment (PESB/ACC for NSIL CMD); no statutory selection committee.",
+      "sources": [
+        "https://www.isro.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive appointment process via ACC."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Fixed ACC contractual/deputation tenure (typically 2–3 years, extendable); civil service superannuation rules with ACC extension power; no statutory bar.",
+      "sources": [
+        "https://www.isro.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No statutory term or age ceiling."
+    },
+    "removal_and_salary": {
+      "citation": "Executive pleasure of PM / ACC; DoS/ISRO/IN-SPACe funded via Parliamentary Demands for Grants (CFI, votable); NSIL funded via commercial revenues as CPSE; Space Commission Member (Finance) reference power to PM & FM.",
+      "sources": [
+        "https://www.isro.gov.in/",
+        "https://www.nsilindia.co.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Votable Parliamentary grants verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Indian Space Policy, 2023 demarcating DoS (policy), ISRO (R&D & exploration), IN-SPACe (single-window NGE authorization/promotion), and NSIL (commercialization/production); Art. 226 / Art. 32 Writ review.",
+      "sources": [
+        "https://www.isro.gov.in/",
+        "https://www.inspace.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Feb 2024 FDI limits (100% components/ground, 74% satellites/data, 49% launch vehicles/spaceports) verified."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "INCOSPAR (1962 under DAE, Dr. Vikram Sarabhai) -> ISRO (15 Aug 1969) -> Space Commission & DoS (June 1972) -> Antrix (1992) -> NSIL (2019) & IN-SPACe (2020); Devas Multimedia Pvt. Ltd. v. Antrix Corp. Ltd. (SC, 2022).",
+      "sources": [
+        "https://www.isro.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Historical timeline and Devas-Antrix SC ruling verified."
+    }
+  },
+  "unresolved_flags": []
+}

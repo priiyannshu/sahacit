@@ -1,0 +1,80 @@
+{
+  "id": "directorate-of-enforcement",
+  "order": 29,
+  "part": 2,
+  "name": "Directorate of Enforcement",
+  "acronym": "ED",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Foreign Exchange Management Act, 1999 (FEMA, Sec. 36–37); Prevention of Money Laundering Act, 2002 (PMLA, Sec. 48–49); Fugitive Economic Offenders Act, 2018 (FEOA, Sec. 3–4); Central Vigilance Commission Act, 2003 (Sec. 25) for Director's appointment & tenure.",
+    "key_amendments": "Originated 1 May 1956 as Enforcement Unit (FERA 1947), renamed ED in 1957, moved to Dept of Revenue in 1960; FEMA 1999 (w.e.f. 1 Jun 2000) replaced FERA 1973; PMLA 2002 (w.e.f. 1 Jul 2005) & Finance Acts 2015–2019 (expanded proceeds-of-crime Explanation & Sec. 45/50); FEOA 2018; CVC (Amendment) Act, 2021 (permitted 1-yr tenure extensions up to 5 yrs max).",
+    "nodal_ministry": "Ministry of Finance (Department of Revenue)",
+    "established_year": "1956 (1 May — Enforcement Unit; renamed ED in 1957)",
+    "headquarters": "Pravartan Bhawan, Dr. A.P.J. Abdul Kalam Road, New Delhi",
+    "essential_summary": "Premier multi-disciplinary financial investigation & enforcement agency administering civil foreign exchange contraventions (FEMA), criminal money laundering prosecutions (PMLA), and fugitive economic offender asset confiscations (FEOA)."
+  },
+  "composition": {
+    "chairperson": "Director of Enforcement — heads the Directorate; under CVC Act Sec. 25(c), no person below the rank of Additional Secretary to Government of India is eligible.",
+    "members": "Multi-disciplinary cadre drawn on deputation from IRS (Income Tax & Customs/Indirect Taxes), IPS, IAS, and internal ED cadre officers (Special Directors, Additional Directors, Joint Directors, Deputy Directors, Assistant Directors, Enforcement Officers).",
+    "eligibility_rules": "Director: officer not below Additional Secretary to GoI (CVC Act Sec. 25(c)). Under PMLA Sec. 48–49 & FEMA Sec. 36, Central Govt appoints Special/Additional/Joint/Deputy/Assistant Directors; Officers of Customs, Excise, Police, etc. are empowered to assist under PMLA Sec. 54.",
+    "internal_wings": "Headquarters at New Delhi + 5 Regional Offices (Mumbai, Chennai, Chandigarh, Kolkata, Delhi) headed by Special Directors, plus Zonal & Sub-Zonal Offices across India, and dedicated HIU/adjudication/prosecution cells."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Department of Revenue, MoF) on recommendation of Selection Committee under CVC Act, 2003 Sec. 25.",
+    "selection_committee": "CVC Act, 2003 Sec. 25(a): Central Vigilance Commissioner (Chair) + Vigilance Commissioners + Secretary, Ministry of Home Affairs + Secretary, DoPT + Secretary, Department of Revenue (MoF).",
+    "selection_short": "CVC (Chair) + VCs + Home, DoPT & Revenue Secretaries (CVC Act Sec. 25)",
+    "tenure": "Minimum 2 years initial fixed tenure (CVC Act Sec. 25(d)); via CVC (Amendment) Act, 2021, extensible 1 year at a time in public interest up to maximum 5 years total (on Selection Committee recommendation with reasons recorded in writing).",
+    "age_limit": "Governing All-India/Central Civil Service superannuation rules apply (Fundamental Rules FR 56(d) amended in 2021 to permit extensions up to 5-year total cap).",
+    "reappointment_and_post_retirement": "Annual extensions capped at 5 years total (2+1+1+1) under 2021 Amendment; Director cannot be transferred except with previous consent of the Sec. 25 Selection Committee. No statutory blanket bar on post-retirement employment.",
+    "reappointment_short": "1-yr extensions up to 5 yrs max; transfer needs Sec. 25 panel consent",
+    "resignation_to": "Central Government (Department of Revenue, Ministry of Finance)",
+    "removal_procedure": "Executive / Central Government service rules; CVC Act Sec. 25(e) protects against arbitrary mid-tenure transfer without prior consent of the Sec. 25 Selection Committee.",
+    "removal_short": "Central Govt; transfer requires Sec. 25 Selection Committee consent",
+    "funding_and_salary": "Budgetary grant under Ministry of Finance (Department of Revenue), voted by Parliament; pay & allowances as per Central Civil Services / GoI Secretary-Additional Secretary pay matrix."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "PMLA 2002 (Criminal Law)", "text": "Investigates money laundering offences linked to Scheduled (predicate) Offences; conducts search/seizure (Sec. 17), arrest (Sec. 19), summons/statements (Sec. 50), provisional attachment of proceeds of crime (Sec. 5, 180-day confirmation by Adjudicating Authority under Sec. 8), and prosecution before Special Courts."},
+      {"label": "FEMA 1999 (Civil Law)", "text": "Investigates suspected civil contraventions of foreign exchange & overseas remittance rules (Sec. 37); Adjudicating Authorities impose monetary penalties up to 3 times the sum involved (NO power of arrest under FEMA, unlike repealed FERA)."},
+      {"label": "FEOA 2018 (Fugitive Offenders)", "text": "Files applications before Special Court (Sec. 4) to declare individuals facing arrest warrants for scheduled offences of ≥ ₹100 crore who left India to evade prosecution as Fugitive Economic Offenders and confiscate their Indian/foreign properties."},
+      {"label": "COFEPOSA 1974", "text": "Processes and sponsors proposals for preventive detention under the Conservation of Foreign Exchange and Prevention of Smuggling Activities Act, 1974 for foreign exchange violations."}
+    ],
+    "power_nature": "Investigative, Enforcement & Quasi-Civil/Criminal Prosecution (provisional attachment must be confirmed by independent PMLA Adjudicating Authority; final confiscation/conviction lies with Special Court).",
+    "special_powers": "Under PMLA Sec. 50, ED officers exercise civil court-like powers to summon persons & record admissible statements (held NOT to be 'police officers' under Art. 20(3)/Evidence Act in Vijay Madanlal, 2022); Sec. 24 creates reverse burden of proof in PMLA proceedings once foundational facts are shown; Sec. 45 imposes stringent twin bail conditions.",
+    "jurisdiction_limits_and_exclusions": "PMLA jurisdiction is parasitic on a 'Scheduled (Predicate) Offence' (Part A/B/C of Schedule)—if the predicate offence is quashed or ends in acquittal/discharge, PMLA proceedings cannot survive independently. FEMA is strictly civil (no arrest/criminal prosecution). FEOA applies only when value involved is ₹100 crore or more. Cannot directly try cases or pass final confiscation orders without Adjudicating Authority/Special Court.",
+    "reporting_chain": "Department of Revenue, Ministry of Finance; CVC exercises superintendence over ED only for corruption/integrity matters & Director's appointment/transfer under CVC Act.",
+    "appellate_pathway": "FEMA: Adjudicating Authority → Special Director (Appeals) (if AO is Asst/Dy Director) or Appellate Tribunal (SAFEMA/FEMA) → High Court (Sec. 35, within 60 days on question of law). PMLA: Adjudicating Authority (Sec. 8) → Appellate Tribunal (SAFEMA/PMLA, merged via Finance Act 2016) → High Court (Sec. 42) → SC; Special Court criminal orders → High Court. FEOA: Special Court → High Court directly within 30 days (condonable up to 90 days max under Sec. 17; NO intermediate Tribunal)."
+  },
+  "genesis": {
+    "founding_committee": "Created administratively on 1 May 1956 as 'Enforcement Unit' in Dept of Economic Affairs under FERA 1947; renamed Enforcement Directorate in 1957 and shifted to Dept of Revenue in 1960.",
+    "landmark_cases": [
+      {"label": "Vijay Madanlal Choudhary v. UoI (2022) & Review (2024–2026)", "text": "3-judge SC bench upheld PMLA Sec. 5, 17, 19, 24, 45 & 50, holding ECIR is an internal document (not FIR), ED officers are not police officers, and predicate-offence acquittal extinguishes PMLA action. Review petitions (Karti P. Chidambaram) remain pending—SC reconstituted a 3-judge bench headed by the CJI in Aug 2026 to hear challenges on ECIR supply, reverse burden, and Money Bill passage."},
+      {"label": "Dr. Jaya Thakur v. UoI (2023)", "text": "Upheld Parliament's 2021 CVC/DSPE tenure-extension amendments (up to 5 years total) as constitutionally valid, while striking down successive executive extensions given to the then-ED Director for violating prior Common Cause (2021) mandamus."},
+      {"label": "Pankaj Bansal (2023) & Arvind Kejriwal v. DoE (2024)", "text": "SC mandated furnishing written 'grounds of arrest' to the accused under PMLA Sec. 19 & Art. 22(1) and held that 'reasons to believe' recorded by ED for arrest are subject to judicial review (while referring larger Sec. 19 necessity-to-arrest questions to a larger bench)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Ministry & CVC Trap", "text": "ED is under Department of Revenue (Ministry of Finance), NOT Ministry of Home Affairs or DoPT—though CVC chairs its Director's Selection Committee under CVC Act Sec. 25."},
+      {"label": "FEMA vs PMLA Trap", "text": "FEMA (1999) is purely CIVIL (monetary penalty, no arrest); PMLA (2002) is CRIMINAL (arrest, bail twin conditions, confiscation). ED administers both."},
+      {"label": "Predicate Offence Dependency Trap", "text": "ED CANNOT launch PMLA money-laundering prosecution in a vacuum—a scheduled/predicate offence (typically investigated by Police/CBI/SEBI/SFIO) is a jurisdictional prerequisite; quashing of the predicate case collapses the PMLA case."},
+      {"label": "Tenure & ECIR Trap", "text": "ED Director's minimum tenure is 2 years, extensible 1 year at a time up to 5 years total (2021 Amendment). ECIR is NOT an FIR, though written grounds of arrest MUST be supplied upon arrest (Pankaj Bansal, 2023)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Directorate of Enforcement (ED)", "Central Bureau of Investigation (CBI)"],
+      "rows": [
+        ["Nodal Ministry", "Dept of Revenue, Ministry of Finance", "DoPT, Ministry of Personnel (Policing: MHA/States)"],
+        ["Core Statutes", "FEMA 1999, PMLA 2002, FEOA 2018", "DSPE Act 1946, Prevention of Corruption Act 1988, BNS"],
+        ["Selection Panel", "CVC (Chair) + VCs + Home, DoPT & Revenue Secys", "PM (Chair) + LoP (LS) + CJI (or SC Judge nominee)"],
+        ["Tenure Rule", "2 yrs initial + 1-yr extensions up to 5 yrs max", "2 yrs initial + 1-yr extensions up to 5 yrs max"],
+        ["State Consent", "Pan-India statutory jurisdiction (no Sec. 6 consent)", "Requires State Govt general/case consent under DSPE Sec. 6"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (central federal agency with pan-India Regional/Zonal Offices; Economic Offences Wings of State Police investigate predicate state offences).",
+    "upsc_categories": ["Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "CVC (#27); CBI (#28); FIU-IND (#58); CBDT (#59); CBIC (#60); SAFEMA Appellate Tribunal; FATF compliance."
+  }
+}

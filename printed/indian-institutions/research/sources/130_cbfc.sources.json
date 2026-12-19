@@ -1,0 +1,90 @@
+{
+  "id": "cbfc",
+  "order": 130,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7b",
+  "verified_by": "verifier-7b",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Cinematograph Act, 1952 (Act 37 of 1952, Secs. 3, 5, 5A, 5B, 5C, 6, 6AA, 6AB, 7); Tribunals Reforms Act, 2021 (abolished FCAT); Cinematograph (Amendment) Act, 2023 (Act 12 of 2023, assented 4 Aug 2023: omitted Sec. 6(1), UA 7+/13+/16+, perpetual validity u/s 5A(3), Secs. 6AA/6AB anti-piracy, Sec. 7(1)/(1A)); Jan Vishwas Act, 2023 (Act 18 of 2023, Schedule Sl. No. 11 & Sec. 3); Cinematograph (Certification) Rules, 2024 (15 Mar 2024) & Cinematograph (Adjudication of Penalty) Rules, 2024 (7 June 2024).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cbfcindia.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verifier-7B added formal statutory omission of Sec. 6(1) by Act 12 of 2023, Sec. 7(1) tampering penalty, Jan Vishwas Schedule Sl. No. 11 civil-penalty & 10% triennial fine-escalation mechanism, and Adjudication of Penalty Rules, 2024 (7 June 2024)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Information and Broadcasting (MIB); HQ Mumbai (9 Regional Offices).",
+      "sources": [
+        "https://www.cbfcindia.gov.in/",
+        "https://mib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MIB nodal ministry, Mumbai HQ, and 9 regional offices."
+    },
+    "composition_and_eligibility": {
+      "citation": "Cinematograph Act, 1952 Sec. 3(1) (Chairperson + 12 to 25 members appointed by Central Govt) & Sec. 5 (Regional Advisory Panels); Cinematograph (Certification) Rules, 2024 Rule 4 (at least 1/3rd women members on Board, preferably half / 50%).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cbfcindia.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verifier-7B added mandatory 1/3rd women representation (preferably 50%) under Rule 4 of Cinematograph (Certification) Rules, 2024."
+    },
+    "selection_and_appointment": {
+      "citation": "Cinematograph Act, 1952 Sec. 3(1): Direct executive appointment by Central Government (MIB); no independent statutory Selection Panel.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cbfcindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed direct Central Govt appointment."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Cinematograph (Certification) Rules, 2024 Rule 3: Chairperson and non-official members hold office during pleasure of Central Govt for not exceeding 3 years (continuing until successor appointed); Act/Rules silent on upper age limit & reappointment bar.",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://www.cbfcindia.gov.in/",
+        "https://mib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Rule 3 of 2024 Rules (pleasure of Central Govt, max 3 yrs)."
+    },
+    "removal_and_salary": {
+      "citation": "Cinematograph Act Sec. 3(2) & 2024 Rules Rule 3 (pleasure of Central Govt; salaried Chairperson, allowances for members; MIB budgetary grant & certification fees).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Central Govt pleasure tenure and remuneration rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Cinematograph Act Secs. 5A (perpetual U/UA+/A/S), 5B (Art. 19(2) criteria), 5C (appeals to High Court post-FCAT abolition), 6(1) (omitted by Act 12 of 2023), 6AA/6AB & 7(1)/(1A)/(1B); 2024 Adjudication Rules; excludes OTT platforms & TV serials.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cbfcindia.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated to reflect omission of Sec. 6(1) by Act 12 of 2023 and dual criminal-court / Adjudicating Officer enforcement split under Sec. 7 & 2024 Rules."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Indian Cinematograph Committee (1927–28); Patil Film Enquiry Committee (1951); Shyam Benegal Committee (2016); K.A. Abbas v. UoI (1971); S. Rangarajan v. P. Jagjivan Ram (1989); UoI v. K.M. Shankarappa (2000).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.cbfcindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed pre-censorship, heckler's veto (Rangarajan), and Sec. 6(1) separation-of-powers strike-down (Shankarappa)."
+    }
+  },
+  "unresolved_flags": []
+}

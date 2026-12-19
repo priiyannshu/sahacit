@@ -1,0 +1,87 @@
+{
+  "id": "cbic",
+  "order": 60,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4c",
+  "verified_by": "verifier-4c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Central Boards of Revenue Act, 1963 (Act 54 of 1963, Sec. 3, effective 1 Jan 1964); Finance Act, 2018 (renaming CBEC to CBIC); CGST/IGST/UTGST Acts, 2017; Customs Act, 1962; Central Excise Act, 1944; Health Security se National Security Cess Act, 2025 & Central Excise (Amendment) Act, 2025 (effective 1 Feb 2026); Tribunals Reforms Act, 2026 (Act 17 of 2026, assented 13 Aug 2026, effective 25 Aug 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cbic.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified 2018 Finance Act renaming from CBEC to CBIC, 1 Feb 2026 HSNS Cess / Central Excise transition on tobacco/pan masala (aligned with 017_gst-council.json), 24 Sep 2025 GSTAT launch, and Tribunals Reforms Act, 2026 coverage of CESTAT (added 13 Aug 2026 assent & 25 Aug 2026 commencement dates)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Central Boards of Revenue Act, 1963; GoI (Allocation of Business) Rules, 1961 (Ministry of Finance, Department of Revenue); North Block, New Delhi.",
+      "sources": [
+        "https://dor.gov.in/",
+        "https://www.cbic.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Dept of Revenue (MoF) nodal control and North Block HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Central Boards of Revenue Act, 1963 Sec. 3(2) (max 7 persons: 1 Chairperson + up to 6 Members); CBEC/CBIC (Chairman and Members) Recruitment Rules, 2017 (Note 2: 6-month residual service); IRS (Customs & Indirect Taxes) Apex Scale Level 17 (Special Secretary rank).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cbic.gov.in/",
+        "https://dor.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified max 7 statutory cap, DRI, DGGI, CBN (Gwalior), NACIN wings, and CBIC Chairperson's permanent non-voting invitee role on GST Council. Added exact Note 2 residual-service rule under the 2017 Recruitment Rules (minimum 6 months' residual service on date of vacancy, relaxable by Govt for Chairperson if no Member qualifies)."
+    },
+    "selection_and_appointment": {
+      "citation": "CBEC/CBIC Recruitment Rules, 2017 (Art. 309 proviso); Department of Revenue empanelment approved by ACC.",
+      "sources": [
+        "https://dor.gov.in/",
+        "https://www.cbic.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Appointed by Central Govt (ACC) from eligible senior IRS-C&IT officers."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Fundamental Rules (superannuation at 60 years) & ACC appointment/extension orders.",
+      "sources": [
+        "https://dor.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Standard CCS superannuation and ACC extension rules."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Services (CCA) Rules; Constitution Art. 311; Dept of Revenue budgetary grant & Level 17 Apex Scale pay.",
+      "sources": [
+        "https://dor.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Standard CCS/Art. 311 service safeguards."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "CGST Act, 2017 Secs. 109–110 (GSTAT launched 24 Sep 2025); Customs Act, 1962 Sec. 129 & Tribunals Reforms Act, 2026 First Schedule (CESTAT, 5-yr term, 70/67 age caps); NDPS Act, 1985 (CBN vs MHA's NCB).",
+      "sources": [
+        "https://gstat.gov.in/",
+        "https://cestat.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://www.cbic.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified dual GSTAT vs CESTAT appellate split, GST Council non-voting invitee distinction, SGST/State alcohol excise exclusions, and CBN vs NCB distinction."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Central Boards of Revenue Act, 1963; Finance Act, 2018; Canon India Pvt. Ltd. v. Commissioner of Customs (2021 & 7 Nov 2024 SC Review); Radhika Agarwal v. Union of India (2025).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.cbic.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Nov 2024 Canon India review upholding DRI proper-officer status and 2025 Radhika Agarwal SC safeguards on Customs/CGST arrests."
+    }
+  },
+  "unresolved_flags": []
+}

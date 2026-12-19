@@ -1,0 +1,99 @@
+{
+  "id": "panchayati-raj-and-pesa",
+  "order": 13,
+  "part": 1,
+  "name": "Panchayati Raj Institutions, SEC, SFC & PESA Framework",
+  "acronym": "PRIs",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional / Statutory",
+    "basis": "Part IX (Articles 243–243O) & Eleventh Schedule (29 functional items, Art. 243G) inserted by 73rd Constitutional Amendment Act, 1992 (w.e.f. 24 April 1993); extended to Fifth Schedule Areas via PESA Act, 1996 (Act No. 40 of 1996, w.e.f. 24 December 1996).",
+    "key_amendments": "73rd Amend. Act, 1992 (constitutionalized 3-tier PRIs, Gram Sabha, SEC [Art. 243K], SFC [Art. 243I]); PESA Act, 1996 (extended Part IX with tribal safeguards to 10 Fifth Schedule States); 83rd Amend. Act, 2000 (exempted Arunachal Pradesh from SC seat reservation in Panchayats due to negligible SC population — Art. 243M(3A)); 2022–2026 PESA Rules drive (9 of 10 States have notified State PESA Rules incl. MP [2022] and Jharkhand [PESA Rules 2025 notified 2 Jan 2026], leaving Odisha at draft stage); 16th Finance Commission (2026–31) Rural Local Body grants framework.",
+    "nodal_ministry": "Ministry of Panchayati Raj (Union policy & PESA); State Panchayati Raj Departments ('Local Government' is List II Entry 5)",
+    "established_year": "1959 (2 Oct, Nagaur, Rajasthan — statutory debut); 1993 (24 Apr — constitutional commencement, National Panchayati Raj Day); 1996 (24 Dec — PESA)",
+    "headquarters": "Decentralized across States/UTs (Union Ministry HQ: Krishi Bhavan / Jeevan Bharati, New Delhi)",
+    "essential_summary": "Three-tier constitutional rural local self-government anchored by the Gram Sabha, financed via State Finance Commissions (Art. 243I), polled independently by State Election Commissions (Art. 243K), and adapted for tribal self-rule under PESA 1996."
+  },
+  "composition": {
+    "chairperson": "Gram Panchayat Sarpanch/Pradhan: elected directly or indirectly as prescribed by State Legislature. Intermediate & District Panchayat Chairpersons: MANDATORILY elected INDIRECTLY by and from amongst the elected members thereof (Art. 243C(5)(b)).",
+    "members": "3 tiers (Art. 243B): Village (Gram Panchayat), Intermediate (Panchayat Samiti / Block / Taluk — OPTIONAL if State population <= 20 lakh), and District (Zilla Parishad). ALL seats at every level filled by DIRECT election (Art. 243C(2)). Reservations (Art. 243D): SC/ST proportional to population + >=1/3rd total seats & >=1/3rd chairperson offices reserved for Women (incl. SC/ST women); OBC reservation is VOLUNTARY (subject to SC Triple Test). PESA Sec. 4(g): >=50% seats & ALL Chairperson offices at all levels in Scheduled Areas reserved for STs.",
+    "eligibility_rules": "Minimum age 21 years (Art. 243F(1)(a) — NOT 25 years!); must not be disqualified under any State Legislature election law or State Panchayat law (questions on disqualification referred to such authority as State Legislature provides, Art. 243F(2)).",
+    "internal_wings": "Gram Sabha (Art. 243A — permanent assembly of all registered voters in village electoral roll); State Election Commission (single-member State Election Commissioner, Art. 243K); State Finance Commission (constituted every 5 years by Governor, Art. 243I — composition & qualifications determined by State Legislature); District Planning Committee (Art. 243ZD consolidates Panchayat + Municipal plans)."
+  },
+  "lifecycle": {
+    "appointing_authority": "PRI Members: Directly elected by territorial constituency voters; Intermediate/District Chairs: Indirectly elected by elected members. State Election Commissioner (SEC) & State Finance Commission (SFC): Appointed by Governor of the State.",
+    "selection_committee": "PRIs: Direct adult suffrage (18+) conducted by SEC. SEC & SFC: Governor (conditions/tenure of SEC via State law/Governor rules; composition/qualifications of SFC via State Legislature law).",
+    "selection_short": "PRIs: Direct Vote (SEC) | SEC/SFC: Governor",
+    "tenure": "PRIs: 5 years from first meeting (Art. 243E); if dissolved early, fresh polls within 6 months — reconstituted Panchayat serves ONLY the REMAINDER term (unless remainder < 6 months, no election required). SEC/SFC: State law/rules (SFC constituted every 5 years).",
+    "age_limit": "PRI Candidates: Min 21 yrs (no constitutional upper age cap); SEC/SFC: Governed by respective State laws/rules.",
+    "reappointment_and_post_retirement": "PRI members: Unlimited re-election permitted. SEC/SFC: Governed by State Legislature enactments (no uniform constitutional bar).",
+    "reappointment_short": "PRIs: Unlimited re-election | SEC/SFC: As per State law",
+    "resignation_to": "PRI officeholders resign per State Panchayati Raj Act; SEC submits resignation to Governor.",
+    "removal_procedure": "PRI members/chairs: Removal/no-confidence as per State law. State Election Commissioner (Art. 243K(2) proviso): Removed ONLY in like manner and on the like grounds as a Judge of a High Court (Parliamentary special majority!), and conditions cannot be varied to disadvantage post-appointment.",
+    "removal_short": "PRIs: State law | SEC: Like a High Court Judge",
+    "funding_and_salary": "Grants-in-aid from State Consolidated Fund (Art. 243I/243H), assigned/collected local taxes/tolls/fees (if authorized by State Legislature), and Union Finance Commission tied/untied RLB grants (16th FC 2026–31: Rs. 4,35,236 crore for Rural Local Bodies). SEC staff provided by Governor upon SEC request (Art. 243K(3))."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Economic Development & Social Justice (Art. 243G)", "text": "Prepares and implements plans across 29 subjects in the Eleventh Schedule (agriculture, minor irrigation, social forestry, drinking water, rural housing, primary education, health, PDS, poverty alleviation) to the extent devolved by State Legislature."},
+      {"label": "Independent Local Elections (SEC, Art. 243K)", "text": "Superintendence, direction, and control of electoral rolls and conduct of ALL Panchayat elections (and Municipal polls under Art. 243ZA) — wholly independent of Election Commission of India."},
+      {"label": "Fiscal Devolution Review (SFC, Art. 243I)", "text": "Reviews financial position of Panchayats every 5 years and recommends tax-sharing principles, assignments, grants-in-aid from State Consolidated Fund, and fiscal measures; Governor lays SFC report + Action Taken Memorandum before State Legislature."},
+      {"label": "PESA Tribal Self-Rule (1996 Act)", "text": "Empowers Gram Sabhas in Fifth Schedule Areas across 10 States to approve development plans, certify fund utilization, manage minor water bodies, own Minor Forest Produce (MFP), regulate intoxicants/village markets/money-lending, prevent land alienation, and be mandatorily consulted before land acquisition/rehabilitation."}
+    ],
+    "power_nature": "Constitutional Self-Government Units (devolution extent is State-discretionary under Art. 243G); SEC enjoys autonomous constitutional electoral authority; SFC is recommendatory.",
+    "special_powers": "Under PESA Sec. 4(d)–(m), Gram Sabha enjoys mandatory consent/consultation and community-resource governance safeguards that higher Panchayat tiers CANNOT usurp (Sec. 4(n)); Governor must ensure State laws conform to PESA customary traditions.",
+    "jurisdiction_limits_and_exclusions": "Art. 243M EXCLUDES Part IX from: (1) Fifth Schedule Areas (extended only via PESA 1996) & Sixth Schedule Tribal Areas; (2) States of Nagaland, Meghalaya, and Mizoram; (3) Hill Areas of Manipur having District Councils; (4) District-level Panchayats in Hill Areas of Darjeeling District (West Bengal) having Darjeeling Gorkha Hill Council. Art. 243O bars court interference in delimitation/seat allotment & election matters except via election petition.",
+    "reporting_chain": "Panchayat accounts audited per State law (Art. 243J); SFC submits report to Governor (laid before State Legislature); Gram Sabha oversees village-level utilization certificates.",
+    "appellate_pathway": "Panchayat election disputes challenged ONLY via Election Petition before authority/tribunal prescribed by State law (Art. 243O(b)); constitutional/statutory challenges via High Court (Art. 226) → Supreme Court."
+  },
+  "extra_tables": [
+    {
+      "title": "73rd Amendment (Part IX): Mandatory vs. Voluntary Provisions",
+      "headers": ["Dimension", "Mandatory (Binding on All Covered States)", "Voluntary (Left to State Legislature Discretion)"],
+      "rows": [
+        ["Institutional Architecture", "Gram Sabha (Art. 243A); 3-tier PRIs (Intermediate optional if pop. <=20 lakh, Art. 243B); 5-yr term & 6-month re-election on dissolution (Art. 243E).", "Manner of electing Village Panchayat Chairperson (direct or indirect); representation of MPs/MLAs in Intermediate/District Panchayats."],
+        ["Elections & Age", "Direct elections to all seats at all 3 levels; indirect election of Intermediate & District Chairs (Art. 243C); min age 21 yrs (Art. 243F); independent SEC (Art. 243K).", "Specific disqualification rules beyond State Assembly eligibility; specific tribunal/authority for election petitions (Art. 243O)."],
+        ["Reservations", "SC/ST seats in proportion to population + >=1/3rd seats & Chair offices for Women (Art. 243D) [Arunachal exempt from SC quota via 83rd Amend.].", "OBC reservation in seats/Chair offices (subject to SC Triple Test); raising women's quota above 1/3rd (e.g., 50% in several States)."],
+        ["Finance & Devolution", "Constitution of State Finance Commission (SFC) every 5 years (Art. 243I); audit provisions (Art. 243J).", "Actual devolution of 29 Eleventh Schedule functions (Art. 243G); power to levy/collect/appropriate taxes, tolls & fees (Art. 243H)."]
+      ]
+    },
+    {
+      "title": "PESA Act, 1996 (Sec. 4) — Scope, 10 States & Gram Sabha Safeguards",
+      "headers": ["Feature", "Constitutional / Statutory Rule", "High-Yield Prelims Trap"],
+      "rows": [
+        ["10 Fifth Schedule States", "AP, Chhattisgarh, Gujarat, HP, Jharkhand, MP, Maharashtra, Odisha, Rajasthan, Telangana.", "Does NOT apply to Sixth Schedule States (Assam, Meghalaya, Tripura, Mizoram) or Manipur/Nagaland."],
+        ["Reservation (Sec. 4(g))", "ST reservation >=50% of seats at every Panchayat level + 100% of Chairperson offices reserved for STs.", "Applies only in PESA Scheduled Areas; general Art. 243D uses population proportion."],
+        ["Resource & Consent Rights", "Ownership of Minor Forest Produce (MFP); mandatory consultation before land acquisition & R&R; control over minor water bodies, intoxicants, markets, money-lending.", "PESA requires 'mandatory consultation' for land acquisition (distinct from Forest Rights Act 2006 / LARR 2013 consent clauses)."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Balwant Rai Mehta Committee (1957 — 3-tier PRIs); Ashok Mehta Committee (1977 — 2-tier); G.V.K. Rao Committee (1985); L.M. Singhvi Committee (1986 — recommended constitutional status); P.K. Thungon (1988) & Gadgil (1988); Dileep Singh Bhuria Committee (1995 — basis for PESA 1996).",
+    "landmark_cases": [
+      {"label": "K. Krishna Murthy v. UoI (2010) & Vikas Kishanrao Gawali (2021)", "text": "SC held OBC reservation in local bodies under Art. 243D(6)/243T(6) is enabling, capped total SC+ST+OBC quota at 50%, and mandated the 'Triple Test' (dedicated empirical commission, local-body-wise proportion, <=50% ceiling)."},
+      {"label": "Kishansingh Tomar v. Municipal Corp. of Ahmedabad (2006)", "text": "Held Art. 243E/243U 5-year election cycle is mandatory; State Governments cannot delay local elections under pretext of ward delimitation or financial difficulty."},
+      {"label": "Orissa Mining Corp. v. MoEF (Niyamgiri, 2013)", "text": "Upheld Gram Sabha's religious, cultural, and customary resource-protection authority under PESA and the Forest Rights Act, 2006."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "21 Years vs 25 Years Age Trap", "text": "Minimum age to contest Panchayat (and Municipal) elections is 21 years (Art. 243F/243V) — NOT 25 years (Lok Sabha/Vidhan Sabha) or 18 years (voter age)."},
+      {"label": "Remainder Term Trap (Art. 243E)", "text": "A Panchayat reconstituted after premature dissolution serves ONLY for the REMAINDER of the original 5-year term (NOT a fresh full 5-year term!)."},
+      {"label": "ECI vs SEC Independence Trap", "text": "State Election Commissioner (Art. 243K) conducts Panchayat & Municipal elections and is wholly independent of ECI; removed ONLY like a High Court Judge (NOT at Governor's pleasure!)."},
+      {"label": "106th Amendment Women's Quota Trap", "text": "Nari Shakti Vandan Adhiniyam (106th Amend., 2023) covers Lok Sabha, State Assemblies & NCT Delhi Assembly — PRIs/ULBs ALREADY had mandatory >=1/3rd women's reservation since 1992 (Art. 243D/243T)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "State Election Commission (Art. 243K/243ZA)", "Election Commission of India (Art. 324)"],
+      "rows": [
+        ["Elections Conducted", "Panchayats (rural) & Municipalities (urban) ONLY", "President, VP, Parliament, State Assemblies & Councils"],
+        ["Appointment", "Governor of the State (conditions via State Legislature)", "President via PM+LoP+Minister panel (2023 Act)"],
+        ["Removal", "Like a High Court Judge (same manner & grounds)", "CEC: like SC Judge; ECs: on CEC recommendation"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Every State/UT (subject to Art. 243M exclusions) has its own State Panchayati Raj Act, State Election Commission (Art. 243K), and quinquennial State Finance Commission (Art. 243I).",
+    "upsc_categories": ["Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "PESA Act 1996; Forest Rights Act 2006; MGNREGA 2005; Rashtriya Gram Swaraj Abhiyan (RGSA); SVAMITVA; ULBs (#14); 5th & 6th Schedule Councils (#15); ECI (#21)."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "ncbc",
+  "order": 34,
+  "part": 2,
+  "name": "National Commission for Backward Classes",
+  "acronym": "NCBC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Constitution of India Part XVI, Article 338B (read with Art. 342A & Art. 366(26C)); NCBC Chairperson, Vice-Chairperson and Members (Conditions of Service and Tenure) Rules, 2018.",
+    "key_amendments": "Originally statutory under NCBC Act, 1993 (post-Indra Sawhney 1992); 102nd Constitutional Amendment Act, 2018 (assented 11 Aug 2018): repealed 1993 Act, granted constitutional status under Art. 338B & added Art. 342A (Central SEBC list); 105th Constitutional Amendment Act, 2021 (assented 18 Aug 2021): inserted Art. 342A(3) & proviso to Art. 338B(9), restoring States'/UTs' independent power to identify & maintain State/UT SEBC/OBC lists after Maratha quota judgment.",
+    "nodal_ministry": "Ministry of Social Justice and Empowerment",
+    "established_year": "1993 (14 Aug statutory) / 2018 (Aug — Constitutional status)",
+    "headquarters": "Trikoot-I, Bhikaji Cama Place, New Delhi",
+    "essential_summary": "Constitutional body examining inclusion/exclusion requests for the Central SEBC/OBC list, monitoring constitutional & legal safeguards for Socially and Educationally Backward Classes, and advising the Union on backward-class policy."
+  },
+  "composition": {
+    "chairperson": "Chairperson (under 2018 Rules, Rule 3(2)(a): eminent socio-political worker belonging to SEBCs who inspires confidence among backward classes).",
+    "members": "Chairperson + Vice-Chairperson + 3 other Members (5 total, Art. 338B(2)).",
+    "eligibility_rules": "Under Art. 338B(2) & NCBC Rules, 2018 (Rule 3): persons of ability, integrity & standing with record of selfless service to SEBCs; at least 2 of (Vice-Chair + 3 Members) belong to SEBCs; AT LEAST ONE Member must be a woman.",
+    "internal_wings": "Secretariat at New Delhi (Secretary to GoI rank) with Research & Analysis Wing, Complaint/Grievance Redressal Cell, and Central List Revision Bench."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India by warrant under his hand and seal (Art. 338B(3)).",
+    "selection_committee": "None prescribed in Art. 338B or 2018 Rules; appointed by President on Union Cabinet / Ministry of Social Justice & Empowerment advice.",
+    "selection_short": "President by warrant under hand & seal (Cabinet advice; no panel)",
+    "tenure": "3 years from date of assumption of office (NCBC Conditions of Service and Tenure Rules, 2018).",
+    "age_limit": "No upper age limit prescribed in Article 338B or the 2018 Rules.",
+    "reappointment_and_post_retirement": "Not eligible for appointment for MORE THAN TWO terms (max 2 terms total under 2018 Rules). No constitutional or rule-based blanket bar on post-retirement government employment.",
+    "reappointment_short": "Max 2 terms (2018 Rules); no post-retirement govt employment bar",
+    "resignation_to": "President of India (writing under own hand, Rule 9, 2018 Rules).",
+    "removal_procedure": "Art. 338B leaves tenure & conditions to Presidential Rules (Art. 338B(2)). Under NCBC Rules, 2018 (Rule 9): Chairperson removed on ground of misbehaviour ONLY by President after Supreme Court inquiry on Presidential reference (or directly by President on insolvency/outside paid employment/moral-turpitude conviction/infirmity/abuse after hearing); Vice-Chair & Members removed by President on specified grounds after hearing.",
+    "removal_short": "President (Rules, 2018: Chair via SC inquiry on misbehaviour; others direct after hearing)",
+    "funding_and_salary": "Chairperson accorded Cabinet Minister rank/status; Vice-Chairperson accorded Minister of State rank; Members hold Secretary to GoI rank/pay (2018 Rules). Funded via Ministry of Social Justice & Empowerment grant."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Safeguards Monitoring & Complaints (Art. 338B(5)(a)–(b))", "text": "Investigates and monitors all constitutional and legal safeguards for SEBCs and inquires into specific complaints regarding deprivation of rights and safeguards (expanded beyond pre-2018 list-only mandate!)."},
+      {"label": "Socio-Economic Planning & Reporting (Art. 338B(5)(c)–(e))", "text": "Participates & advises on socio-economic development planning for SEBCs; presents annual and special reports to President evaluating safeguard working."},
+      {"label": "Central SEBC List & Creamy Layer Advice", "text": "Recommends inclusions/exclusions in the Central List of SEBCs/OBCs notified by the President under Art. 342A(1) (Parliament amends the Central List by law under Art. 342A(2))."},
+      {"label": "Policy Consultation (Art. 338B(9) + 105th Amend.)", "text": "Union and State Govts must consult NCBC on major SEBC policy matters—EXCEPT under the 105th Amendment (2021) proviso, States/UTs need NOT consult NCBC when preparing/maintaining their independent State/UT SEBC lists under Art. 342A(3)."}
+    ],
+    "power_nature": "Investigatory, Advisory & Recommendatory (though pre-2018 statutory NCBC advice on Central List inclusion/exclusion was 'ordinarily binding' on Central Govt under Sec. 9(2) of repealed 1993 Act, post-102nd Amendment Art. 338B advice is recommendatory, with Parliamentary law required to alter the Art. 342A(1) Central List).",
+    "special_powers": "Under Art. 338B(8), holds all powers of a Civil Court trying a suit while investigating or inquiring into any complaint (summoning attendance across India, examining on oath, discovery/production of documents, affidavits, requisitioning public records). Chairperson of NCBC is an ex-officio deemed Member of NHRC (added in 2019).",
+    "jurisdiction_limits_and_exclusions": "Under 105th Amendment (Art. 342A(3) & Art. 338B(9) proviso), NCBC does NOT control State/UT SEBC lists prepared by States/UTs for their own purposes. Cannot adjudicate private/service disputes with binding decrees. Does not cover SCs (NCSC) or STs (NCST) or EWS (10% Economically Weaker Sections).",
+    "reporting_chain": "Reports to President of India → laid before both Houses of Parliament with Action-Taken Memorandum (Art. 338B(6)); State-related reports sent to Governor → laid before State Legislature (Art. 338B(7)).",
+    "appellate_pathway": "Recommendations non-binding; challenges to Central/State SEBC list notifications or creamy-layer criteria lie in High Court (Art. 226) / Supreme Court (Art. 32)."
+  },
+  "genesis": {
+    "founding_committee": "Kalelkar Commission (1953), Mandal Commission (1979–80), Indra Sawhney v. UoI (1992) mandate → statutory NCBC Act, 1993 → 102nd Amendment (2018) → 105th Amendment (2021).",
+    "landmark_cases": [
+      {"label": "Indra Sawhney v. UoI (1992)", "text": "9-judge SC bench upheld 27% OBC reservation with 'creamy layer' exclusion, capped total reservation ordinarily at 50%, and directed creation of a permanent statutory body (birth of NCBC 1993)."},
+      {"label": "Jaishri Laxmanrao Patil v. Chief Minister (2021 — Maratha Quota)", "text": "5-judge SC bench struck down Maharashtra's 16% Maratha SEBC law (>50% cap) and held 3:2 that the 102nd Amendment stripped States of power to identify SEBCs—directly prompting Parliament to pass the 105th Constitutional Amendment Act, 2021!"},
+      {"label": "Janhit Abhiyan v. UoI (2022 — 103rd Amend. EWS)", "text": "5-judge SC bench (3:2) upheld 10% EWS reservation for unreserved poor, distinct from SEBCs/OBCs under Art. 338B/342A."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "102nd vs 105th Amendment Trap", "text": "102nd Amendment (2018) gave NCBC constitutional status (Art. 338B) and centralized SEBC notification (Art. 342A); 105th Amendment (2021) RESTORED States' & UTs' power to maintain their own State/UT OBC lists AND exempted State-list actions from mandatory NCBC consultation (Art. 338B(9) proviso)!"},
+      {"label": "Pre-2018 vs Post-2018 Mandate Trap", "text": "The old statutory NCBC (1993 Act) ONLY examined inclusion/exclusion requests in Central OBC lists; the constitutional NCBC (Art. 338B) ALSO investigates deprivation-of-rights complaints & monitors safeguards just like NCSC/NCST."},
+      {"label": "EWS & Creamy Layer Trap", "text": "NCBC covers Socially and Educationally Backward Classes (SEBCs/OBCs), NOT the 10% EWS quota (103rd Amendment) or Scheduled Castes/Tribes."},
+      {"label": "NHRC Deemed Member Trap", "text": "NCBC Chairperson became an ex-officio deemed member of NHRC only in 2019 (via PHR Amendment Act, 2019)—not in the original 1993 PHRA."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NCBC (Art. 338B)", "NCSC (Art. 338)", "Statutory NCBC (1993–2018, Repealed)"],
+      "rows": [
+        ["Status", "Constitutional (102nd Amend., 2018)", "Constitutional (65th / 89th Amend.)", "Statutory (NCBC Act, 1993 — repealed)"],
+        ["Core Jurisdiction", "SEBC/OBC safeguards + Central List", "SC (+Anglo-Indian) safeguards", "ONLY Central OBC list inclusion/exclusion"],
+        ["State List Role", "States keep own SEBC lists (105th Amend.)", "Uniform SC list via Art. 341", "States always had independent lists"],
+        ["Composition", "Chair + VC + 3 Members (Rules: ≥1 woman)", "Chair + VC + 3 Members (Rules: ≥1 woman)", "Sitting/retired SC/HC Judge Chair + 3 Members + Member-Secy"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Backward Classes Commissions operate under State statutes/orders for State SEBC lists restored under Art. 342A(3) (105th Amendment, 2021).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NCSC (#32); NCST (#33); NHRC (#31); 102nd, 103rd & 105th Constitutional Amendments; Rohini Commission (sub-categorization of OBCs)."
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ccpd",
+  "order": 40,
+  "part": 2,
+  "name": "Chief Commissioner for Persons with Disabilities",
+  "acronym": "CCPD",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Rights of Persons with Disabilities Act, 2016 (RPwD Act, 2016 — Act No. 49 of 2016, assented 27 Dec 2016, w.e.f. 19 Apr 2017), Chapter XII (Sections 74–78 for CCPD; Sections 79–83 for State Commissioners); RPwD Rules, 2017 (Chapter IX, Rules 30–39). Replaced the earlier Persons with Disabilities Act, 1995.",
+    "key_amendments": "RPwD Act, 2016 expanded recognized disabilities from 7 (under 1995 Act) to 21 conditions, created 2 assisting Commissioners (Sec. 74(2)), and mandated 3-month authority action-taken replies (Sec. 76). RPwD (Amendment) Rules, 2023 inserted healthcare accessibility standards; RPwD Act 2016 was excluded from Jan Vishwas decriminalisation schedules (2023/2026).",
+    "nodal_ministry": "Ministry of Social Justice and Empowerment (Department of Empowerment of Persons with Disabilities [DEPwD / Divyangjan])",
+    "established_year": "1996 (originally under PwD Act 1995; reconstituted under RPwD Act 2016 w.e.f. 19 Apr 2017)",
+    "headquarters": "New Delhi (Sarojini House, Bhagwan Dass Road / DEPwD premises)",
+    "essential_summary": "Apex statutory disability rights ombudsman under RPwD Act 2016 (Secs. 74–78) safeguarding the rights of persons across 21 specified disabilities with civil court powers and mandatory 3-month compliance reporting."
+  },
+  "composition": {
+    "chairperson": "Chief Commissioner for Persons with Disabilities (CCPD) appointed by the Central Government (Sec. 74(1); rank of Secretary to GoI under Rule 34).",
+    "members": "1 Chief Commissioner + 2 Commissioners appointed by Central Government to assist the CCPD, of whom AT LEAST ONE Commissioner must be a person with a disability (Sec. 74(2)). Assisted by an Advisory Committee of up to 11 disability-expert members (Sec. 74(8); Rule 39).",
+    "eligibility_rules": "Sec. 74(3): Special knowledge or practical experience in rehabilitation matters. Rules 30–31 (RPwD Rules 2017): Graduate (preference for law/social work/management/human rights/rehabilitation/disability education); senior Group-A/PSU/autonomous-body/registered-NGO experience of >=25 years (CCPD, Rule 30) or >=20 years (Commissioner, Rule 31), including >=3 years in disability rehabilitation/empowerment; recruitment age ceiling (<60 yrs for CCPD; <56 yrs for Commissioner as on 1 Jan of recruitment year); serving Govt officers must retire prior to appointment (Rule 30 Note).",
+    "internal_wings": "Advisory Committee (max 11 members, 3-year term, NOT eligible for renomination under Rule 39); Secretariat officers/staff (Sec. 74(6)–(7)); coordinates with State Commissioners (Sec. 79) and Central/State Advisory Boards on Disability (Secs. 60, 66)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Department of Empowerment of Persons with Disabilities, MSJE) by notification under Sec. 74(1)–(2)",
+    "selection_committee": "Rule 32 (RPwD Rules, 2017): Central Govt advertises vacancies 6 months in advance and constitutes a Search-cum-Selection Committee (per DoPT/Govt guidelines) which shortlists a panel of 3 candidates per post.",
+    "selection_short": "Central Govt from 3-name Search-cum-Selection panel (Rule 32)",
+    "tenure": "3 years from date of assuming office (Rule 33(1); Commissioners: 3 years extendable by 2 years)",
+    "age_limit": "65 years for Chief Commissioner; 60 years for assisting Commissioners (whichever earlier, Rule 33)",
+    "reappointment_and_post_retirement": "Eligible for reappointment up to a MAXIMUM of 2 terms total (subject to 65/60 age cap under Rule 33). Advisory Committee members serve 3 years and are NOT eligible for renomination (Rule 39).",
+    "reappointment_short": "Max 2 terms (subject to 65/60 age cap); Adv. Comm. barred",
+    "resignation_to": "Central Government in writing under own hand (Rule 36)",
+    "removal_procedure": "Central Government may remove CCPD or Commissioner under Rule 36 after due inquiry on grounds of undischarged insolvency, engaging in outside paid employment, conviction for moral turpitude, mental/physical infirmity, or abuse of position prejudicial to public interest.",
+    "removal_short": "Central Govt removal on Rule 36 statutory grounds after inquiry",
+    "funding_and_salary": "Funded via Central Govt budgetary grants (DEPwD, MSJE). Under Rule 34: CCPD receives salary/allowances of Secretary to GoI; Commissioners receive salary/allowances of Additional Secretary to GoI (pension adjusted for retired officers)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Review Laws & Monitor RPwD Safeguards (Sec. 75(1))",
+        "text": "Identifies laws, policies & programmes inconsistent with RPwD Act 2016 and recommends corrective steps; monitors implementation of the Act, reviews rights safeguards, and promotes UNCRPD awareness/research."
+      },
+      {
+        "label": "Suo Motu & Complaint Inquiry + 3-Month Action Rule (Secs. 75–76)",
+        "text": "Inquires suo motu or on complaint into deprivation of rights/non-implementation and takes up cases with appropriate authorities. Under Sec. 76, authorities MUST take action on CCPD recommendations and report action taken (or convey reasons for non-acceptance, also informing the aggrieved person) within 3 MONTHS."
+      }
+    ],
+    "power_nature": "Statutory Quasi-Judicial Ombudsman & Recommendatory Body (recommendations trigger mandatory 3-month compliance/explanation response under Sec. 76, though not self-executing decrees).",
+    "special_powers": "Under Sec. 77, CCPD exercises Civil Court powers under CPC 1908 (summoning & examining witnesses on oath, discovery/production of documents, affidavits, requisitioning public records, issuing commissions for witness/document examination).",
+    "jurisdiction_limits_and_exclusions": "Covers ONLY Central Government establishments, Centrally-funded/assisted institutions, and matters under Union jurisdiction; State-level establishments and complaints fall under State Commissioners (Secs. 79–82). CCPD cannot award damages or execute punishments directly (penalties under Secs. 89–95 are tried by Special Courts designated under Sec. 84).",
+    "reporting_chain": "Submits Annual & Special Reports to the Central Government (Sec. 78), which lays them before EACH House of Parliament along with an Action Taken Memorandum & reasons for any non-acceptance.",
+    "appellate_pathway": "CCPD orders/recommendations are subject to judicial review in High Courts (Art. 226) / Supreme Court (Art. 32); criminal offences under RPwD Act (Secs. 89–95) are tried by designated Special Courts (Sec. 84) -> High Court."
+  },
+  "genesis": {
+    "founding_committee": "Originally created under the Persons with Disabilities Act, 1995; overhauled by the RPwD Act, 2016 to align India's domestic law with the UN Convention on the Rights of Persons with Disabilities (UNCRPD, ratified by India in 2007).",
+    "landmark_cases": [
+      {
+        "label": "Vikash Kumar v. UPSC (2021, 3-Judge)",
+        "text": "SC affirmed 'reasonable accommodation' as a core substantive equality principle under the RPwD Act, 2016, holding that scribe facilities cannot be restricted solely to 'benchmark disability' (>=40%) candidates if genuine functional need exists."
+      },
+      {
+        "label": "Rajive Raturi v. Union of India (2017 & Nov 2024)",
+        "text": "SC monitored nationwide accessibility compliance under the RPwD Act 2016 and Sugamya Bharat Abhiyan, directing mandatory enforceable accessibility rules across public buildings, transport, and digital/ICT platforms."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Two Commissioners Disability Quota Trap",
+        "text": "Sec. 74(2) mandates 2 assisting Commissioners, of whom AT LEAST ONE must be a person with a disability (the statute does NOT mandate that the Chief Commissioner himself/herself must be a PwD, nor both Commissioners!)."
+      },
+      {
+        "label": "Serving Officer Independence Rule (Rule 30)",
+        "text": "To preserve independence from DEPwD, Rule 30 requires serving Central/State Government officers selected as CCPD to RETIRE from service before taking charge (NOT serve on concurrent deputation!)."
+      },
+      {
+        "label": "Central vs State Commissioner Split",
+        "text": "CCPD (Secs. 74–78) handles Central authorities/matters, whereas every State must appoint a separate State Commissioner (Secs. 79–83) who reports to the State Government -> State Legislature (NOT subordinate to CCPD!)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Chief Commissioner (CCPD, Secs. 74–78)", "State Commissioner (SCPD, Secs. 79–83)"],
+      "rows": [
+        ["Appointing Authority", "Central Government (DEPwD, MSJE)", "Concerned State Government"],
+        ["Assisting Commissioners", "2 Commissioners (at least 1 PwD) + <=11-member Adv. Comm.", "No statutory 2-Commissioner mandate; assisted by State Adv. Comm. (<=5 members)"],
+        ["Age / Tenure (Rules)", "3 yrs or 65 yrs (max 2 terms); Secy to GoI rank", "Governed by respective State RPwD Rules"],
+        ["Report Laid Before", "Both Houses of Parliament (Sec. 78)", "State Legislature (Sec. 83)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Commissioners for Persons with Disabilities (Secs. 79–83, appointed by each State Government); District-level Committees on Disability (Sec. 72); Special Courts (Sec. 84).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "RPwD Act 2016 & Rules 2017 (amended 2023); UNCRPD (2007); Accessible India Campaign (Sugamya Bharat Abhiyan); UDID; National Trust Act 1999; RCI Act 1992; NHRC (#31)."
+  }
+}

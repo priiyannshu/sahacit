@@ -1,0 +1,78 @@
+{
+  "id": "ncert-and-cbse",
+  "order": 128,
+  "part": 7,
+  "name": "NCERT & CBSE",
+  "acronym": "NCERT / CBSE",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Autonomous",
+    "basis": "Autonomous registered societies under the Societies Registration Act, 1860 (NOT statutory bodies created by an Act of Parliament): NCERT established by Govt of India Resolution (1961); CBSE originated via 1929 Govt Resolution, registered as a society (1935), and reconstituted via Ministry of Education Resolution No. 209 (27 Feb 1962, w.e.f. 1 July 1962).",
+    "key_amendments": "NCERT: NEP 2020 designated NCERT to develop National Curriculum Frameworks (NCF-FS Oct 2022; NCF-SE Aug 2023 covering ages 3–18 / 5+3+3+4); PARAKH established as an independent constituent unit inside NCERT (2023); following 1 Sep 2023 announcement, Ministry of Education formally notified NCERT as an Institution Deemed to be University under a distinct category u/s 3 of UGC Act, 1956 on 30 March 2026 (under UGC Deemed Universities Regulations, 2023). CBSE: Reformed examination & competency-based assessment bye-laws under NEP 2020.",
+    "nodal_ministry": "Ministry of Education (Department of School Education & Literacy)",
+    "established_year": "NCERT: 1961 (1 Sep — Foundation Day) | CBSE: 1929 (Rajputana Board) / 1952 (renamed CBSE) / 1962 (reconstituted in Delhi)",
+    "headquarters": "New Delhi (NCERT: Sri Aurobindo Marg; CBSE: Preet Vihar)",
+    "essential_summary": "Twin national school-education autonomous societies under Ministry of Education: NCERT handles curriculum, textbooks, research, teacher education & PARAKH assessment norms (now a Deemed University), while CBSE conducts board exams and school affiliation."
+  },
+  "composition": {
+    "chairperson": "NCERT: General Council is chaired ex-officio by the Union Minister of Education (executive/academic head is Director, NCERT). CBSE: Whole-time Chairperson (senior IAS officer appointed by Central Govt; Controlling Authority is Secretary, Dept. of School Education & Literacy, MoE).",
+    "members": "NCERT General Council: Union Education Minister (President) + MoS Education + State/UT Education Ministers + UGC Chair + CBSE Chair + Secretary (DSEL) + KVS Commissioner + University VCs + nominated teachers/educationists & constituent heads. CBSE Governing Body: Chairperson + representatives of MoE, UGC, NCERT, State Education Depts, KVS, NVS, and elected/nominated school principals.",
+    "eligibility_rules": "Governed by respective Memoranda of Association & Rules (MoA) and Central Govt deputation/recruitment norms (no Parliamentary statutory eligibility clauses).",
+    "internal_wings": "NCERT: National Institute of Education (NIE, New Delhi), Central Institute of Educational Technology (CIET), Pandit Sunderlal Sharma Central Institute of Vocational Education (PSSCIVE, Bhopal), 5 Regional Institutes of Education (Ajmer, Bhopal, Bhubaneswar, Mysuru, Shillong), and PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development). CBSE: 17+ Regional Offices, Sub-Regional Offices & Centres of Excellence."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Education — Dept. of School Education & Literacy)",
+    "selection_committee": "Executive Search-cum-Selection Committee / ACC deputation framework under Ministry of Education & DoPT rules (no statutory selection panel).",
+    "selection_short": "Central Govt (MoE) Search/ACC deputation framework",
+    "tenure": "Governed by MoA & Central Govt service/deputation rules (typically 3–5 yrs for NCERT Director and CBSE Chairperson; no fixed Parliamentary statutory tenure).",
+    "age_limit": "Standard Central Govt / academic superannuation rules (60 yrs IAS deputation for CBSE Chair; 65 yrs academic norm under MoA/UGC rules for NCERT Director).",
+    "reappointment_and_post_retirement": "Governed by MoA and Central Govt deputation rules; no statutory reappointment bar or post-retirement employment prohibition.",
+    "reappointment_short": "MoA & Central deputation rules; no statutory bar",
+    "resignation_to": "Central Government (Ministry of Education)",
+    "removal_procedure": "Executive / Central Govt disciplinary & repatriation rules under respective MoAs and Controlling Authority powers.",
+    "removal_short": "Central Govt / MoA executive & deputation rules",
+    "funding_and_salary": "NCERT: Fully funded by Central Govt grants-in-aid via MoE (plus textbook/publication sales). CBSE: Self-financing autonomous body funded through examination, affiliation, and registration fees (without recurring non-plan Govt grants)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Curriculum, Textbooks & Research (NCERT)", "text": "Advises Centre and States on school education quality; drafts National Curriculum Frameworks (NCF-FS 2022, NCF-SE 2023), model syllabi, textbooks, e-content (DIKSHA/PM eVIDYA), and now awards degrees/PhDs as a Deemed University (2026)."},
+      {"label": "National Assessment Standard-Setting (PARAKH)", "text": "PARAKH operates within NCERT as India's NEP 2020 National Assessment Centre setting assessment norms, guidelines, and equivalence across all Central and State school boards and running National Achievement Surveys."},
+      {"label": "School Affiliation & Examinations (CBSE)", "text": "Grants provisional/regular affiliation to public and private schools in India and abroad (including KVs, JNVs, Sainik Schools) and conducts Class X & XII board examinations (plus CTET/entrance tests as assigned)."},
+      {"label": "Teacher & Vocational Capacity", "text": "NCERT conducts pre-service/in-service teacher training via RIEs (4-yr ITEP) and vocational research via PSSCIVE; CBSE conducts teacher capacity programs via Centres of Excellence."}
+    ],
+    "power_nature": "NCERT: Advisory, Research, Curriculum Standard-Setting & Deemed-to-be-University Degree Power (2026). CBSE: Autonomous Examining & School-Affiliating Authority.",
+    "special_powers": "NCERT holds Deemed-to-be-University status u/s 3 of UGC Act (notified 30 Mar 2026) and hosts PARAKH as national board-equivalence standard-setter; CBSE exercises contractual/bye-law authority to grant or withdraw school affiliation and regulate board exam conduct.",
+    "jurisdiction_limits_and_exclusions": "Neither NCERT nor CBSE is a statutory regulator created by an Act of Parliament; NCERT CANNOT force State Boards to adopt NCERT textbooks (school education is in Concurrent List Entry 25, though States voluntarily adopt/adapt NCFs); CBSE does NOT govern State Board schools, universities, or technical colleges.",
+    "reporting_chain": "Report to Ministry of Education (Dept. of School Education & Literacy); annual reports & audited accounts laid before Parliament.",
+    "appellate_pathway": "CBSE affiliation/exam disputes → CBSE Review/Controlling Authority (Secretary, DSEL) → High Court writ jurisdiction (Art. 226)."
+  },
+  "genesis": {
+    "founding_committee": "NCERT: Founded 1961 by merging 7 existing Central educational institutes (including Central Bureau of Textbook Research & CIE) following Secondary Education Commission (Mudaliar, 1952–53) vision. CBSE: Rooted in 1929 Rajputana Board resolution, expanded nationally in 1962 to serve transferable Central Govt employees.",
+    "landmark_cases": [
+      {"label": "Deemed University & PARAKH Milestones (2023–2026)", "text": "NCF-SE 2023 (Aug 2023) unified school curriculum across 5+3+3+4; PARAKH operationalized inside NCERT (2023); MoE formally notified NCERT as Institution Deemed to be University u/s 3 UGC Act on 30 March 2026."},
+      {"label": "CBSE Board Bye-Law Litigation (SC Precedents)", "text": "SC repeatedly upheld CBSE's autonomous Examination Bye-Laws (e.g., Jigya Yadav v. CBSE, 2021, harmonizing correction of school/board records with fundamental rights and official public documents)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Autonomous Society vs. Statutory Body Trap", "text": "BOTH NCERT and CBSE are autonomous societies registered under the Societies Registration Act—NEITHER was established by an Act of Parliament (unlike UGC, AICTE, or NCTE)!"},
+      {"label": "NCERT vs. CBSE Role-Swap Trap", "text": "NCERT frames NCFs, publishes textbooks, and houses PARAKH (assessment norms) but does NOT conduct Class 10/12 board exams or affiliate schools; CBSE affiliates schools and conducts board exams."},
+      {"label": "Deemed University Timing & Funding Trap", "text": "NCERT's Deemed-to-be-University status was announced on 1 Sep 2023 but formally notified by MoE on 30 March 2026 u/s 3 UGC Act; also note CBSE is self-financing (exam/affiliation fees), whereas NCERT is grant-funded by MoE."},
+      {"label": "NCERT President vs. Director Trap", "text": "The Union Minister of Education is the ex-officio President of NCERT's General Council—the Director is the academic/executive head (not the General Council President)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NCERT", "CBSE"],
+      "rows": [
+        ["Legal Status", "Autonomous Society (1961) + Deemed Univ. (30 Mar 2026)", "Autonomous Society (1929 / reconstituted 1962)"],
+        ["Apex Head", "Union Education Minister (General Council President); Director (Exec.)", "Chairperson (IAS officer); Secy DSEL is Controlling Authority"],
+        ["Core Role", "NCF-FS/SE, textbooks, teacher training, PARAKH assessment norms", "School affiliation (India & abroad) + Class X/XII Board exams"],
+        ["Funding", "Central Govt grants-in-aid (MoE)", "Self-financing via exam & affiliation fees"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Councils of Educational Research and Training (SCERTs) mirror NCERT at the State level; State Boards of Secondary/Higher Secondary Education (plus CISCE, a private society) mirror CBSE.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NEP 2020; NCF-FS 2022 & NCF-SE 2023; PARAKH; RTE Act, 2009; Samagra Shiksha; PM SHRI; UGC (#127)."
+  }
+}

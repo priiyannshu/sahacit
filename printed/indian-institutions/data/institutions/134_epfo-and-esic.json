@@ -1,0 +1,116 @@
+{
+  "id": "epfo-and-esic",
+  "order": 134,
+  "part": 7,
+  "name": "EPFO (Central Board of Trustees) & ESIC",
+  "acronym": "EPFO / ESIC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Code on Social Security, 2020 (Act No. 36 of 2020, assented 28 Sept 2020) — Section 4 (Central Board of Trustees of EPF / EPFO) and Section 5 (Employees' State Insurance Corporation / ESIC), brought into force on 21 November 2025 via S.O. 5319(E) (alongside all 4 Labour Codes). Section 164(1) formally repealed the legacy EPF & MP Act, 1952 (Sec. 5A) and ESI Act, 1948 (Sec. 3–4), while Secs. 153 & 164(2) preserved existing boards, committees, and schemes seamlessly during transition.",
+    "key_amendments": "Code on Social Security, 2020 (commenced 21 Nov 2025 via S.O. 5319(E)) consolidated 9 central social-security Acts, extended social security & Sec. 141 Social Security Fund to unorganized, gig & platform workers, and standardized uniform 12% interest on delayed contributions (Sec. 127). On 8 May 2026, Ministry of Labour & Employment notified the Social Security (Central) Rules, 2026 (G.S.R. 344(E)) superseding 12 legacy rule sets, introducing 4-year CBT/ESIC member tenures (2-yr Executive Committee, max 2 terms), 5-year lock-in before exemption exit, and 60-day deemed approval for exemptions.",
+    "nodal_ministry": "Ministry of Labour and Employment (MoLE)",
+    "established_year": "ESIC: 1952 (Act 1948) | EPFO: 1952 (Act 1952) | Subsumed in Code 2020 (w.e.f. 21 Nov 2025)",
+    "headquarters": "New Delhi (EPFO: Bhikaji Cama Place; ESIC: Panchdeep Bhawan, CIG Marg)",
+    "essential_summary": "India's two flagship tripartite statutory social-security organizations under the Ministry of Labour & Employment — EPFO (Central Board of Trustees) administering retirement provident funds, pensions (EPS), and deposit-linked insurance (EDLI), and ESIC delivering comprehensive medical care and cash sickness/maternity/employment-injury benefits."
+  },
+  "composition": {
+    "chairperson": "BOTH Central Board of Trustees (EPFO, Sec. 4(1)(a)) and ESIC (Sec. 5(1)(a)) are chaired ex-officio / by Central Govt appointment — traditionally the Union Minister of Labour and Employment serves as Chairperson (with Secretary / MoS Labour as Vice-Chairperson).",
+    "members": "Tripartite representation (Code on Social Security, 2020): CBT / EPFO (Sec. 4(1), max 43 members) = 1 Chair + 1 Vice-Chair + ≤5 Central Govt officials + ≤15 State Govt reps + 10 Employers' reps + 10 Employees' reps + Central Provident Fund Commissioner (CPFC, ex-officio). ESIC (Sec. 5(1)) = 1 Chair + 1 Vice-Chair + ≤5 Central Govt officials + 1 rep per State (in which Chapter IV is in force) + ONE person representing all Union Territories combined (Sec. 5(1)(e)) + 10 Employers' reps + 10 Employees' reps + 2 Medical profession reps + 3 Members of Parliament (2 Lok Sabha + 1 Rajya Sabha elected by respective Houses) + Director General (ex-officio).",
+    "eligibility_rules": "Employer & employee representatives appointed in consultation with recognized national associations/trade unions; medical reps in ESIC appointed in consultation with medical bodies; CPFC (EPFO) and DG (ESIC) are senior Central Govt / IAS officers serving as Chief Executive Officers ex-officio.",
+    "internal_wings": "EPFO: Executive Committee (Sec. 4(3)) + Zonal/Regional PF Offices + National Academy for Training & Research in Social Security (NATRSS). ESIC: Standing Committee (Sec. 5(3), day-to-day executive wing) + Medical Benefit Council (Sec. 5(5)/Sec. 10) + ESIC Medical Colleges, Hospitals & Dispensaries."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Labour & Employment), except the 3 MPs on ESIC who are elected by Lok Sabha (2) and Rajya Sabha (1) under Sec. 5(1)(i)",
+    "selection_committee": "No separate statutory Search Panel like financial regulators — Central Govt appoints Chairperson, Vice-Chairperson, officials, State reps (on State Govt recommendation), and Employer/Employee reps (via tripartite consultation); Social Security (Central) Rules, 2026 (G.S.R. 344(E)) formalize election/nomination procedures.",
+    "selection_short": "Central Govt (MoLE) via tripartite nominations (+ 2 LS / 1 RS MPs on ESIC)",
+    "tenure": "4 years for non-official/nominated Board & Corporation members under Social Security (Central) Rules, 2026 (2 years for Executive Committee / Standing Committee).",
+    "age_limit": "No fixed statutory upper age limit in Code Secs. 4–5 for tripartite Board/Corporation members (ex-officio officials & MPs serve coterminous with parent office/House term).",
+    "reappointment_and_post_retirement": "Under Social Security (Central) Rules, 2026 (G.S.R. 344(E), May 2026), nominated Board/Corporation members are eligible for re-nomination up to a MAXIMUM of 2 terms; no separate statutory post-retirement corporate bar in Code Secs. 4–5.",
+    "reappointment_short": "4-yr term (2-yr Exec/Standing Comm); max 2 terms (2026 Central Rules)",
+    "resignation_to": "Central Government (in writing under Code Sec. 7 / 2026 Rules)",
+    "removal_procedure": "Under Code on Social Security Sec. 7–8 (and 2026 Rules), Central Govt may remove/disqualify members upon insolvency, unsound mind, moral turpitude conviction, absence from 3 consecutive meetings without leave, or ceasing to represent the nominating constituency (Govt officers hold office at Central Govt pleasure).",
+    "removal_short": "Central Govt (insolvency, conviction, 3 consecutive absences, constituency loss)",
+    "funding_and_salary": "Self-sustaining statutory trust/insurance funds — EPF, EPS & EDLI funds (managed by EPFO/CBT via investment guidelines) and ESI Fund (employer + employee payroll contributions, plus Central/State medical sharing); accounts audited by CAG."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "EPFO (CBT): Provident Fund, Pension & Insurance (Chapter III)",
+        "text": "Administers three social security schemes for establishments with ≥20 employees (statutory wage ceiling ₹15,000/month): (1) Employees' Provident Fund (EPF — contributory savings), (2) Employees' Pension Scheme (EPS-95 — employer 8.33% diversion), and (3) Employees' Deposit-Linked Insurance (EDLI — life cover)."
+      },
+      {
+        "label": "ESIC: Medical Care & Social Insurance (Chapter IV)",
+        "text": "Administers health & cash insurance for establishments with ≥10 employees (or ≥1 employee in hazardous occupations; wage ceiling ₹21,000/month, ₹25,000 for PwDs) covering free medical care for insured persons/dependants, sickness benefit, maternity benefit, disablement/dependants' benefit, and unemployment allowance (Atal Beemit Vyakti Kalyan Yojana)."
+      },
+      {
+        "label": "Gig, Platform & Unorganized Workers Integration (Code 2020)",
+        "text": "Operationalizes Chapter IX Social Security Fund (Sec. 141) alongside National Social Security Board for gig & platform workers (aggregator contributions 1–2% of turnover capped at 5% of payouts) and enforces uniform 12% p.a. interest on delayed PF/ESI dues (Sec. 127)."
+      }
+    ],
+    "power_nature": "Tripartite Statutory Body Corporate & Social Security Administrators (quasi-judicial assessment/recovery powers u/s 125–131 Code; binding employer contribution deductions, attachment & arrest recovery).",
+    "special_powers": "EPF/ESI Recovery Officers can attach bank accounts and immovable/movable property for arrears; ESIC operates its own nationwide hospital/medical college network; EPF/ESI dues enjoy priority over other unsecured debts in employer insolvency (subject to IBC Sec. 36(4)(a)(iii) third-party trust-fund exclusion!).",
+    "jurisdiction_limits_and_exclusions": "EPFO does NOT regulate the National Pension System (NPS), Unified Pension Scheme (UPS), or Atal Pension Yojana (APY) — those sit under **PFRDA** (#47, Ministry of Finance)! EPFO also does NOT regulate Public Provident Fund (PPF) or General Provident Fund (GPF). Under May 2026 Rules, establishments seeking EPF/ESI exemption cannot exit within the first 5 years.",
+    "reporting_chain": "Submit Annual Reports & CAG-audited accounts to Central Government (MoLE), laid before Parliament (Code Sec. 12 & Sec. 11).",
+    "appellate_pathway": "EPF assessment/damages orders → Central Government Industrial Tribunal-cum-Labour Court (CGIT) acting as Appellate Tribunal (under Industrial Relations Code Sec. 44 / Code on Social Security Sec. 23: 60 days + 60 days condonable, mandatory 25% pre-deposit under Sec. 23(3) replacing legacy 75% rule) → High Court (Art. 226). ESI disputes → Employees' Insurance Court (EI Court, Code Sec. 48/49, replacing ESI Act Sec. 74–75) → High Court on substantial question of law within 60 days (Sec. 52)."
+  },
+  "extra_tables": [
+    {
+      "title": "EPFO (CBT) vs. ESIC — Statutory & Operational Comparison (Code on Social Security, 2020)",
+      "headers": ["Dimension", "EPFO (Central Board of Trustees)", "ESIC (Corporation)"],
+      "rows": [
+        ["Code 2020 Section", "Section 4 (replaced EPF & MP Act 1952 Sec. 5A)", "Section 5 (replaced ESI Act 1948 Sec. 3–4)"],
+        ["Threshold & Ceiling", "≥20 employees; ₹15,000/mo statutory ceiling", "≥10 employees (≥1 hazardous); ₹21,000/mo (₹25,000 PwD)"],
+        ["Unique Board Seats", "≤15 State Govt reps; NO MPs", "1 rep per active State + 1 rep for ALL UTs + 2 medical reps + 3 MPs (2 LS + 1 RS)"],
+        ["Core Schemes & Wing", "EPF, EPS-95, EDLI; Executive Committee (Sec. 4(3))", "Medical + Cash benefits; Standing Comm. + Medical Benefit Council"],
+        ["Appellate Forum", "CGIT-cum-Labour Court (60+60d, 25% deposit) → High Court", "Employees' Insurance (EI) Court → High Court (60d)"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Prof. B.P. Adarkar Report (1944) on Health Insurance for Industrial Workers led to India's first social security legislation — the ESI Act, 1948 (inaugurated Feb 1952), followed by EPF & MP Act, 1952; Second National Commission on Labour (2002) drove consolidation into the Code on Social Security, 2020 (enforced Nov 2025).",
+    "landmark_cases": [
+      {
+        "label": "EPFO & ESIC Integration under Code on Social Security, 2020 (Nov 2025 – May 2026)",
+        "text": "Gazette notification S.O. 5319(E) (21 Nov 2025) brought the Code into force and repealed the 1948/1952 Acts via Sec. 164(1), while Sec. 153 & May 2026 Central Rules (G.S.R. 344(E)) ensured seamless continuity of EPFO (CBT) and ESIC."
+      },
+      {
+        "label": "Employees Provident Fund Organisation v. Official Liquidator (2011) & IBC Exclusion",
+        "text": "Affirmed first-charge priority of workers' PF dues over other debts, reinforced in IBC 2016 Sec. 36(4)(a)(iii) excluding PF/pension/gratuity sums from the liquidation estate."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "21 Nov 2025 Code Commencement & Repeal Trap (S.O. 5319(E))",
+        "text": "The **Code on Social Security, 2020** commenced on **21 November 2025** (`S.O. 5319(E)`), formally **repealing** the EPF & MP Act, 1952 and ESI Act, 1948 (Sec. 164) — EPFO's CBT & ESIC now derive directly from **Secs. 4 & 5 of the 2020 Code** + May 2026 Central Rules (`G.S.R. 344(E)`)!"
+      },
+      {
+        "label": "ESIC Has 3 MPs; EPFO Has ZERO MPs Trap",
+        "text": "ESIC's Board includes **3 Members of Parliament (2 Lok Sabha + 1 Rajya Sabha)** and 2 medical reps (Sec. 5(1)), whereas EPFO's Central Board of Trustees has **NO MPs** (only Govt, ≤15 States, 10 employers, 10 employees, CPFC)!"
+      },
+      {
+        "label": "EPFO vs PFRDA Ministry & Scheme Trap (Match #047!)",
+        "text": "**EPFO** (EPF/EPS/EDLI) sits under **Ministry of Labour & Employment**; **PFRDA** (NPS/UPS/APY) sits under **Ministry of Finance (DFS)**! Also note EPFO's Aadhaar circular (Jan 2024): Aadhaar is NOT valid proof of Date of Birth for EPFO!"
+      },
+      {
+        "label": "20 vs 10 Employee & Appellate Forum Split Trap",
+        "text": "EPF applies at **≥20 employees** (₹15,000 ceiling; appeals to **CGIT**); ESI applies at **≥10 employees** or ≥1 hazardous (₹21,000 ceiling; disputes to **EI Court**)!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "EPFO (CBT)", "ESIC", "PFRDA (#47)"],
+      "rows": [
+        ["Parent Law & Ministry", "Code on Social Security 2020 Sec. 4; MoLE", "Code on Social Security 2020 Sec. 5; MoLE", "PFRDA Act 2013; Ministry of Finance (DFS)"],
+        ["Coverage & Ceiling", "≥20 staff; ₹15,000/mo ceiling", "≥10 staff (≥1 haz.); ₹21,000/mo ceiling", "Voluntary/Govt contributory (18–70 yrs; no wage ceiling)"],
+        ["Appellate Forum", "CGIT-cum-Labour Court → High Court", "Employees' Insurance (EI) Court → High Court", "SAT (Sec. 36) → Supreme Court (Sec. 37)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Governments nominate reps to CBT (≤15) & ESIC (1 per State), share ESI medical benefit costs, and run State Unorganized Workers' Social Security Boards (Code Sec. 6) and EI Courts.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Code on Social Security 2020 (Act 36 of 2020; S.O. 5319(E) & G.S.R. 344(E) 2026); EPF/EPS/EDLI Schemes; Social Security Fund (Sec. 141); PFRDA (#47); IRDAI (#46); UIDAI (#119)."
+  }
+}

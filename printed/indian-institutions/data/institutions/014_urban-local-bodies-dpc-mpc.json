@@ -1,0 +1,104 @@
+{
+  "id": "urban-local-bodies-dpc-mpc",
+  "order": 14,
+  "part": 1,
+  "name": "Urban Local Bodies, District & Metropolitan Planning Committees",
+  "acronym": "ULBs",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part IXA (Articles 243P–243ZG) & Twelfth Schedule (18 functional items, Art. 243W) inserted by 74th Constitutional Amendment Act, 1992 (w.e.f. 1 June 1993); specialized urban bodies governed by Cantonments Act, 2006 and Major Port Authorities Act, 2021.",
+    "key_amendments": "74th Amend. Act, 1992 (constitutionalized 3 Municipal tiers, Wards Committees [Art. 243S], SFC extension [Art. 243Y], SEC extension [Art. 243ZA], DPC [Art. 243ZD] & MPC [Art. 243ZE]); Cantonments Act, 2006 (replaced 1924 Act); Major Port Authorities Act, 2021 (replaced Major Port Trusts Act, 1963); 16th Finance Commission (2026–31) Urban Local Body grants framework.",
+    "nodal_ministry": "Ministry of Housing and Urban Affairs (MoHUA) [General ULBs]; Ministry of Defence (Cantonment Boards); Ministry of Ports, Shipping & Waterways (Major Port Authorities)",
+    "established_year": "1687–88 (Madras Municipal Corporation — India's first); 1882 (Lord Ripon's Resolution); 1993 (1 June — Part IXA commencement)",
+    "headquarters": "Decentralized across Municipalities/Metropolitan regions (Union MoHUA HQ: Nirman Bhawan, New Delhi)",
+    "essential_summary": "Constitutional framework for urban self-government across Nagar Panchayats, Municipal Councils, and Municipal Corporations—integrated with rural planning via District Planning Committees (4/5th elected) and Metropolitan Planning Committees (2/3rd elected)."
+  },
+  "composition": {
+    "chairperson": "Mayor (Municipal Corporation) / President or Chairperson (Municipal Council & Nagar Panchayat) — elected directly or indirectly as fixed by State Legislature (Art. 243R(2)(b)). DPC/MPC Chairpersons: selected in manner prescribed by State Legislature (Art. 243ZD/243ZE).",
+    "members": "3 Constitutional Municipality types (Art. 243Q): Nagar Panchayat (transitional rural-to-urban), Municipal Council (smaller urban area), Municipal Corporation (larger urban area). Direct election from territorial wards (Art. 243R(1)); State Legislature may add nominated persons with special municipal knowledge (NO right to vote in Municipal meetings!), MPs/MLAs/MLCs, and Wards Committee Chairs. Wards Committees mandatory where population >= 3 lakh (Art. 243S). Reservations (Art. 243T): SC/ST proportional + >=1/3rd seats & Chairperson offices (manner per State law) for Women; OBC optional.",
+    "eligibility_rules": "Minimum age 21 years (Art. 243V(1)(a)); qualified to be elected to State Legislative Assembly (except age); disqualifications under State municipal law decided by State-prescribed authority (Art. 243V(2)).",
+    "internal_wings": "Standing/Subject Committees; Wards Committees (mandatory in >=3 lakh pop. cities, Art. 243S); Executive Officer / Municipal Commissioner (IAS/State Cadre appointed by State Govt); District Planning Committee (DPC, Art. 243ZD); Metropolitan Planning Committee (MPC, Art. 243ZE, for areas >=10 lakh population)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Ward Councillors: Directly elected by citizens; Municipal Commissioner: Appointed by State Govt; SEC & SFC: Appointed by Governor (Art. 243ZA & 243Y extend Art. 243K/243I).",
+    "selection_committee": "Municipalities: Direct adult suffrage conducted by State Election Commission; DPC (>=4/5th) & MPC (>=2/3rd) elected by and from elected local representatives in rural:urban population ratio.",
+    "selection_short": "Direct Ward Vote (SEC) | DPC 4/5th, MPC 2/3rd elected",
+    "tenure": "5 years from first meeting (Art. 243U); on premature dissolution, elections within 6 months and reconstituted Municipality serves ONLY the REMAINDER term (exempt if remainder < 6 months). SEC: State law/rules.",
+    "age_limit": "Municipal Candidates: Min 21 yrs (no constitutional upper age limit)",
+    "reappointment_and_post_retirement": "Unlimited re-election permitted for Councillors; no constitutional bar.",
+    "reappointment_short": "Unlimited re-election; no upper age cap",
+    "resignation_to": "Councillors/Mayors resign per respective State Municipal Act; SEC resigns to Governor.",
+    "removal_procedure": "Mayor/Councillors removed or disqualified per State Municipal Act; State Election Commissioner (Art. 243ZA read with Art. 243K) removed ONLY like a High Court Judge.",
+    "removal_short": "ULB members: State Act | SEC: Like a High Court Judge",
+    "funding_and_salary": "Taxes, duties, tolls & fees authorized by State Legislature (Art. 243X), State Finance Commission devolution & grants-in-aid (Art. 243Y), Municipal Bonds, and Union Finance Commission ULB grants (16th FC 2026–31 recommended Rs. 3,56,257 crore for ULBs: Basic Rs. 2,32,125 cr, Performance Rs. 58,032 cr, Special Infrastructure Component Rs. 56,100 cr & Urbanisation Premium Rs. 10,000 cr)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "18 Twelfth Schedule Functions (Art. 243W)", "text": "Urban & town planning, land-use regulation, roads & bridges, water supply, public health & solid waste management, fire services, urban forestry, slum improvement, urban poverty alleviation, burials/cremations, street lighting, and vital statistics (devolution subject to State law)."},
+      {"label": "District Planning Committee (Art. 243ZD)", "text": "Mandatory in every State to consolidate plans prepared by Panchayats and Municipalities in the district and prepare a draft district development plan; >=4/5th members elected by/from elected District Panchayat & Municipal members in rural:urban population ratio; Chairperson forwards plan to State Govt."},
+      {"label": "Metropolitan Planning Committee (Art. 243ZE)", "text": "Mandatory in every metropolitan area (population >=10 lakh comprising 2+ Municipalities/Panchayats); >=2/3rd members elected by/from elected Municipal members & Panchayat Chairs in Municipality:Panchayat population ratio; Chairperson forwards draft metro plan to State Govt."},
+      {"label": "Independent Urban Polls & Finance (Art. 243ZA / 243Y)", "text": "Electoral rolls & municipal polls controlled exclusively by State Election Commission (Art. 243ZA); finances reviewed quinquennially by State Finance Commission (Art. 243Y)."}
+    ],
+    "power_nature": "Constitutional Urban Self-Government Units (functional/tax devolution discretionary under Art. 243W/243X); DPC/MPC prepare recommendatory draft development plans.",
+    "special_powers": "Industrial Township Exemption (Art. 243Q(1) proviso): Governor may by public notification exempt an urban area from constituting a Municipality if municipal services are provided by an industrial establishment (e.g., Jamshedpur). Art. 243ZG bars court interference in municipal delimitation/elections except by election petition.",
+    "jurisdiction_limits_and_exclusions": "Art. 243ZC EXCLUDES Part IXA from: (1) Fifth Schedule Scheduled Areas & Sixth Schedule Tribal Areas (unless Parliament extends by law under Art. 243ZC(3) — NO PESA-equivalent Urban Act has been enacted); (2) Darjeeling Gorkha Hill Council functions/powers. (TRAP: Unlike Art. 243M for Panchayats, Art. 243ZC does NOT automatically list Nagaland, Meghalaya, Mizoram, or Manipur hills!).",
+    "reporting_chain": "Accounts audited per State law (Art. 243Z); DPC & MPC Chairpersons forward draft development plans directly to State Government (Art. 243ZD(4), 243ZE(4)).",
+    "appellate_pathway": "Municipal election disputes via Election Petition to State-prescribed authority (Art. 243ZG(b)); municipal tax/building/administrative orders → High Court (Art. 226) → Supreme Court."
+  },
+  "extra_tables": [
+    {
+      "title": "Eight Types of Urban Local Bodies (ULBs) in India",
+      "headers": ["ULB Type", "Legal Basis & Nodal Ministry", "Area & Structure", "Key Prelims Trap"],
+      "rows": [
+        ["1. Municipal Corporation (Nagar Nigam)", "State Act / Parliamentary Act (UTs); MoHUA", "Large cities; Council (Mayor) + Standing Committees + Municipal Commissioner (exec.).", "Commissioner is State-appointed IAS/civil servant, not elected."],
+        ["2. Municipality (Council / Nagar Panchayat)", "State Municipal Act (Art. 243Q(1)(a)–(b)); MoHUA", "Smaller urban areas (Council/Palika) & rural-to-urban transitional areas (Nagar Panchayat).", "Nagar Panchayat is Part IXA (urban), NOT Part IX Panchayats!"],
+        ["3. Notified Area Committee", "State Govt Gazette Notification; MoHUA", "Fast-developing towns not yet meeting Municipality criteria.", "ENTIRELY NOMINATED by State Govt (non-statutory separate Act)."],
+        ["4. Town Area Committee", "Separate State Act; MoHUA", "Small towns; limited civic functions (street lights, drainage).", "May be wholly elected, wholly nominated, or mixed."],
+        ["5. Cantonment Board", "Cantonments Act, 2006 (Central); Ministry of Defence", "Civilian areas inside military stations; mixed elected + military members.", "Station Commander is ex-officio President; Vice-Pres. elected."],
+        ["6. Township", "PSU / Industrial Enterprise Mgmt.", "Housing colonies near large public/private plants (e.g., BHEL/SAIL).", "ZERO elected members — purely bureaucratic Town Administrator."],
+        ["7. Port Trust / Major Port Authority", "Major Port Authorities Act, 2021; Min. of Ports", "Major port limits (e.g., Mumbai, Chennai, Paradip).", "Manages port & provides civic amenities to port zones."],
+        ["8. Special Purpose Agency", "State Statute / Govt Resolution; MoHUA / State", "Function-specific urban bodies (Housing Boards, Urban Dev. Authorities, Water/Sewerage Boards).", "Functional/single-purpose agency — NOT an area-based municipal council."]
+      ]
+    },
+    {
+      "title": "District Planning Committee (Art. 243ZD) vs. Metropolitan Planning Committee (Art. 243ZE)",
+      "headers": ["Dimension", "District Planning Committee (DPC)", "Metropolitan Planning Committee (MPC)"],
+      "rows": [
+        ["Population / Trigger", "Every district in a State (consolidates Panchayat + Municipal plans)", "Metropolitan areas ONLY (population >= 10 lakh, >= 2 ULBs/PRIs)"],
+        ["Minimum Elected Ratio", "Not less than 4/5th (80%) of total members", "Not less than 2/3rd (66.7%) of total members"],
+        ["Electoral College", "Elected by & from elected members of District Panchayat & Municipalities", "Elected by & from elected Municipal members & Panchayat Chairpersons"],
+        ["Proportion Formula", "In ratio of rural : urban population in the district", "In ratio of population of Municipalities : Panchayats in metro area"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Lord Ripon's Resolution (1882 — Magna Carta of Local Self-Government); Royal Commission on Decentralisation (1907); Rural-Urban Relationship Committee (1963–66); National Commission on Urbanisation (Charles Correa, 1988); 65th Amend. Bill (1989, defeated) → 74th Amend. Act (1992).",
+    "landmark_cases": [
+      {"label": "Kishansingh Tomar v. Municipal Corp. of Ahmedabad (2006)", "text": "SC ruled 5-year Municipal term under Art. 243U is inviolable; SECs enjoy equal constitutional primacy as ECI within their sphere and must hold timely polls."},
+      {"label": "Saij Gram Panchayat v. State of Gujarat (1999)", "text": "Upheld validity of Governor's Industrial Township notification under Art. 243Q(1) proviso exempting notified industrial zones from Municipality formation."},
+      {"label": "Vikas Kishanrao Gawali v. State of Maharashtra (2021)", "text": "Applied K. Krishna Murthy 'Triple Test' & 50% aggregate SC+ST+OBC cap strictly to Municipal & Panchayat OBC seat reservations under Art. 243T/243D."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "DPC (4/5th) vs MPC (2/3rd) Ratio Swap", "text": "DPC requires >= 4/5th (80%) elected members (Art. 243ZD), whereas MPC requires >= 2/3rd (66.7%) elected members (Art. 243ZE) and applies ONLY to >=10 lakh population metro areas."},
+      {"label": "Art. 243ZC vs Art. 243M Exclusion Trap", "text": "Art. 243ZC excludes Part IXA ONLY from Art. 244 Scheduled/Tribal Areas and Darjeeling Gorkha Hill Council (unlike Art. 243M, it does NOT name Nagaland/Meghalaya/Mizoram), and Parliament has NOT yet passed a PESA-like Urban Extension Act."},
+      {"label": "Nominated Municipal Experts Voting Trap", "text": "Persons with special knowledge in municipal administration nominated by State Legislature under Art. 243R(2)(a)(i) have NO right to vote in Municipality meetings!"},
+      {"label": "Cantonment Board Ministry Trap", "text": "Cantonment Boards are NOT under MoHUA or State Governments — they operate under the Ministry of Defence via the Central Cantonments Act, 2006."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Part IXA: Municipalities (ULBs)", "Part IX: Panchayats (PRIs)"],
+      "rows": [
+        ["Amendment & Schedule", "74th Amend. (1992) · 12th Schedule (18 items)", "73rd Amend. (1992) · 11th Schedule (29 items)"],
+        ["Sub-Committees", "Wards Committees mandatory if pop. >= 3 lakh (Art. 243S)", "Gram Sabha mandatory at village level (Art. 243A)"],
+        ["Scheduled Areas Extension", "Excluded (Art. 243ZC); NO Urban PESA enacted yet", "Excluded (Art. 243M), but extended via PESA 1996 (10 States)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Every State Municipal Act sets up Corporations, Councils & Nagar Panchayats; State Election Commission (Art. 243ZA) & State Finance Commission (Art. 243Y) serve both rural and urban local bodies.",
+    "upsc_categories": ["Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "Cantonments Act 2006; Major Port Authorities Act 2021; AMRUT 2.0; Smart Cities Mission; Swachh Bharat Mission-Urban 2.0; PRIs (#13); ECI (#21)."
+  }
+}

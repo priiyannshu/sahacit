@@ -1,0 +1,92 @@
+{
+  "id": "ssc-and-capacity-building-commission",
+  "order": 43,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2c",
+  "verified_by": "verifier-2c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "SSC: Executive Resolution of Dept of Personnel & Administrative Reforms dated 4 Nov 1975 (Subordinate Services Commission; renamed SSC on 26 Sep 1977; revised constitution/functions via DoPT Resolution No. 39018/1/98-Estt.(B) dated 21 May 1999, w.e.f. 1 June 1999). CBC: DoPT Gazette Notification F. No. T-16017/09/2020-iGOT dated 1 April 2021 under Mission Karmayogi (NPCSCB, Cabinet approved 2 Sep 2020).",
+      "sources": [
+        "https://ssc.gov.in/",
+        "https://cbc.gov.in/",
+        "https://dopt.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact DoPT Resolution No. 39018/1/98-Estt.(B) (21 May 1999) for SSC and Gazette Notification F. No. T-16017/09/2020-iGOT (1 April 2021) for CBC."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Personnel, Public Grievances and Pensions (DoPT) for both bodies; HQ: New Delhi (SSC: CGO Complex + 9 Regional/Sub-Regional Offices; CBC: Jawahar Vyapar Bhawan).",
+      "sources": [
+        "https://dopt.gov.in/",
+        "https://ssc.gov.in/",
+        "https://cbc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "SSC: 1 Chairman + 2 Members + 1 Secretary-cum-Controller of Examinations (attached office of DoPT). CBC: 3-member Commission under Clause 2.1 (1 Chairperson + 2 Members — Member (HR) & Member (Administration)) + Secretariat headed by Secretary, CBC.",
+      "sources": [
+        "https://ssc.gov.in/",
+        "https://cbc.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "selection_and_appointment": {
+      "citation": "Executive appointments by Central Government (DoPT) with Appointments Committee of the Cabinet (ACC) approval.",
+      "sources": [
+        "https://dopt.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "SSC: Standard tenure up to 5 years or 62 years of age (enhanced up to 65 years for Chairman under revised DoPT/ACC re-employment terms). CBC: Clause 2.2 of 1 April 2021 Resolution leaves terms/conditions to Government notification (typically 3 years / up to 65 years for contractual/expert engagements).",
+      "sources": [
+        "https://dopt.gov.in/",
+        "https://cbc.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified SSC 62-year baseline vs 65-year Chairman ceiling under DoPT/ACC terms and CBC Clause 2.2 executive notification basis."
+    },
+    "removal_and_salary": {
+      "citation": "Executive service/contractual pleasure under DoPT/ACC rules (no Art. 317 SC inquiry protection); funded by voted Parliamentary grants under DoPT (NOT charged on CFI).",
+      "sources": [
+        "https://dopt.gov.in/",
+        "https://ssc.gov.in/",
+        "https://cbc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "SSC: Recruits Group 'B' (Non-Gazetted) & Group 'C' (Non-Technical) posts (excludes Group A, Group B Gazetted, Railways, Banking); disputes go to CAT -> HC -> SC. CBC: Standardizes training, ACBPs, FRAC & CTI supervision under Mission Karmayogi (distinct from Karmayogi Bharat Sec. 8 SPV running iGOT-Karmayogi); Annual State of Civil Services Report to PMHRC.",
+      "sources": [
+        "https://ssc.gov.in/",
+        "https://cbc.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Estimates Committee 47th Report (1967–68) -> SSC 1975; Union Cabinet Mission Karmayogi (2 Sep 2020) -> CBC (1 Apr 2021); L. Chandra Kumar v. Union of India (1997).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://ssc.gov.in/",
+        "https://cbc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

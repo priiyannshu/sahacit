@@ -1,0 +1,77 @@
+{
+  "id": "cpcb-and-spcb",
+  "order": 95,
+  "part": 5,
+  "name": "Central & State Pollution Control Boards",
+  "acronym": "CPCB / SPCB",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Water (Prevention and Control of Pollution) Act, 1974 (Act No. 6 of 1974, enacted under Art. 252; CPCB constituted 22 September 1974 under Sec. 3; SPCBs under Sec. 4); also vested with statutory powers under Air (Prevention and Control of Pollution) Act, 1981 (Act 14 of 1981) and technical enforcement under Environment (Protection) Act, 1986.",
+    "key_amendments": "Water Cess Act, 1977 repealed by Taxation Laws (Amendment) Act, 2017 (Sec. 18, w.e.f. 1 July 2017). Jan Vishwas Act, 2023 (Act 18 of 2023, Air/EPA/PLI w.e.f. 1 April 2024) decriminalized Air Act offences into Adjudicating Officer penalties (Secs. 39A–39C -> Environmental Protection Fund, 60-day NGT appeal Sec. 39B). Water (Amendment) Act, 2024 (Act No. 5 of 2024, assented & effective 15 Feb 2024 in Himachal Pradesh, Rajasthan & all UTs; opt-in by Art. 252 resolution for other States, e.g. UP Aug 2025): empowers Central Govt to prescribe SPCB Chair nomination/service terms (Sec. 4/5), exempt industrial categories from consent (Sec. 25) & issue binding consent guidelines (Sec. 27A), and replaces minor offences with Adjudicating Officer penalties (₹10,000–₹15L, Secs. 45A–45B) + 60-day NGT appeals with 10% pre-deposit (Sec. 45C).",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "1974 (22 September 1974)",
+    "headquarters": "New Delhi (CPCB HQ + 7 Regional Directorates: Bengaluru, Kolkata, Shillong, Bhopal, Vadodara, Lucknow, Chandigarh); SPCBs in State capitals / PCCs in UTs",
+    "essential_summary": "India's twin statutory environmental pollution regulators created under the Water Act 1974 (Art. 252) and empowered under the Air Act 1981 and EPA 1986 to set national effluent/emission standards, run Consent-to-Establish/Operate regimes, monitor air/water quality, and enforce 2023–2024 decriminalized penalty regimes."
+  },
+  "composition": {
+    "chairperson": "CPCB Chairman (Sec. 3(2)(a)): full-time Chair nominated by Central Govt with special knowledge/practical experience in environmental protection or administering such institutions. SPCB Chairman (Sec. 4(2)(a)): whole-time or part-time Chair nominated by State Govt (2024 Amendment empowers Central Govt to prescribe manner of nomination & service conditions).",
+    "members": "CPCB (Sec. 3(2), max 17): Full-time Chair (1) + up to 5 Central Govt officials + up to 5 SPCB members (max 2 from local authorities) + up to 3 non-officials (agriculture, fishery, industry, trade) + 2 Central PSU/company reps + full-time Member-Secretary. SPCB (Sec. 4(2), max 17): Chair (1) + up to 5 State officials + up to 5 local authority reps + up to 3 non-officials + 2 State PSU/company reps + full-time Member-Secretary.",
+    "eligibility_rules": "Chair must possess environmental protection or institutional administration expertise; Member-Secretary (both CPCB & SPCB) must be full-time with scientific, engineering, or management qualifications/experience in pollution control (Secs. 3(2)(f), 4(2)(f)).",
+    "internal_wings": "CPCB HQ (New Delhi) + 7 Regional Directorates + National Air Quality Monitoring Programme (NAMP) / National Water Quality Monitoring Programme (NWMP) labs; State Pollution Control Boards (SPCBs) in States & Pollution Control Committees (PCCs) in UTs; Joint Boards (Sec. 13, interstate/UT)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC) for CPCB; State Government for SPCB (subject to Central Govt nomination rules for Chair where Water Amendment Act 2024 applies).",
+    "selection_committee": "Executive nomination by Central Govt (CPCB) or State Govt (SPCB; under 2024 Water Amend Sec. 4(2)(a), Central Govt prescribes SPCB Chair nomination manner; no independent statutory Selection Panel).",
+    "selection_short": "Central/State Govt nomination (2024 rules for SPCB Chair)",
+    "tenure": "3 years for Chairman & nominated members other than Member-Secretary (Sec. 5(1); continues until successor enters office); official/PSU members serve at nominating Govt pleasure.",
+    "age_limit": "No fixed numeric upper age limit in Water Act 1974 or Air Act 1981 (officials/Member-Secretary governed by service superannuation rules).",
+    "reappointment_and_post_retirement": "Eligible for re-nomination without statutory term cap (Sec. 5(7), 2-term cap omitted by 1988 Amend)—HOWEVER, a member removed under Sec. 6 is barred from re-nomination (Sec. 6(3)). No statutory post-retirement bar.",
+    "reappointment_short": "Re-nomination allowed (barred if removed under Sec. 6)",
+    "resignation_to": "Chairman resigns in writing to Central Govt (CPCB) or State Govt (SPCB); other members (excl. Member-Secretary) resign to the Board Chairman (Sec. 5(4)).",
+    "removal_procedure": "Under Sec. 5(3) & Sec. 6, Central/State Govt may remove a member before expiry (after giving reasonable opportunity to show cause) on Sec. 6 grounds: insolvency, unsound mind, moral turpitude or Water Act conviction, financial/salaried interest in effluent-treatment firms, or abuse of position.",
+    "removal_short": "Central/State Govt on Sec. 6 grounds (show-cause notice)",
+    "funding_and_salary": "Central/State Govt grants, consent fees & laboratory charges (Water Cess 1977 repealed in 2017); Adjudicating Officer penalties under 2023/2024 Amendments go to Environmental Protection Fund (EPA Sec. 16)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "National Standards & State Coordination (Water Sec. 16 / Air Sec. 16)", "text": "CPCB advises Central Govt, sets national ambient air quality (NAAQS), stream & industrial emission/effluent standards, coordinates SPCBs, resolves inter-board disputes & runs NAMP/NWMP networks."},
+      {"label": "Consent Regime & 2024 Exemptions (Water Secs. 25 & 27A; Air Sec. 21)", "text": "SPCBs/PCCs grant Consent to Establish (CTE) & Consent to Operate (CTO); Water Amendment Act 2024 lets Central Govt (with CPCB) exempt non-polluting/white-category plants from consent and issue binding consent guidelines (Sec. 27A)."},
+      {"label": "Binding Closure & Utility-Cut Directions (Water Sec. 33A; Air Sec. 31A)", "text": "CPCB/SPCBs can issue binding written directions to close, prohibit, or regulate any industry/process or direct disconnection of electricity and water supply."},
+      {"label": "2023–2024 Decriminalization & Retained Offences", "text": "Jan Vishwas 2023 (Air Act) & Water Amend 2024 replaced minor/technical offences with Adjudicating Officer (Joint Secy / State Secy rank) penalties (₹10,000–₹15L) + tampering fines, while retaining imprisonment (1.5–6 yrs + up to ₹50,000/day continuing fine under Water Sec. 45E) for operating without Sec. 25/26 Water or Sec. 21 Air consent or penalty default."}
+    ],
+    "power_nature": "Statutory Regulatory, Standard-Setting, Inspection, Closure-Direction & Enforcement Agency.",
+    "special_powers": "Power to enter/inspect plants, draw samples, seal equipment, issue closure/electricity-water disconnection orders (Water Sec. 33A / Air Sec. 31A), and refer contraventions to Adjudicating Officers or Courts.",
+    "jurisdiction_limits_and_exclusions": "Regulates water, air, noise & waste rules (e-waste, plastic, bio-medical, hazardous)—does NOT adjudicate compensation disputes (NGT), issue EIA/EC clearances (MoEFCC/SEIAA), or regulate NCR emergency GRAP directly (CAQM #96 supersedes NCR conflicting orders).",
+    "reporting_chain": "CPCB reports to MoEFCC (Annual Report laid before Parliament, Sec. 39); SPCBs report to State Govts & are bound by CPCB/Central Govt written directions under Water Sec. 18 & Sec. 27A.",
+    "appellate_pathway": "Consent/Sec. 33A/31A orders appealable to State Appellate Authority -> NGT (30+60 days under NGT Sec. 16); Adjudicating Officer penalty orders appealable to NGT within 60 days—requiring mandatory 10% penalty pre-deposit under Water Act Sec. 45C(4) & Air Act Sec. 39B(2)."
+  },
+  "genesis": {
+    "founding_committee": "Water Act 1974 enacted via Art. 252 (12 State resolutions) after Stockholm 1972; Air Act 1981 enacted under Art. 253 (implementing Stockholm decisions) vesting Air functions in existing Water Boards.",
+    "landmark_cases": [
+      {"label": "Vellore Citizens Welfare Forum v. Union of India (1996)", "text": "SC embedded Precautionary Principle, Polluter Pays Principle & Sustainable Development into Indian law, directing CPCB/SPCBs to enforce Common Effluent Treatment Plants on Tamil Nadu tanneries."},
+      {"label": "A.P. Pollution Control Board v. Prof. M.V. Nayudu (1999 & 2001)", "text": "SC underscored scientific expertise on Boards/Appellate Authorities, leading to Law Commission 186th Report & NGT's creation."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Constitutional Origin & Opt-In Trap (Art. 252 vs. Art. 253)", "text": "Water Act 1974 (and 2024 Amendment!) used Art. 252 (State subject 'Water'—applied initially only to HP, Rajasthan & UTs; other States must pass Assembly resolutions to opt in!), whereas Air Act 1981 used Art. 253 (pan-India treaty power)!"},
+      {"label": "Parent Act Trap (Water 1974, NOT Air 1981 or EPA 1986)", "text": "CPCB & SPCBs were constituted under the WATER Act 1974 (22 Sept 1974)—later vested with powers under Air Act 1981 & EPA 1986."},
+      {"label": "10% Pre-Deposit & 60-Day NGT Appeal Trap", "text": "Both Water Amendment Act 2024 (Sec. 45C) and Jan Vishwas 2023 Air Act amendments route Adjudicating Officer penalty appeals to NGT within 60 days, requiring a mandatory 10% penalty pre-deposit!"},
+      {"label": "Water Cess 2017 Repeal & 2024 Centralization Trap", "text": "Water Cess Act 1977 was REPEALED in 2017 (GST rollout); Water Amendment Act 2024 shifted SPCB Chair nomination rules & industrial consent exemptions to the Central Government."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "CPCB (Water Sec. 3)", "SPCB (Water Sec. 4)", "CAQM (#96)"],
+      "rows": [
+        ["Jurisdiction", "Pan-India standards, coordination & UT oversight", "Individual State consent, inspection & enforcement", "Delhi-NCR & adjoining areas (overrides conflicting orders)"],
+        ["Chair Appointment", "Central Govt (MoEFCC)", "State Govt (manner/terms set by Centre under 2024 Act)", "Central Govt (Secy/Chief Secy rank under CAQM Act 2021)"],
+        ["Penal/Appeal Link", "Directions under Sec. 33A/31A -> NGT", "Consent + AO penalties -> NGT (60 days, 10% deposit)", "CAQM Sec. 14 penalties -> NGT"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Pollution Control Boards (SPCBs, Sec. 4) in all States and Pollution Control Committees (PCCs) in Union Territories.",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Water Act 1974 (2024 Amendment); Air Act 1981; EPA 1986; Jan Vishwas Act 2023; NCAP; NGT (#88); CAQM (#96); CGWA (#98)."
+  }
+}

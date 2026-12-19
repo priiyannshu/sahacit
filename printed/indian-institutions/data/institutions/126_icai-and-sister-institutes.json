@@ -1,0 +1,114 @@
+{
+  "id": "icai-and-sister-institutes",
+  "order": 126,
+  "part": 7,
+  "name": "ICAI & Statutory Accounting/Governance Institutes",
+  "acronym": "ICAI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Three autonomous statutory professional institutes established by Acts of Parliament: (1) ICAI — Chartered Accountants Act, 1949 (Act 38 of 1949); (2) ICMAI (formerly ICWAI) — Cost Accountants Act, 1959 (Act 23 of 1959, renamed 2012); and (3) ICSI — Company Secretaries Act, 1980 (Act 56 of 1980).",
+    "key_amendments": "2006 Amendments created the Board of Discipline (Sec. 21A), Disciplinary Committee (Sec. 21B), Quality Review Board (Sec. 28A), and shared Appellate Authority (Sec. 22A). Companies Act, 2013 (Sec. 132, operationalized Oct 2018) carved out NFRA's exclusive statutory audit-oversight & misconduct bar (Sec. 132(4)(a) proviso). Chartered Accountants, the Cost and Works Accountants and the Company Secretaries (Amendment) Act, 2022 (Act No. 12 of 2022; assented 18 April 2022, w.e.f. 10 May 2022): overhauled disciplinary independence by mandating NON-MEMBER Presiding Officers for Boards of Discipline & Disciplinary Committees, brought accounting/CS firms & LLPs directly under disciplinary penalties + Register of Firms, imposed time-bound inquiry disposal targets, and created a statutory Coordination Committee (Sec. 9A) chaired by MCA Secretary.",
+    "nodal_ministry": "Ministry of Corporate Affairs (MCA)",
+    "established_year": "ICAI: 1949 (1 July) | ICMAI: 1959 | ICSI: 1980 (stat.) / 1968",
+    "headquarters": "ICAI: New Delhi | ICMAI: Kolkata | ICSI: New Delhi",
+    "essential_summary": "India's three statutory corporate-governance, accounting, and auditing professions under MCA—self-governing through elected Councils while sharing independent non-member-chaired disciplinary arms (2022 Act) and ceding public-interest company audit oversight to NFRA."
+  },
+  "composition": {
+    "chairperson": "Each Institute elects a President (head) and Vice-President annually from amongst its Council members (Sec. 12).",
+    "members": "Elected + Central Govt-nominated Councils (Sec. 9): ICAI = 40 members (up to 32 elected Fellows from 5 regional constituencies + up to 8 nominated by Central Govt). ICMAI & ICSI = 20 members each (up to 15 elected Fellows + up to 5 nominated by Central Govt).",
+    "eligibility_rules": "Elected Council members must be Fellow members of the respective Institute (minimum 5 years standing as Associate before Fellow status) and not disqualified for misconduct (3-yr bar for Schedule I guilt; 6-yr/permanent bar for Schedule II). Government nominees represent MCA, CAG, Finance/RBI/SEBI/academia.",
+    "internal_wings": "Disciplinary Directorate headed by Director (Discipline); Board of Discipline (Sec. 21A: 3 members — Presiding Officer NOT a member of the Institute + 1 Council member + 1 CG nominee); Disciplinary Committee (Sec. 21B: 5 members — Presiding Officer NOT a member of the Institute + 2 Council nominees + 2 CG nominees); Quality Review Board (Sec. 28A); tri-institute Coordination Committee (Sec. 9A, chaired by MCA Secretary); and Insolvency Professional Agencies (IIIP-ICAI, ICSI-IIP, IPA-ICMAI)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Majority elected by Institute members via regional constituencies; minority nominated by Central Government (MCA) under Sec. 9",
+    "selection_committee": "Council elections conducted internally under statutory Election Rules (STV); non-member Presiding Officers & external members of Board of Discipline / Disciplinary Committee are nominated by Central Govt (MCA) from Council-prepared panels (Act 12 of 2022).",
+    "selection_short": "Elected Fellows + CG Nominees (Sec. 9); MCA picks DC Chairs (2022 Act)",
+    "tenure": "Council: 4 years from date of first meeting (Sec. 14). President & Vice-President: 1 year (elected annually from Council). Board of Discipline / Disciplinary Committee external members: as prescribed under 2022 Act Rules.",
+    "age_limit": "No statutory upper age ceiling for elected Council members under the 1949/1959/1980 Acts.",
+    "reappointment_and_post_retirement": "Under Sec. 10 (as amended by Act 12 of 2022, reducing the cap from three consecutive terms), Council members are eligible for re-election/re-nomination for a MAXIMUM of TWO consecutive terms (2 × 4 = 8 years, after which a 1-term cooling-off applies, subject to Sec. 10(2) transitional savings for pre-2022 terms); President/VP eligible for re-election subject to Council tenure.",
+    "reappointment_short": "4-yr Council (max 2 consecutive terms, Sec. 10 post-2022); 1-yr President",
+    "resignation_to": "President / Council in writing (Sec. 13); President resigns to Vice-President / Council.",
+    "removal_procedure": "Council members vacate office upon ceasing to be Institute members, absenting from 3 consecutive Council meetings without sufficient cause, or disciplinary removal from Register of Members; Central Govt may nominate replacements for vacated CG seats and issue policy directions (Sec. 30D/30E) or dissolve/reconstitute in default.",
+    "removal_short": "3 consecutive absences / roll removal (Sec. 13); CG policy directions",
+    "funding_and_salary": "Self-financed via membership/examination/firm-registration fees & publications (Institutes receive NO routine Central Govt budgetary subsidy); accounts audited by appointed CA auditors."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Licensing, Examinations & Register of Members/Firms",
+        "text": "Conducts qualifying examinations (CA/CMA/CS), prescribes articleship/practical training, maintains Registers of Members & Firms (strengthened by 2022 Act), and issues Certificates of Practice (COP)."
+      },
+      {
+        "label": "Accounting, Cost & Secretarial Standards",
+        "text": "ICAI formulates Accounting Standards (AS/Ind AS) and Auditing Standards (SAs) recommended through NFRA to Central Govt (Companies Act Sec. 133/143); ICMAI develops Cost Accounting Standards; ICSI develops Secretarial Standards (SS-1/SS-2 mandatory under Companies Act Sec. 118(10))."
+      },
+      {
+        "label": "Reformed Disciplinary Oversight (Act 12 of 2022)",
+        "text": "Investigates Schedule I & II misconduct via Director (Discipline), Board of Discipline (Sec. 21A), and Disciplinary Committee (Sec. 21B) — now empowered to penalize FIRMS directly (reprimand, fine, suspension, removal) under non-member Presiding Officers."
+      }
+    ],
+    "power_nature": "Autonomous Statutory Self-Regulatory, Standard-Drafting & Quasi-Judicial Disciplinary Authorities (Civil Court powers in disciplinary proceedings under Sec. 21C).",
+    "special_powers": "Statutory monopoly over statutory financial audits (CA Act, Companies Act Sec. 141), cost audits (Sec. 148), and secretarial audits (Sec. 204); Civil Court discovery/summoning powers (Sec. 21C); Quality Review Board oversight (Sec. 28A, outside NFRA purview).",
+    "jurisdiction_limits_and_exclusions": "CRITICAL EXCLUSIVITY BAR (Companies Act Sec. 132(4)(a) proviso): Once NFRA (#65) initiates an investigation into an auditor/audit firm of a public-interest entity (listed companies, large unlisted public companies ≥₹500 cr capital / ₹1,000 cr turnover / ₹500 cr borrowings, banks, insurers), **NO other institute or body (including ICAI) can initiate or continue parallel disciplinary proceedings in that matter**! ICAI also does NOT unilaterally notify Ind AS (Central Govt notifies them on NFRA recommendation).",
+    "reporting_chain": "Autonomous statutory Councils under MCA administrative umbrella; Annual Reports & audited accounts published and submitted to Central Govt; tri-institute Coordination Committee (Sec. 9A) chaired by MCA Secretary.",
+    "appellate_pathway": "Board of Discipline (Sec. 21A) / Disciplinary Committee (Sec. 21B) orders → Common statutory Appellate Authority (constituted under CA Act Sec. 22A: 5 members — HC Judge Chair + 2 past Council members + 2 CG experts) within 90 days (Sec. 22G) → High Court judicial review (Art. 226). (Contrast: NFRA disciplinary orders go to NCLAT u/s 132(5)!)"
+  },
+  "extra_tables": [
+    {
+      "title": "India's Three Statutory MCA Professional Institutes Compared",
+      "headers": ["Institute & Year", "Enabling Statute & HQ", "Council Size", "Core Statutory Monopoly"],
+      "rows": [
+        ["ICAI (1949)", "Chartered Accountants Act, 1949; New Delhi", "40 (≤32 elected + ≤8 CG)", "Statutory Financial Audits & Tax Audits (non-NFRA oversight)"],
+        ["ICMAI (1959)", "Cost Accountants Act, 1959; Kolkata", "20 (≤15 elected + ≤5 CG)", "Cost Audit & Cost Records (Companies Act Sec. 148)"],
+        ["ICSI (1980 stat.)", "Company Secretaries Act, 1980; New Delhi", "20 (≤15 elected + ≤5 CG)", "Secretarial Audit & Secretarial Standards (Secs. 118, 204)"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Indian Accountancy Board (1932) & Expert Committee recommendation (1948) led Parliament to enact the Chartered Accountants Act, 1949 (1 July 1949) as one of independent India's earliest statutory professional regulators; Satyam scandal (2009) & standing committee critiques led to NFRA (2018) and the 2022 disciplinary overhaul (Act 12 of 2022).",
+    "landmark_cases": [
+      {
+        "label": "NFRA Sec. 132(4)(a) Statutory Exclusivity & Delhi HC (Feb 2025)",
+        "text": "Confirmed NFRA holds exclusive, overriding disciplinary jurisdiction over public-interest-entity auditors once initiated — barring parallel ICAI proceedings on the same matter."
+      },
+      {
+        "label": "Institute of Chartered Accountants of India v. L.K. Ratna (1986)",
+        "text": "SC held ICAI disciplinary bodies act quasi-judicially and must observe strict natural justice and reasoned orders — shaping the 2006 & 2022 separation of disciplinary panels from elected Councils."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "NFRA Sec. 132(4)(a) Exclusive Bar Trap (Match #065!)",
+        "text": "Once **NFRA** initiates a Sec. 132(4) probe, **ICAI is statutorily barred** from initiating or continuing disciplinary proceedings in that matter! (ICAI retains discipline over non-NFRA private/small entities)."
+      },
+      {
+        "label": "Act 12 of 2022 Non-Member Chair Trap",
+        "text": "Before 2022, ICAI's President/VP chaired the Disciplinary Committee; **Act 12 of 2022** mandated **NON-MEMBER Presiding Officers** for both **Board of Discipline (Sec. 21A)** and **Disciplinary Committee (Sec. 21B)** AND enabled penalizing **firms** directly!"
+      },
+      {
+        "label": "Council Size & 2-Term Cap Trap",
+        "text": "**ICAI** has **40** Council members (32+8), while **ICMAI** (HQ **Kolkata**, NOT Delhi!) and **ICSI** have **20** each (15+5); **Act 12 of 2022** extended Council tenure to **4 years** (Sec. 14) while cutting the consecutive-term ceiling from 3 to **2 consecutive terms** (Sec. 10)!"
+      },
+      {
+        "label": "Appellate Body Split Trap",
+        "text": "ICAI/ICMAI/ICSI disciplinary appeals go to the **CA Act Sec. 22A Appellate Authority** (90 days, Sec. 22G) → HC Art. 226; **NFRA** appeals go to **NCLAT** (Sec. 132(5)) → SC!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "ICAI", "NFRA (#65)", "IBBI (#49)"],
+      "rows": [
+        ["Enabling Act & Ministry", "Chartered Accountants Act, 1949 (MCA)", "Companies Act, 2013 Sec. 132 (MCA)", "IBC 2016 Secs. 188–195 (MCA)"],
+        ["Core Jurisdiction", "CA licensing, education & non-NFRA discipline", "Auditors of listed, large unlisted public, banks & insurers", "Insolvency Professionals, IPAs (incl. IIIP-ICAI), IUs & Valuers"],
+        ["Appellate Body", "Sec. 22A Appellate Authority (90d, Sec. 22G)", "NCLAT (Sec. 132(5)) → SC (Sec. 423)", "NCLAT (Sec. 220(7), 2026 Act) → SC"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Accounting/auditing professions are Union-level under Entry 26 Concurrent/Union regulatory framework); each Institute operates 5 Regional Councils (Western, Southern, Eastern, Central, Northern) & city chapters.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Chartered Accountants Act 1949; Cost Accountants Act 1959; Company Secretaries Act 1980; CA, CWA & CS (Amendment) Act 2022 (Act 12 of 2022); Companies Act 2013 (Sec. 132); NFRA (#65); IBBI (#49); NCLT/NCLAT (#121)."
+  }
+}

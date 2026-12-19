@@ -1,0 +1,87 @@
+{
+  "id": "dpbi",
+  "order": 120,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6b",
+  "verified_by": "verifier-6b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023) Chapters V–VIII (Secs. 18–34 & Schedule); G.S.R. 843(E) (13 Nov 2025 phased commencement: Secs. 18–26 & Sec. 44(3) immediately; Consent Managers 13 Nov 2026 with dpbi.gov.in portal launch 14 Nov 2026; Data Fiduciary obligations 13 May 2027); G.S.R. 844(E) (DPBI establishment); G.S.R. 845(E) (composition); G.S.R. 846(E) (DPDP Rules, 2025); Tribunals Reforms Act, 2026 (Act 17 of 2026) governing TDSAT.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.meity.gov.in/",
+        "https://egazette.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated Nov 2026 milestone to reflect actual 13 Nov 2026 Consent Manager commencement and 14 Nov 2026 dpbi.gov.in launch (PIB); confirmed G.S.R. 843(E)–846(E) & 13 May 2027 phase-in, consistent with #030 CIC."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Electronics and Information Technology (MeitY); Head Office notified in National Capital Region (NCR) under G.S.R. 844(E) (13 Nov 2025).",
+      "sources": [
+        "https://www.meity.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified MeitY nodal ministry and NCR head office."
+    },
+    "composition_and_eligibility": {
+      "citation": "DPDP Act Sec. 19(1)–(3) & G.S.R. 845(E): 1 Chairperson + 4 Members (at least 1 expert in the field of law); special knowledge/practical experience in data governance, consumer/social law, dispute resolution, ICT, digital economy, law, regulation or techno-regulation; May 2026 MeitY recruitment criteria.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Statutory structure & May–June 2026 MeitY recruitment criteria verified; pending individual member appointments reflect normal executive timing rather than conflicting law."
+    },
+    "selection_and_appointment": {
+      "citation": "DPDP Rules, 2025 (G.S.R. 846(E)) Rule 17: Chairperson SCSC (Rule 17(1)) = Cabinet Secretary (Chair) + Secy DLA + Secy MeitY + 2 experts; Members SCSC (Rule 17(2)) = Secy MeitY (Chair) + Secy DLA + 2 experts; appointed by Central Govt.",
+      "sources": [
+        "https://www.meity.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified asymmetric Rule 17(1) vs Rule 17(2) Search-cum-Selection Committees."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "DPDP Act Sec. 20(2): 2-year term, eligible for re-appointment; May 2026 MeitY recruitment notice: min age 55 yrs, max age 65 yrs (or 2 yrs whichever earlier); Sec. 22(3): 1-year post-retirement employment bar without Central Govt prior approval.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 2-yr renewable term, 55–65 age bracket, and Sec. 22(3) 1-yr cooling-off bar."
+    },
+    "removal_and_salary": {
+      "citation": "DPDP Act Sec. 21(1)–(2): Central Govt removal on insolvency, moral turpitude, incapacity, conflict/abuse of position after reasonable opportunity of hearing; Rule 18 & Fifth Schedule DPDP Rules, 2025: Chairperson ₹4,50,000/month & Members ₹4,00,000/month consolidated (no govt house/car).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 21 removal grounds and Fifth Schedule consolidated salaries."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Secs. 27–34 & 37: digital-office breach inquiries (Sec. 28), penalties up to ₹250 cr credited to CFI (Secs. 33–34, no individual compensation), ADR (Sec. 31), Voluntary Undertakings (Sec. 32), blocking advice (Sec. 37); Sec. 29(2) appeal within 60 days to TDSAT (governed by Tribunals Reforms Act, 2026 Act 17 of 2026) -> Sec. 29(9) r/w Sec. 18 TRAI Act appeal to Supreme Court.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 29(9) r/w Sec. 18 TRAI Act SC appellate link (distinct from Sec. 32 Voluntary Undertaking)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Justice B.N. Srikrishna Committee (2017–2018) -> JPC (2019–2021) -> DPDP Act, 2023; Justice K.S. Puttaswamy (Retd.) v. UoI (2017, 9-Judge SC); 2026 SC PILs on DPDP Sec. 44(3) RTI amendment (notice issued, interim stay declined).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Consistent with #030 CIC on 2026 SC Sec. 44(3) PIL status."
+    }
+  },
+  "unresolved_flags": []
+}

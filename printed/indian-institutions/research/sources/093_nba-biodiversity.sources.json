@@ -1,0 +1,85 @@
+{
+  "id": "nba-biodiversity",
+  "order": 93,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3a",
+  "verified_by": "verifier-3a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Biological Diversity Act, 2002 (Act No. 18 of 2003, assented 5 Feb 2003), Secs. 8, 22, 41; Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023, assented 3 Aug 2023, commenced 1 April 2024).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2056",
+        "https://egazette.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Act 10 of 2023 commencement date 1 April 2024 and all substantive Secs. 3/4/6/7/8/10A/22/41/55/55A changes."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Biological Diversity Act, 2002, Sec. 8(3) (as amended in 2023: HQ at Chennai + regional offices); Allocation of Business Rules (MoEFCC).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2056",
+        "https://www.nbaindia.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "NBA established 1 Oct 2003, HQ Chennai (not New Delhi)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Biological Diversity Act, 2002, Sec. 8(4)(a)–(e) & Sec. 10A (as amended by Act 10 of 2023), Sec. 22 (SBBs) & Sec. 41(1A)–(1B) (BMCs: 7–11 members).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2056",
+        "https://egazette.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified expanded NBA: 1 Chair + 16 ex-officio (up from 10) + 4 SBB rotational reps + 5 non-officials + 1 full-time Member-Secretary (Sec. 10A) = 27 total."
+    },
+    "selection_and_appointment": {
+      "citation": "Biological Diversity Act, 2002, Sec. 8(4) & Sec. 10A.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2056"
+      ],
+      "status": "VERIFIED",
+      "notes": "Central Govt direct appointment/nomination (States appoint SBBs; local bodies constitute BMCs)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Biological Diversity Act, 2002, Sec. 9; Biological Diversity Rules, 2024, Rules 4 & 6 (superseding 2003 & 2004 Rules).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2056",
+        "https://moef.gov.in",
+        "https://egazette.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected outdated 'NBA Rules, 2003' citation to Biological Diversity Rules, 2024 (Rules 4 & 6) and removed unsupported 'one more term' cap on Chairperson re-appointment (Rule 4 permits re-appointment subject to 65-year age cap)."
+    },
+    "removal_and_salary": {
+      "citation": "Biological Diversity Act, 2002, Sec. 11 (5 removal grounds), Sec. 27 (National Biodiversity Fund) & Biological Diversity Rules, 2024, Rule 4 (1-month resignation notice).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2056",
+        "https://www.nbaindia.nic.in/",
+        "https://egazette.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated resignation notice rule citation from superseded 2003 Rules to Biological Diversity Rules, 2024, Rule 4; 5 removal grounds under Sec. 11 & 3-tier funds under Secs. 27, 32 & 43 verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Biological Diversity Act, 2002, Secs. 3, 4, 6, 7, 18(4), 37, 40, 52A, 55 & 55A(1)–(5) (as amended by Act 10 of 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2056",
+        "https://egazette.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified AYUSH/codified TK exemptions, Adjudicating Officer penalties (₹1L–₹50L; up to ₹1 cr continuing) & 60-day NGT appeals; clarified Sec. 55A(3) confers appeal right & Sec. 55A(4) sets 60-day limit with no statutory pre-deposit (matching 088_ngt.json), and removed Billtrack URL."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "UN CBD (1992) & Nagoya Protocol (2010); Divya Pharmacy v. Union of India (Uttarakhand HC, 21 Dec 2018, W.P.(M/S) 3437/2016).",
+      "sources": [
+        "https://www.nbaindia.nic.in/",
+        "https://indiankanoon.org/doc/129893648/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Divya Pharmacy holding SBBs can levy FEBS on domestic Indian corporations."
+    }
+  },
+  "unresolved_flags": []
+}

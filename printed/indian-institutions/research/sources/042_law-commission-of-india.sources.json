@@ -1,0 +1,85 @@
+{
+  "id": "law-commission-of-india",
+  "order": 42,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2c",
+  "verified_by": "verifier-2c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Executive non-statutory body constituted periodically by Gazette Notification of Ministry of Law and Justice (Department of Legal Affairs); 23rd Law Commission constituted via Gazette Notification dated 2 Sep 2024 for 3 years (1 Sep 2024 – 31 Aug 2027).",
+      "sources": [
+        "https://lawcommissionofindia.nic.in/",
+        "https://legalaffairs.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 2 Sep 2024 constitution notification (term 1 Sep 2024 to 31 Aug 2027) on lawcommissionofindia.nic.in and prsindia.org."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Law and Justice (Department of Legal Affairs); HQ: Lok Nayak Bhawan, Khan Market, New Delhi.",
+      "sources": [
+        "https://legalaffairs.gov.in/",
+        "https://lawcommissionofindia.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "23rd LCI Notification (2 Sep 2024): 1 full-time Chairperson (serving/retired SC Judge or HC CJ/Judge) + 4 full-time Members (incl. Member-Secretary) + 2 ex-officio Members (Secretary, Dept of Legal Affairs & Secretary, Legislative Dept) + <=5 part-time Members.",
+      "sources": [
+        "https://lawcommissionofindia.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "selection_and_appointment": {
+      "citation": "Executive appointment by Central Government (Ministry of Law and Justice / ACC approval; no statutory selection committee).",
+      "sources": [
+        "https://legalaffairs.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Fixed 3-year term per Commission (23rd LCI: 1 Sep 2024 – 31 Aug 2027); no statutory age limit or reappointment bar (serving judges retain judicial superannuation rules).",
+      "sources": [
+        "https://lawcommissionofindia.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Executive Gazette terms of service (no constitutional/statutory removal protection); funded under Ministry of Law & Justice (Department of Legal Affairs) budget.",
+      "sources": [
+        "https://legalaffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Purely advisory Terms of Reference (obsolete law repeal, DPSP alignment, poverty/socio-economic law audit, globalization impact, judicial administration reforms, Govt/SC/HC references); NO Civil Court or binding powers; reports laid/forwarded via Ministry of Law & Justice.",
+      "sources": [
+        "https://lawcommissionofindia.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Charter Act 1833 -> 1st pre-independence Law Commission (1834, Lord Macaulay); 1st post-independence Law Commission (1955, M.C. Setalvad); 22nd LCI up to Report No. 289 (Mar 2024).",
+      "sources": [
+        "https://lawcommissionofindia.nic.in/",
+        "https://legalaffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

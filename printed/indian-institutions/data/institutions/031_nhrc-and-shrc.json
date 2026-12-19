@@ -1,0 +1,81 @@
+{
+  "id": "nhrc-and-shrc",
+  "order": 31,
+  "part": 2,
+  "name": "National & State Human Rights Commissions",
+  "acronym": "NHRC / SHRC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Protection of Human Rights Act, 1993 (PHRA: Sec. 3–20 NHRC; Sec. 21–29 SHRC; Sec. 30 Human Rights Courts; Sec. 36 Limitations); amended in 2006 & by PHR (Amendment) Act, 2019 (Act 19 of 2019).",
+    "key_amendments": "2006 Amendment: reduced judicial-member hurdle & enabled transfer of complaints to SHRCs; 2019 Amendment (Act 19 of 2019): (1) expanded NHRC Chair to include former SC Judge (SHRC Chair to former HC Judge), (2) raised human-rights experts from 2 to 3 with at least 1 woman, (3) added 3 deemed ex-officio members (NCBC, NCPCR, CCPD → 7 total), (4) cut term 5→3 yrs (70-yr cap intact) & allowed reappointment, (5) empowered Central Govt to confer UT HR functions on any SHRC (except Delhi, handled directly by NHRC).",
+    "nodal_ministry": "Ministry of Home Affairs (MHA)",
+    "established_year": "1993 (12 Oct)",
+    "headquarters": "Manav Adhikar Bhawan, GPO Complex, INA, New Delhi",
+    "essential_summary": "Autonomous statutory watchdogs inquiring into human rights violations (life, liberty, equality, dignity under Constitution or UN covenants), inspecting custodial facilities, and recommending relief—WITHOUT binding punishment powers."
+  },
+  "composition": {
+    "chairperson": "NHRC: Former Chief Justice of India OR former Judge of the Supreme Court (2019). SHRC: Former Chief Justice OR former Judge of a High Court (2019).",
+    "members": "NHRC: Chair + 5 full-time Members (1 sitting/former SC Judge; 1 sitting/former HC Chief Justice; 3 persons with knowledge/practical experience in human rights, of whom AT LEAST 1 MUST BE A WOMAN) + 7 Ex-Officio Deemed Members (Sec. 3(3)). SHRC: Chair + 2 Members (1 sitting/former HC Judge or District Judge with 7 yrs experience; 1 human-rights expert).",
+    "eligibility_rules": "Sec. 3(3) 7 Deemed Ex-Officio Members (solely for Sec. 12(b)–(j) non-inquiry functions): Chairpersons of NCSC, NCST, NCW, NCM, NCBC, NCPCR, and Chief Commissioner for Persons with Disabilities (CCPD). Sitting SC Judge / HC Chief Justice / HC Judge appointment requires consultation with CJI (Sec. 4(1) proviso / Sec. 22(1) proviso).",
+    "internal_wings": "Secretary-General (NHRC, GoI Secretary rank) / Secretary (SHRC) exercising administrative & financial powers under Chair's control (2019); Investigation Division (headed by DG Police rank), Law Division, Policy Research Division, and Training Division."
+  },
+  "lifecycle": {
+    "appointing_authority": "NHRC: President of India (Sec. 4) | SHRC: Governor of the State (Sec. 22).",
+    "selection_committee": "NHRC (6-member, Sec. 4): PM (Chair) + Lok Sabha Speaker + Union Home Minister + LoP in Lok Sabha + LoP in Rajya Sabha + Deputy Chairman of Rajya Sabha. SHRC (Sec. 22): CM (Chair) + Assembly Speaker + State Home Minister + LoP in Assembly (+ Legislative Council Chairman & LoP in Council if bicameral).",
+    "selection_short": "NHRC: PM+Speaker+HM+RS Dy Chair+LS & RS LoPs | SHRC: CM+Speaker+HM+LA LoP (+LC)",
+    "tenure": "3 years (reduced from 5 years by PHR Amendment Act, 2019).",
+    "age_limit": "70 years (whichever earlier).",
+    "reappointment_and_post_retirement": "Eligible for reappointment (2019 Amendment removed 5-yr single-term rigidity, subject to 70-yr age cap). HOWEVER, Sec. 6(3) & Sec. 24(3) strictly BAR further employment under Govt of India or any State Govt on ceasing to hold office!",
+    "reappointment_short": "Reappointment allowed (2019); barred from any further Union/State govt job (Sec. 6(3))",
+    "resignation_to": "NHRC: President of India (Sec. 5(1)) | SHRC: Governor of the State (Sec. 23(1)).",
+    "removal_procedure": "BOTH NHRC and SHRC Chairpersons & Members are removed ONLY by the PRESIDENT OF INDIA (Sec. 5 & Sec. 23)—NOT by the Governor for SHRC! Removal for proved misbehaviour or incapacity requires a mandatory Supreme Court inquiry on Presidential reference. Direct Presidential removal applies on insolvency, outside paid employment, infirmity, or moral-turpitude conviction.",
+    "removal_short": "President ONLY (for BOTH NHRC & SHRC!) after SC inquiry on misbehaviour/incapacity",
+    "funding_and_salary": "NHRC salaries & grants paid by Central Govt (MHA) as determined by rules; SHRC funded by State Govt (cannot be varied to disadvantage post-appointment). Voted grants (not charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Inquiries & Suo Motu Action (Sec. 12(a))", "text": "Inquires suo motu, on victim petition, or on court direction into human rights violations or negligence in prevention by a public servant (NOTE: 7 deemed ex-officio members do NOT participate in Sec. 12(a) inquiries)."},
+      {"label": "Custodial & Institutional Inspection", "text": "Visits jails and state detention/living institutions (with intimation to State Govt) to inspect inmate living conditions and recommend reforms."},
+      {"label": "Safeguards, Treaties & Literacy", "text": "Reviews Constitution/statutory safeguards, studies international human rights treaties/instruments, promotes research & human rights literacy, and encourages NGOs (clauses (b)–(j) of Sec. 12)."},
+      {"label": "Court Intervention & Relief (Sec. 18)", "text": "Intervenes in pending court proceedings involving human rights allegations (with court approval); recommends interim relief/compensation, prosecution, or disciplinary action (govt must respond within 1 month)."}
+    ],
+    "power_nature": "Recommendatory & Advisory ONLY (CANNOT directly punish violators or enforce binding monetary compensation awards; govt must report action taken within 1 month, or 3 months for Armed Forces).",
+    "special_powers": "Civil Court powers under Sec. 13 while inquiring (summoning witnesses, examining on oath, discovery/production of documents, receiving affidavits, requisitioning public records). Can utilize Central/State investigation agencies (Sec. 14). Sec. 30 enables States (with HC Chief Justice concurrence) to notify a Court of Session in each district as a Human Rights Court.",
+    "jurisdiction_limits_and_exclusions": "1. 1-YEAR LIMITATION BAR (Sec. 36(2)): Cannot inquire into any matter after expiry of 1 year from date of alleged violation. 2. PARALLEL BAR (Sec. 36(1)): Cannot inquire into a matter already pending before an SHRC or other statutory commission. 3. ARMED FORCES BAR (Sec. 19): Cannot directly summon/investigate Army/Navy/Air Force/Central Armed Forces personnel—may ONLY seek a report from Central Govt and make recommendations (Central Govt informs action within 3 months). 4. Private-individual acts without public-servant abetment/negligence lie outside primary scope.",
+    "reporting_chain": "NHRC submits annual & special reports to Central Govt (MHA) and concerned State Govts → laid before Parliament / State Legislature with Action-Taken Memorandum (Sec. 20). SHRC reports laid before State Legislature (Sec. 28).",
+    "appellate_pathway": "NHRC/SHRC recommendations are non-binding → aggrieved parties or Commissions approach High Court (Art. 226) / Supreme Court (Art. 32) to compel compliance or challenge orders (e.g., writ review of compensation recommendations)."
+  },
+  "genesis": {
+    "founding_committee": "Paris Principles (UN General Assembly Resolution 48/134, 1993) & Protection of Human Rights Ordinance / Act, 1993.",
+    "landmark_cases": [
+      {"label": "Paramjit Kaur v. State of Punjab (1999)", "text": "SC affirmed NHRC acts sui generis when exercising Sec. 12 powers on SC referral, unhindered by Sec. 36(2)'s 1-year limitation when acting under SC Art. 32 remit."},
+      {"label": "NHRC v. State of Arunachal Pradesh (1996)", "text": "SC intervened on NHRC petition to protect Chakma/Hajong refugees' life and liberty under Art. 21, reinforcing NHRC's locus standi in constitutional courts."},
+      {"label": "Extra Judicial Execution Victim Families Assn. (EEVFAM) v. UoI (2016–2017)", "text": "SC critiqued NHRC's 'toothless tiger' constraints in AFSPA/armed forces inquiries while ordering CBI/SIT probes into Manipur encounter deaths."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "SHRC Removal by President Trap", "text": "SHRC Chairperson & Members are appointed by the GOVERNOR and resign to the GOVERNOR, yet they can be removed ONLY by the PRESIDENT of India after a Supreme Court inquiry (Sec. 23)!"},
+      {"label": "7 Deemed Members Scope Trap", "text": "The 7 ex-officio deemed members (NCSC, NCST, NCW, NCM, plus NCBC, NCPCR, CCPD added in 2019) sit on NHRC ONLY for Sec. 12(b)–(j) policy/review functions—NOT for Sec. 12(a) individual violation inquiries!"},
+      {"label": "Reappointment vs Govt Job Trap", "text": "The 2019 Amendment made NHRC/SHRC Chairpersons & Members eligible for REAPPOINTMENT (up to age 70), yet Sec. 6(3)/24(3) STILL strictly bars ANY further employment under Union or State Governments after leaving office."},
+      {"label": "1-Year Bar & Armed Forces Trap", "text": "NHRC/SHRC cannot inquire into incidents older than 1 year (Sec. 36(2)), has no direct investigative powers over Armed Forces (Sec. 19—only seeks Central Govt report), and its orders are strictly RECOMMENDATORY."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NHRC", "SHRC"],
+      "rows": [
+        ["Chairperson", "Former CJI OR former SC Judge (2019)", "Former HC Chief Justice OR former HC Judge (2019)"],
+        ["Full-Time Composition", "Chair + 5 full-time Members (+7 deemed)", "Chair + 2 full-time Members (no deemed members)"],
+        ["Selection Panel", "PM + Speaker + HM + RS Dy Chair + LS & RS LoPs", "CM + Speaker + State HM + LA LoP (+LC Chair & LoP)"],
+        ["Appointing / Resigning", "President of India", "Governor of the State"],
+        ["Removal", "President ONLY (after SC inquiry)", "President ONLY (after SC inquiry — NOT Governor!)"],
+        ["Jurisdiction", "Union & Concurrent Lists (+UTs incl. Delhi)", "State & Concurrent Lists (if not pending in NHRC)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Human Rights Commissions (SHRCs) under Ch. V (Sec. 21–29) of PHRA 1993; District Human Rights Courts (Sec. 30). Since 2019 Amendment, Central Govt may confer UT SHRC functions on any SHRC (Delhi UT handled directly by NHRC).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NCSC (#32); NCST (#33); NCBC (#34); NCW (#35); NCPCR (#36); NCM (#37); CCPD (#40); Protection of Human Rights (Amendment) Act, 2019."
+  }
+}

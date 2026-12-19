@@ -1,0 +1,89 @@
+{
+  "id": "nczma",
+  "order": 101,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3b",
+  "verified_by": "verifier-3b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Environment (Protection) Act, 1986, Sec. 3(1) & 3(3); S.O. 991(E) (26 Nov 1998); Reconstitution Notification S.O. 2194(E) (11 May 2022); CRZ Notification, 2019 (G.S.R. 37(E), 18 Jan 2019) & ICRZ Notification, 2019; Jan Vishwas Act, 2023.",
+      "sources": [
+        "https://parivesh.nic.in/",
+        "https://moef.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed EPA Sec. 3(3) statutory origin (1998), S.O. 2194(E) (11 May 2022) reconstitution, and CRZ/ICRZ 2019 notifications. NCZMA continued active regulatory functions through its 48th meeting (26 Sept 2025) and 2026 CRZ/ICRZ Annexure-II amendments without any conflicting superseding S.O. on MoEFCC/PARIVESH."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (MoEFCC); Indira Paryavaran Bhawan, New Delhi.",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://parivesh.nic.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoEFCC nodal ministry (not Earth Sciences or Ports/Shipping)."
+    },
+    "composition_and_eligibility": {
+      "citation": "S.O. 2194(E) (11 May 2022) & MoEFCC NCZMA records: 25-member body (23 ex-officio + experts) chaired by Secretary/Additional Secretary, MoEFCC, with JS/Addl Secy (CRZ) as Member-Secretary, Central Ministry reps, NCSCM & domain/fisherfolk experts.",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://parivesh.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 25-member composition (23 ex-officio + experts) and MoEFCC Secretary/Additional Secretary Chair split."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government (MoEFCC) Gazette notification under Sec. 3(3) EPA 1986.",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://parivesh.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed executive Gazette notification without independent Selection Panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "3-year reconstitution term under S.O. 2194(E) (2022) (compared to 2-year term in 1998 order); ex-officio civil servants superannuate at 60 yrs.",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://parivesh.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 3-year reconstitution cycle under May 2022 order."
+    },
+    "removal_and_salary": {
+      "citation": "Central Govt (MoEFCC) Gazette notification power under Sec. 3(3) EPA; serviced via MoEFCC budget.",
+      "sources": [
+        "https://moef.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoEFCC servicing and Gazette reconstitution mechanism."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "CRZ Notification 2019 (G.S.R. 37(E)) & ICRZ 2019: CZMP/ICRZPs approval, CRZ-I & IV clearances (CRZ-II & III delegated to States/UTs), CRZ-I A mangrove 50m buffer (>1,000 sq m), tidal water bodies 50m/creek-width limit (5 ppt salinity), CRZ-III A (50m NDZ post-CZMP) vs III B (200m NDZ); NGT Act 2010 Sec. 16(g)/(h)/(i) appeals.",
+      "sources": [
+        "https://parivesh.nic.in/",
+        "https://moef.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Fixed CRZ-I A mangrove buffer error in traps.common_traps from 20m to 50m (for mangrove patches >1,000 sq m, private lands exempt) and clarified 50m-or-creek-width tidal water body rule (5 ppt salinity) under G.S.R. 37(E)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Indian Council for Enviro-Legal Action v. UoI (1996, W.P.(C) 664/1993); Shailesh Nayak Committee (2014); Kerala State CZMA / Maradu Flats Case (2019).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1996 SC mandate establishing NCZMA/SCZMAs and 2019 Maradu CRZ enforcement ruling."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,99 @@
+{
+  "id": "nfra",
+  "order": 65,
+  "part": 3,
+  "name": "National Financial Reporting Authority",
+  "acronym": "NFRA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Companies Act, 2013 (Act 18 of 2013), Section 132 (constituted 1 October 2018); governed by NFRA Rules, 2018 (jurisdiction) and NFRA (Manner of Appointment and other Terms and Conditions of Service of Chairperson and Members) Rules, 2018.",
+    "key_amendments": "NFRA Rules, 2018 (Rule 3 defined public-interest audit oversight thresholds); NFRA Appointment of Part-Time Members Rules, 2022 & Amendment Rules, 2025 (G.S.R. 42(E), w.e.f. 13 Jan 2026, updating institutional seats); following Delhi HC judgment (7 Feb 2025, Deloitte Haskins) upholding Sec. 132(4) while quashing 11 show-cause notices for lack of internal separation between audit review and adjudication, NFRA created 4 separate functional divisions (Apr–May 2026), and in Nov 2026 the Supreme Court clarified its interim restrictions applied only to those 11 writ petitions.",
+    "nodal_ministry": "Ministry of Corporate Affairs (MCA)",
+    "established_year": "2018 (1 October)",
+    "headquarters": "New Delhi",
+    "essential_summary": "India's independent statutory accounting and auditing regulator overseeing audit quality and disciplining auditors of listed companies, large unlisted public companies, banks, and insurance companies."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government — person of eminence, ability, integrity and standing with not less than 25 years' expertise/experience in accountancy, auditing, finance, or law (Sec. 132(3) & Appointment Rules 2018, Rule 3).",
+    "members": "Statute (Sec. 132(3)): Chairperson + not exceeding 15 full-time and part-time members. Appointment Rules, 2018 (Rule 3): 1 Chairperson + 3 Full-Time Members + 9 Part-Time Members (ex-officio institutional seats from MCA, CAG [Deputy CAG], RBI [CFO], SEBI [ED], ICAI President & Accounting/Auditing Standards Board Chairs, plus academic experts).",
+    "eligibility_rules": "Chairperson: min 25 yrs experience; Full-Time Members: min 20 yrs experience in accountancy, auditing, finance, or law. Mandatory declaration of no conflict of interest and strict bar on associating with any audit firm/consultancy during office (Sec. 132(3) proviso).",
+    "internal_wings": "Restructured post-2025 Delhi HC judgment into 4 distinct functional divisions: (1) Monitoring & Oversight (Audit Quality Review), (2) Investigation, (3) Determination, and (4) Disciplinary Division; plus Technical Advisory Committee."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (ACC), on Search-cum-Selection Committee recommendation",
+    "selection_committee": "Search-cum-Selection Committee (Rule 4, NFRA Appointment Rules, 2018): Cabinet Secretary (Chair) + Additional Principal Secretary to PM + Secretary MCA (Convener) + NFRA Chairperson (for Full-Time Member selection only) + 3 reputed experts in accountancy, auditing, finance, or law nominated by Central Govt.",
+    "selection_short": "Cab. Sec. Search Panel (incl. Addl PS to PM & MCA Sec.) → Central Govt",
+    "tenure": "3 years from the date of entering office for Chairperson and Full-Time Members (Rule 9(1), NFRA Appointment Rules, 2018).",
+    "age_limit": "65 years upper age ceiling for Chairperson and Full-Time Members (3 yrs or age 65, whichever is earlier).",
+    "reappointment_and_post_retirement": "Chairperson and Full-Time Members ARE eligible for reappointment for ONE more term (maximum 2 terms, subject to age 65). Post-retirement (Sec. 132(3) proviso): strictly BARRED for 2 years after ceasing to hold office from associating with any audit firm (including related consultancy firms).",
+    "reappointment_short": "Max 2×3-yr terms (up to 65); 2-yr statutory bar on audit firms",
+    "resignation_to": "Central Government (in writing)",
+    "removal_procedure": "Under Rule 7 of NFRA Appointment Rules, 2018, Central Govt may remove Chairperson or any member ONLY on the recommendation of the Rule 4 Search-cum-Selection Committee on 5 grounds: (a) adjudged insolvent; (b) convicted of an offence involving moral turpitude; (c) physical or mental incapacity; (d) prejudicial financial/other interest; or (e) abuse of position prejudicial to public interest (reasonable opportunity of being heard mandatory for (b)–(e); affected member cannot sit on Committee).",
+    "removal_short": "Central Govt ONLY on Search-cum-Selection Committee recommendation (Rule 7)",
+    "funding_and_salary": "Budgetary grants provided by Central Government through MCA (Sec. 132(13)–(14)); accounts audited by CAG (Sec. 132(15)). Salaries governed by 2018 Appointment Rules."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Accounting & Auditing Standards (Sec. 132(2)(a)–(b))",
+        "text": "Recommends accounting and auditing policies and standards to the Central Government for adoption, and monitors and enforces compliance by covered companies and auditors."
+      },
+      {
+        "label": "Public-Interest Entity Oversight (Rule 3, NFRA Rules 2018)",
+        "text": "Oversees audit quality of: (i) ALL companies listed in India or abroad; (ii) unlisted public companies with paid-up capital ≥₹500 cr OR annual turnover ≥₹1,000 cr OR aggregate loans/debentures/deposits ≥₹500 cr; (iii) insurance, banking, electricity companies & special-Act bodies; and (iv) foreign subsidiaries/associates exceeding 20% of consolidated income/net worth."
+      },
+      {
+        "label": "Misconduct Investigation & Penalties (Sec. 132(4))",
+        "text": "Investigates professional or other misconduct suo motu or on Central Govt reference; imposes individual CA penalties (min ₹1 lakh up to 5× fees), firm penalties (min ₹5 lakh up to 10× fees), and debarment from practice/auditing for 6 months to 10 years."
+      }
+    ],
+    "power_nature": "Statutory Standard-Monitoring & Quasi-Judicial Disciplinary Authority (binding penalties and debarment orders under Sec. 132(4)(c)).",
+    "special_powers": "Sec. 132(4)(b) Civil Court powers under CPC 1908 (discovery/production of books, summoning/examining on oath, inspection, commissions); suo motu inquiry power; once NFRA initiates Sec. 132(4) proceedings, NO other institute or body (including ICAI) can initiate or continue proceedings in that matter (Sec. 132(4)(a) proviso).",
+    "jurisdiction_limits_and_exclusions": "Does NOT ordinarily oversee private companies or smaller unlisted public companies below Rule 3 thresholds (₹500 cr capital / ₹1,000 cr turnover / ₹500 cr borrowings)—those remain under ICAI unless specifically referred by Central Govt under Rule 3(1)(d).",
+    "reporting_chain": "Submits Annual Report to Central Government (MCA, laid before both Houses of Parliament under Sec. 132(15)); accounts audited by CAG.",
+    "appellate_pathway": "NFRA Sec. 132(4) orders → National Company Law Appellate Tribunal (NCLAT) (Sec. 132(5); NCLAT governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC) → Supreme Court of India within 60 days (Sec. 423 Companies Act 2013)."
+  },
+  "genesis": {
+    "founding_committee": "Parliamentary Standing Committee on Finance (21st Report, 2010) following the Satyam scandal led to Sec. 132 in Companies Act, 2013; PNB/IL&FS failures accelerated operationalization on 1 Oct 2018.",
+    "landmark_cases": [
+      {
+        "label": "Deloitte Haskins & Sells LLP v. Union of India (Delhi HC, Feb 2025) & SC Clarification (Nov 2026)",
+        "text": "Delhi HC (7 Feb 2025) upheld the constitutional validity of Sec. 132(4) & NFRA Rules 2018 (rejecting Art. 20(1) retroactivity objections) while quashing 11 show-cause notices/orders for lack of separation between audit review and adjudication; NFRA created 4 separate divisions (Apr–May 2026), and SC (Nov 2026) clarified its interim bar applied strictly to those 11 writ petitions, clearing ~100 pending show-cause notices to proceed."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "NFRA vs ICAI Exclusivity Trap",
+        "text": "Once NFRA initiates a Sec. 132(4) investigation, **ICAI is statutorily barred** from initiating or continuing parallel disciplinary proceedings on the same matter (Sec. 132(4)(a) proviso)!"
+      },
+      {
+        "label": "Rule 3 Financial Thresholds Trap",
+        "text": "NFRA covers ALL listed companies, banks, insurers & power companies, PLUS **unlisted public companies** meeting ANY ONE of **≥₹500 cr paid-up capital**, **≥₹1,000 cr turnover**, or **≥₹500 cr loans/debentures/deposits**—routine private companies sit outside its ordinary remit."
+      },
+      {
+        "label": "3-Year Term & Committee-Only Removal Trap",
+        "text": "Unlike 5-yr financial regulators, NFRA Chair & FTMs serve **3-year terms** (max 2 terms, cap 65 yrs) AND Central Govt can remove them **ONLY on recommendation of the Search-cum-Selection Committee** (Rule 7)!"
+      },
+      {
+        "label": "NCLAT Appellate Body Trap",
+        "text": "Appeals from NFRA orders lie before **NCLAT** (Sec. 132(5)) → SC, NOT before SAT (even though NFRA oversees auditors of listed, banking, and insurance companies)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "NFRA", "ICAI (#126)", "IBBI (#49)"],
+      "rows": [
+        ["Enabling Law & Ministry", "Companies Act 2013 Sec. 132 (MCA)", "Chartered Accountants Act 1949 (MCA)", "IBC 2016 Secs. 188–195 (MCA)"],
+        ["Jurisdiction", "Auditors of listed, large unlisted public (₹500cr/₹1000cr), banks, insurers", "CA licensing, education & discipline for non-NFRA entities", "Insolvency Professionals, IPAs, IUs & Registered Valuers"],
+        ["Appellate Body", "NCLAT (Sec. 132(5)) → SC", "Appellate Authority (CA Act Sec. 22G)", "NCLAT (Sec. 220(7), 2026 Act) → SC"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Accounting & auditing standards for companies are Union-level under Companies Act 2013).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Companies Act 2013 (Sec. 132 & Sec. 423); NFRA Rules 2018; Tribunals Reforms Act 2026; IBBI (#49); FSDC (#50); NCLT / NCLAT (#121); ICAI (#126)."
+  }
+}

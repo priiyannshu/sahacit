@@ -1,0 +1,90 @@
+{
+  "id": "aft-and-cat",
+  "order": 123,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7a",
+  "verified_by": "verifier-7a",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part XIV-A Art. 323A (42nd Amendment Act, 1976) + Administrative Tribunals Act, 1985 (Act 13 of 1985, CAT estd 1 Nov 1985); AT (Amendment) Act, 2006; Armed Forces Tribunal Act, 2007 (Act 55 of 2007, AFT inaugurated 8 Aug 2009); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026, First Schedule Sl. Nos. 3 [CAT] & 11 [AFT]).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cgat.gov.in/",
+        "https://aftdelhi.nic.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Art. 323A constitutional root of CAT vs purely statutory AFT Act 2007, and First Schedule Sl. Nos. 3 (CAT) and 11 (AFT) under 2026 Act."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961: Ministry of Personnel, Public Grievances and Pensions (DoPT) for CAT (19 Regular Benches + circuits); Ministry of Defence for AFT (Principal Bench New Delhi + 10 Regional Benches).",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://cgat.gov.in/",
+        "https://aftdelhi.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 19 CAT benches on cgat.gov.in and 11 AFT bench locations (Principal Bench + 10 Regional Benches)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Administrative Tribunals Act, 1985 Secs. 5–6 (1 Chairman + 69 sanctioned Members: 34 Judicial + 35 Administrative); Armed Forces Tribunal Act, 2007 Secs. 5–6 (Chairperson = retired SC Judge or retired HC CJ; Judicial Member = sitting/retired HC Judge; Administrative Member = Maj Gen+ >=3 yrs or JAG >=1 yr, retired prior to assuming office).",
+      "sources": [
+        "https://cgat.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://aftdelhi.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified CAT 69-member (34+35) strength and AFT Sec. 6(1) retired-only Chairperson rule."
+    },
+    "selection_and_appointment": {
+      "citation": "Tribunals Reforms Act, 2026 (Act No. 17 of 2026), First Schedule & NTC Search-cum-Selection Committees recommending 1 primary + 1 waitlist within 3 months.",
+      "sources": [
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified both CAT and AFT covered by NTC Search-cum-Selection Committees under 2026 Act."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Tribunals Reforms Act, 2026 (Act 17 of 2026): 5-year tenure, 70-yr Chairman/Chairperson cap, 67-yr Member cap, reappointment eligible; AT Act Sec. 11 & AFT Act Sec. 11 post-retirement pleading/employment bars.",
+      "sources": [
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 5-yr / 70-67 caps and reappointment eligibility under 2026 Act."
+    },
+    "removal_and_salary": {
+      "citation": "Administrative Tribunals Act, 1985 Sec. 9(2) & AFT Act, 2007 Sec. 9(2) (SC Judge inquiry on Presidential reference) read with Tribunals Reforms Act, 2026 Sec. 16 (NTC inquiry oversight & standardized salaries).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified identical Sec. 9(2) SC Judge inquiry safeguard in both Acts and NTC Sec. 16 oversight."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "AT Act, 1985 Sec. 2 (excludes Armed Forces, SC/HC staff, Parliament/State Legislature secretarial staff), Sec. 14, Sec. 17, Sec. 28; AFT Act, 2007 Sec. 3(o) (excludes transfers/postings/leave/SCM <=3 months), Secs. 14–15, Secs. 30–31 (30d SC with leave); Constitution Art. 226, Art. 227(4), Art. 136(2).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cgat.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified CAT Sec. 2 exclusions and AFT Art. 226 vs Art. 227(4) distinction."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Swaran Singh Committee (1976); 169th Law Commission Report (1999); L. Chandra Kumar v. UoI (1997); Union of India v. Parashotam Dass (March 2023); Madras Bar Association v. UoI (2025 INSC 1330).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified L. Chandra Kumar (1997) and Parashotam Dass (2023) holdings."
+    }
+  },
+  "unresolved_flags": []
+}

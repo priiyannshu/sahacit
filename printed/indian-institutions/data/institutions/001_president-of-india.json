@@ -1,0 +1,141 @@
+{
+  "id": "president-of-india",
+  "order": 1,
+  "part": 1,
+  "name": "President of India",
+  "acronym": "Pres.",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part V, Chapter I — Articles 52–62, 71–75, 77–78; Legislative, Judicial & Emergency powers under Art. 79, 85–87, 108, 111, 123, 143, 201, 267, 280, 352–361, 368; Presidential & Vice-Presidential Elections Act, 1952; President's Emoluments and Pension Act, 1951; President (Discharge of Functions) Act, 1969.",
+    "key_amendments": "11th Amend. (1961: Art. 71(4) Electoral College vacancy does not invalidate election); 24th Amend. (1971: Art. 368 assent mandatory); 42nd Amend. (1976: Art. 74(1) CoM advice made binding); 44th Amend. (1978: Art. 74(1) one-time reconsideration proviso; Art. 71 SC exclusive jurisdiction restored; Art. 352 'armed rebellion' + written Union Cabinet decision); 70th Amend. (1992, w.e.f. 1 Jun 1995: added elected MLAs of NCT Delhi & Puducherry to Art. 54); 84th Amend. (2001: 1971 Census base for Art. 55 vote values frozen until post-2026 Census).",
+    "nodal_ministry": "Independent Constitutional Head of State (President's Secretariat, Rashtrapati Bhavan; GoI Allocation of Business Rules, 1961)",
+    "established_year": "1950 (26 January 1950; transitional continuation via Art. 380)",
+    "headquarters": "Rashtrapati Bhavan, New Delhi (Retreats: Rashtrapati Nilayam, Hyderabad & Rashtrapati Niwas, Mashobra/Shimla)",
+    "essential_summary": "Constitutional Head of the Republic of India, First Citizen, integral constituent of Parliament (Art. 79), and Supreme Commander of the Defence Forces (Art. 53), exercising executive, legislative, clemency, and emergency powers on the aid and advice of the Union Council of Ministers (Art. 74)."
+  },
+  "composition": {
+    "chairperson": "Single-member Constitutional Office (Head of State; integral constituent part of Parliament under Art. 79).",
+    "members": "Single officeholder; assisted by the President's Secretariat headed by Secretary to the President. During vacancy (death/resignation/removal) or inability, Vice-President acts as President (Art. 65); if VP office is also vacant, Chief Justice of India (or senior-most available SC Judge) discharges functions under the President (Discharge of Functions) Act, 1969.",
+    "eligibility_rules": "Art. 58: Citizen of India; completed 35 years of age; qualified for election as a member of Lok Sabha; must NOT hold any Office of Profit under Union, State, or local/other authority (sitting President, VP, State Governor, and Union/State Minister exempted by Art. 58(2) Explanation). Cannot remain MP/MLA/MLC upon entering office (Art. 59(1)). Nomination (1952 Act, 1997 amend.): 50 proposers + 50 seconders from Electoral College + ₹15,000 deposit (forfeited if <1/6th valid votes).",
+    "internal_wings": "President's Secretariat (Rashtrapati Bhavan), Military Secretary's Wing, President's Bodyguard (PBG), and Constitutional/Assent/Clemency processing channels coordinating with Union Ministries (MHA for Art. 72/201)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Elected indirectly by Electoral College (Art. 54); Oath administered by Chief Justice of India (or senior-most available SC Judge) under Art. 60 ('preserve, protect and defend the Constitution and the law').",
+    "selection_committee": "Electoral College (Art. 54): (a) Elected MPs of LS & RS + (b) Elected MLAs of all States + (c) Elected MLAs of NCT of Delhi & Puducherry (70th Amend.). Excluded: 12 nominated RS MPs, nominated MLAs, all State MLCs, and J&K UT MLAs (unless Art. 54 amended). Secret ballot PR-STV with weighted MP/MLA vote values on 1971 Census base (Art. 55).",
+    "selection_short": "Indirect PR-STV (Elected MPs + State/Delhi/Puducherry MLAs)",
+    "tenure": "5 years from date of entering office (Art. 56(1)); continues beyond 5 years until successor enters office (Art. 56(1)(c)). Casual vacancy election must be held within 6 months (Art. 62(2)), and the newly elected President serves a FULL 5-year term.",
+    "age_limit": "Minimum 35 years (Art. 58(1)(b)); NO upper retirement age cap.",
+    "reappointment_and_post_retirement": "Eligible for re-election any number of times (Art. 57 — no term limit). Post-retirement: life pension at 50% of emoluments, rent-free furnished residence, secretarial staff, and medical/travel facilities under President's Emoluments and Pension Act, 1951.",
+    "reappointment_short": "Unlimited re-election (Art. 57); no upper age cap",
+    "resignation_to": "Vice-President of India in writing (Art. 56(1)(a)); VP must forthwith communicate the resignation to the Speaker of Lok Sabha (Art. 56(2)).",
+    "removal_procedure": "Impeachment for 'violation of the Constitution' ONLY (Art. 61 — undefined in Constitution). Quasi-judicial process: initiated in EITHER House via 14 days' written notice signed by >=1/4th of total membership of that House -> passed by 2/3rd of TOTAL membership of initiating House -> investigated by other House (President has right to appear/be represented) -> passed by 2/3rd of TOTAL membership of second House. Nominated RS MPs PARTICIPATE in impeachment (unlike Art. 54 election); State/UT MLAs do NOT participate.",
+    "removal_short": "Art. 61 Impeachment: 2/3rd TOTAL membership of both Houses",
+    "funding_and_salary": "Emoluments ₹5,00,000/month (President's Emoluments & Pension Act, 1951, as amended 2018); emoluments, allowances, and Secretariat expenses are CHARGED on Consolidated Fund of India (Art. 112(3)(a)); cannot be diminished during term (Art. 59(4))."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Executive & Appointment Authority",
+        "text": "All Union executive actions are formally taken in President's name (Art. 77); makes AoB & ToB Rules (Art. 77(3)); appoints PM & CoM (Art. 75), AGI, CAG, CEC/ECs, UPSC, Finance Commission, SC/HC Judges, State Governors, and NCSC/NCST/NCBC; receives Art. 78 information from PM."
+      },
+      {
+        "label": "Legislative, Veto & Ordinance Powers",
+        "text": "Summons/prorogues Houses, dissolves LS (Art. 85), addresses joint/first sessions (Art. 86–87), nominates 12 RS members (Art. 80(3)); gives prior recommendation for Money/Financial & Art. 3 Bills; exercises assent, suspensive veto, or pocket veto (Art. 111) & decides reserved State Bills (Art. 201); promulgates Ordinances (Art. 123 — max 6 months + 6 weeks life when either/both Houses not in session)."
+      },
+      {
+        "label": "Financial & Military Authority",
+        "text": "Causes Annual Financial Statement (Art. 112) & CAG/FC reports to be laid before Parliament; controls Contingency Fund of India (Art. 267); constitutes Finance Commission every 5 years (Art. 280). Supreme Commander of Defence Forces (Art. 53(2)); declares war/concludes peace subject to Parliament."
+      },
+      {
+        "label": "Clemency, Advisory & Emergency Powers",
+        "text": "Grants pardon, reprieve, respite, remission, suspension, or commutation under Art. 72 (Union laws, Court Martial, and ALL death sentences; BNSS 2023 Sec. 472 fixes 30/60-day mercy petition rules); seeks SC advisory opinion under Art. 143; proclaims National (Art. 352), State (Art. 356), and Financial (Art. 360) Emergencies."
+      }
+    ],
+    "power_nature": "Constitutional/Formal Executive Head bound by Union CoM aid & advice (Art. 74(1)), retaining narrow Situational Discretion (hung LS PM appointment, dismissing CoM losing LS majority, dissolving LS when CoM lacks confidence) plus 44th Amend. one-time reconsideration.",
+    "special_powers": "Art. 361 Personal Immunity: not answerable to any court for official acts; complete immunity from criminal proceedings and arrest/imprisonment during term; civil proceedings require 2 months' prior written notice. Exclusive clemency over death sentences & court-martial sentences (Art. 72).",
+    "jurisdiction_limits_and_exclusions": "Cannot act unilaterally against CoM advice (except narrow situational discretion); cannot return Money Bills (Art. 111) or withhold/return Art. 368 Constitutional Amendment Bills (24th Amend. 1971); Art. 123 Ordinance cannot amend the Constitution and ceases 6 weeks after Parliament reassembles unless approved; Art. 352 requires prior WRITTEN Union Cabinet decision (44th Amend.).",
+    "reporting_chain": "Bound by Constitution & CoM advice; causes Annual/Special Reports of CAG, UPSC, FC, NCSC, NCST, NCBC, CLM, CVC, and NHRC to be laid before Parliament.",
+    "appellate_pathway": "Presidential/VP election disputes decided EXCLUSIVELY by Supreme Court (Art. 71(1)); Art. 72 clemency orders, Art. 123 Ordinances, and Art. 356 Proclamations are subject to limited Judicial Review (mala fides, ultra vires, extraneous grounds, inordinate delay)."
+  },
+  "extra_tables": [
+    {
+      "title": "President vs State Governor: Veto, Ordinance & Clemency Comparison",
+      "headers": ["Power / Provision", "President of India", "Governor of a State"],
+      "rows": [
+        ["Assent to Ordinary Bill", "Art. 111: Assent, withhold, return once (suspensive veto), or pocket veto (no time limit).", "Art. 200: Assent, withhold, return once, or reserve for President (mandatory if HC powers endangered)."],
+        ["Reserved State Bill", "Art. 201: Assent, withhold, or direct Governor to return; NOT bound to assent even if State re-passes within 6 months!", "Loses further say once reserved under Art. 201; President decides."],
+        ["Constitutional Amend. Bill", "Art. 368(2): MUST give assent (24th Amend. 1971 — zero veto/return).", "No role in introducing or assenting to Art. 368 Bills."],
+        ["Ordinance Making", "Art. 123: Union/Concurrent Lists; no prior instruction needed; co-extensive with Parliament.", "Art. 213: State/Concurrent Lists; needs prior Presidential instruction in 3 cases (Art. 213(1) proviso)."],
+        ["Pardoning Power", "Art. 72: Union laws, Court Martial, AND Death Sentences (incl. under State laws).", "Art. 161: State laws only; CANNOT pardon death sentences (can suspend/remit/commute) or Court Martial."]
+      ]
+    },
+    {
+      "title": "Part XVIII Emergency Provisions — Threshold & Duration Matrix",
+      "headers": ["Type (Article)", "Grounds & Cabinet Rule", "Parliamentary Approval & Majority", "Max Duration & Revocation"],
+      "rows": [
+        ["National Emergency (Art. 352)", "War, External Aggression, or Armed Rebellion (44th Amend.). Needs prior WRITTEN Union Cabinet decision.", "1 month from issue; Special Majority (majority of total + 2/3rd P&V) of EACH House.", "6 months per approval; indefinite renewals. Revoked by President OR LS simple-majority resolution (1/10th LS notice triggers special sitting)."],
+        ["President's Rule (Art. 356)", "Failure of constitutional machinery in State (Governor's report or otherwise); Art. 365 non-compliance.", "2 months from issue; Simple Majority of each House.", "6 months per approval; max 3 years (beyond 1 yr requires Art. 352 in force + ECI certification under Art. 356(5)). Revoked by President anytime."],
+        ["Financial Emergency (Art. 360)", "Threat to financial stability or credit of India or any part.", "2 months from issue; Simple Majority of each House.", "Indefinite once approved (NO periodic 6-month renewal needed!). Revoked by President anytime."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Constituent Assembly of India (Union Constitution Committee chaired by Jawaharlal Nehru, 1947–49; adopted Parliamentary Executive under a ceremonial Head of State).",
+    "landmark_cases": [
+      {
+        "label": "Shamsher Singh v. State of Punjab (1974, 7-Judge)",
+        "text": "Settled that the President and State Governors are formal constitutional heads bound by CoM aid and advice (Art. 74/163) in all executive functions, save narrow constitutional/situational discretion."
+      },
+      {
+        "label": "S.R. Bommai v. UoI (1994, 9-Judge) & Rameshwar Prasad (2006)",
+        "text": "Subjected Art. 356 President's Rule and Assembly dissolution to Judicial Review; floor test is the sole test of majority; State Assemblies cannot be dissolved before Parliamentary approval under Art. 356(3)."
+      },
+      {
+        "label": "Kehar Singh (1989), Epuru Sudhakar (2006) & Shatrughan Chauhan (2014)",
+        "text": "Held Art. 72 clemency is subject to narrow judicial review (mala fides, non-application of mind, extraneous grounds) and inordinate unexplained delay justifies commuting a death sentence under Art. 21."
+      },
+      {
+        "label": "Krishna Kumar Singh v. State of Bihar (2017, 7-Judge)",
+        "text": "Ruled re-promulgation of Ordinances without legislative placement is a fraud on the Constitution; Art. 123/213 Ordinances are judicially reviewable and do not create irreversible rights automatically."
+      },
+      {
+        "label": "Presidential Reference on Art. 200/201 (Nov 2025, 5-Judge)",
+        "text": "Advising under Art. 143, SC held neither Governor nor President can be bound by rigid judicial timelines for bill assent and courts cannot grant 'deemed assent' (disapproving April 2025 Division Bench timelines; narrow mandamus lies only for prolonged unexplained inaction)."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Nominated MPs & J&K UT MLAs Split",
+        "text": "12 nominated RS MPs CANNOT vote in the Presidential election (Art. 54), yet they DO participate in Art. 61 Impeachment. State/UT MLAs vote in the election, yet have ZERO role in impeachment. Elected MLAs of J&K UT remain excluded from Art. 54 unless a Constitutional Amendment adds J&K alongside Delhi & Puducherry."
+      },
+      {
+        "label": "Art. 72 vs Art. 161 & BNSS Sec. 472",
+        "text": "Only the President (Art. 72)—NOT the Governor (Art. 161)—can pardon a death sentence or court-martial sentence. Under BNSS 2023 Sec. 472, death-row mercy petitions face statutory filing windows (30 days post-SC dismissal/HC appeal expiry; 60 days post-Governor rejection)."
+      },
+      {
+        "label": "Casual Vacancy Full-Term Trap",
+        "text": "A President elected after a mid-term vacancy (within 6 months under Art. 62) holds office for a FULL 5-year term—NOT for the unexpired remainder of the predecessor's term."
+      },
+      {
+        "label": "42nd vs 44th Amendment & Written Cabinet Trap",
+        "text": "42nd Amend. made CoM advice binding; 44th Amend. added only a ONE-TIME reconsideration power (re-tendered advice is binding). Art. 352 requires the prior WRITTEN decision of the Union Cabinet (PM + Cabinet Ministers), not the PM alone."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Attribute", "President of India (Union)", "Governor of a State"],
+      "rows": [
+        ["Selection & Removal", "Elected PR-STV (Art. 54); Art. 61 Impeachment (2/3rd total membership of both Houses).", "Appointed by President (Art. 155); holds office during President's pleasure (Art. 156 — NO impeachment)."],
+        ["Discretionary Scope", "Narrow situational discretion ONLY; bound by CoM advice under Art. 74(1).", "Both situational AND explicit Constitutional discretion (Art. 163, 200, 356, 5th/6th Sch., Art. 371)."],
+        ["Emergency, Military & Diplomacy", "Supreme Commander; declares Art. 352/356/360 Emergencies; diplomatic treaties.", "No military/diplomatic powers; can only recommend Art. 356 President's Rule in the State."]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Governor of a State (Part VI, Art. 153–162 — entry #9): appointed by President, removable at Presidential pleasure, no diplomatic/military powers, and cannot pardon death sentences.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Part V & XVIII; BNSS 2023 Sec. 472; Presidential & Vice-Presidential Elections Act, 1952; President (Discharge of Functions) Act, 1969; Vice-President (#2); PM/CoM (#3); Parliament (#5); Governor (#9)."
+  }
+}

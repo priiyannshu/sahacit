@@ -1,0 +1,85 @@
+{
+  "id": "fssai",
+  "order": 72,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5b",
+  "verified_by": "verifier-5b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Food Safety and Standards Act, 2006 (Act No. 34 of 2006, Secs. 4 & 97, Second Schedule); FSS (Amendment) Act, 2008 (Act No. 13 of 2008); Jan Vishwas (Amendment of Provisions) Act, 2026 (Act No. 8 of 2026, Schedule Sl. No. 62, w.e.f. 1 Oct 2026 via S.O. 3274(E), Secs. 39, 60, 62)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.fssai.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed Jan Vishwas Act 2026 (Act 8 of 2026, assented 7 Apr 2026) Schedule Sl. No. 62 commenced 1 Oct 2026 via S.O. 3274(E) dated 22 June 2026: Sec. 39 proviso civil penalty (₹50,000–₹1 lakh), Sec. 60 imprisonment halved 6->3 months (fine up to ₹2 lakh kept), Sec. 62 omitted in favour of BNS 2023; Sec. 59 unsafe food criminal penalties retained."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI Allocation of Business Rules, 1961 (Ministry of Health and Family Welfare); FSSAI est. 5 Sept 2008; HQ New Delhi",
+      "sources": [
+        "https://www.fssai.gov.in/",
+        "https://www.mohfw.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Health and Family Welfare (NOT Agriculture/MoFPI/Consumer Affairs) and HQ at FDA Bhawan, New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "FSS Act, 2006 Sec. 5(1)–(3), Sec. 9 (CEO >=Addl. Secy), Secs. 11 & 13",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.fssai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Chairperson + 22 Members (7 ex-officio >=JS, 2 food industry incl. SSI, 2 consumer orgs, 3 food technologists/scientists, 5 State/UT rotating 3-yr, 2 farmers' orgs, 1 retailers' org) and mandatory >=1/3rd women quota under Sec. 5(1) proviso."
+    },
+    "selection_and_appointment": {
+      "citation": "FSS Act, 2006 Sec. 6(1)–(5)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.fssai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 6(1) Selection Committee: Cabinet Secretary (Chair), Secretary in charge of administering Ministry (Convener), Secretaries of Food Processing Industries, Legislative Dept & Personnel, PESB Chairman, and 1 nominated eminent food technologist."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "FSS Act, 2006 Sec. 7(1)–(4) (as amended by Act 13 of 2008)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.fssai.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected draft's claim that 62-yr Member cap came from rules: bare-Act Sec. 7(1) proviso (inserted via 2008 Amendment) explicitly sets BOTH 65 years for Chairperson (clause (a)) AND 62 years for Members (clause (b)); 3-yr term + one 3-yr reappointment + Sec. 7(4) representation bar verified."
+    },
+    "removal_and_salary": {
+      "citation": "FSS Act, 2006 Sec. 7(2)–(3), Sec. 8(1)–(2), Secs. 81–84",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.fssai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 3-month notice resignation to Central Govt, Sec. 8 removal grounds with opportunity of hearing on conflict/abuse grounds, and CAG audit under Sec. 83."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "FSS Act, 2006 Secs. 16, 28, 34, 38, 68, 70, 71(6), 84",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.fssai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Adjudicating Officer (>=ADM) -> FSAT (Sec. 70) -> High Court within 60 days (+60 days condonation, Sec. 71(6))."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "JPC on Pesticide Residues (2004); Swami Achyutanand Tirth v. UoI (2016); Nestle India v. FSSAI (Bom HC, 2015)",
+      "sources": [
+        "https://sci.gov.in/",
+        "https://www.fssai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed legislative genesis and key Supreme Court / High Court rulings on milk adulteration and procedural fairness."
+    }
+  },
+  "unresolved_flags": []
+}

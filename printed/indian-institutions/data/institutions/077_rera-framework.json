@@ -1,0 +1,77 @@
+{
+  "id": "rera-framework",
+  "order": 77,
+  "part": 4,
+  "name": "Real Estate Regulatory Authority Framework & CAC",
+  "acronym": "RERA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Real Estate (Regulation and Development) Act, 2016 (Act No. 16 of 2016, assented 25 Mar 2016; core institutional provisions commenced 1 May 2016; project-registration & penal provisions commenced 1 May 2017). Creates a federal statutory framework: State/UT RERAs (Sec. 20), State Real Estate Appellate Tribunals (REATs, Sec. 43), and Central Advisory Council (CAC, Sec. 41).",
+    "key_amendments": "No Central statutory amendment to the 2016 Act through 2026; State REATs were NOT subsumed into the National Tribunals Commission under Tribunals Reforms Act, 2026 (Act 17 of 2026, First Schedule)—remaining State-governed under Secs. 43–50. Supreme Court jurisprudence (2021–2026) shaped RERA-IBC interface: upheld retroactive applicability to ongoing projects, protected RERA decree-holders in CIRP, and in Tejas J. Shah v. Mantri Technology Constellations (27 July 2026) limited IBC Sec. 14 moratorium strictly to the corporate debtor (not promoters/directors).",
+    "nodal_ministry": "Ministry of Housing and Urban Affairs (MoHUA — chairs Central Advisory Council under Sec. 41; States/UTs administer State RERAs & REATs)",
+    "established_year": "2016 (Act enforced May 2016 / May 2017)",
+    "headquarters": "Central Advisory Council convened by MoHUA (Nirman Bhawan, New Delhi); State/UT RERA Authorities & REATs in respective State/UT capitals",
+    "essential_summary": "India's statutory real-estate regulatory architecture (enacted under Concurrent List entries) mandating State/UT RERAs, dedicated REATs, a Union-Minister-chaired Central Advisory Council, 70% project escrow lock-in, and 5-year structural defect liability to protect homebuyers."
+  },
+  "composition": {
+    "chairperson": "Central Advisory Council (CAC, Sec. 41(2)): Union Minister in charge of Housing & Urban Affairs (ex-officio Chairperson). State/UT RERA Authority (Sec. 21): 1 Chairperson + NOT LESS THAN 2 whole-time Members.",
+    "members": "CAC (Sec. 41(3)–(4)): Union HUA Minister + reps from Union Ministries (Finance, Commerce & Industry, Urban Dev, Consumer Affairs, Corporate Affairs, Law & Justice), NITI Aayog, NHB, HUDCO + 5 State Govt reps (rotation) + 5 State RERA reps (rotation) + <=10 stakeholder reps (developers, homebuyers, agents, construction labour, NGOs, research bodies). State RERA (Sec. 21): Chair + >=2 whole-time members. State REAT (Sec. 45): Chair (sitting/retired HC Judge) + >=1 Judicial Member + >=1 Technical/Admin Member.",
+    "eligibility_rules": "State RERA (Sec. 22): Chair requires >=20 years & Members >=15 years experience in urban dev, housing, real estate, infrastructure, economics, law, commerce, or administration (Govt officer must hold/have held Additional Secretary rank for Chair, Joint Secretary for Member). REAT (Sec. 46): Chair must be sitting/retired High Court Judge.",
+    "internal_wings": "Central Advisory Council (Sec. 41 — national policy coordination); State/UT RERA Authorities (Sec. 20); Adjudicating Officers (>=District Judge rank, Sec. 71 — solely for compensation claims); State/UT REATs (Sec. 43 — two States/UTs may share one RERA/REAT)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Appropriate Government (State Govt, or Central Govt/UT Administrator for UTs) appoints State RERA & REAT heads on Selection Committee recommendation (Secs. 22, 46); Central Govt constitutes CAC (Sec. 41).",
+    "selection_committee": "State RERA Selection Committee (Sec. 22): Chief Justice of the High Court (or nominee) + Secretary of Housing Dept + Law Secretary. REAT Selection Committee (Sec. 46(3)): Chief Justice of HC (or nominee) + Housing Secretary + Law Secretary (REAT Chairperson appointed in consultation with HC Chief Justice).",
+    "selection_short": "HC Chief Justice (or nominee) + Housing Secy + Law Secy (Secs. 22, 46)",
+    "tenure": "Both State RERA (Sec. 23(1)) and State REAT (Sec. 47(1)): term NOT EXCEEDING 5 years.",
+    "age_limit": "State RERA Chair & Members: 65 years (Sec. 23(1)). State REAT: 67 years for Chairperson; 65 years for Judicial/Technical/Admin Members (Sec. 47(1)).",
+    "reappointment_and_post_retirement": "STRICTLY NOT ELIGIBLE FOR REAPPOINTMENT (both State RERA Sec. 23(1) and REAT Sec. 47(1))! Post-cessation bar (Secs. 27 & 50): permanently barred after leaving office from accepting employment in/connected with management of any entity associated with work under RERA, representing parties in prior Authority/Tribunal matters, using non-public info, or joining entities with direct official dealings—HOWEVER, employment under the Central/State Govt, local authority, statutory authority/corporation, or non-promoter Govt Company is EXPLICITLY EXEMPTED!",
+    "reappointment_short": "NO reappointment (Secs. 23, 47); post-cessation private bar (Govt service exempted)",
+    "resignation_to": "Appropriate Government by giving not less than 3 months' written notice (Secs. 24(2), 48(2)).",
+    "removal_procedure": "Appropriate Government may remove RERA/REAT Chair or Member (Secs. 26, 49) on insolvency, moral-turpitude conviction, outside paid employment, incapacity, prejudicial financial interest, or abuse of position. MANDATORY HIGH COURT JUDGE INQUIRY for incapacity, conflict of interest, or abuse of position (Secs. 26(2), 49(2))!",
+    "removal_short": "Appropriate Govt after inquiry by High Court Judge (Secs. 26, 49)",
+    "funding_and_salary": "Real Estate Regulatory Fund (Sec. 75 — govt grants, registration fees, penalties); State RERA accounts audited by CAG (Sec. 77) and laid before State Legislature (Sec. 78)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Mandatory Project & Agent Registration (Secs. 3–10)", "text": "Mandates registration of residential/commercial projects exceeding 500 sq. m land OR 8 apartments (including all phases) and registration of real estate agents prior to marketing/sale; requires quarterly online disclosures of approvals and timelines."},
+      {"label": "70% Escrow Account Lock-In (Sec. 4(2)(l)(D))", "text": "Requires promoters to deposit 70% of amounts realized from allottees into a separate scheduled-bank escrow account, withdrawable ONLY in proportion to percentage completion certified by an engineer, architect, and CA to prevent fund diversion."},
+      {"label": "5-Year Structural Defect Liability & Carpet Area Mandate (Sec. 14)", "text": "Binds promoters to sell strictly on standardized 'carpet area' (not 'super built-up area'), bars unauthorized plan alterations without 2/3rd allottee consent, and mandates free rectification of structural/workmanship defects within 30 days for 5 years post-possession."},
+      {"label": "Central Advisory Council Policy Harmonization (Secs. 41–42)", "text": "CAC advises Central Govt on national implementation, buyer protection, stalled-project revival, and state rule harmonization."}
+    ],
+    "power_nature": "Decentralized Statutory Sectoral Regulator (State RERAs hold quasi-judicial, directive, and penal powers; CAC is purely advisory to Central Govt).",
+    "special_powers": "Civil court discovery/summoning powers (Sec. 35); power to pass interim/remedial orders, revoke registration (Sec. 7), freeze bank accounts, impose penalties up to 10% of estimated project cost (Sec. 59–61), and enforce recovery as arrears of land revenue (Sec. 40); imprisonment up to 3 yrs for non-registration/non-compliance (Secs. 59, 64). Civil courts barred from entertaining RERA-jurisdiction suits (Sec. 79).",
+    "jurisdiction_limits_and_exclusions": "Exempts projects <=500 sq. m AND <=8 apartments (whichever threshold crossed triggers RERA—except State variations), renovations without re-marketing, and completed projects with Completion Certificate prior to commencement. Does NOT cover housing finance regulation (RBI & NHB #53 regulate HFCs) or corporate insolvency resolution (NCLT under IBC 2016).",
+    "reporting_chain": "State RERAs submit Annual Reports & CAG-audited accounts to Appropriate Govt → laid before State Legislature (Sec. 78) / Parliament (for UTs). CAC advises Central Govt (MoHUA).",
+    "appellate_pathway": "State RERA / Adjudicating Officer order → State Real Estate Appellate Tribunal (REAT, within 60 days; promoter must pre-deposit >=30% penalty or full refund/compensation + interest, Sec. 43(5)) → High Court within 60 days on substantial question of law (Sec. 58)."
+  },
+  "genesis": {
+    "founding_committee": "Drafted by MoHUA (then Ministry of Housing & Urban Poverty Alleviation) from 2009 onward and vetted by Rajya Sabha Select Committee (2015) to curb project delays, diversion of homebuyer funds, and information asymmetry.",
+    "landmark_cases": [
+      {"label": "Newtech Promoters & Developers v. State of UP (2021)", "text": "Supreme Court upheld RERA's retroactive application to ongoing projects lacking completion certificates on 1 May 2017 and clarified 30%–100% promoter pre-deposit mandate under Sec. 43(5)."},
+      {"label": "Pioneer Urban v. UoI (2019) & Tejas J. Shah v. Mantri Technology Constellations (27 July 2026)", "text": "Confirmed homebuyers are Financial Creditors under IBC Sec. 5(8)(f) with concurrent remedies under RERA, CPA & IBC; in Tejas J. Shah (July 2026), SC set aside blanket stays and held IBC Sec. 14 moratorium strictly protects only the Corporate Debtor—not individual promoters, directors, sister concerns, or land co-owners."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "No Central RERA Authority Trap", "text": "RERA 2016 does NOT create a single centralized 'National RERA' regulator! It mandates STATE/UT RERAs & REATs alongside one Central Advisory Council (CAC, chaired by Union HUA Minister under Sec. 41)."},
+      {"label": "Zero Reappointment, Govt-Employment Exemption & HC Judge Inquiry Trap", "text": "RERA Chair & Members (Sec. 23) and REAT Chair & Members (Sec. 47) are STRICTLY INELIGIBLE FOR REAPPOINTMENT; removal for incapacity/abuse requires a mandatory inquiry by a HIGH COURT JUDGE (Secs. 26, 49); and post-cessation bars (Secs. 27, 50) have NO 2-year sunset on associated private real-estate employment while EXPLICITLY EXEMPTING Central/State Govt and statutory/non-promoter PSU employment!"},
+      {"label": "Either-Or Registration Threshold Trap (Sec. 3(2))", "text": "Exemption applies ONLY if BOTH land area <=500 sq. m AND apartments <=8! Crossing EITHER threshold (>500 sq. m OR >8 apartments) triggers mandatory RERA registration."},
+      {"label": "RERA vs NHB vs Consumer Commissions Trap", "text": "RERA (MoHUA) regulates builders/agents/projects; NHB (#53, Finance) refinances housing finance; Consumer Commissions (CPA 2019) offer concurrent remedy to homebuyers (SC upheld choice of forum)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "RERA Framework & CAC (#77)", "NHB (#53)", "CCPA (#76)"],
+      "rows": [
+        ["Legal Anchor", "RERA, 2016 (State RERAs + Central CAC)", "NHB Act, 1987 (est. 1988)", "Consumer Protection Act, 2019"],
+        ["Nodal Ministry", "Housing & Urban Affairs (MoHUA)", "Finance (DFS)", "Consumer Affairs (MoCAF&PD)"],
+        ["Core Mandate", "70% escrow, project registration, 5-yr defect liability", "Refinances HFCs/banks & PMAY nodal agency (regulatory role moved to RBI in 2019)", "Class-action consumer rights, recalls & misleading ads"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Each State and UT establishes its own RERA Authority (Sec. 20) and REAT (Sec. 43), with power for two or more States/UTs to share a single Authority or Appellate Tribunal.",
+    "upsc_categories": ["Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "RERA 2016; IBC 2016 (Sec. 5(8)(f)); SWAMIH Fund (stalled projects); PMAY-Urban; NHB (#53); CCPA (#76); NCLT (#121)."
+  }
+}

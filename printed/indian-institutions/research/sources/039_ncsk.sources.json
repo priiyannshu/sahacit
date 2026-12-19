@@ -1,0 +1,86 @@
+{
+  "id": "ncsk",
+  "order": 39,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2c",
+  "verified_by": "verifier-2c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "National Commission for Safai Karamcharis Act, 1993 (Act No. 64 of 1993, constituted 12 Aug 1994) — lapsed on 29 Feb 2004; continued as non-statutory body via Cabinet Resolutions (Union Cabinet on 7 Feb 2025 approved 3-year extension beyond 31 Mar 2025 up to 31 Mar 2028); statutory monitoring duties under Sec. 31 of Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 (Act 25 of 2013).",
+      "sources": [
+        "https://ncsk.nic.in/",
+        "https://www.pib.gov.in/",
+        "https://www.indiacode.nic.in/handle/123456789/2104"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified exact PIB release date (7 Feb 2025) for Cabinet approval of 3-year extension up to 31 Mar 2028 (~₹50.91 crore) and confirmed 29 Feb 2004 Act lapse on ncsk.nic.in."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Social Justice and Empowerment (Department of Social Justice and Empowerment); HQ: Lok Nayak Bhavan, New Delhi.",
+      "sources": [
+        "https://dosje.gov.in/",
+        "https://ncsk.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "1 Chairperson (MoS rank) + 1 Vice-Chairperson (Secretary rank) + 5 Members (incl. at least 1 woman member; Secretary rank) per ncsk.nic.in composition under Cabinet resolution.",
+      "sources": [
+        "https://ncsk.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1+1+5 = 7 structure and ranks directly against ncsk.nic.in."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government (Department of Social Justice & Empowerment) executive appointment (no statutory Selection Committee).",
+      "sources": [
+        "https://dosje.gov.in/",
+        "https://ncsk.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "3 years / coterminous with Cabinet-extended Commission tenure (currently extended up to 31 Mar 2028); no statutory age limit or reappointment bar since 1993 Act lapsed.",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://ncsk.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Executive pleasure / Government resolution terms; funded by MSJE budgetary grants (~₹50.91 crore approved for 2025–2028); Chairperson holds Union MoS rank, Vice-Chairperson/Members hold Secretary to GoI rank.",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://ncsk.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Advisory/recommendatory welfare mandate + statutory monitoring under MS Act, 2013 Sec. 31(1)(a)–(c) (monitor implementation, inquire into contraventions, advise Centre/States) and Sec. 31(2) (power to call for information from any Government, local or other authority); NO Civil Court powers since 1993 Act lapsed on 29 Feb 2004.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2104",
+        "https://ncsk.nic.in/",
+        "https://dosje.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added explicit MS Act, 2013 Sec. 31(2) statutory power to call for information from Government/local/other authorities."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "NCSK Act 1993 -> 2004 lapse -> Cabinet resolutions; Safai Karamchari Andolan v. Union of India (2014); Dr. Balram Singh v. Union of India (Oct 2023).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://ncsk.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

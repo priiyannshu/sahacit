@@ -1,0 +1,81 @@
+{
+  "id": "central-information-commission",
+  "order": 30,
+  "part": 2,
+  "name": "Central & State Information Commissions",
+  "acronym": "CIC / SIC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Right to Information (RTI) Act, 2005 — Ch. III (Sec. 12–14: CIC), Ch. IV (Sec. 15–17: SIC), Ch. V (Sec. 18–20: Powers, Appeals, Penalties), Sec. 24 & Second Schedule; RTI Rules, 2019; DPDP Act, 2023 Sec. 44(3) (w.e.f. 13 Nov 2025).",
+    "key_amendments": "RTI (Amendment) Act, 2019 (Act 24 of 2019): omitted fixed 5-yr term & CEC/EC salary parity in Sec. 13 & 16, empowering Central Govt to prescribe tenure & pay via RTI Rules, 2019 (3 yrs; ₹2.50L CIC / ₹2.25L ICs & SCICs). DPDP Act, 2023 Sec. 44(3) (commenced 13 Nov 2025 via G.S.R. 843(E)): substituted Sec. 8(1)(j) RTI Act with 'information which relates to personal information', removing public-interest override (SC declined interim stay in 2026 PILs; constitutional validity sub judice).",
+    "nodal_ministry": "Ministry of Personnel, Public Grievances and Pensions (Department of Personnel and Training — DoPT)",
+    "established_year": "2005 (12 Oct)",
+    "headquarters": "CIC Bhawan, Baba Gangnath Marg, Munirka, New Delhi",
+    "essential_summary": "Independent statutory appellate watchdogs enforcing citizens' right to access records held by Union (CIC) and State (SIC) public authorities, empowered to order disclosures and penalize erring Public Information Officers."
+  },
+  "composition": {
+    "chairperson": "Chief Information Commissioner (CIC at Centre; State Chief Information Commissioner / SCIC at State level).",
+    "members": "CIC/SCIC + such number of Information Commissioners (Central/State) NOT exceeding 10 as may be deemed necessary (Sec. 12(2) & Sec. 15(2)).",
+    "eligibility_rules": "Persons of eminence in public life with wide knowledge & experience in law, science & technology, social service, management, journalism, mass media, or administration & governance (Sec. 12(5)/15(5)). Must NOT be an MP/MLA/MLC, hold any other office of profit, be connected with any political party, or carry on any business/profession (Sec. 12(6)/15(6)).",
+    "internal_wings": "Commission Secretariat led by Secretary (CIC); Central/State Registry benches hearing Second Appeals & Complaints; Central Public Information Officers (CPIOs) & First Appellate Authorities (FAAs) sit inside each public authority."
+  },
+  "lifecycle": {
+    "appointing_authority": "CIC: President of India (Sec. 12(3)) | SIC: Governor of the State (Sec. 15(3)).",
+    "selection_committee": "CIC: PM (Chair) + Leader of Opposition in Lok Sabha (or leader of single largest opposition group) + 1 Union Cabinet Minister nominated by PM (Sec. 12(3)). SIC: CM (Chair) + Leader of Opposition in Legislative Assembly + 1 State Cabinet Minister nominated by CM (Sec. 15(3)).",
+    "selection_short": "CIC: PM + LoP (LS) + Union Minister | SIC: CM + LoP (LA) + State Minister",
+    "tenure": "3 years under RTI Rules, 2019 (reduced from fixed 5 yrs in original 2005 Act). Note: Under Sec. 13(2)/16(2) proviso, an IC/SIC appointed as CIC/SCIC cannot hold combined office beyond 5 years total.",
+    "age_limit": "65 years (whichever earlier).",
+    "reappointment_and_post_retirement": "NOT eligible for reappointment to the same post (Sec. 13(1)–(2) & Sec. 16(1)–(2)); an IC/SIC is eligible for appointment as CIC/SCIC subject to 5-year aggregate cap. No statutory bar on post-retirement government appointments.",
+    "reappointment_short": "Barred in same post; IC→CIC aggregate max 5 yrs; post-ret. govt jobs unbarred",
+    "resignation_to": "CIC: President of India | SIC: Governor of the State (writing under own hand).",
+    "removal_procedure": "CIC/IC removed ONLY by President (Sec. 14); SCIC/SIC removed ONLY by Governor (Sec. 17) on proved misbehaviour/incapacity AFTER Supreme Court inquiry on Presidential/Gubernatorial reference (same inquiry threshold for both Centre & State!). Direct removal without SC inquiry applies on insolvency, moral-turpitude conviction, outside paid employment, infirmity, or prejudicial financial interest.",
+    "removal_short": "President (CIC) / Governor (SIC) after SC inquiry on misbehaviour/incapacity",
+    "funding_and_salary": "RTI Rules, 2019 dismantled CEC/EC salary parity: CIC = ₹2,50,000/month; Central ICs, SCIC & State ICs = ₹2,25,000/month (service conditions cannot be varied to disadvantage post-appointment under Sec. 13(5)/16(5) provisos). Funded via DoPT budgetary grant (voted by Parliament; not charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Complaints Inquiry (Sec. 18)", "text": "Inquires into complaints where a citizen was unable to submit an RTI request (no PIO appointed), refused information, charged unreasonable fees, given incomplete/false/misleading info, or faced non-response."},
+      {"label": "Second Appeal Adjudication (Sec. 19)", "text": "Decides second appeals (filed within 90 days of First Appellate Authority decision) with power to order disclosure, proactive Sec. 4 publication, PIO appointment, or compensation to the complainant for detriment suffered."},
+      {"label": "Penalties & Disciplinary Action (Sec. 20)", "text": "Imposes personal penalty on defaulting PIO at ₹250 per day of delay up to a maximum of ₹25,000, and can recommend disciplinary action under service rules for persistent default."},
+      {"label": "Annual Monitoring Report (Sec. 25)", "text": "Prepares annual report on RTI implementation across Central/State ministries and authorities; Central Govt lays CIC report before Parliament (State Govt lays SIC report before State Legislature)."}
+    ],
+    "power_nature": "Quasi-Judicial & Binding on Public Authorities (orders under Sec. 19(7) are binding, subject to HC/SC writ jurisdiction; penalties under Sec. 20 are enforceable).",
+    "special_powers": "Under Sec. 18(3), enjoys Civil Court powers (summoning/enforcing attendance, compelling oral/written evidence on oath, discovery & inspection of documents, requisitioning public records, issuing commissions). Can examine ANY record to which the Act applies during inquiry—no record may be withheld on any ground during Commission inspection (Sec. 18(4)).",
+    "jurisdiction_limits_and_exclusions": "Does NOT adjudicate purely private bodies unless substantially financed by govt or controlled as a 'public authority' (Sec. 2(h)). Sec. 8(1) exemptions apply (notably Sec. 8(1)(j) tightened by DPDP Act 2023 Sec. 44(3) w.e.f. 13 Nov 2025 removing public-interest override on personal information). Sec. 24 excludes intelligence/security agencies listed in Second Schedule (IB, R&AW, CBI, ED, NIA, DRDO, etc.) EXCEPT allegations of corruption or human rights violations (human rights info requires CIC/SIC approval within 45 days). CIC has NO administrative subordination over SICs.",
+    "reporting_chain": "Annual Report submitted to Central Govt (DoPT) → laid before both Houses of Parliament (Sec. 25); SIC submits to State Govt → laid before State Legislature.",
+    "appellate_pathway": "PIO (30 days; 48 hrs for life/liberty) → First Appellate Authority within same public authority (30 days) → Second Appeal to CIC/SIC within 90 days (Sec. 19(3)) → NO statutory appeal lies against CIC/SIC orders; challenged ONLY via High Court Writ Petition (Art. 226) → Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "Mazdoor Kisan Shakti Sangathan (MKSS) grassroots movement; Freedom of Information Act, 2002 (never notified); National Advisory Council & Parliamentary Standing Committee (2004–2005).",
+    "landmark_cases": [
+      {"label": "UOI v. Namit Sharma (2013)", "text": "SC recalled its 2012 direction mandating judicial members in CIC/SIC, clarifying that Commissions perform quasi-judicial functions but need not require legal degrees beyond Sec. 12(5)/15(5) diversity."},
+      {"label": "Anjali Bhardwaj v. UoI (2019)", "text": "SC mandated transparent, timely filling of CIC/SIC vacancies, public disclosure of Search Committee criteria/shortlists, and appointment of diverse non-bureaucratic eminent persons."},
+      {"label": "CPIO, Supreme Court v. Subhash Chandra Agarwal (2019)", "text": "5-judge Constitution Bench held the office of the Chief Justice of India is a 'public authority' under Sec. 2(h) RTI Act, balancing judicial independence with public interest."},
+      {"label": "DPDP Sec. 44(3) Constitutional Challenge (2026)", "text": "Notice issued by a 3-judge Supreme Court bench headed by the CJI on PILs challenging Sec. 44(3) DPDP Act's deletion of public-interest override in Sec. 8(1)(j) RTI Act; SC declined interim stay—amended blanket personal-info bar remains operational pending final adjudication."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "2019 Amendment vs RTI Rules Trap", "text": "The RTI (Amendment) Act, 2019 did NOT directly write '3 years' into the Act—it empowered the Central Govt to fix tenure/salary by rules. It is the RTI Rules, 2019 that cut tenure from 5 to 3 years and replaced CEC/EC salary parity (while Central Govt sets rules for BOTH CIC AND State ICs!)."},
+      {"label": "DPDP Sec. 44(3) Commencement Trap", "text": "Sec. 44(3) of DPDP Act 2023 IS ALREADY IN FORCE (w.e.f. 13 Nov 2025 via G.S.R. 843(E)), replacing Sec. 8(1)(j)'s public-interest test with a blanket personal-information exemption—SC refused an interim stay in 2026."},
+      {"label": "SIC Removal & Hierarchy Trap", "text": "A State Information Commissioner is removed by the GOVERNOR (not President), yet still requires a SUPREME COURT inquiry (not High Court!). CIC is NOT an appellate or supervisory boss over SICs."},
+      {"label": "Second Schedule (Sec. 24) Trap", "text": "Intelligence/security bodies (IB, R&AW, ED, CBI, NIA) are exempt under Sec. 24, EXCEPT for information pertaining to allegations of CORRUPTION and HUMAN RIGHTS VIOLATIONS."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Central Information Commission (CIC)", "State Information Commission (SIC)"],
+      "rows": [
+        ["Appointment", "President via PM + LoP (LS) + Union Minister", "Governor via CM + LoP (LA) + State Minister"],
+        ["Composition", "1 CIC + up to 10 Central ICs", "1 SCIC + up to 10 State ICs"],
+        ["Tenure & Age Cap", "3 yrs / 65 yrs (Central RTI Rules, 2019)", "3 yrs / 65 yrs (Central RTI Rules, 2019)"],
+        ["Removal", "President after Supreme Court inquiry", "Governor after Supreme Court inquiry"],
+        ["Jurisdiction", "Central public authorities & UTs", "State public authorities (independent of CIC)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Information Commissions (SICs) constituted under Sec. 15 of RTI Act, 2005 in every State (wholly independent of CIC, though tenure/salary rules are prescribed by Central Govt under Sec. 16).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "DPDP Act 2023 & DPBI (#120); CVC (#27); Lokpal (#26); Official Secrets Act 1923 (overridden by RTI Sec. 22)."
+  }
+}

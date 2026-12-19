@@ -1,0 +1,88 @@
+{
+  "id": "parliamentary-committees",
+  "order": 6,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1a",
+  "verified_by": "verifier-1a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Art. 105 & Art. 118; Rules of Procedure and Conduct of Business in Lok Sabha (Ch. XXVI — Rules 253–331Q: Rule 287 BAC, Rule 308 PAC, Rule 310 Estimates, Rule 312A COPU, Rule 331C DRSCs) & Rajya Sabha Rules; 1921 PAC, 1950 Estimates, 1964 COPU, 1993 (17 DRSCs) -> 2004 (24 DRSCs).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-105/",
+        "https://www.constitutionofindia.net/articles/article-118/",
+        "https://sansad.in/ls/committee/introduction",
+        "https://sansad.in/rs/committees/17?departmentally-related-standing-committees"
+      ],
+      "status": "VERIFIED",
+      "notes": "Consistent with 005_parliament.json citations and DRSC expansion timeline (1993 -> 2004)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 98 (Lok Sabha & Rajya Sabha Secretariats); Parliament House Complex, New Delhi.",
+      "sources": [
+        "https://sansad.in/ls/committee/introduction",
+        "https://sansad.in/rs/about/introduction"
+      ],
+      "status": "VERIFIED",
+      "notes": "Independent Legislature serviced by LS and RS Secretariats."
+    },
+    "composition_and_eligibility": {
+      "citation": "LS Rules Ch. XXVI & RS Rules: PAC 22 (15+7), Estimates 30 (30+0), COPU 22 (15+7), 24 DRSCs 31 each (21+10; 16 LS + 8 RS), BAC (15 LS / 11 RS), Rules (15 LS / 16 RS), Privileges/Petitions/Assurances/Ethics (15 LS / 10 RS), Subordinate Legislation (15 LS / 15 RS), Absence of Members (15 LS / 0 RS), SC/ST & Women (30 = 20+10), Offices of Profit (15 = 10+5), Library (9 = 6+3); Minister exclusion rule.",
+      "sources": [
+        "https://sansad.in/ls/committee/introduction",
+        "https://sansad.in/rs/committees/17?departmentally-related-standing-committees",
+        "https://sansad.in/getFile/LSSCOMMITTEE/Business%20Advisory%20Committee/Introduction/39.pdf?source=loksabhadocs"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified all asymmetric LS vs RS committee strengths and exact 16 LS vs 8 RS DRSC allocation."
+    },
+    "selection_and_appointment": {
+      "citation": "PR-STV election by House(s) for Financial Committees & SC/ST Welfare; Speaker/Chairman nomination for DRSCs, BAC, Rules, Privileges, etc.; Chair appointed by Speaker/Chairman (PAC Opposition convention since 1967).",
+      "sources": [
+        "https://sansad.in/ls/committee/introduction",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected twin_comparison row: DRSC Chair does NOT alternate by House—LS Speaker appoints Chairs (from LS) for the 16 LS-serviced DRSCs, and RS Chairman appoints Chairs (from RS) for the 8 RS-serviced DRSCs."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "1-year term for Financial Committees, 24 DRSCs, SC/ST Welfare & Women Empowerment; BAC until new Committee nominated (reconstituted annually around June in LS, Rule 287); Ad-hoc/JPCs until final report.",
+      "sources": [
+        "https://sansad.in/getFile/LSSCOMMITTEE/Business%20Advisory%20Committee/Introduction/39.pdf?source=loksabhadocs",
+        "https://sansad.in/ls/committee/introduction"
+      ],
+      "status": "VERIFIED",
+      "notes": "Matches 005_parliament.json BAC tenure rule verbatim."
+    },
+    "removal_and_salary": {
+      "citation": "LS Rule 257 (resignation to Speaker); automatic vacation upon appointment as Minister (Financial/DRSCs) or ceasing to be MP; MP salary ₹1,24,000/month (1954 Act, Mar 2025 notification); Secretariat expenses voted under Parliament grants.",
+      "sources": [
+        "https://sansad.in/ls/committee/introduction",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed no separate committee remuneration beyond MP salary and LS/RS Secretariat budget."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 105, 122; LS Rules 270 (secret documents proviso), 308, 310, 312A, 331E (DRSC functions/exclusions — no day-to-day administration; advisory reports only).",
+      "sources": [
+        "https://sansad.in/ls/committee/introduction",
+        "https://www.constitutionofindia.net/articles/article-122/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified recommendatory/advisory status of committee reports, closed-door functioning, and Art. 122 procedural bar."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "PAC (1921), Estimates (1950), COPU (1964), DRSCs (1993/2004); Raja Ram Pal v. Hon'ble Speaker (2007, 5-Judge); Kalpana Mehta v. UoI (2018, 5-Judge).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://sansad.in/rs/committees/17?departmentally-related-standing-committees"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Kalpana Mehta (2018) holding that courts may rely on Parliamentary Standing Committee reports without violating Art. 105(2)/122."
+    }
+  },
+  "unresolved_flags": []
+}

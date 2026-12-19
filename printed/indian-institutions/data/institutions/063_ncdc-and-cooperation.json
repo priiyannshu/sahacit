@@ -1,0 +1,77 @@
+{
+  "id": "ncdc-and-cooperation",
+  "order": 63,
+  "part": 3,
+  "name": "National Cooperative Development Corporation",
+  "acronym": "NCDC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "National Cooperative Development Corporation Act, 1962 (Act 26 of 1962, came into force 14 March 1963).",
+    "key_amendments": "NCDC (Amendment) Act, 2002 (expanded scope to livestock, industrial goods, notified services, and direct lending to cooperatives without mandatory State Govt guarantees); Allocation of Business Rules Amendment (July 2021) transferred NCDC from Ministry of Agriculture & Farmers Welfare to newly created Ministry of Cooperation; Multi-State Cooperative Societies (Amendment) Act, 2023 (created Cooperative Election Authority & Ombudsman across multi-state cooperatives); Union Cabinet approved Central Sector Scheme 'Grant-in-aid to NCDC' (₹2,000 crore outlay for FY 2025–26 to FY 2028–29 enabling ₹20,000 crore open-market lending).",
+    "nodal_ministry": "Ministry of Cooperation (transferred from Ministry of Agriculture & Farmers Welfare in July 2021)",
+    "established_year": "1963 (14 March)",
+    "headquarters": "New Delhi (Siri Institutional Area, Hauz Khas); 18 Regional Offices",
+    "essential_summary": "Apex statutory development-finance corporation promoting, planning, and financing cooperative programmes across agriculture, dairy, fisheries, sugar, textiles, cold-chain storage, rural services, and PACS computerization under the Ministry of Cooperation."
+  },
+  "composition": {
+    "chairperson": "President of the General Council (nominated by Central Government under Sec. 3(4)(i) — Union Minister of Cooperation serves as President); Vice-President of General Council (Secretary, Ministry of Cooperation) serves ex-officio as Chairman of the Board of Management (Sec. 10(1)).",
+    "members": "Two statutory governance organs: (1) General Council (51 members, Sec. 3(4)): President + Vice-President + Central Ministry officials, State/UT Govt representatives, national cooperative federations (NCUI, NAFED, IFFCO, KRIBHCO), RBI/NABARD/SBI nominees & non-official experts. (2) Board of Management (12 members, Sec. 10(1)): Vice-President of General Council (ex-officio Chair) + Managing Director + 10 members chosen/nominated from General Council. Executive head: Managing Director (Sec. 8).",
+    "eligibility_rules": "General Council & Board seats follow statutory stakeholder categories under Secs. 3(4) and 10(1) of the 1962 Act; Managing Director is appointed by Central Government in consultation with the Corporation (usually senior IAS officer).",
+    "internal_wings": "18 Regional Offices across States; Laxmanrao Inamdar National Academy for Cooperative Research and Development (LINAC, Gurugram); Functional Divisions (Credit/Finance, Dairy & Livestock, Fisheries, Sugar/Textiles, Storage/Cold Chain, Cooperative Infrastructure & PACS Computerization); Sahakar-22 / Yuva Sahakar / Ayushman Sahakar / Nandini Sahakar cells."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (nominates President, Vice-President, General Council/Board members, and appoints Managing Director in consultation with the Corporation).",
+    "selection_committee": "Statutory stakeholder nomination by Central Government (Secs. 3, 8 & 10 NCDC Act) / Central Staffing Scheme & ACC for Managing Director.",
+    "selection_short": "Central Govt nominations (NCDC Act) / ACC (MD)",
+    "tenure": "General Council & Board of Management: nominated members typically serve fixed statutory/rule-prescribed terms (3 years under NCDC Rules, coterminous with ex-officio office); Managing Director holds Central deputation tenure.",
+    "age_limit": "Managing Director follows Central Civil Services superannuation rules (60 years); no separate statutory upper age limit in NCDC Act for ex-officio Council/Board members.",
+    "reappointment_and_post_retirement": "Nominated members eligible for re-nomination under NCDC Act/Rules; no statutory post-retirement bar.",
+    "reappointment_short": "Eligible for re-nomination; CCS rules for MD",
+    "resignation_to": "Central Government (Ministry of Cooperation) / President of General Council",
+    "removal_procedure": "Central Government may remove/reconstitute nominated members or supersede/issue binding directions under Secs. 14–16 NCDC Act; MD governed by Central deputation/CCS service rules.",
+    "removal_short": "Central Govt statutory directions / deputation rules",
+    "funding_and_salary": "Financed via Central Govt Grant-in-aid (including ₹2,000 cr 2025–29 Central Sector Scheme), National Cooperative Development Fund (Sec. 13), market borrowings/bonds (₹20,000 cr leverage capacity), and lending spreads; audited by CAG."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Cooperative Project Financing & Refinancing (Sec. 9)", "text": "Extends term loans, working capital, and margin-money/subsidy support to primary, district, state, and multi-state cooperative societies across agro-processing, sugar, dairy, fisheries, handlooms, storage/cold chains, and rural hospitals (Ayushman Sahakar)."},
+      {"label": "Direct Lending & Market Mobilization", "text": "Post-2002 Amendment, lends directly to eligible cooperatives (in addition to routing via State Govts), backed by the 2025–2029 ₹2,000 crore grant-in-aid scheme to raise ₹20,000 crore from open markets."},
+      {"label": "Ecosystem Support under Ministry of Cooperation", "text": "Executes key Union initiatives including World's Largest Grain Storage Plan in Cooperative Sector, PACS computerization, and promotion of 3 national multi-state cooperatives (NCEL exports, NCOL organics, BBSSL seeds)."},
+      {"label": "Research, Training & Advisory", "text": "Operates LINAC (Gurugram) for capacity building of cooperative managers and board members."}
+    ],
+    "power_nature": "Statutory Development-Finance & Promotional Corporation (non-regulatory; extends credit/grants and imposes contractual loan covenants, NOT banking regulation).",
+    "special_powers": "Power to borrow from RBI/financial institutions and issue Central-Govt-guaranteed bonds under Sec. 12A (while Sec. 12 governs Central Govt grants-in-aid); maintains statutory National Cooperative Development Fund (Sec. 13); provides direct funding without State Govt guarantee to financially strong cooperatives.",
+    "jurisdiction_limits_and_exclusions": "NCDC is NOT a banking regulator and CANNOT regulate or license Urban/State Cooperative Banks (RBI regulates banking functions under BR Act 1949; NABARD supervises RCBs/StCBs/DCCBs), CANNOT register Multi-State Cooperative Societies (Central Registrar of Cooperative Societies — CRCS does), and CANNOT conduct cooperative society elections (Cooperative Election Authority under MSCS Amendment Act 2023 does).",
+    "reporting_chain": "Ministry of Cooperation, Government of India; annual report and CAG-audited accounts laid before Parliament (Sec. 14/17).",
+    "appellate_pathway": "No regulatory adjudication tribunal (NCDC is a lender/promoter); contractual lending disputes → civil/commercial arbitration or courts; multi-state cooperative governance disputes → Cooperative Ombudsman / CRCS / High Court."
+  },
+  "genesis": {
+    "founding_committee": "All India Rural Credit Survey Committee (Gorwala Committee, 1954) led to the Agricultural Produce (Development and Warehousing) Corporations Act, 1956 (creating NCDC's predecessor, National Co-operative Development and Warehousing Board); split in 1962–63 into NCDC (NCDC Act, 1962) and Central Warehousing Corporation (Warehousing Corporations Act, 1962).",
+    "landmark_cases": [
+      {"label": "Union of India v. Rajendra N. Shah (2021)", "text": "SC struck down Part IXB provisions of 97th Constitutional Amendment insofar as they applied to State cooperative societies without State ratification (Art. 368(2)), while upholding Part IXB for Multi-State Cooperative Societies (under Parliament's Union List Entry 44 competence, shaping the MSCS Amendment Act 2023)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Ministry Shift Trap (Agriculture → Cooperation)", "text": "NCDC is under the MINISTRY OF COOPERATION (created July 2021)—NOT the Ministry of Agriculture & Farmers Welfare!"},
+      {"label": "General Council vs Board of Management Chair Trap", "text": "General Council (51 members) has Union Cooperation Minister as President, whereas Board of Management (12 members) is chaired ex-officio by the General Council's Vice-President (Secretary, Ministry of Cooperation)—NOT the Minister directly!"},
+      {"label": "NCDC vs NABARD vs CRCS Trap", "text": "NCDC finances/promotes cooperative projects (including non-credit agro-processing/storage/dairy); NABARD (#51) supervises cooperative banks & funds rural infra/PACS credit; CRCS registers multi-state cooperatives; Cooperative Election Authority conducts their elections (MSCS Amend 2023)."},
+      {"label": "Direct Lending Trap", "text": "Since the 2002 Amendment, NCDC CAN lend directly to eligible cooperative societies without routing loans solely through State Governments."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "NCDC (#63)", "NABARD (#51)"],
+      "rows": [
+        ["Enabling Act", "NCDC Act, 1962 (est. 1963)", "NABARD Act, 1981 (est. 1982)"],
+        ["Nodal Ministry", "Ministry of Cooperation (since July 2021)", "Ministry of Finance (DFS); AIFI regulated by RBI"],
+        ["Core Mandate", "Promotes & finances cooperative societies/federations (sugar, dairy, storage, PACS)", "Apex rural development bank; refinances RRBs/Co-op Banks & supervises StCBs/DCCBs/RRBs"],
+        ["Banking Supervision", "None (purely promotional & project financing)", "Statutory supervisor of State/District Co-op Banks & RRBs (BR Act Sec. 35)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Registrars of Cooperative Societies (RCS) and State Cooperative Marketing/Dairy Federations (Co-operative Societies fall in State List Entry 32; Multi-State Cooperatives in Union List Entry 44).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NCDC Act 1962; Multi-State Cooperative Societies (Amendment) Act 2023; 97th Constitutional Amendment; NABARD (#51); WDRA (#75); World's Largest Grain Storage Plan."
+  }
+}

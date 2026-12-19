@@ -1,0 +1,89 @@
+{
+  "id": "commodity-boards-cluster",
+  "order": 82,
+  "part": 4,
+  "name": "Commodity Boards Cluster (Tea, Coffee, Rubber, Spices, Tobacco, Turmeric)",
+  "acronym": "Comm. Boards",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory / Executive",
+    "basis": "Five Statutory Boards under Dept of Commerce: Coffee Act, 1942 (Act 7 of 1942); Rubber Act, 1947 (Act 24 of 1947); Tea Act, 1953 (Act 29 of 1953); Tobacco Board Act, 1975 (Act 4 of 1975); Spices Board Act, 1986 (Act 10 of 1986). One Executive Board: National Turmeric Board (Notification No. 2/2/2023-Plant-D, Oct 2023; inaugurated Jan 2025).",
+    "key_amendments": "Cesses repealed: Coffee, Spices & Tobacco cesses via Cess Laws (Repealing & Amending) Act, 2006 (Act 24 of 2006); Tea & Rubber cesses via Taxation Laws (Amendment) Act, 2017 (Act 18 of 2017). Decriminalization: Jan Vishwas (Amendment of Provisions) Act, 2023 (Act 18 of 2023) amended Rubber Act 1947 (Sec. 11(3) imprisonment -> up to ₹1L penalty/licence cancellation; Sec. 13(3) omitted, w.e.f. 9 Aug 2024), Tea Act 1953 (introducing Sec. 42A adjudication), and Spices Board Act 1986; Jan Vishwas Act, 2026 (Act 8 of 2026, assented 7 Apr 2026, notified June 2026) further modified Tea Act Sec. 37 to a warning-at-first-instance graded penalty model. Note: Draft Tea, Coffee, Rubber & Spices (Promotion & Development) replacement Bills have NOT been enacted.",
+    "nodal_ministry": "Ministry of Commerce and Industry (Department of Commerce)",
+    "established_year": "Coffee: 1942 | Rubber: 1947 | Tea: 1954 | Tobacco: 1976 | Spices: 1987 | Turmeric: 2023 notified / Jan 2025 launched / June 2025 Nizamabad HQ",
+    "headquarters": "Coffee: Bengaluru | Rubber: Kottayam | Tea: Kolkata | Tobacco: Guntur | Spices: Kochi | Turmeric: Nizamabad (Telangana)",
+    "essential_summary": "Six commodity boards under the Department of Commerce regulating production, research, grower welfare, and exports: five legacy statutory bodies (Coffee, Rubber, Tea, Tobacco, Spices) plus the newly created executive National Turmeric Board headquartered at Nizamabad."
+  },
+  "composition": {
+    "chairperson": "Each Board has a Chairperson appointed by the Central Government (Department of Commerce / ACC). Statutory Chairpersons are full-time/part-time government appointees; National Turmeric Board's inaugural Chairperson was appointed for a 3-year term.",
+    "members": "Statutory Boards include 3 MPs (2 LS + 1 RS) in Coffee (Chair + 3 MPs + up to 29), Rubber (28 total: Chair + 2 TN + 8 Kerala + 10 nominated + 3 depts + 3 MPs + Rubber Production Commissioner), Spices (32 total: Chair + Secy + 3 MPs + 3 Ministries + 6 growers + 10 exporters + 3 States + 4 institutes + 1 labour), Tobacco (Chair + 3 MPs + 8 Ministry/ICAR/AP/GJ/KA reps + rotating States + up to 10 growers/dealers/exporters), and Tea (Chair + up to 40 members incl. MPs/States/growers/labour/exporters). Turmeric Board (Executive): Chair + reps from AYUSH, Pharma, DA&FW, MoCI + 3 rotating States + Secy Spices Board + Director IISR Kozhikode + farmers/exporters + Member Secretary.",
+    "eligibility_rules": "Each statute mandates balanced representation of grower interests (especially small growers), labour, exporters/manufacturers, Central Ministries, major producing States, and Parliament (for the 5 statutory Boards).",
+    "internal_wings": "Dedicated research institutes & e-auction/extension wings: e.g., Central Coffee Research Institute (Balehonnur), Rubber Research Institute of India (Kottayam), Tea Board Research/Directorates, Indian Cardamom Research Institute (Myladumpara), Tobacco Board e-auction platforms (AP & Karnataka)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Commerce & Industry — Department of Commerce)",
+    "selection_committee": "Executive / Departmental appointment and stakeholder nominations (no independent statutory selection committee)",
+    "selection_short": "Central Govt / Dept of Commerce appointment",
+    "tenure": "Up to 3 years for Board members under statutory Rules: Coffee Rules 1955 Rule 4 (<=3 yrs), Rubber Rules 1955 Rule 4 (3 yrs), Tea Rules 1954 Rule 5 (<=3 yrs), Spices Board Rules 1987 Rule 5 (<=3 yrs), and Tobacco Board Rules 1976 Rule 4 (3 yrs; 2 yrs for rotating State reps under Sec. 4(4)(d)); 3-year inaugural Chair term for National Turmeric Board.",
+    "age_limit": "Standard Central Govt service rules for IAS/official Chairs; statutes prescribe no uniform age cap for non-official grower/industry members.",
+    "reappointment_and_post_retirement": "Eligible for re-appointment/reconstitution under respective Rules; no statutory post-retirement bar.",
+    "reappointment_short": "Eligible for re-appointment under Rules",
+    "resignation_to": "Central Government (Department of Commerce)",
+    "removal_procedure": "Central Government may remove members under respective Rules for unsound mind, insolvency, moral turpitude conviction, or missing 3 consecutive meetings without leave; official Chairs governed by deputation rules.",
+    "removal_short": "Central Govt under statutory Rules / deputation",
+    "funding_and_salary": "Funded via Central Sector grants from Department of Commerce + registration/auction/service fees (legacy statutory commodity cesses on Coffee, Spices & Tobacco [2006] and Tea & Rubber [2017] have been abolished)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Cultivation, Grower Support & R&D", "text": "Administers replanting subsidies, climate-resilient planting material, quality certification, and dedicated commodity research institutes."},
+      {"label": "Market Regulation & Auctions", "text": "Regulates FCV tobacco cultivation/e-auctions (Tobacco Board), tea auctions/licensing (Tea Board), rubber estates/dealers (Rubber Board), and GI/organic traceability."},
+      {"label": "Export Promotion & Value Addition", "text": "Issues exporter registrations, promotes value-added exports (52 scheduled spices under Spices Board; Indian coffee/tea branding), and drives the National Turmeric Board's target of USD 1 billion turmeric exports by 2030."}
+    ],
+    "power_nature": "5 Statutory Regulatory, Licensing, R&D & Export-Promotion Bodies; 1 Executive Developmental & Export-Promotion Board (Turmeric).",
+    "special_powers": "Statutory Boards can register/license estates, growers, curing/processing units, auctioneers, and exporters; Tobacco Board controls area/production quotas for Flue-Cured Virginia (FCV) tobacco. Post-Jan Vishwas 2023 & 2026, minor return/licensing lapses carry civil/adjudicated penalties rather than imprisonment.",
+    "jurisdiction_limits_and_exclusions": "Do NOT confuse Dept of Commerce Boards with Coir Board (Coir Industry Act 1953, HQ Kochi — under Ministry of MSME) or Coconut Development Board (CDB Act 1979, HQ Kochi — under Ministry of Agriculture & Farmers Welfare) or Central Silk Board (CSB Act 1948, HQ Bengaluru — under Ministry of Textiles)!",
+    "reporting_chain": "All six report to the Department of Commerce, Ministry of Commerce and Industry (annual reports of statutory Boards laid before Parliament).",
+    "appellate_pathway": "Statutory appeals against licensing/penalty/adjudication orders lie to the Central Government (Department of Commerce) under respective Acts; judicial review via High Courts (Art. 226)."
+  },
+  "extra_tables": [
+    {
+      "title": "Six Commodity Boards under Department of Commerce — At-a-Glance Matrix",
+      "headers": ["Board", "Legal Status & Act", "HQ", "Key Composition & 2017–2026 Updates"],
+      "rows": [
+        ["Coffee Board", "Statutory (Coffee Act, 1942)", "Bengaluru (KA)", "Chair + 3 MPs + up to 29 members | Cess abolished 2006; replacement Bill pending"],
+        ["Rubber Board", "Statutory (Rubber Act, 1947)", "Kottayam (KL)", "28 members (incl. 8 KL, 2 TN, 3 MPs) | Cess repealed 2017; Jan Vishwas 2023 (w.e.f. Aug 2024)"],
+        ["Tea Board", "Statutory (Tea Act, 1953)", "Kolkata (WB)", "Chair + up to 40 members | Cess repealed 2017; Jan Vishwas 2023 & 2026 (warning-first)"],
+        ["Tobacco Board", "Statutory (Tobacco Board Act, 1975)", "Guntur (AP)", "Chair + 3 MPs + 8 official/state + up to 10 industry | Regulates FCV tobacco auctions"],
+        ["Spices Board", "Statutory (Spices Board Act, 1986)", "Kochi (KL)", "32 members (merged Cardamom Board + Spices EPC) | 52 spices; Jan Vishwas 2023"],
+        ["National Turmeric Board", "Executive (Oct 2023 Notif.; Jan 2025)", "Nizamabad (TG)", "Chair + 4 Central Ministries + 3 rotating States + IISR/Spices Secy + farmers/exporters"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Coffee (1942), Rubber (1947), and Tea (1953) originated from wartime/early-post-independence commodity control laws; Spices Board (1986) merged Cardamom Board (1966) and Spices Export Promotion Council (1960); National Turmeric Board fulfilled long-standing Telangana/grower demands in Oct 2023.",
+    "landmark_cases": [
+      {"label": "Replacement Bills vs Jan Vishwas Route (2022–2026)", "text": "Draft Tea, Coffee, Rubber, and Spices (Promotion & Development) Bills circulated in 2022–2023 were NOT enacted; instead, Parliament modernized legacy Acts incrementally via Jan Vishwas Acts (2023 & 2026)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "National Turmeric Board Status & HQ Trap", "text": "National Turmeric Board is an EXECUTIVE body (NOT statutory under an Act of Parliament!), notified Oct 2023, launched Jan 2025 (New Delhi) with physical HQ inaugurated June 2025 at NIZAMABAD, Telangana (NOT Hyderabad or Erode!)."},
+      {"label": "HQ Matching Trap", "text": "Tea = Kolkata; Coffee = Bengaluru; Rubber = Kottayam; Spices = Kochi; Tobacco = Guntur; Turmeric = Nizamabad."},
+      {"label": "Pending Replacement Bills Trap", "text": "Tea (1953), Coffee (1942), Rubber (1947), and Spices Board (1986) Acts are STILL IN FORCE—their draft Promotion & Development replacement Bills were never enacted!"},
+      {"label": "Other Boards Wrong-Ministry Trap", "text": "Coconut Dev Board (Kochi) = Ministry of Agriculture; Coir Board (Kochi) = Ministry of MSME; Central Silk Board (Bengaluru) = Ministry of Textiles; National Jute Board (Kolkata) = Ministry of Textiles—NONE of these sit under Dept of Commerce!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Board (Commonly Confused)", "Nodal Ministry", "Legal Status & HQ"],
+      "rows": [
+        ["Spices Board / National Turmeric Board", "Dept of Commerce (MoCI)", "Spices: Statutory (1986, Kochi) | Turmeric: Executive (2023/25, Nizamabad)"],
+        ["Coconut Development Board", "Min. of Agriculture & Farmers Welfare", "Statutory (CDB Act, 1979) | HQ: Kochi (Kerala)"],
+        ["Coir Board / Central Silk Board", "MSME (Coir) | Textiles (Silk)", "Coir: Statutory (1953, Kochi) | Silk: Statutory (1948, Bengaluru)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Horticulture/Agriculture Departments & State Spice/Tea Directorates; no independent State statutory Commodity Boards.",
+    "upsc_categories": ["Economics", "Geography", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Tea Act 1953; Coffee Act 1942; Rubber Act 1947; Tobacco Board Act 1975; Spices Board Act 1986; Jan Vishwas Acts 2023 & 2026; Taxation Laws (Amend.) Act 2017; APEDA & MPEDA (#81)."
+  }
+}

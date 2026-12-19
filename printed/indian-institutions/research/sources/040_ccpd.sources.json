@@ -1,0 +1,86 @@
+{
+  "id": "ccpd",
+  "order": 40,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2c",
+  "verified_by": "verifier-2c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Rights of Persons with Disabilities Act, 2016 (Act No. 49 of 2016, assented 27 Dec 2016, w.e.f. 19 Apr 2017) Chapter XII (Secs. 74–78 CCPD; Secs. 79–83 State Commissioners); RPwD Rules, 2017 (Chapter IX, Rules 30–39), amended 2023 (healthcare accessibility); excluded from Jan Vishwas Acts (2023/2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2157",
+        "https://www.ccdisabilities.nic.in/",
+        "https://depwd.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Social Justice and Empowerment — Department of Empowerment of Persons with Disabilities (DEPwD / Divyangjan); HQ: New Delhi.",
+      "sources": [
+        "https://depwd.gov.in/",
+        "https://www.ccdisabilities.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "RPwD Act Sec. 74(1)–(3) & (8): 1 Chief Commissioner + 2 assisting Commissioners (at least 1 must be a person with disability) + Advisory Committee (<=11 disability experts); RPwD Rules 2017 Rule 30 (CCPD: graduate, >=25 yrs Group-A/PSU/voluntary-sector experience incl. >=3 yrs in disability rehabilitation/empowerment, <60 yrs on 1 Jan of recruitment year, serving Govt officers must retire prior to appointment per Note) & Rule 31 (Commissioner: graduate, >=20 yrs experience incl. >=3 yrs rehabilitation, <56 yrs on 1 Jan of recruitment year).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2157",
+        "https://www.ccdisabilities.nic.in/",
+        "https://depwd.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed Sec. 74(8) Advisory Committee (<=11 experts) and split exact Rule 30 (>=25 yrs, <60 yrs, prior retirement Note) vs Rule 31 (>=20 yrs, <56 yrs recruitment ceiling) criteria."
+    },
+    "selection_and_appointment": {
+      "citation": "RPwD Act Sec. 74(1)–(2) & RPwD Rules 2017 Rule 32: Central Govt advertises 6 months prior and appoints from a 3-candidate panel recommended by a Search-cum-Selection Committee.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2157",
+        "https://depwd.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "RPwD Rules 2017 Rule 33: CCPD 3 years or 65 years (max 2 terms); Commissioners 3 years extendable by 2 years or 60 years (max 2 terms). Rule 39: Advisory Committee 3 years, not eligible for renomination.",
+      "sources": [
+        "https://depwd.gov.in/",
+        "https://www.ccdisabilities.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "RPwD Rules 2017 Rule 34 (CCPD = Secretary to GoI pay; Commissioner = Additional Secretary to GoI pay) & Rule 36 (resignation to Central Govt; removal by Central Govt after inquiry on statutory grounds).",
+      "sources": [
+        "https://depwd.gov.in/",
+        "https://www.ccdisabilities.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "RPwD Act Sec. 75 (functions & suo motu/complaint inquiry), Sec. 76 (3-month mandatory authority action-taken report or reasons for non-acceptance, also informing aggrieved person), Sec. 77 (CPC 1908 Civil Court powers), Sec. 78 (annual/special reports laid before Parliament), Secs. 79–83 (State Commissioners), Sec. 84 (Special Courts).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2157",
+        "https://www.ccdisabilities.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added Sec. 76 proviso requirement to also inform the aggrieved person of reasons for non-acceptance within 3 months."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "PwD Act 1995 -> UNCRPD (2007) -> RPwD Act 2016; Vikash Kumar v. UPSC (2021); Rajive Raturi v. Union of India (2017 & Nov 2024).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.ccdisabilities.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

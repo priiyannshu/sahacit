@@ -1,0 +1,85 @@
+{
+  "id": "cpcb-and-spcb",
+  "order": 95,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3a",
+  "verified_by": "verifier-3a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Water (Prevention and Control of Pollution) Act, 1974 (Act 6 of 1974, Art. 252; CPCB constituted 22 Sept 1974); Air (Prevention and Control of Pollution) Act, 1981 (Act 14 of 1981, Art. 253); Taxation Laws (Amendment) Act, 2017 (Sec. 18, repealing Water Cess Act 1977); Jan Vishwas Act, 2023 (Act 18 of 2023, Air/EPA w.e.f. 1 April 2024); Water (Amendment) Act, 2024 (Act 5 of 2024, assented & effective 15 Feb 2024 in HP, Rajasthan & UTs; opt-in by Art. 252 resolution).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1655",
+        "https://www.indiacode.nic.in/handle/123456789/9462",
+        "https://egazette.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "100% aligned with 088_ngt.json on Water Cess 2017 repeal, Jan Vishwas 2023 (Act 18 of 2023), and Water Amendment Act 2024 (Act 5 of 2024; UP opt-in w.e.f. 12 Aug 2025). Replaced Billtrack URLs with eGazette."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Water Act 1974 Secs. 3–4; CPCB HQ New Delhi + 7 Regional Directorates; Allocation of Business Rules (MoEFCC).",
+      "sources": [
+        "https://cpcb.nic.in/",
+        "https://moef.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "CPCB HQ New Delhi under MoEFCC; SPCBs in States, PCCs in UTs."
+    },
+    "composition_and_eligibility": {
+      "citation": "Water Act, 1974, Sec. 3(2)(a)–(f) (CPCB max 17) & Sec. 4(2)(a)–(f) (SPCB max 17, amended by Act 5 of 2024 for SPCB Chair nomination).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1655",
+        "https://cpcb.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact member quotas and full-time Member-Secretary technical/management eligibility."
+    },
+    "selection_and_appointment": {
+      "citation": "Water Act, 1974, Secs. 3(2), 4(2)(a) (as amended by Act 5 of 2024) & Sec. 12.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1655",
+        "https://egazette.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "2024 Water Amendment empowers Central Govt to prescribe manner of nomination & service conditions for SPCB Chairs."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Water Act, 1974, Sec. 5(1), (7) (as amended by Act 53 of 1988) & Sec. 6(3).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1655"
+      ],
+      "status": "VERIFIED",
+      "notes": "3-year term (excl. Member-Secretary); no fixed statutory age limit; eligible for re-nomination without term cap unless removed under Sec. 6."
+    },
+    "removal_and_salary": {
+      "citation": "Water Act, 1974, Sec. 5(3)–(4), Sec. 6 & Sec. 45D; Air Act, 1981, Sec. 39C.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1655",
+        "https://www.indiacode.nic.in/handle/123456789/9462"
+      ],
+      "status": "VERIFIED",
+      "notes": "Resignation split verified (Chair -> Govt; other members -> Chair); removal on Sec. 6 grounds with show-cause opportunity; AO penalties go to EPF."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Water Act 1974 Secs. 16–18, 25, 27A, 33A, 45A–45E; Air Act 1981 Secs. 16–17, 21, 31A, 37–39C; NGT Act 2010 Sec. 16.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1655",
+        "https://www.indiacode.nic.in/handle/123456789/9462",
+        "https://egazette.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified 60-day NGT appeals against Adjudicating Officers with mandatory 10% pre-deposit under Water Act Sec. 45C(4) & Air Act Sec. 39B(2), matching 088_ngt.json; added exact Water Sec. 45E retained imprisonment (1.5–6 yrs + up to ₹50,000/day continuing fine) and Air Sec. 39B(2) subsection citation."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Stockholm Conference (1972) -> Art. 252 Water Act 1974 & Art. 253 Air Act 1981; Vellore Citizens Welfare Forum v. UoI (1996); A.P. Pollution Control Board v. Prof. M.V. Nayudu (1999 & 2001).",
+      "sources": [
+        "https://sci.gov.in",
+        "https://cpcb.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Vellore Citizens & APPCB v. Nayudu precedents."
+    }
+  },
+  "unresolved_flags": []
+}

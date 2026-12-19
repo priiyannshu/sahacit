@@ -1,0 +1,86 @@
+{
+  "id": "niti-aayog",
+  "order": 20,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1c",
+  "verified_by": "verifier-1c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Union Cabinet Secretariat Resolution dated 1 January 2015 (replaced Planning Commission, est. 15 March 1950); DMEO created Sep 2015; AIM (2016); State Support Mission (2022).",
+      "sources": [
+        "https://www.niti.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI Allocation of Business Rules, 1961 (NITI Aayog / Ministry of Planning); HQ: NITI Bhavan (Sansad Marg), New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://www.niti.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "Cabinet Resolution (1 Jan 2015): PM (Chair), Governing Council (all State CMs + UT CMs + LGs of A&N Islands & Ladakh + Administrators of Chandigarh, DNHDD & Lakshadweep), Regional Councils, Vice-Chair (Cabinet Minister rank), Full-time Members (MoS rank), max 2 Part-time Members, max 4 Ex-officio Union Ministers, Special Invitees, CEO (Secretary to GoI rank); Attached Office DMEO, Flagship AIM, Autonomous NILERD.",
+      "sources": [
+        "https://www.niti.gov.in/",
+        "https://dmeo.gov.in/",
+        "https://aim.gov.in/",
+        "https://nilerd.ac.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Distinguished UT Lt. Governors (A&N Islands, Ladakh) from UT Administrators (Chandigarh, DNHDD, Lakshadweep) in Governing Council composition."
+    },
+    "selection_and_appointment": {
+      "citation": "Cabinet Resolution (1 Jan 2015): Vice-Chairperson, Full-time Members, Part-time Members, Ex-officio Union Ministers, Special Invitees, and CEO all appointed by the Prime Minister.",
+      "sources": [
+        "https://www.niti.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Cabinet Resolution (1 Jan 2015): CEO appointed for fixed tenure; Part-time Members rotational; Vice-Chair & Full-time Members serve at Prime Minister's pleasure (no statutory age cap).",
+      "sources": [
+        "https://www.niti.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Cabinet Resolution (1 Jan 2015): Vice-Chair = Cabinet Minister rank/pay; Full-time Members = MoS rank/pay; CEO = Secretary to GoI rank/pay; executive pleasure removal; funded under Ministry of Planning budget.",
+      "sources": [
+        "https://www.niti.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Cabinet Resolution (1 Jan 2015): Advisory policy think tank, Governing/Regional Councils, SDG/MPI/Aspirational Districts & Blocks, State Support Mission (2022), DMEO, AIM; ZERO power to allocate Plan funds or issue binding directives.",
+      "sources": [
+        "https://www.niti.gov.in/",
+        "https://dmeo.gov.in/",
+        "https://aim.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Cabinet Secretariat Resolution (1 Jan 2015) replacing Planning Commission (1950); Constitution Art. 73 executive power.",
+      "sources": [
+        "https://www.niti.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

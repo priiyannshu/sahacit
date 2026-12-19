@@ -1,0 +1,74 @@
+{
+  "id": "kvic",
+  "order": 83,
+  "part": 4,
+  "name": "Khadi and Village Industries Commission",
+  "acronym": "KVIC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Khadi and Village Industries Commission Act, 1956 (Act No. 61 of 1956, assented 25 Sept 1956; operational April 1957), Section 4.",
+    "key_amendments": "KVIC (Amendment) Act, 1987 (widened village industry definition) and KVIC (Amendment) Act, 2006 (Act 10 of 2006: restructured Sec. 4 composition into 6 zonal + 4 expert non-official members + SBI rep + CEO + Financial Adviser, created National Khadi & Village Industries Board under Sec. 9A, and upgraded employment/investment norms).",
+    "nodal_ministry": "Ministry of Micro, Small and Medium Enterprises (MoMSME)",
+    "established_year": "1957 (April 1957, taking over All India Khadi and Village Industries Board)",
+    "headquarters": "Mumbai (Maharashtra; State/Divisional Offices nationwide)",
+    "essential_summary": "Apex statutory organization under the Ministry of MSME planning, promoting, financing, and organizing khadi and rural village industries, and serving as the national nodal agency for PMEGP and SFURTI."
+  },
+  "composition": {
+    "chairperson": "Full-time Chairman appointed by the Central Government from amongst the six zonal non-official members specified under Section 4(2)(a) (Sec. 4(3)).",
+    "members": "Statutory composition under Sec. 4(2) (13 members total, as amended in 2006): (a) 6 non-official members representing 6 geographical zones (>=10 years experience in khadi/village industries); (b) 4 non-official expert members in Science & Technology, Marketing, Rural Development, and Technical Education & Training; (ba) Chairman of SBI (or officer >= Deputy Managing Director rank nominated by SBI Chairman), ex-officio; (c) Chief Executive Officer (CEO), ex-officio; and (d) Financial Adviser (also Chief Accounts Officer), ex-officio.",
+    "eligibility_rules": "Six zonal members must possess specialised knowledge and at least 10 years' experience in khadi or village industries; four expert members drawn from S&T, marketing, rural development, and technical education.",
+    "internal_wings": "National Khadi and Village Industries Board (advisory, Sec. 9A), Central Certification Committee (Khadi Mark), Directorate of PMEGP, SFURTI Cell, Honey Mission / Gramodyog Vikas Wings, and Zonal/State/Divisional Offices."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of MSME)",
+    "selection_committee": "Executive selection/nomination by Central Government (no independent statutory selection panel)",
+    "selection_short": "Central Govt executive appointment",
+    "tenure": "Sec. 13(1): Non-official members hold office at the pleasure of the Central Government for a continuous period not exceeding 5 years (Chairman continues until successor enters office).",
+    "age_limit": "Standard Central Govt retirement age (60 yrs) for ex-officio CEO/FA; statute prescribes no upper age cap for non-official Chairman/members.",
+    "reappointment_and_post_retirement": "Eligible for re-appointment; no statutory post-retirement bar.",
+    "reappointment_short": "Eligible for re-appointment; no bar",
+    "resignation_to": "Central Government (Ministry of MSME)",
+    "removal_procedure": "Sec. 6A: Central Govt may remove any member by Official Gazette notification if disqualified under Sec. 6 (unsound mind, insolvency, moral turpitude conviction, subsisting KVIC contract interest), unable/unfit to act, or absent from 3 consecutive meetings without leave—after mandatory show-cause opportunity.",
+    "removal_short": "Central Govt via Gazette after show-cause (Sec. 6A)",
+    "funding_and_salary": "Parliamentary grants/loans through Ministry of MSME, plus Khadi Fund, Village Industries Fund, and General Fund (Sec. 18)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "PMEGP National Nodal Agency", "text": "Implements the Prime Minister's Employment Generation Programme (credit-linked subsidy for micro-enterprises in rural and urban areas)."},
+      {"label": "Khadi Promotion & Certification", "text": "Plans, finances & certifies Khadi (hand-spun and hand-woven cloth) institutions, issues Khadi Mark/GI support, and provides Market Development Assistance / Modified MDA."},
+      {"label": "Village Industries & Rural Missions", "text": "Executes SFURTI (traditional industry clusters), Gramodyog Vikas Yojana, Honey Mission (beekeeping/Sweet Revolution), Kumhar Sashaktikaran (pottery), and Charmakar/agro-based rural enterprises."}
+    ],
+    "power_nature": "Statutory Developmental, Promotional, Financing & Certification Body (NOT a judicial regulator).",
+    "special_powers": "Certifies genuine Khadi institutions, administers central subsidy/credit-linked funds (PMEGP), and maintains statutory Khadi & Village Industries Funds (Sec. 18).",
+    "jurisdiction_limits_and_exclusions": "Mandate covers Khadi and rural non-farm Village Industries; does NOT regulate handloom/powerloom textile mills (Ministry of Textiles) or coir/silk boards (Coir Board under MSME; Central Silk Board under Textiles).",
+    "reporting_chain": "Reports to Ministry of MSME; annual reports and audited accounts laid before Parliament.",
+    "appellate_pathway": "Administrative review/appeals on certification or grant decisions lie to Central Government (Ministry of MSME); High Court writ jurisdiction (Art. 226)."
+  },
+  "genesis": {
+    "founding_committee": "Evolved from the All India Village Industries Association (1934, Mahatma Gandhi) and the All India Khadi and Village Industries Board (1953); given statutory permanence via KVIC Act, 1956 (operational April 1957).",
+    "landmark_cases": [
+      {"label": "KVIC v. Prabhu Dayal / Khadi Trademark Enforcement", "text": "Courts have repeatedly upheld KVIC's statutory and trademark rights over the 'Khadi' mark and Khadi certification against unauthorized commercial misuse."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Ministry Trap (MSME vs Textiles)", "text": "KVIC sits under the Ministry of MSME—NOT the Ministry of Textiles (even though Khadi is hand-spun/hand-woven fabric; handlooms/silk/jute sit under Textiles)!"},
+      {"label": "HQ Trap (Mumbai vs New Delhi)", "text": "KVIC's headquarters is in MUMBAI, Maharashtra (NOT New Delhi)!"},
+      {"label": "Chairman Selection Trap", "text": "Under Sec. 4(3) KVIC Act, the Chairman is appointed by the Central Govt FROM AMONGST the 6 zonal non-official members under Sec. 4(2)(a), and SBI is statutorily represented ex-officio on the Commission (Sec. 4(2)(ba))."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "KVIC (#83)", "Coir Board (MSME Twin)"],
+      "rows": [
+        ["Parent Act & Year", "KVIC Act, 1956 (operational April 1957)", "Coir Industry Act, 1953 (est. 1954)"],
+        ["Nodal Ministry & HQ", "Ministry of MSME | HQ: Mumbai", "Ministry of MSME | HQ: Kochi (Kerala)"],
+        ["Core Scope", "Khadi + all Village Industries + PMEGP nodal agency", "Coir (coconut husk fibre) industry R&D, domestic & export promotion"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Khadi and Village Industries Boards (KVIBs) constituted under respective State Acts implement state-level khadi/PMEGP programs alongside KVIC.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "KVIC Act 1956 (1987 & 2006 Amends.); PMEGP; SFURTI; Gramodyog Vikas Yojana; Honey Mission; SIDBI (#52)."
+  }
+}

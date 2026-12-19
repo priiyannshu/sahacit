@@ -1,0 +1,87 @@
+{
+  "id": "bee",
+  "order": 86,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5a",
+  "verified_by": "verifier-5a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Energy Conservation Act, 2001 (Act 52 of 2001, est. 1 Mar 2002); Energy Conservation (Amendment) Act, 2010; Finance Act, 2017; Energy Conservation (Amendment) Act, 2022 (Act 19 of 2022, assented 19 Dec 2022, w.e.f. 1 Jan 2023); Carbon Credit Trading Scheme, 2023 (S.O. 2825(E), 28 June 2023); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://beeindia.gov.in/",
+        "https://prsindia.org/billtrack/the-energy-conservation-amendment-bill-2022",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Act 19 of 2022 commencement (1 Jan 2023), CCTS notification (28 June 2023), ECSBC, non-fossil mandates, vehicles/vessels coverage, and Act 17 of 2026 commencement (25 Aug 2026) governing APTEL."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Allocation of Business Rules, 1961 (Ministry of Power); Energy Conservation Act, 2001 Sec. 3 (HQ New Delhi).",
+      "sources": [
+        "https://beeindia.gov.in/",
+        "https://powermin.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Ministry of Power (not MoEFCC/MNRE) is nodal; HQ in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Energy Conservation Act, 2001 Sec. 4(1)–(2) (as amended by Act 19 of 2022) & Sec. 9(1)–(2).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://beeindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Governing Council expanded from 20–26 to 31–37 members chaired ex-officio by Union Minister of Power; DG heads executive operations."
+    },
+    "selection_and_appointment": {
+      "citation": "Energy Conservation Act, 2001 Sec. 4 & Sec. 9(1) (Central Govt appointment; no statutory Selection Committee).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://beeindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "DG appointed by Central Govt (ACC / Sec. 56 Rules)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Energy Conservation Act, 2001 Sec. 9(3) (as amended in 2010).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://beeindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "DG term is 5 years or age 60, whichever is earlier; no statutory bar on reappointment in Sec. 9(3)."
+    },
+    "removal_and_salary": {
+      "citation": "Energy Conservation Act, 2001 Sec. 9(4), Sec. 16 & Sec. 25.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://beeindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Central Govt / service-rule removal (no judicial inquiry shield); Central Energy Conservation Fund audited by CAG."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Energy Conservation Act, 2001 Secs. 13, 14(w)–(x), 14AA, 15(d), 26, 27, 30, 31 & 45; CCTS 2023; Tribunals Reforms Act, 2026.",
+      "sources": [
+        "https://beeindia.gov.in/",
+        "https://aptel.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "PAT, Star Labelling, ECSBC, CCTS Administrator (CERC regulates trading, Grid-India registry); 45-day appeal to APTEL (Sec. 31) → 60-day appeal to SC (Sec. 45)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Energy Conservation Act, 2001; NMEEE; Energy Conservation (Amendment) Act, 2022 & CCTS 2023.",
+      "sources": [
+        "https://beeindia.gov.in/",
+        "https://prsindia.org/billtrack/the-energy-conservation-amendment-bill-2022"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified statutory transformation into India's compliance carbon-market administrator."
+    }
+  },
+  "unresolved_flags": []
+}

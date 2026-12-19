@@ -1,0 +1,92 @@
+{
+  "id": "vice-president-of-india",
+  "order": 2,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1a",
+  "verified_by": "verifier-1a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part V Ch. I (Art. 63–71) & Ch. II (Art. 89, 91, 92, 97, 100); 11th Amend. Act, 1961 (Art. 66(1) & 71(4)); 44th Amend. Act, 1978 (Art. 71); Presidential & Vice-Presidential Elections Act, 1952 (1997 Amend.); Salaries and Allowances of Officers of Parliament Act, 1953; Vice-President's Pension Act, 1997.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-63/",
+        "https://www.constitutionofindia.net/articles/article-66/",
+        "https://www.constitutionofindia.net/articles/article-67/",
+        "https://www.legislative.gov.in/constitution-of-india/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 11th Amendment Act, 1961 replacement of joint Parliamentary meeting with Electoral College under Art. 66(1)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 63, 64, 89, 98; Vice-President's Secretariat & Rajya Sabha Secretariat, New Delhi.",
+      "sources": [
+        "https://vicepresidentofindia.nic.in/",
+        "https://sansad.in/rs/about/introduction"
+      ],
+      "status": "VERIFIED",
+      "notes": "Independent Constitutional Office housed at Uprashtrapati Bhavan / Parliament House, New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 64, 66(2)–(4) (RS eligibility, 35+ yrs, Office of Profit exemptions), 89(1), 91; 1952 Elections Act Sec. 5B–5C (20 proposers + 20 seconders + ₹15,000 deposit).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-64/",
+        "https://www.constitutionofindia.net/articles/article-66/",
+        "https://www.pib.gov.in/",
+        "https://www.eci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified RS membership qualification (vs LS for President) and 20 proposers / 20 seconders / ₹15,000 deposit under 1952 Act."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 66(1) (all elected & nominated MPs of LS and RS, PR-STV secret ballot), Art. 69 (Oath administered by President or nominee).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-66/",
+        "https://www.constitutionofindia.net/articles/article-69/",
+        "https://vicepresidentofindia.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified all MPs (both elected and nominated) vote, and State/UT MLAs do not participate."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 66(3)(b) (min age 35), Art. 67 (5-yr term, hold-over proviso), Art. 68(2) ('as soon as may be' casual vacancy election, full 5-yr term).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-67/",
+        "https://www.constitutionofindia.net/articles/article-68/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Art. 68(2) uses 'as soon as may be' without Art. 62's 6-month cap, and successor serves full 5-year term."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 67 provisos (a)–(b), Art. 92(2), Art. 97, Art. 112(3)(b); Salaries & Allowances of Officers of Parliament Act, 1953 Sec. 3(1) (₹4,00,000/month as RS Chairman); Vice-President's Pension Act, 1997 Sec. 2(1) (50% pension).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-67/",
+        "https://www.constitutionofindia.net/articles/article-92/",
+        "https://www.mpa.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified RS-only initiation, effective majority in RS + simple majority in LS, Art. 92(2) zero-vote during removal, and ₹4,00,000/month salary drawn as RS Chairman (not as VP)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 64, 65, 71(1), 89, 100(1), 100(3), 110(3), 118(4); Judges (Inquiry) Act, 1968 Sec. 3.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-65/",
+        "https://www.constitutionofindia.net/articles/article-100-voting-in-houses-power-of-houses-to-act-notwithstanding-vacancies-and-quorum/",
+        "https://www.constitutionofindia.net/articles/article-71/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Consistent with 005_parliament.json: VP does NOT count toward RS quorum (Art. 100(3)), never presides over Joint Sittings (Art. 118(4)), and cannot certify Money Bills (Art. 110(3))."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Constituent Assembly Debates (1948–49); Kihoto Hollohan v. Zachillhu (1992); In re Presidential Poll (1974).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://vicepresidentofindia.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Kihoto Hollohan judicial review over 10th Schedule rulings of Presiding Officers and Art. 71(4) incomplete Electoral College rule."
+    }
+  },
+  "unresolved_flags": []
+}

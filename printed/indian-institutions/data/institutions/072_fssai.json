@@ -1,0 +1,95 @@
+{
+  "id": "fssai",
+  "order": 72,
+  "part": 4,
+  "name": "Food Safety and Standards Authority of India",
+  "acronym": "FSSAI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Food Safety and Standards Act, 2006 (Act No. 34 of 2006, enacted 23 Aug 2006; FSSAI established 5 Sept 2008; operationalized rules/regulations in Aug 2011). Consolidated & repealed 8 legacy food laws/orders listed in the Second Schedule (Sec. 97), led by the Prevention of Food Adulteration Act, 1954.",
+    "key_amendments": "Food Safety and Standards (Amendment) Act, 2008 (Act No. 13 of 2008): inserted statutory age caps (65 yrs Chairperson, 62 yrs Members) and adjusted Sec. 5/7 terms. Jan Vishwas (Amendment of Provisions) Act, 2026 (Act No. 8 of 2026, Schedule Sl. No. 62; assented 7 Apr 2026, commenced 1 Oct 2026 via S.O. 3274(E) dated 22 June 2026): converted false-complaint penalty against Food Safety Officers (Sec. 39 proviso) into a civil penalty (₹50,000–₹1 lakh), halved maximum imprisonment for tampering with seized articles (Sec. 60) from 6 to 3 months (retaining fine up to ₹2 lakh), and omitted Sec. 62 (obstructing/impersonating FSO) as covered by BNS 2023—while keeping core unsafe-food criminal penalties (Sec. 59) intact.",
+    "nodal_ministry": "Ministry of Health and Family Welfare (MoHFW — NOT Agriculture or Consumer Affairs!)",
+    "established_year": "2008 (5 September 2008 under 2006 Act)",
+    "headquarters": "FDA Bhawan, Kotla Road, New Delhi (with Regional Offices & National Food Laboratories)",
+    "essential_summary": "India's apex statutory food safety regulator under the Ministry of Health & Family Welfare—setting science-based standards for manufacture, storage, distribution, sale, and import of food, licensing Food Business Operators (FBOs), and unifying 8 prior central food laws under one Act."
+  },
+  "composition": {
+    "chairperson": "Chairperson (Sec. 5(1)(a)) — person of eminence in food science or administration holding/having held a post not below the rank of Secretary to the Government of India.",
+    "members": "Chairperson + 22 Members (Sec. 5(1)): 7 ex-officio Central Govt officials (>=Joint Secretary rank from Agriculture, Commerce, Consumer Affairs, Food Processing, Health, Legislative Affairs, and MSME/SSI) + 2 Food Industry reps (1 from SSI) + 2 Consumer Organization reps + 3 eminent Food Technologists/Scientists + 5 State/UT reps (by 3-yr zonal rotation) + 2 Farmers' Organization reps + 1 Retailers' Organization rep. MANDATORY GENDER QUOTA: at least one-third (1/3rd) of the 22 Members must be women (Sec. 5(1) proviso).",
+    "eligibility_rules": "Sec. 5(2)–(3): Chairperson must be an eminent food scientist or >=Secretary-rank civil servant. Sec. 6(5): Central Govt must satisfy itself that appointees have no financial or other interest prejudicially affecting official functions. CEO acts as Member-Secretary (not below Additional Secretary rank, Sec. 9).",
+    "internal_wings": "Central Advisory Committee (CAC, Sec. 11 — coordinates Centre-State enforcement); Scientific Committee (Sec. 13); 21+ Scientific Panels (Sec. 13 — independent domain experts); National Food Laboratories (Ghaziabad, Kolkata, Mumbai, Chennai, etc.); FoSTaC (Food Safety Training & Certification); Eat Right India / RUCO initiatives."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Health & Family Welfare) on recommendations of the statutory Selection Committee (Sec. 5 & Sec. 6).",
+    "selection_committee": "Statutory Selection Committee under Sec. 6(1): Cabinet Secretary (Chairperson) + Secretary in charge of Ministry/Department administering the Act (Convener) + Secretaries of Food Processing Industries, Legislative Department, and Personnel + Chairman of PESB + 1 eminent food technologist nominated by Central Govt.",
+    "selection_short": "Statutory Selection Committee (chaired by Cabinet Secretary, Sec. 6)",
+    "tenure": "3 years for Chairperson and non-ex-officio Members (Sec. 7(1)).",
+    "age_limit": "65 years for Chairperson; 62 years for Members (whichever earlier — both explicitly fixed in Sec. 7(1) proviso, inserted via 2008 Amendment Act).",
+    "reappointment_and_post_retirement": "Eligible for reappointment for ONE further term of 3 years (Sec. 7(1), subject to age cap). Post-retirement restriction: upon ceasing to hold office, Chairperson/Members CANNOT represent any person before the Food Authority or any State Authority in any manner (Sec. 7(4)).",
+    "reappointment_short": "Eligible for one further 3-yr term; barred from representing before FSSAI/State Authorities",
+    "resignation_to": "Central Government by giving 3 months' written notice (Sec. 7(2)).",
+    "removal_procedure": "Removed by Central Government (Sec. 8(1)) if adjudged insolvent, convicted of moral turpitude, physically/mentally incapable, acquired prejudicial financial/other interest, or abused position against public interest. Mandatory reasonable opportunity of being heard for conflict-of-interest or abuse-of-office grounds (Sec. 8(2)).",
+    "removal_short": "Central Govt (Sec. 8: statutory grounds + hearing on conflict/abuse)",
+    "funding_and_salary": "Funded by Central Government grants-in-aid, licensing/registration fees, and charges under Sec. 81–82; salaries/allowances of Chairperson and Members prescribed under Sec. 7(3); accounts audited by CAG (Sec. 83) and laid before Parliament (Sec. 84)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Science-Based Food Standards & Labeling (Sec. 16)", "text": "Frames regulations laying down food article standards, contaminant/pesticide/additive limits, packaging, nutrition & front-of-pack labeling, fortified foods (+F logo), organic food (Jaivik Bharat), and vegan/GM food norms."},
+      {"label": "Licensing, Registration & Import Clearance", "text": "Operates the FoSCoS portal for FSSAI Registration (petty FBOs), State Licenses, and Central Licenses; inspects imported food consignments at ports/ICDs via Food Import Clearance System (FICS)."},
+      {"label": "Surveillance, Lab Network & Consumer Ecosystems", "text": "Accredits food testing labs (NABL-linked referral & primary labs), conducts nationwide adulteration/microplastic/pesticide surveys, and drives Eat Right India, RUCO (Repurpose Used Cooking Oil), and BHOG."},
+      {"label": "Scientific Risk Assessment & Centre-State Coordination", "text": "Maintains Scientific Panels and Scientific Committee (Secs. 13–14) for independent risk assessment, and coordinates State Food Safety Commissioners via Central Advisory Committee (Sec. 11)."}
+    ],
+    "power_nature": "Apex Statutory Food Standards & Enforcement Regulator with binding regulatory, licensing, product-recall, and penalty-adjudication architecture.",
+    "special_powers": "Emergency prohibition & food recall orders (Secs. 28, 34); Food Safety Officers (FSOs) empowered to enter, inspect, seize, and sample food (Sec. 38); Adjudicating Officers (>=ADM rank, Sec. 68) impose civil monetary penalties; Designated Officers grant/suspend licenses.",
+    "jurisdiction_limits_and_exclusions": "Regulates FOOD safety, hygiene, additives, and food labeling—does NOT regulate agricultural commodity MSP procurement (FCI), industrial/non-food product standards or mandatory ISI/hallmarking (BIS), non-food consumer misleading ads/dark patterns (CCPA, though FSSAI regulates food-specific misleading health claims), or drug/medical device approvals (CDSCO). Primary farm-level cultivation inputs remain largely outside unless impacting food residues.",
+    "reporting_chain": "Submits Annual Report and CAG-audited accounts to Central Government (MoHFW), which lays them before both Houses of Parliament (Sec. 84).",
+    "appellate_pathway": "Adjudicating Officer (>=ADM rank, Sec. 68) → Food Safety Appellate Tribunal (FSAT, Sec. 70) → High Court within 60 days (+60 days condonation on any question of fact or law, Sec. 71(6)). (Criminal prosecutions for unsafe food under Sec. 59 go to Special Courts/Judicial Magistrates.)"
+  },
+  "extra_tables": [
+    {
+      "title": "The 8 Repealed Central Food Laws Merged into FSS Act, 2006 (Second Schedule, Sec. 97)",
+      "headers": ["#", "Repealed Enactment / Order", "Prior Era / Scope"],
+      "rows": [
+        ["1", "Prevention of Food Adulteration Act, 1954", "Primary anti-adulteration statute (MoHFW)"],
+        ["2", "Fruit Products Order, 1955", "Fruit & vegetable processing (MoFPI)"],
+        ["3", "Meat Food Products Order, 1973", "Meat & poultry processing hygiene"],
+        ["4", "Vegetable Oil Products (Control) Order, 1947", "Vanaspati & edible vegetable oil standards"],
+        ["5", "Edible Oils Packaging (Regulation) Order, 1998", "Mandatory packaging norms for edible oils"],
+        ["6", "Solvent Extracted Oil, De-oiled Meal & Edible Flour (Control) Order, 1967", "Solvent extraction quality controls"],
+        ["7", "Milk and Milk Products Order, 1992", "Dairy hygiene & sanitary standards"],
+        ["8", "Any other food-related Order under Essential Commodities Act, 1955", "Residual Essential Commodities food orders"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Evolved from recommendations of the Subject Group on Food & Agro Industries (PM's Council on Trade & Industry, 1998) and the Joint Parliamentary Committee (JPC) on Pesticide Residues in Beverages (2004), replacing fragmented multi-ministry food laws with a single unified Act.",
+    "landmark_cases": [
+      {"label": "Swami Achyutanand Tirth v. Union of India (2016)", "text": "Supreme Court issued sweeping directions to Centre and States to curb milk adulteration and strengthen FSSAI laboratory testing and penal enforcement."},
+      {"label": "Nestle India Ltd. v. FSSAI (Bombay HC, 2015)", "text": "Clarified principles of natural justice, accredited laboratory testing protocols, and procedural fairness in FSSAI product-ban/recall orders."},
+      {"label": "Centre for Public Interest Litigation v. UoI (2013)", "text": "Reinforced FSSAI's statutory duty to regulate carbonated beverages, pesticide residues, and school-zone junk food safety standards."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Nodal Ministry Trap", "text": "FSSAI is under the Ministry of HEALTH AND FAMILY WELFARE (MoHFW)—NOT Ministry of Agriculture, NOT Ministry of Food Processing Industries (MoFPI), and NOT Ministry of Consumer Affairs!"},
+      {"label": "1/3rd Women Quota & 22 Members Trap", "text": "FSSAI has a Chairperson + 22 Members, of whom AT LEAST ONE-THIRD MUST BE WOMEN (statutory mandate under Sec. 5(1) proviso)—a rare explicit gender quota in an economic/health regulator."},
+      {"label": "FSAT Appeal to High Court (Not NGT/NCDRC) Trap", "text": "Appeals from FSSAI Adjudicating Officers go to Food Safety Appellate Tribunal (FSAT, Sec. 70) and from FSAT directly to the HIGH COURT within 60 days (Sec. 71(6))—NOT to NCDRC or Supreme Court directly."},
+      {"label": "Food vs Non-Food Standards Trap", "text": "FSSAI sets mandatory FOOD standards & FBO licensing; BIS (#73) sets broader product/industrial standards (ISI, Hallmark, QCOs) and certifies food packaging containers; CCPA (#76) polices general misleading ads & dark patterns."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "FSSAI (#72)", "BIS (#73)", "CCPA (#76)"],
+      "rows": [
+        ["Enabling Act", "FSS Act, 2006 (est. 2008)", "BIS Act, 2016 (replaced 1986 Act)", "Consumer Protection Act, 2019 (est. 2020)"],
+        ["Nodal Ministry", "Health & Family Welfare (MoHFW)", "Consumer Affairs (MoCAF&PD)", "Consumer Affairs (MoCAF&PD)"],
+        ["Core Domain", "Food safety standards & FBO licensing", "National product/service standards, ISI & hallmarking", "Class-action consumer rights, recalls & misleading ads"],
+        ["Appellate Body", "Adjudicating Officer → FSAT → High Court", "DG BIS → Central Govt (Sec. 34)", "NCDRC within 30 days (Sec. 24)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Each State/UT appoints a Commissioner of Food Safety (Sec. 30), Designated Officers, Adjudicating Officers (>=ADM), and Food Safety Officers (FSOs), coordinated centrally through the Central Advisory Committee (Sec. 11).",
+    "upsc_categories": ["Polity", "Science and Technology", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "FSS Act 2006; Jan Vishwas Act 2026; Eat Right India; FoSCoS; RUCO; Jaivik Bharat; BIS (#73); FCI (#74); CCPA (#76); APEDA (#81)."
+  }
+}

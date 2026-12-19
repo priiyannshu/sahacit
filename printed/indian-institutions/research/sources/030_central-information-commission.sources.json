@@ -1,0 +1,90 @@
+{
+  "id": "central-information-commission",
+  "order": 30,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2b",
+  "verified_by": "verifier-2b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "RTI Act, 2005 (Act 22 of 2005, Sec. 12–20, 24–25, Second Schedule); RTI (Amendment) Act, 2019 (Act 24 of 2019); RTI Rules, 2019; DPDP Act, 2023 Sec. 44(3) commenced 13 Nov 2025 via G.S.R. 843(E).",
+      "sources": [
+        "https://cic.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Act 24 of 2019 assent (1 Aug 2019), RTI Rules 2019, and MeitY notification G.S.R. 843(E) dated 13 Nov 2025 bringing DPDP Sec. 44(3) into immediate force."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Ministry of Personnel, Public Grievances and Pensions — DoPT); HQ: CIC Bhawan, Baba Gangnath Marg, Munirka, New Delhi.",
+      "sources": [
+        "https://dopt.gov.in/",
+        "https://cic.gov.in/",
+        "https://cabsec.gov.in/rules-of-business/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DoPT nodal administration, 12 Oct 2005 establishment, and Munirka headquarters."
+    },
+    "composition_and_eligibility": {
+      "citation": "RTI Act, 2005 Sec. 12(2), 12(5)–(6) (CIC) & Sec. 15(2), 15(5)–(6) (SIC).",
+      "sources": [
+        "https://cic.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed cap of 10 Information Commissioners and Sec. 12(5)–(6) eminence fields plus MP/MLA/office-of-profit/political/business bars."
+    },
+    "selection_and_appointment": {
+      "citation": "RTI Act, 2005 Sec. 12(3) (CIC Selection Committee) & Sec. 15(3) (SIC Selection Committee).",
+      "sources": [
+        "https://cic.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed exact 3-member selection panels at Centre (PM + LoP LS + Union Minister) and State (CM + LoP LA + State Minister)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "RTI Act, 2005 Sec. 13(1)–(2) & Sec. 16(1)–(2) (as amended by Act 24 of 2019); RTI Rules, 2019 Rule 3 & Rule 12.",
+      "sources": [
+        "https://dopt.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 3-year term under RTI Rules 2019, 65-year age limit, reappointment bar in same post, and 5-year combined IC+CIC cap."
+    },
+    "removal_and_salary": {
+      "citation": "RTI Act, 2005 Sec. 13(5), 14 (CIC removal by President after SC inquiry), 16(5), 17 (SIC removal by Governor after SC inquiry); RTI Rules, 2019.",
+      "sources": [
+        "https://cic.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed SC inquiry removal procedure for both President (Sec. 14) and Governor (Sec. 17) and ₹2.50L / ₹2.25L monthly pay under 2019 Rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "RTI Act, 2005 Sec. 8(1)(j) (as amended by DPDP Sec. 44(3)), Sec. 18, 19, 20, 22, 24 (Second Schedule), 25.",
+      "sources": [
+        "https://cic.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed ₹250/day (max ₹25,000) penalty, Civil Court inquiry powers under Sec. 18(3), 90-day Second Appeal, Sec. 24 corruption/human rights proviso, and writ review only."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "UOI v. Namit Sharma (2013); Anjali Bhardwaj v. UoI (2019); CPIO, Supreme Court v. Subhash Chandra Agarwal (2019); 2026 SC PILs challenging DPDP Sec. 44(3) (W.P.(C) 177/2026 & connected).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.scobserver.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 2013/2019 SC rulings and 2026 SC notice + refusal of interim stay on DPDP Sec. 44(3); removed volatile incumbent CJI personal name from JSON per protocol."
+    }
+  },
+  "unresolved_flags": []
+}

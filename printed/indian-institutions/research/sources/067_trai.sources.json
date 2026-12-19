@@ -1,0 +1,87 @@
+{
+  "id": "trai",
+  "order": 67,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5a",
+  "verified_by": "verifier-5a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Telecom Regulatory Authority of India Act, 1997 (Act 24 of 1997); TRAI (Amendment) Act, 2000; TRAI (Amendment) Act, 2014 (Act 20 of 2014); Finance Act, 2017; Telecommunications Act, 2023 (Act 44 of 2023, assented 24 Dec 2023; Sec. 59(b) w.e.f. 5 July 2024); Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.trai.gov.in/",
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2030719",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified phased commencement of Telecommunications Act 2023 (26 June 2024 & 5 July 2024 for Sec. 59(b) amending TRAI Act Sec. 4) and Tribunals Reforms Act 2026 covering TDSAT."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Allocation of Business Rules, 1961 (Ministry of Communications — Department of Telecommunications); TRAI Act, 1997 Sec. 3(2) (HQ New Delhi); Sec. 2(1)(k) 2004 broadcasting notification (MIB interface).",
+      "sources": [
+        "https://www.trai.gov.in/",
+        "https://dot.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "DoT (Min of Communications) is nodal; TRAI also regulates broadcasting & cable under MIB policy scope."
+    },
+    "composition_and_eligibility": {
+      "citation": "TRAI Act, 1997 Sec. 3(3)–(4) & Sec. 4 (as amended by Telecommunications Act, 2023 Sec. 59(b), w.e.f. 5 July 2024).",
+      "sources": [
+        "https://www.trai.gov.in/",
+        "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2030719"
+      ],
+      "status": "VERIFIED",
+      "notes": "1 Chair + max 2 whole-time + max 2 part-time Members; Sec. 4 now allows private-sector CEOs/board members with 30 yrs (Chair) / 25 yrs (Member) experience alongside Sec./Addl. Sec. officials."
+    },
+    "selection_and_appointment": {
+      "citation": "TRAI Act, 1997 Sec. 3(3) (Central Govt appointment; no statutory Selection Committee; executive Cabinet Secretary-headed Search-cum-Selection Committee → ACC).",
+      "sources": [
+        "https://www.trai.gov.in/",
+        "https://dot.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Distinguished statutory silence on a Selection Committee from administrative SCSC practice."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "TRAI Act, 1997 Sec. 5(2) & Sec. 5(8) (as substituted by TRAI (Amendment) Act, 2014, Act 20 of 2014).",
+      "sources": [
+        "https://www.trai.gov.in/",
+        "https://prsindia.org/billtrack/the-telecom-regulatory-authority-of-india-amendment-bill-2014"
+      ],
+      "status": "VERIFIED",
+      "notes": "Term not exceeding 3 yrs / 65 yrs cap; 2000 transition proviso under Sec. 5(8) only covered Sec. 5(3) vacating members; 2014 amendment substituted 2-yr bar on govt or telecom-company jobs without prior Central Govt approval."
+    },
+    "removal_and_salary": {
+      "citation": "TRAI Act, 1997 Sec. 5(6), Sec. 5(7), Sec. 7(1)–(2), Sec. 22, Sec. 23 & Sec. 35(2)(c).",
+      "sources": [
+        "https://www.trai.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Sec. 7(1) clauses (a)–(e): removed erroneous 'other paid employment' clause and restored exact bare-act mapping where (b) is moral turpitude and (c) is physical/mental incapacity; Sec. 7(2) mandates reasonable opportunity of being heard for clauses (d) and (e)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "TRAI Act, 1997 Secs. 11, 12, 13, 14, 14A, 18, 24 & 36; Telecommunications Act, 2023; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.trai.gov.in/",
+        "https://tdsat.gov.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "30-day appeal to TDSAT (Sec. 14A) → 90-day appeal to SC (Sec. 18); Sec. 36 legislative regulations go to HC under Art. 226."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "National Telecom Policy 1994; BSNL v. TRAI (2013); COAI v. TRAI (2016); CCI v. Bharti Airtel Ltd. (2018).",
+      "sources": [
+        "https://main.sci.gov.in/",
+        "https://www.trai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified SC holdings on Sec. 36 regulations, call-drop penalty quashing, and TRAI-CCI harmonization."
+    }
+  },
+  "unresolved_flags": []
+}

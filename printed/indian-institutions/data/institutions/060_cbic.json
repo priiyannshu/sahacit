@@ -1,0 +1,89 @@
+{
+  "id": "cbic",
+  "order": 60,
+  "part": 3,
+  "name": "Central Board of Indirect Taxes and Customs",
+  "acronym": "CBIC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Central Boards of Revenue Act, 1963 (Act 54 of 1963, Sec. 3, effective 1 Jan 1964 as CBEC; renamed CBIC via Finance Act, 2018); administers CGST Act, 2017, IGST Act, 2017, UTGST Act, 2017, Customs Act, 1962, Central Excise Act, 1944, and NDPS Act, 1985 (opium/licencing via CBN).",
+    "key_amendments": "Finance Act, 2018 (formally renamed Central Board of Excise and Customs [CBEC] to Central Board of Indirect Taxes and Customs [CBIC] post-GST); 101st Constitutional Amendment Act, 2016 & GST Laws 2017; Health Security se National Security Cess Act, 2025 & Central Excise (Amendment) Act, 2025 (effective 1 Feb 2026, replacing GST Compensation Cess on tobacco/pan masala); GSTAT formally launched 24 Sep 2025 (under Sec. 109 CGST Act); Tribunals Reforms Act, 2026 (Act 17 of 2026, assented 13 Aug 2026, effective 25 Aug 2026) governing CESTAT.",
+    "nodal_ministry": "Ministry of Finance (Department of Revenue)",
+    "established_year": "1964 (1 January as CBEC; renamed CBIC in 2018)",
+    "headquarters": "New Delhi (North Block, Central Secretariat)",
+    "essential_summary": "Apex statutory indirect tax and border-customs board under the Department of Revenue administering GST, Customs, residual Central Excise, trade facilitation, and anti-smuggling intelligence—with its Chairperson serving as permanent non-voting invitee to the GST Council."
+  },
+  "composition": {
+    "chairperson": "Chairperson, CBIC — senior Indian Revenue Service (Customs & Indirect Taxes) officer serving ex-officio in Apex Scale (equivalent to Secretary / Special Secretary to GoI); also serves as permanent invitee (without voting right) to the GST Council.",
+    "members": "Maximum 7 persons total (Sec. 3(2), Central Boards of Revenue Act, 1963): 1 Chairperson + up to 6 Members (IRS-C&IT officers holding Apex Scale / Special Secretary to GoI rank) handling portfolios such as GST, Customs, Central Excise & Service Tax, Tax Policy, Investigation, IT & Taxpayer Services, and Administration/Vigilance.",
+    "eligibility_rules": "Governed by CBEC/CBIC (Chairman and Members) Recruitment Rules, 2017 (Art. 309 proviso): selected from senior IRS (Customs & Indirect Taxes) officers (Pr. Chief Commissioner rank or equivalent); Note 2 bars consideration of officers with less than 6 months' residual service on the date of vacancy (relaxable by Govt for Chairperson if no Member qualifies).",
+    "internal_wings": "Directorate of Revenue Intelligence (DRI — apex anti-smuggling intelligence agency); Directorate General of GST Intelligence (DGGI); Central Bureau of Narcotics (CBN, HQ Gwalior — regulates licit opium cultivation & precursor chemicals); Directorate General of Analytics and Risk Management (DGARM); National Academy of Customs, Indirect Taxes and Narcotics (NACIN, Palasamudram); GST Network (GSTN) coordination."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet — ACC, on proposal of Department of Revenue, MoF).",
+    "selection_committee": "Department of Revenue / DoPT empanelment and selection under Recruitment Rules → approved by ACC.",
+    "selection_short": "Dept of Revenue empanelment → Central Govt (ACC)",
+    "tenure": "Governed by Central Government service/ACC appointment orders until superannuation (60 years) or fixed tenure/extension granted by ACC in public interest.",
+    "age_limit": "60 years (Central Civil Services superannuation age under Fundamental Rules unless extended by ACC).",
+    "reappointment_and_post_retirement": "Eligible for ACC-approved extensions; post-retirement government/tribunal roles governed by CCS cooling-off and service rules.",
+    "reappointment_short": "ACC extensions possible; CCS post-retirement rules",
+    "resignation_to": "Central Government (Department of Revenue, Ministry of Finance)",
+    "removal_procedure": "Central Civil Services (CCA) Rules and Article 311 constitutional safeguards / ACC orders.",
+    "removal_short": "Central Govt (CCS Rules / Art. 311)",
+    "funding_and_salary": "Budgetary grant under Ministry of Finance (Department of Revenue), voted by Parliament; Chairperson & Members draw Level 17 Apex Scale pay."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "GST & Residual Indirect Tax Administration", "text": "Implements CGST, IGST, and UTGST laws in alignment with GST Council recommendations; administers residual Central Excise on 5 excluded petroleum products plus revised Central Excise / capacity-based HSNS Cess on tobacco & pan masala (effective 1 Feb 2026)."},
+      {"label": "Customs & Border Trade Facilitation", "text": "Collects Customs duties (BCD, IGST on imports, anti-dumping/countervailing duties implemented via CBIC notifications post-DGTR findings), enforces Customs Act 1962, and operates Turant Customs / Faceless Assessment & Single Window (SWIFT)."},
+      {"label": "Anti-Smuggling, Tax Evasion & Narcotics Control", "text": "Combats cross-border smuggling, commercial fraud, and fake GST ITC syndicates through DRI and DGGI; licenses licit poppy/opium cultivation and psychotropic precursors through CBN (Gwalior)."},
+      {"label": "GST Council Interface", "text": "Provides technical/administrative inputs via the Fitment and Law Committees; CBIC Chairperson sits as permanent invitee (without vote) in GST Council meetings."}
+    ],
+    "power_nature": "Statutory Revenue Administration, Subordinate Notification & Quasi-Judicial Adjudication Authority (tariff/exemption notifications issued under delegated parliamentary authority; Sec. 4(2) 1963 Act rules laid before Parliament).",
+    "special_powers": "Customs/CGST/DRI/DGGI officers hold statutory powers of search, seizure, confiscation of smuggled/evaded goods, summons, and arrest (subject to statutory thresholds & judicial safeguards under Customs Act 1962 & CGST Act 2017).",
+    "jurisdiction_limits_and_exclusions": "Administers ONLY Central indirect taxes (CGST, IGST, UTGST, Customs, Central Excise). Does NOT administer State GST (SGST — administered by State Commercial Tax Departments), State Excise on alcohol for human consumption, or Direct Taxes (CBDT). CBIC CANNOT unilaterally set GST rates—rates are fixed by Govt notifications based on GST Council recommendations. Note: NCB (#110) handles criminal NDPS enforcement under MHA, whereas CBN (under CBIC/DoR) regulates licit opium.",
+    "reporting_chain": "Functions as statutory Board within Department of Revenue (Ministry of Finance); rules under Sec. 4 of 1963 Act laid before Parliament.",
+    "appellate_pathway": "Dual indirect-tax appellate track: (1) GST: Adjudicating Authority → Appellate Authority → Goods and Services Tax Appellate Tribunal (GSTAT, Principal Bench New Delhi + State Benches, launched 24 Sep 2025 under Sec. 109 CGST Act) → High Court / Supreme Court (place-of-supply/rate matters). (2) Customs / Central Excise / Legacy Service Tax: Adjudicating Officer → Commissioner (Appeals) → Customs, Excise and Service Tax Appellate Tribunal (CESTAT, under First Schedule of Tribunals Reforms Act, 2026 & NTC) → High Court / Supreme Court (classification & valuation directly to SC)."
+  },
+  "extra_tables": [
+    {
+      "title": "CBIC Dual Appellate & Enforcement Architecture",
+      "headers": ["Track / Wing", "Statutory Anchor", "Key Prelims Distinction"],
+      "rows": [
+        ["GSTAT (GST)", "Sec. 109–110 CGST Act, 2017 (launched 24 Sep 2025)", "Dedicated GST second appellate tribunal (Principal Bench New Delhi + State Benches); distinct from CESTAT."],
+        ["CESTAT (Customs/Excise)", "Sec. 129 Customs Act, 1962 & Tribunals Reforms Act, 2026", "Hears Customs, Central Excise & legacy Service Tax appeals; governed by NTC (5-yr term, 70/67 age caps)."],
+        ["CBN vs NCB", "CBN (Gwalior, under CBIC/MoF) vs NCB (under MHA)", "CBN licenses/regulates licit opium cultivation & precursor quotas; NCB (#110) is MHA's federal anti-narcotics enforcement agency."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Originated from Central Board of Revenue Act, 1924; split into CBDT & CBEC by Central Boards of Revenue Act, 1963 (effective 1 Jan 1964); renamed CBIC by Finance Act, 2018 following the 101st Constitutional Amendment & GST rollout (1 July 2017).",
+    "landmark_cases": [
+      {"label": "Canon India Pvt. Ltd. v. Commissioner of Customs (2021 & 2024 Review)", "text": "2021 SC ruling initially held DRI officers were not 'proper officers' under Sec. 28(4) Customs Act; on 7 Nov 2024 a 3-judge SC review bench overturned the 2021 judgment, upholding DRI's statutory jurisdiction as proper officers and validating Finance Act 2022 amendments."},
+      {"label": "Radhika Agarwal v. Union of India (2025)", "text": "3-judge SC bench upheld arrest powers under Customs Act, 1962 & CGST Act, 2017 while mandating strict compliance with CrPC/BNSS safeguards, written grounds of arrest, and judicial magistrate oversight."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "GST Council Voting Trap", "text": "CBIC Chairperson is a permanent invitee to the GST Council with NO voting right (only Union Finance Minister & Union MoS Finance vote for the Centre)."},
+      {"label": "GSTAT vs CESTAT Trap", "text": "GST appeals go to GSTAT (launched Sep 2025 under CGST Act Sec. 109), NOT to CESTAT! CESTAT hears Customs, Central Excise, and legacy Service Tax appeals (and is listed in First Schedule of Tribunals Reforms Act, 2026)."},
+      {"label": "CBN vs NCB Trap", "text": "Central Bureau of Narcotics (CBN, HQ Gwalior) is under CBIC / Dept of Revenue (MoF) for licit opium/precursor licensing, whereas Narcotics Control Bureau (NCB) is under the Ministry of Home Affairs!"},
+      {"label": "Alcohol & Petroleum Trap", "text": "Alcohol for human consumption is taxed under State Excise (NOT CBIC), while 5 excluded petroleum products & tobacco/pan masala attract Central Excise / HSNS Cess (replacing Compensation Cess on tobacco w.e.f. 1 Feb 2026)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "CBIC (#60)", "GST Council (#17)"],
+      "rows": [
+        ["Legal Status", "Statutory Board (Central Boards of Revenue Act, 1963)", "Constitutional Federal Body (Art. 279A, 101st Amendment)"],
+        ["Role", "Executes & collects CGST, IGST, Customs & Central Excise", "Recommends GST rates, exemptions, thresholds & model laws"],
+        ["Leadership", "Chairperson (IRS-C&IT, Apex Scale) + up to 6 Members", "Union Finance Minister (Chair) + Union MoS + 31 State/UT Mins."],
+        ["Relationship", "CBIC Chair is permanent non-voting invitee to GST Council", "Union Revenue Secretary is ex-officio Secretary to GST Council"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Commercial Taxes / SGST Departments (administer SGST, State Excise on alcohol, and Stamp/Registration duties).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Central Boards of Revenue Act 1963; Customs Act 1962; CGST/IGST Acts 2017; GST Council (#17); CBDT (#59); DGTR (#85); NCB (#110)."
+  }
+}

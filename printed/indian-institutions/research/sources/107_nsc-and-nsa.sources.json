@@ -1,0 +1,86 @@
+{
+  "id": "nsc-and-nsa",
+  "order": 107,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6a",
+  "verified_by": "verifier-6a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Cabinet Secretariat Resolution dated 16 April 1999 (published in Gazette of India 19 April 1999) establishing the 3-tier National Security Council (constituted 19 November 1998); GoI (Allocation of Business) Rules, 1961 (Cabinet Secretariat / NSCS); Sept 2018 SPG reconstitution; June 2019 NSA Cabinet Minister rank elevation; 30 April 2025 NSAB reconstitution.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://www.pib.gov.in/",
+        "https://sansad.in/",
+        "https://ddnews.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified 19 Nov 1998 formation, 16 Apr 1999 Cabinet Secretariat Resolution (Gazette 19 Apr 1999), Sept 2018 SPG chairmanship transfer from Cabinet Secretary to NSA, June 2019 Cabinet Minister rank upgrade, and refined 2025 7-member NSAB reconstitution date from 'May 2025' to '30 April 2025'."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 — Cabinet Secretariat (National Security Council Secretariat / Rashtriya Suraksha Parishad Sachivalaya), New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed NSCS falls under Cabinet Secretariat / PMO strategic umbrella in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Cabinet Secretariat Resolution (16 Apr 1999) & Sept 2018 SPG Reconstitution: Apex NSC (PM + Home, Defence, External Affairs, Finance Ministers + VC NITI Aayog; NSA as Secretary), SPG (NSA Chair + Cabinet Secretary + VC NITI Aayog + 3 Service Chiefs + RBI Governor + key Union Secretaries + IB/R&AW/NSCS heads), NSAB (external experts, 7-member reconstituted 2025).",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact SPG membership including RBI Governor and 3 Service Chiefs, and NSA assuming SPG Chair from Cabinet Secretary in Sept 2018."
+    },
+    "selection_and_appointment": {
+      "citation": "Executive appointment by Prime Minister / Appointments Committee of the Cabinet (ACC); no statutory selection committee.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Non-statutory executive appointment by PM / ACC."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "No statutory fixed tenure or upper age cap; NSA appointment is co-terminus with Prime Minister or until further orders.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified absence of fixed statutory tenure or age ceiling; reappointment unrestricted at executive discretion."
+    },
+    "removal_and_salary": {
+      "citation": "Pleasure of Prime Minister / Central Government; personal rank of Union Cabinet Minister accorded to NSA since June 2019 (previously MoS rank); NSCS budget voted under Cabinet Secretariat.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified June 2019 elevation to Cabinet Minister rank and voted Cabinet Secretariat expenditure."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Cabinet Secretariat Resolution (1999) & GoI Transaction of Business Rules, 1961 (CCS vs NSC distinction); NCSC & NSDTS coordination under NSCS.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified advisory/coordinating nature of NSC/NSCS vs apex executive decision-making authority of CCS; no statutory arrest/prosecution powers."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "K.C. Pant Task Force (Apr 1998) -> Kargil Review Committee (1999) -> GoM Report (2001); Constitution Art. 77(3).",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive organ with no standalone SC judgment altering its structure; twin comparison aligned with CCS."
+    }
+  },
+  "unresolved_flags": []
+}

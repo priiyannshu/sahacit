@@ -1,0 +1,99 @@
+{
+  "id": "geac",
+  "order": 97,
+  "part": 5,
+  "name": "Genetic Engineering Appraisal Committee",
+  "acronym": "GEAC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Environment (Protection) Act, 1986 (Secs. 6, 8 & 25) read with the Rules for the Manufacture, Use, Import, Export and Storage of Hazardous Micro-organisms / Genetically Engineered Organisms or Cells, 1989 (G.S.R. 1037(E), dated 5 December 1989; Rule 4(4)).",
+    "key_amendments": "Notification G.S.R. 613(E) (issued 16 July 2010, w.e.f. 22 July 2010) renamed the body from 'Genetic Engineering Approval Committee' to 'Genetic Engineering Appraisal Committee'. Jan Vishwas (Amendment of Provisions) Act, 2023 decriminalized EPA 1986 Sec. 15 penalties (replacing custodial terms with monetary penalties of ₹10,000 to ₹15 lakh, plus ₹10,000/day continuing penalty, escalating 10% every 3 years, via Adjudicating Officers under Sec. 15C).",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "1989 (under Rules notified 5 Dec 1989; renamed Appraisal Committee in July 2010)",
+    "headquarters": "New Delhi (Indira Paryavaran Bhawan, MoEFCC)",
+    "essential_summary": "Apex statutory biotechnology regulator under MoEFCC responsible for appraising large-scale use of hazardous microorganisms/recombinants and granting environmental clearance for field trials and commercial release of GM crops/organisms."
+  },
+  "composition": {
+    "chairperson": "Special Secretary or Additional Secretary, MoEFCC serves ex-officio as Chairperson; a nominee/representative of the Department of Biotechnology (DBT, Ministry of Science & Technology) serves as Co-Chairperson (Rule 4(4)).",
+    "members": "24-member multi-disciplinary committee under Rule 4(4): Chair (MoEFCC Addl/Spl Secy) + Co-Chair (DBT nominee) + representatives from Central Ministries/Agencies (Industrial Development, Biotechnology, Atomic Energy, ICAR, ICMR, CSIR, DGHS, CPCB, Plant Protection Adviser, etc.) + outside domain experts in biosafety, ecology, molecular biology & agriculture.",
+    "eligibility_rules": "Combines ex-officio senior officials from Central ministries and national scientific councils (ICAR/ICMR/CSIR/DBT) with independent biosafety/biotechnology domain experts nominated by MoEFCC.",
+    "internal_wings": "Part of the 6-tier competent-authority architecture under Rules 1989: (1) RDAC (advisory, DBT), (2) IBSC (institutional level), (3) RCGM (research & small-scale confined trials, DBT), (4) GEAC (large-scale & commercial environmental release, MoEFCC), (5) SBCC (State-level coordination), and (6) DLC (District-level monitoring)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC)",
+    "selection_committee": "Executive/Ministry nomination under Rule 4(4) of Rules 1989 (no independent statutory Selection Panel).",
+    "selection_short": "Central Govt (MoEFCC) nomination under Rule 4(4)",
+    "tenure": "Reconstituted periodically by MoEFCC (non-official expert members typically serve 3-year terms; ex-officio members serve by virtue of office).",
+    "age_limit": "No statutory age cap in Rules 1989 (ex-officio civil servants superannuate at 60 yrs).",
+    "reappointment_and_post_retirement": "Experts may be re-nominated upon MoEFCC reconstitution; no statutory post-retirement bar.",
+    "reappointment_short": "Re-nomination permitted on MoEFCC reconstitution",
+    "resignation_to": "Central Government (MoEFCC)",
+    "removal_procedure": "Central Government (MoEFCC) reconstitution/removal power; SC (2024) additionally mandated strict verification of expert credentials.",
+    "removal_short": "Central Govt (MoEFCC) reconstitution / removal",
+    "funding_and_salary": "Serviced administratively and financially through MoEFCC budgetary allocation."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Environmental Release & Large-Scale Trials",
+        "text": "Appraises proposals for environmental release of GMOs/Living Modified Organisms (LMOs) and products thereof, including large-scale/confined field trials and commercial cultivation clearances."
+      },
+      {
+        "label": "Industrial & Hazardous Microorganism Oversight",
+        "text": "Evaluates import, export, manufacture, and large-scale industrial/research use of hazardous microorganisms and recombinants from an environmental safety standpoint."
+      },
+      {
+        "label": "Penal & Prohibitory Supervision",
+        "text": "Authorizes officers to take punitive/prohibitory action against unauthorized GM releases under EPA 1986 (with Jan Vishwas 2023 Adjudicating Officer penalty regime)."
+      }
+    ],
+    "power_nature": "Statutory Appraisal & Clearance Authority (environmental release of GM crops requires GEAC clearance plus final MoEFCC approval).",
+    "special_powers": "Can impose strict biosafety conditions on field trials/releases, suspend approvals, and initiate action under EPA 1986 against unapproved transgenic cultivation.",
+    "jurisdiction_limits_and_exclusions": "Handles environmental/biosafety appraisal of large-scale & commercial GM releases—does NOT oversee initial laboratory/contained R&D (that is RCGM under DBT) and does NOT set packaged GM food labeling standards (that is FSSAI under Sec. 22–23, FSS Act 2006). Commercial GM food crop release remains stalled pending SC larger bench & National Policy.",
+    "reporting_chain": "Functions within MoEFCC; coordinates closely with DBT (RCGM) and FSSAI.",
+    "appellate_pathway": "Under Rule 19 of Rules 1989, appeals against GEAC or SBCC decisions lie within 30 days to an Appellate Authority appointed by MoEFCC; EPA Sec. 5 directions / environmental orders are appealable to NGT (Sec. 16(g) NGT Act 2010)."
+  },
+  "genesis": {
+    "founding_committee": "Notified under Rules 1989 framed under EPA 1986 (G.S.R. 1037(E), 5 Dec 1989) to operationalize India's biosafety framework.",
+    "landmark_cases": [
+      {
+        "label": "Aruna Rodrigues v. Union of India (W.P.(C) 260/2005)",
+        "text": "PIL questioning biosafety rigor and independence of GEAC, prompting Supreme Court Technical Expert Committee (TEC) reviews on GM field trials."
+      },
+      {
+        "label": "Gene Campaign & Anr. v. Union of India (23 July 2024)",
+        "text": "SC Division Bench delivered a split verdict on GEAC's Oct 2022 conditional clearance of DMH-11 GM Mustard (Justice B.V. Nagarathna quashed it citing Precautionary Principle; Justice Sanjay Karol upheld GEAC appraisal), referring the matter to CJI for a larger bench—while UNANIMOUSLY directing the Centre to frame a National Policy on GM Crops via stakeholder/State consultation, verify expert credentials, and enforce GM food labeling under Sec. 23, FSS Act 2006."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "GEAC vs RCGM Twin Ministry Trap (Classic!)",
+        "text": "GEAC sits under MoEFCC (appraises large-scale trials & commercial release), whereas RCGM (Review Committee on Genetic Manipulation) sits under DBT, Ministry of Science & Technology (oversees lab research & small-scale confined trials). DBT only Co-Chairs GEAC!"
+      },
+      {
+        "label": "Approval vs Appraisal Renaming (2010)",
+        "text": "Renamed from 'Approval' to 'Appraisal' Committee in July 2010 (G.S.R. 613(E))—its role is biosafety appraisal, with final policy/release subject to MoEFCC and judicial oversight."
+      },
+      {
+        "label": "GM Crops Approved in India Trap",
+        "text": "Bt Cotton (2002) remains India's ONLY commercially cultivated GM crop; Bt Brinjal (2010) is under moratorium, and DMH-11 GM Mustard (2022 clearance) awaits a larger SC bench following the July 2024 split verdict."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "GEAC", "RCGM", "PPV&FRA"],
+      "rows": [
+        ["Parent Ministry", "MoEFCC (Chair: MoEFCC Addl/Spl Secy)", "Ministry of S&T (Dept. of Biotechnology)", "Ministry of Agriculture & Farmers Welfare"],
+        ["Legal Basis", "EPA 1986 + Rules 1989 (Rule 4(4))", "EPA 1986 + Rules 1989 (Rule 4(2))", "PPV&FR Act, 2001"],
+        ["Core Mandate", "Large-scale trials & commercial GM release", "Lab R&D & small-scale confined GM trials", "Plant variety IPR & farmers' rights registration"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Biotechnology Coordination Committees (SBCCs) and District Level Committees (DLCs) under Rules 1989 monitor state/district compliance.",
+    "upsc_categories": ["Science and Technology", "Environment and Ecology", "Current Affairs"],
+    "linked_acts_and_missions": "EPA 1986; Rules 1989; Jan Vishwas Act 2023; FSS Act 2006 (FSSAI #72); Biological Diversity Act 2002 (NBA #93); PPV&FRA (#102)."
+  }
+}

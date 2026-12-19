@@ -1,0 +1,89 @@
+{
+  "id": "pfrda",
+  "order": 47,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4a",
+  "verified_by": "verifier-4a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Pension Fund Regulatory and Development Authority Act, 2013 (Act 23 of 2013, assented 18 Sept 2013, w.e.f. 1 Feb 2014; interim non-statutory est. 23 Aug 2003); PFRDA (Operationalisation of Unified Pension Scheme under NPS) Regulations, 2025 (19 Mar 2025, w.e.f. 1 Apr 2025); NPS Vatsalya (Sept 2024 under Sec. 12(1)(a) & Sec. 20).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.pfrda.org.in/",
+        "https://www.pib.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "UPS operationalized w.e.f. 1 April 2025 within NPS statutory framework under PFRDA Act 2013 Sec. 52; NPS Vatsalya operates under Secs. 12(1)(a) & 20."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Finance — Department of Financial Services); PFRDA Act, 2013 Sec. 3(4) (Head Office New Delhi).",
+      "sources": [
+        "https://financialservices.gov.in/",
+        "https://www.pfrda.org.in/",
+        "https://cabsec.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "DFS (MoF) nodal department; HQ in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "PFRDA Act, 2013 Sec. 4(a)–(c) & Sec. 12 (NPS Trust).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.pfrda.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "1 Chair + 3 whole-time + 3 part-time members; mandatory statutory discipline spread requiring at least 1 member each from economics, finance, and law."
+    },
+    "selection_and_appointment": {
+      "citation": "PFRDA Act, 2013 Sec. 4; Financial Sector Regulatory Appointment Search Committee (FSRASC) → ACC.",
+      "sources": [
+        "https://financialservices.gov.in/",
+        "https://www.pfrda.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "FSRASC headed by Cabinet Secretary recommends Chair and WTMs for ACC approval."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "PFRDA Act, 2013 Sec. 5(1)–(2), Sec. 5(6)(a) & Sec. 7.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "5-yr term, eligible for reappointment; Chair capped at 65 yrs, WTMs capped at 62 yrs; corrected resignation notice citation from Sec. 5(4) to Sec. 5(6)(a) (not less than 30 days' written notice to Central Govt); 2-yr bar on Govt/pension-sector employment (Sec. 7)."
+    },
+    "removal_and_salary": {
+      "citation": "PFRDA Act, 2013 Sec. 5(3), Sec. 6(a)–(e) & proviso, Sec. 40, Sec. 41, Sec. 42 & Sec. 43.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.pfrda.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 6 enumerated removal grounds with mandatory hearing for conflict/abuse; Sec. 5(3) protects salary against adverse variation."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "PFRDA Act, 2013 Secs. 14, 17, 20, 27, 28, 36, 37, 39 & 46; IFSCA Act, 2019 Sec. 13; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.pfrda.org.in/",
+        "https://sat.gov.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "CORRECTED",
+      "notes": "45-day appeal to SAT (Sec. 36) → 60-day appeal to SC on question of law (Sec. 37); EPFO/EPS, Armed Forces OPS, and GIFT City IFSC pensions excluded. Updated EPFO twin-comparison row from legacy EPF Act Sec. 7-I to Code on Social Security, 2020 Sec. 23 (w.e.f. 21 Nov 2025) for consistency with #134."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Project OASIS Expert Committee (S.A. Dave, 1998–2000); T.V. Somanathan Committee (2023–2024, UPS); PFRDA Act Secs. 36 & 39 SAT appellate exclusivity.",
+      "sources": [
+        "https://www.pfrda.org.in/",
+        "https://www.pib.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "OASIS Report laid foundation for NPS and PFRDA; Somanathan Committee led to UPS within NPS."
+    }
+  },
+  "unresolved_flags": []
+}

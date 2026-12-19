@@ -1,0 +1,87 @@
+{
+  "id": "iwai",
+  "order": 79,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5b",
+  "verified_by": "verifier-5b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Inland Waterways Authority of India Act, 1985 (Act No. 82 of 1985, commenced 27 Oct 1986); IWAI (Amendment) Act, 2001; National Waterways Act, 2016 (Act No. 17 of 2016, w.e.f. 12 Apr 2016 — 111 NWs); Inland Vessels Act, 2021; Jan Vishwas Act, 2026 (Act 8 of 2026, Schedule Sl. Nos. 49 & 75, w.e.f. 30 June 2026)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://iwai.nic.in/",
+        "https://shipmin.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified exact Jan Vishwas Act, 2026 (Act 8 of 2026) amendments commenced 30 June 2026 for MoPSW: IWAI Act, 1985 (Sl. No. 49) inserted Sec. 34(2)(ha) for civil-penalty inquiry/adjudication rules; Inland Vessels Act, 2021 (Sl. No. 75) amended Sec. 63 ('offence or a contravention') and Chapter XVI heading."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Ports, Shipping and Waterways (MoPSW); est. 27 Oct 1986; HQ Noida, Uttar Pradesh",
+      "sources": [
+        "https://iwai.nic.in/",
+        "https://shipmin.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoPSW nodal ministry and Sector-1, Noida (UP) HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "IWAI Act, 1985 Sec. 3(3); IWAI Rules, 1986",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://iwai.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 3(3): 1 Chairman + 1 Vice-Chairman + <=3 full-time Members + <=3 part-time Members."
+    },
+    "selection_and_appointment": {
+      "citation": "IWAI Act, 1985 Sec. 3(3)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://shipmin.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Appointed by Central Govt via Search-cum-Selection / CSS & ACC norms."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "IWAI Act, 1985 Sec. 4; IWAI Rules, 1986 Rule 3",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://iwai.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Rule 3: ordinarily 3 years, extendable up to 5 years; standard central superannuation norms apply."
+    },
+    "removal_and_salary": {
+      "citation": "IWAI Act, 1985 Secs. 6, 18, 23–24; IWAI Rules, 1986 Rules 4 & 28(3)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://iwai.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Rule 4 resignation (letter to Chairman, effective on Central Govt acceptance), Sec. 6 removal with opportunity of explanation, and Sec. 23 / Rule 28(3) CAG audit."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "IWAI Act, 1985 Secs. 14, 24, 26; National Waterways Act, 2016; Constitution Seventh Schedule Union List Entry 24",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.pib.gov.in/",
+        "https://iwai.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Jal Marg Vikas Project (NW-1), Harit Nauka, and exclusion of irrigation/water-sharing (CWC/States) and Major Sea Ports."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "National Transport Policy Committee (B.D. Pande Committee, 1980); National Waterways Act, 2016",
+      "sources": [
+        "https://iwai.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed B.D. Pande Committee origin and 2016 National Waterways consolidation."
+    }
+  },
+  "unresolved_flags": []
+}

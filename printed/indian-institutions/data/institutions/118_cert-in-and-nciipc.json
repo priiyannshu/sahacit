@@ -1,0 +1,76 @@
+{
+  "id": "cert-in-and-nciipc",
+  "order": 118,
+  "part": 6,
+  "name": "CERT-In & National Critical Information Infrastructure Protection Centre",
+  "acronym": "CERT-In / NCIIPC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Information Technology Act, 2000 (inserted by IT (Amendment) Act, 2008, Act No. 10 of 2009): Section 70B establishes CERT-In (Rules 2013 via G.S.R. 20(E)); Section 70A establishes NCIIPC as national nodal agency for Critical Information Infrastructure (designated 16 Jan 2014 via S.O. 18(E) & Rules 2013 via G.S.R. 19(E)).",
+    "key_amendments": "CERT-In Directions dated 28 April 2022 (w.e.f. 27 June 2022 u/s 70B(6)): mandatory 6-hour cyber incident reporting, 180-day ICT log retention in India, NIC/NPL clock sync & VPN/crypto KYC; Jan Vishwas (Amendment of Provisions) Act, 2023 (Act No. 18 of 2023, w.e.f. 30 Nov 2023): amended Sec. 70B(7) keeping up to 1-year imprisonment while hiking maximum fine 100x from ₹1 lakh to ₹1 crore, expanded Sec. 45 residuary penalty to ₹1 lakh (plus compensation) & decriminalized Sec. 72A; DPDP Act, 2023 (Sec. 44 omitted IT Act Sec. 43A—creating dual DPBI + 6-hr CERT-In breach reporting).",
+    "nodal_ministry": "SPLIT MINISTRY TRAP: CERT-In sits under Ministry of Electronics and Information Technology (MeitY); NCIIPC is a unit of National Technical Research Organisation (NTRO) under PMO / Cabinet Secretariat (NSA oversight), NOT MeitY!",
+    "established_year": "CERT-In: 2004 (executive, statutory 2009) | NCIIPC: 2014 (16 Jan 2014 via S.O. 18(E))",
+    "headquarters": "New Delhi (CERT-In: Electronics Niketan, MeitY; NCIIPC: Block III, Old JNU Campus / NTRO, New Delhi)",
+    "essential_summary": "Twin statutory pillars of India's cybersecurity architecture under the IT Act, 2000: CERT-In (MeitY) handles all-sector cyber incident response, advisories, and 6-hour mandatory reporting u/s 70B, while NCIIPC (NTRO/PMO) protects designated Critical Information Infrastructure (CII) and Protected Systems u/s 70 & 70A."
+  },
+  "composition": {
+    "chairperson": "CERT-In is headed by a Director General (appointed by Central Govt / MeitY under Sec. 70B(2)); NCIIPC is headed by a Director / head functioning within NTRO.",
+    "members": "Technical cybersecurity response teams, vulnerability analysts, sector-CERT liaisons (e.g., CERT-Fin, power/telecom sector CERTs), and security-cleared CII protection specialists (NCIIPC).",
+    "eligibility_rules": "Specialized technical, cyber-forensic, and scientific civil/defence officers appointed under Central Government rules (IT CERT-In Rules, 2013 & IT NCIIPC Rules, 2013).",
+    "internal_wings": "CERT-In: 24x7 Incident Response Help Desk, Vulnerability & Threat Intelligence Wing, Cyber Swachhta Kendra (Botnet Cleaning Centre), Security Auditing & Empanelment, CSIRT-Fin/sectoral liaison. NCIIPC: 24x7 CII Threat Monitoring, Protected Systems Advisory, R&D & Critical Sector Vulnerability Audit teams (covering Power/Energy, BFSI, Telecom, Transport, Government, Strategic & Public Enterprises)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MeitY for DG CERT-In; PMO / Cabinet Secretariat / NTRO for NCIIPC leadership).",
+    "selection_committee": "No statutory independent selection panel (Central Government / ACC appointment).",
+    "selection_short": "Central Govt (MeitY for CERT-In; PMO/NTRO for NCIIPC)",
+    "tenure": "Central Civil Service / Central deputation tenure rules (no fixed statutory tenure in IT Act Secs. 70A–70B).",
+    "age_limit": "Standard Central Government service superannuation (60 years) or deputation terms.",
+    "reappointment_and_post_retirement": "No statutory reappointment or post-retirement bar in Secs. 70A–70B.",
+    "reappointment_short": "Central service rules; no statutory post-ret. bar",
+    "resignation_to": "Central Government (MeitY / NTRO-PMO).",
+    "removal_procedure": "Central Civil Services (CCA) / NTRO service rules.",
+    "removal_short": "Central Govt / CCS service rules",
+    "funding_and_salary": "Central Government scientific/civil pay scales; CERT-In budget VOTED under MeitY; NCIIPC/NTRO budget VOTED under Cabinet Secretariat / PMO Demands for Grants."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "CERT-In Statutory Mandate (Sec. 70B(4))", "text": "Collects, analyses, and disseminates information on cyber incidents; issues forecasts, alerts, and guidelines on cyber threats; takes emergency measures for handling cyber incidents; and coordinates incident response activities nationally and with foreign CERTs."},
+      {"label": "CERT-In Binding Directions (Sec. 70B(6) & 2022 Directions)", "text": "Empowered to call for information and issue binding directions to service providers, intermediaries, data centres, body corporates, and government entities—exercised on 28 Apr 2022 to mandate 6-hour incident reporting, 180-day Indian log retention, and NIC/NPL time-sync."},
+      {"label": "NCIIPC Mandate (Sec. 70A & 2013 Rules)", "text": "Serves as the national nodal agency for Critical Information Infrastructure Protection (CIIP)—monitors CII vulnerabilities 24x7, audits Protected Systems notified u/s 70, issues security advisories, and coordinates R&D and cyber defence of critical sectors."}
+    ],
+    "power_nature": "Statutory Technical Regulatory, Threat-Response & Advisory Agencies (CERT-In exercises binding statutory direction powers u/s 70B(6); NCIIPC exercises nodal protective and advisory oversight over CII u/s 70A).",
+    "special_powers": "Under Sec. 70B(7) (as amended by Jan Vishwas Act, 2023), failure to furnish information or comply with CERT-In directions carries imprisonment up to 1 year OR fine up to ₹1 CRORE (increased from ₹1 lakh), or both! Under Sec. 70, Appropriate Govt can declare any computer resource impacting CII a 'Protected System' (unauthorized access punishable up to 10 years u/s 70(3)).",
+    "jurisdiction_limits_and_exclusions": "Neither CERT-In nor NCIIPC is a criminal law enforcement agency with arrest/FIR powers (cybercrime policing belongs to State Police and MHA's I4C / CBI / NIA u/s 66F). Personal data privacy breaches also trigger separate reporting to the Data Protection Board of India (DPBI) under DPDP Act, 2023—reporting to CERT-In does NOT exempt DPBI notification!",
+    "reporting_chain": "CERT-In reports to MeitY; NCIIPC reports via NTRO to PMO / National Security Advisor; both coordinate strategically with National Cyber Security Coordinator (NSCS).",
+    "appellate_pathway": "Penalties adjudicated under Sec. 46 (Adjudicating Officer) appeal to TDSAT (IT Act Sec. 48/57 as amended in 2017, within 45 days u/s 57(3); TDSAT governance reformed by Tribunals Reforms Act, 2026 [Act 17 of 2026]) → High Court (within 60 days u/s 62); criminal prosecutions u/s 70B(7) / Sec. 70(3) tried in criminal courts; directions challenged via High Court writ (Art. 226)."
+  },
+  "genesis": {
+    "founding_committee": "CERT-In initially set up in Jan 2004 by Dept of IT, given statutory status by IT (Amendment) Act, 2008 (effective Oct 2009); NCIIPC designated on 16 Jan 2014 under Sec. 70A following the National Cyber Security Policy, 2013.",
+    "landmark_cases": [
+      {"label": "SnTHostings v. Union of India & 2022 Directions Petitions (Delhi HC, 2022–2024)", "text": "Constitutional challenges (e.g., SnTHostings petition, Delhi HC notice Sept 2022) to CERT-In's April 2022 Directions (6-hr reporting & 5-yr VPN/VPS KYC/log retention) argued proportionality under Puttaswamy; MeitY maintained directions protect national cyber resilience within Sec. 70B(6) limits."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Nodal Parent Split Trap (MeitY vs. NTRO/PMO)", "text": "CERT-In operates under MeitY, whereas NCIIPC (also created under the IT Act, 2000!) is a unit of NTRO under PMO / Cabinet Secretariat (NSA), NOT under MeitY!"},
+      {"label": "Jan Vishwas 2023 Decriminalization Trap on Sec. 70B(7)", "text": "While Jan Vishwas Act, 2023 decriminalized Sec. 72A IT Act, it did NOT decriminalize Sec. 70B(7)! Instead, Sec. 70B(7) RETAINED up to 1-yr imprisonment AND hiked the maximum fine 100-fold from ₹1 lakh to ₹1 crore!"},
+      {"label": "CERT-In vs. DPBI Dual Breach Trap", "text": "DPDP Act, 2023 Sec. 44 omitted IT Act Sec. 43A—meaning personal data breaches require BOTH 6-hour cybersecurity reporting to CERT-In (MeitY) AND privacy breach reporting to DPBI!"},
+      {"label": "CII vs. Protected System Notification Trap", "text": "Sec. 70A designates NCIIPC as nodal agency for CII, whereas 'Protected Systems' are specifically notified in the Official Gazette by the 'Appropriate Government' (Central or State) under Sec. 70(1)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "CERT-In", "NCIIPC"],
+      "rows": [
+        ["IT Act Provision", "Section 70B (Rules 2013: G.S.R. 20(E))", "Section 70A (S.O. 18(E) & Rules 2013: G.S.R. 19(E))"],
+        ["Parent Authority", "Ministry of Electronics & IT (MeitY)", "NTRO (PMO / Cabinet Secretariat / NSA)"],
+        ["Core Scope", "All-sector cyber incident response, 6-hr reporting, alerts & audits", "Protection of Critical Information Infrastructure (CII) & Protected Systems"],
+        ["Enforcement Teeth", "Binding directions u/s 70B(6); up to 1 yr jail / ₹1 cr fine u/s 70B(7)", "24x7 CII monitoring, audits & advisories; Sec. 70(3) unauthorized access up to 10 yrs"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State CERTs / CSIRT teams and State Cyber Crime Police Stations; MHA's Indian Cyber Crime Coordination Centre (I4C) handles cybercrime policing.",
+    "upsc_categories": ["Science and Technology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "IT Act 2000 (2008 Amend.); Jan Vishwas Act 2023; DPDP Act 2023 (Sec. 44); Tribunals Reforms Act, 2026 (Act 17 of 2026); NSC/NSCS (#107); DPBI (#120); UIDAI (#119); National Cyber Security Coordinator."
+  }
+}

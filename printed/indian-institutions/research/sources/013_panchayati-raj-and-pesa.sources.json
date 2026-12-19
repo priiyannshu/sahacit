@@ -1,0 +1,95 @@
+{
+  "id": "panchayati-raj-and-pesa",
+  "order": 13,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1c",
+  "verified_by": "verifier-1c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part IX, Articles 243–243O & Eleventh Schedule (73rd Amendment Act, 1992, w.e.f. 24 April 1993); 83rd Amendment Act, 2000 (Art. 243M(3A)); PESA Act, 1996 (Act No. 40 of 1996, w.e.f. 24 December 1996); Jharkhand PESA Rules 2025 notified 2 Jan 2026.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243b/",
+        "https://www.constitutionofindia.net/articles/article-243m/",
+        "https://www.indiacode.nic.in/handle/123456789/1973",
+        "https://panchayat.gov.in/pesa/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated Jharkhand PESA Rules 2025 from draft/approval to officially notified on 2 January 2026 (9th of 10 Fifth Schedule States), leaving Odisha at draft stage."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI Allocation of Business Rules, 1961 (Ministry of Panchayati Raj); Constitution Seventh Schedule, List II Entry 5 (Local Government).",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://panchayat.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 243A (Gram Sabha), 243B (3-tier PRIs; <=20 lakh population exception), 243C (direct seats, indirect intermediate/district chairs), 243D (SC/ST/1/3rd women, voluntary OBC), 243F (min age 21 yrs); PESA Act 1996 Sec. 4(g) (>=50% ST seats & 100% ST Chairs).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243c/",
+        "https://www.constitutionofindia.net/articles/article-243d/",
+        "https://www.constitutionofindia.net/articles/article-243f/",
+        "https://panchayat.gov.in/pesa/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 243C, Art. 243I (SFC appointed by Governor every 5 years), Art. 243K (SEC appointed by Governor).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243i/",
+        "https://www.constitutionofindia.net/articles/article-243k/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 243E (5-year term; 6-month re-election; remainder-term rule for reconstituted Panchayat), Art. 243F(1)(a) (21 years minimum age), Art. 243K(2) (SEC tenure governed by State law / Governor rules).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243e/",
+        "https://www.constitutionofindia.net/articles/article-243f/",
+        "https://www.constitutionofindia.net/articles/article-243k/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 243K(2) proviso (SEC removed only in like manner and on like grounds as a Judge of a High Court), Art. 243H, Art. 243I, Art. 280(3)(bb); 16th FC RLB grants (2026–31: Rs. 4,35,236 crore).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243k/",
+        "https://fincomindia.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "SEC removal parity matches 021_eci.json twin table. Confirmed 16th FC RLB grants Rs. 4,35,236 crore (80% Basic [50:50 tied/untied] + 20% Performance, DoE operational guidelines May 2026) and replaced mismatched PRID 2221740."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 243G (Eleventh Schedule, 29 items), Art. 243M (exclusions: Art. 244 Scheduled/Tribal areas, Nagaland, Meghalaya, Mizoram, Manipur hills, Darjeeling), Art. 243O (bar to court interference; election petition); PESA Act 1996 Sec. 4.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-243g/",
+        "https://www.constitutionofindia.net/articles/article-243m/",
+        "https://www.constitutionofindia.net/articles/article-243o/",
+        "https://tribal.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Balwant Rai Mehta (1957), Ashok Mehta (1977), G.V.K. Rao (1985), L.M. Singhvi (1986), Bhuria Committee (1995); K. Krishna Murthy v. UoI (2010), Vikas Kishanrao Gawali v. State of Maharashtra (2021), Kishansingh Tomar (2006), Orissa Mining Corp. v. MoEF (2013).",
+      "sources": [
+        "https://indiankanoon.org/doc/1191900/",
+        "https://www.scobserver.in/cases/vikas-kishanrao-gawali-v-state-of-maharashtra-obc-reservation-local-bodies/",
+        "https://indiankanoon.org/doc/1356137/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

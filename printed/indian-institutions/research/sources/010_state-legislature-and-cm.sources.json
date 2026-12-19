@@ -1,0 +1,91 @@
+{
+  "id": "state-legislature-and-cm",
+  "order": 10,
+  "part": 1,
+  "name": "State Legislature, Chief Minister & State Council of Ministers",
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1b",
+  "verified_by": "verifier-1b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part VI Ch. II (Art. 163–164, 166–167) & Ch. III (Art. 168–212), Art. 239AA, 332A, 333, 334, 334A, 371A/F/G/H/I; 91st (2003), 94th (2006), 104th (2019, w.e.f. 25 Jan 2020), and 106th (2023) Constitutional Amendments.",
+      "sources": [
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf",
+        "https://www.constitutionofindia.net/articles/article-164/",
+        "https://www.constitutionofindia.net/articles/article-168/",
+        "https://www.constitutionofindia.net/articles/article-169/",
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1992755"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 91st Amend (15% cap + min 12 ministers), 94th Amend (Chhattisgarh, Jharkhand, MP, Odisha), 104th Amend (2019, ended Art. 333 Anglo-Indian nominations in State Assemblies), and 106th Amend (2023, Art. 332A + Art. 239AA)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 168, 187 (Secretariat of State Legislature); 28 States + 3 UTs with Legislative Assemblies (Delhi, Puducherry, J&K).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-168/",
+        "https://www.eci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 22 unicameral States + 6 bicameral States (AP, Bihar, Karnataka, Maharashtra, Telangana, UP; J&K Council abolished 2019)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 164(1)/(1A)/(4), 170, 171(1)–(5), 173, 178, 182, 191, 239AA, 371A/F/G/H/I; RPA 1951 Sec. 5; Tenth Schedule; J&K Reorganisation Act, 2019 (Sec. 14, 15, 15A, 15B, 53 as amended 2023); Govt of UTs Act, 1963.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-170/",
+        "https://www.constitutionofindia.net/articles/article-171/",
+        "https://www.constitutionofindia.net/articles/article-164/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified J&K UT Assembly total (114 = 90 elected + 24 PoJK vacant, plus LG-nominated under 2019/2023 Acts) and added 10% CoM size caps for J&K (Sec. 53) and Puducherry (1963 Act) alongside NCT Delhi (Art. 239AA). Confirmed SLC 1/3+1/3+1/12+1/12+1/6 composition and Art. 371 SLA minimum strength exceptions."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 164(1), 170, 171, 178, 182, 326; RPA 1951.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-164/",
+        "https://www.constitutionofindia.net/articles/article-170/",
+        "https://www.eci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed direct FPP for SLA, 5-stream PR-STV + Governor nomination for SLC, and Governor appointment of CM & CoM."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 172(1)–(2), Art. 173(b), Art. 164(4); S.R. Chaudhuri v. State of Punjab (2001).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-170/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 5-yr SLA term, permanent SLC (6-yr member term, 1/3rd biennial retirement), 25/30 min ages, no upper age cap, and S.R. Chaudhuri non-legislator 6-month limit."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 164(1)/(2)/(5), 179, 183, 190(3), 192, 195, 202(3)(b); Tenth Schedule.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-164/",
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed effective majority removal of Presiding Officers (14-day notice), Governor/ECI vs 10th Schedule disqualification split, and charged salaries of Presiding Officers vs voted MLA/Minister salaries."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 54, 80(4), 164(2), 167, 169, 174, 189(3), 197–199, 246, 254(2), 368(2).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-169/",
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed absence of Joint Sitting in States (max 4 months SLC delay under Art. 197), 10 or 1/10th quorum rule (Art. 189(3)), and MLC exclusion from Presidential & RS elections."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "GOI Act 1935; S.R. Chaudhuri (2001); Subhash Desai v. Principal Secy, Governor of Maharashtra (May 2023); Sita Soren v. UoI (4 Mar 2024, 7-Judge Bench).",
+      "sources": [
+        "https://api.sci.gov.in/supremecourt/2014/10177/10177_2014_1_1501_51211_Judgement_04-Mar-2024.pdf",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sita Soren (4 Mar 2024) removal of Art. 194(2) bribery immunity and Subhash Desai (May 2023) whip/floor-test principles."
+    }
+  },
+  "unresolved_flags": []
+}

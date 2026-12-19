@@ -1,0 +1,87 @@
+{
+  "id": "prasar-bharati",
+  "order": 131,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7b",
+  "verified_by": "verifier-7b",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Prasar Bharati (Broadcasting Corporation of India) Act, 1990 (Act 25 of 1990; commenced 15 Sep 1997, Corporation est. 23 Nov 1997); Finance Act, 2002 Sec. 163 (omitted Sec. 22 w.e.f. 1 Apr 2003); Prasar Bharati Amendment Act, 2008 (Act 12 of 2008); Prasar Bharati (Amendment) Act, 2011 (Act 6 of 2012, Secs. 11/11A/11B); WAVES OTT (20 Nov 2024) & MyWAVES (23 Mar 2026); Draft Broadcasting Services (Regulation) Bill (2023/2024) unenacted.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prasarbharati.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified 15 Sep 1997 commencement, 2002 Sec. 22 omission, Act 12 of 2008 & Act 6 of 2012, exact WAVES (20 Nov 2024) & MyWAVES (23 Mar 2026) dates, and unenacted status of Draft Broadcasting Bill."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Information and Broadcasting (MIB); Prasar Bharati House, Copernicus Marg, New Delhi.",
+      "sources": [
+        "https://prasarbharati.gov.in/",
+        "https://mib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MIB liaison and Copernicus Marg New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Prasar Bharati Act, 1990 Sec. 3(5): 15-member Board (Part-time Chairman, Executive Member [CEO], Member Finance, Member Personnel, 6 Part-time Members, DG Akashvani & DG Doordarshan ex-officio, 1 MIB rep, 2 employee-elected reps).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prasarbharati.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact 15-member Board composition u/s 3(5)."
+    },
+    "selection_and_appointment": {
+      "citation": "Prasar Bharati Act, 1990 Sec. 4(1): President appoints Chairman, Executive Member, Finance/Personnel & 6 Part-time Members on recommendation of Selection Committee (RS Chairman/VP as Chair + PCI Chairman + President's nominee).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prasarbharati.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 4(1) 3-member Selection Panel (RS Chair + PCI Chair + President's nominee)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Prasar Bharati Act, 1990 Sec. 6 (as amended by Act 12 of 2008): Chairman 3 yrs / 70 yrs; Executive Member (CEO) 5 yrs / 65 yrs (Sec. 6(2A)); Member Finance & Personnel 6 yrs / 62 yrs; 6 Part-time Members 6 yrs (1/3rd retire every 2 yrs, Sec. 6(3)); 2 elected employee reps 2 yrs (Sec. 6(4)). Sec. 6 is silent on explicit reappointment bar/eligibility.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prasarbharati.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added Sec. 6(3) citation for part-time rotation and Sec. 6(4) 2-year tenure for elected employee representatives."
+    },
+    "removal_and_salary": {
+      "citation": "Prasar Bharati Act, 1990 Sec. 7 (removal by President for misbehaviour ONLY after SC inquiry on Presidential reference; suspension pending inquiry; insolvency/unsound mind/moral turpitude/conflict); Sec. 17 Parliamentary grants + commercial revenue.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prasarbharati.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Sec. 7 SC-inquiry removal safeguard."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Prasar Bharati Act, 1990 Secs. 12, 13 (22-member Parliamentary Committee: 15 LS + 7 RS), 14 (Broadcasting Council), 23, 31; Sports Broadcasting Signals (Mandatory Sharing with Prasar Bharati) Act, 2007; public broadcaster (excludes regulating private TV/OTT).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prasarbharati.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact Sec. 13 (22-member Parliamentary Committee) and Sec. 14 (Broadcasting Council) statutory citations."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Chanda Committee (1966); Verghese Working Group (1977–78); Sam Pitroda Committee (2014); Secy., Ministry of I&B v. Cricket Association of Bengal (1995); UoI v. BCCI (2017).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://prasarbharati.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1995 airwaves-public-property judgment and 2017 BCCI mandatory sharing clarification."
+    }
+  },
+  "unresolved_flags": []
+}

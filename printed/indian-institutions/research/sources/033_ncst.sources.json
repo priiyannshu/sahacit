@@ -1,0 +1,88 @@
+{
+  "id": "ncst",
+  "order": 33,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2b",
+  "verified_by": "verifier-2b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part XVI, Art. 338A (inserted by 89th Constitutional Amendment Act, 2003 w.e.f. 19 Feb 2004); NCST Rules, 2004; 2005 Presidential Notification under Art. 338A(5)(f).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-338a/",
+        "https://ncst.nic.in/",
+        "https://tribal.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 89th Amendment commencement date (19 Feb 2004) and 2005 Notification expanding tribal resource/PESA functions under Art. 338A(5)(f)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Ministry of Tribal Affairs); HQ: Lok Nayak Bhawan, Khan Market, New Delhi (+ 6 Regional Offices).",
+      "sources": [
+        "https://tribal.nic.in/",
+        "https://ncst.nic.in/",
+        "https://cabsec.gov.in/rules-of-business/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Tribal Affairs nodal status and Lok Nayak Bhawan HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 338A(2); NCST Chairperson, Vice-Chairperson and Members (Conditions of Service and Tenure) Rules, 2004 Rule 3 (ST representation + at least one woman Member).",
+      "sources": [
+        "https://ncst.nic.in/",
+        "https://tribal.nic.in/",
+        "https://www.constitutionofindia.net/articles/article-338a/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1+1+3 structure, ST eligibility rules, and mandatory at-least-one-woman Member under Rule 3."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 338A(3) (appointment by President by warrant under his hand and seal).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-338a/",
+        "https://ncst.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Presidential appointment by warrant under hand and seal without a statutory selection committee."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NCST Conditions of Service and Tenure Rules, 2004 (3-year tenure, maximum 2 terms; no upper age limit).",
+      "sources": [
+        "https://ncst.nic.in/",
+        "https://tribal.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 3-year term and 2-term ceiling under 2004 Rules."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 338A(2); NCST Conditions of Service and Tenure Rules, 2004 Rule 8 (Chairperson removal on misbehaviour after SC inquiry under Art. 145(1)(j); direct grounds for insolvency/outside employment/infirmity; Vice-Chair/Members after hearing).",
+      "sources": [
+        "https://ncst.nic.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Rule 8(2)(a)-(d) SC-inquiry removal safeguard for NCST Chairperson and Cabinet Minister / MoS / Secretary rank parity."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 338A(5)–(9) & 2005 Notification (MFP, mineral/water rights, PESA, land alienation, shifting cultivation, displacement rehabilitation); Civil Court inquiry powers under cl. (8); mandatory consultation under cl. (9).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-338a/",
+        "https://ncst.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed non-binding recommendatory nature, Art. 338A(6)–(9) clauses, and absence of Anglo-Indian clause."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Dhebar Commission (1960–61); Bhuria Committee (1994); All India Indian Overseas Bank SC & ST Assn. (1996); Collector, Bilaspur v. Ajit P.K. Jogi (2011).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://ncst.nic.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed historical origin and SC limits on Art. 338/338A inquiry powers."
+    }
+  },
+  "unresolved_flags": []
+}

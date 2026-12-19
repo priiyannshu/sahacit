@@ -1,0 +1,76 @@
+{
+  "id": "dgtr",
+  "order": 85,
+  "part": 4,
+  "name": "Directorate General of Trade Remedies",
+  "acronym": "DGTR",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Established via amendment to the Government of India (Allocation of Business) Rules, 1961 on 7 May 2018 (notified/operational 17 May 2018) as an integrated single-window trade remedy authority under Department of Commerce. Exercises statutory Designated Authority / Authorised Officer powers under the Customs Tariff Act, 1975 (Secs. 8B, 9, 9A, 9B, 9C) and FTDR Act, 1992 (Sec. 9A).",
+    "key_amendments": "May 2018 merger unified the erstwhile Directorate General of Anti-Dumping & Allied Duties (DGAD), Directorate General of Safeguards (CBIC/MoF), and Safeguard Quantitative Restriction (QR) functions of DGFT into DGTR. Finance Act amendments clarified Sec. 9C appellate scope; Tribunals Reforms Act, 2026 (Act 17 of 2026) governs CESTAT (Sl. No. 1, First Schedule), DGTR's appellate tribunal.",
+    "nodal_ministry": "Ministry of Commerce and Industry (Department of Commerce)",
+    "established_year": "2018 (notified/operational 17 May 2018)",
+    "headquarters": "New Delhi (Jeevan Tara Building, Parliament Street)",
+    "essential_summary": "India's unified quasi-judicial trade defence investigation body under the Department of Commerce that probes dumping, actionable subsidies, and import surges—but only recommends trade remedial duties, which the Ministry of Finance decides whether to impose."
+  },
+  "composition": {
+    "chairperson": "Headed by Director General of Trade Remedies (Special Secretary / Additional Secretary rank IAS/civil servant), functioning as the statutory 'Designated Authority' under the Customs Tariff Act, 1975.",
+    "members": "Single-head integrated directorate staffed by a multi-disciplinary cadre of Indian Trade Service (ITS), Indian Cost Accounts Service (ICoAS), Indian Economic Service (IES), Indian Revenue Service (IRS Customs), and legal officers.",
+    "eligibility_rules": "Appointed under Central Staffing Scheme / departmental postings; Designated Authority must be an officer not below the rank of Joint Secretary to GoI (Customs Tariff Anti-Dumping Rules, 1995).",
+    "internal_wings": "Anti-Dumping Investigation Wing, Countervailing Duty (Anti-Subsidy) Wing, Safeguards & Quantitative Restrictions (QR) Wing, Costing & Verification Division, Legal/WTO Dispute Support Cell, and Trade Defence Wing (helping Indian exporters facing foreign probes)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet / Department of Commerce)",
+    "selection_committee": "Central Staffing Scheme / Civil Services executive posting (no independent statutory selection panel)",
+    "selection_short": "Central Govt / ACC civil service posting",
+    "tenure": "Central civil service deputation / cadre posting tenure (no fixed statutory tenure for DGTR)",
+    "age_limit": "Standard Central Govt retirement age (60 yrs)",
+    "reappointment_and_post_retirement": "Governed by Central Civil Services / AIS rules; no special statutory post-retirement bar.",
+    "reappointment_short": "Standard civil service / CCS rules",
+    "resignation_to": "Central Government (Department of Commerce / DoPT)",
+    "removal_procedure": "Transfer, repatriation, or disciplinary action by Central Government under civil service rules.",
+    "removal_short": "Central Govt executive transfer / service rules",
+    "funding_and_salary": "Budgetary allocation under Department of Commerce (Ministry of Commerce and Industry)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Anti-Dumping Duty (ADD) Probes", "text": "Investigates dumping (export price < normal value) and injury to domestic industry under Sec. 9A, Customs Tariff Act, 1975 & 1995 Rules (consistent with WTO ADA)."},
+      {"label": "Countervailing Duty (CVD) Probes", "text": "Investigates foreign government subsidies and material injury under Sec. 9, Customs Tariff Act, 1975 (consistent with WTO SCM Agreement)."},
+      {"label": "Safeguard Duties & Quantitative Restrictions", "text": "Investigates sudden import surges causing serious injury for Safeguard Duties (Sec. 8B, Customs Tariff Act) or Safeguard QRs (Sec. 9A, FTDR Act 1992)."},
+      {"label": "Sunset Reviews & Exporter Defence", "text": "Conducts mid-term/sunset/new-shipper/anti-circumvention reviews and supports Indian exporters defending against overseas trade remedy probes."}
+    ],
+    "power_nature": "Quasi-Judicial Investigative & Recommendatory Authority (findings are NOT self-executing).",
+    "special_powers": "Quasi-judicial authority to initiate probes (application or suo motu), issue questionnaires, verify factory/cost data on-site, apply 'lesser duty rule' (India recommends duty only to eliminate injury margin or dumping margin, whichever is lower), and recommend provisional or final duties.",
+    "jurisdiction_limits_and_exclusions": "DGTR ONLY recommends duties; it CANNOT levy or collect duties itself—final imposition/modification/rejection rests with the Department of Revenue (Ministry of Finance) via Customs Gazette notification. Does NOT issue IECs/SCOMET licences (DGFT #80).",
+    "reporting_chain": "Submits preliminary and final findings/recommendations to the Central Government (Department of Revenue, Ministry of Finance for duty imposition; Dept of Commerce for QR safeguards).",
+    "appellate_pathway": "Statutory appeal under Sec. 9C, Customs Tariff Act, 1975 (within 90 days) lies to CESTAT (Special Bench, governed by Tribunals Reforms Act, 2026 [Act 17 of 2026], Sl. No. 1 of First Schedule); further statutory appeal on rate of duty/valuation lies directly to the Supreme Court under Sec. 130E(b), Customs Act, 1962 (bypassing High Court)."
+  },
+  "genesis": {
+    "founding_committee": "Created in May 2018 by merging DGAD (Dept of Commerce), Directorate General of Safeguards (Dept of Revenue, MoF), and DGFT's QR safeguard functions to create a single-window WTO-aligned trade defence body.",
+    "landmark_cases": [
+      {"label": "Union of India v. Kumho Petrochemicals Co. Ltd. (2017)", "text": "Supreme Court clarified strict statutory timelines and scope of sunset reviews under Sec. 9A(5) of the Customs Tariff Act, 1975."},
+      {"label": "Section 9C CESTAT Appeal Scope Litigation", "text": "Finance Act amendments & judicial rulings addressed whether appeals under Sec. 9C cover both duty-imposing notifications and Finance Ministry refusals not to impose recommended duties."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Recommendation vs Imposition Split Trap", "text": "DGTR sits under the DEPARTMENT OF COMMERCE and ONLY recommends Anti-Dumping/CVD/Safeguard duties; the DEPARTMENT OF REVENUE (Ministry of Finance) actually imposes (or declines to impose) them!"},
+      {"label": "ADD vs CVD vs Safeguard Trap", "text": "Anti-Dumping (Sec. 9A) targets unfair private price-dumping by specific country/exporter; Countervailing Duty (Sec. 9) offsets foreign govt subsidies; Safeguard Duty (Sec. 8B) is a temporary non-discriminatory shield against fair import surges!"},
+      {"label": "Appellate Pathway Trap (CESTAT -> SC)", "text": "Sec. 9C appeals go to CESTAT (NOT NCLAT or High Court!), and CESTAT orders on duty rate/valuation are appealed DIRECTLY to the Supreme Court under Sec. 130E(b) Customs Act!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Measure", "Legal Provision", "Trigger & Country Scope"],
+      "rows": [
+        ["Anti-Dumping Duty (ADD)", "Sec. 9A, Customs Tariff Act 1975", "Export price < Normal value (unfair trade); exporter/country-specific (5-yr sunset)"],
+        ["Countervailing Duty (CVD)", "Sec. 9, Customs Tariff Act 1975", "Actionable foreign govt subsidy (unfair trade); country-specific (5-yr sunset)"],
+        ["Safeguard Duty / QR", "Sec. 8B CTA 1975 / Sec. 9A FTDR 1992", "Sudden import surge causing serious injury (fair trade); MFN / non-discriminatory (4 yrs, max 10 yrs)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (international trade and customs duties are strictly Union List Entries 41 & 83).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Customs Tariff Act 1975 (Secs. 8B, 9, 9A, 9C); Customs Act 1962 (Sec. 130E); FTDR Act 1992 (Sec. 9A); Tribunals Reforms Act 2026 (Act 17 of 2026); WTO ADA/SCM/Safeguards; DGFT (#80); CBIC (#60)."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "fsib",
+  "order": 64,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4c",
+  "verified_by": "verifier-4c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Ministry of Finance (Department of Financial Services) Resolution F. No. 14/1/2022-BO-I dated 1 July 2022, replacing Banks Board Bureau (BBB, est. 2016) following October 2021 Delhi High Court judgment.",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://financialservices.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 1 July 2022 Resolution F. No. 14/1/2022-BO-I and transfer of BBB assets/functions to FSIB."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Finance (Department of Financial Services — DFS); Mumbai Secretariat.",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DFS administrative oversight and Mumbai office."
+    },
+    "composition_and_eligibility": {
+      "citation": "DFS Resolution F. No. 14/1/2022-BO-I dated 1 July 2022: 1 Part-time Chairperson + 4 Ex-officio Members (Secretary DFS, Secretary DPE, Chairperson IRDAI, Deputy Governor RBI) + 6 Part-time Domain Experts (3 banking/FI + 3 insurance).",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed exact 11-member composition including IRDAI Chairperson & 3 insurance experts (absent in earlier BBB). Added conflict-of-interest/retirement requirement in composition.eligibility_rules (part-time members must be retired or discontinue active commercial work with no conflicting ties)."
+    },
+    "selection_and_appointment": {
+      "citation": "DFS Resolution 1 July 2022; Appointments Committee of the Cabinet (ACC) approves FSIB members and all FSIB-recommended PSB/FI/PSI board appointments.",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "FSIB recommends; ACC is the final appointing authority."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "DFS Resolution F. No. 14/1/2022-BO-I (1 July 2022) & ACC appointment orders (3-year reconstituted tenure; Resolution prescribes no separate codified upper age cap for FSIB's own part-time Chair/6 domain experts; recommended PSB/AIFI WTDs face institutional 60/62/63 superannuation caps).",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Resolved flag: confirmed Resolution F. No. 14/1/2022-BO-I establishes the 11-member Bureau, conflict-of-interest norms, and sitting fees (₹50,000/sitting) without prescribing a separate codified upper age limit for FSIB's own part-time Chairperson or 6 domain experts—leaving tenure (3-yr reconstituted terms) and service conditions to ACC appointment orders, while recommended executives remain governed by bank/FI/LIC superannuation caps (60/62/63)."
+    },
+    "removal_and_salary": {
+      "citation": "DFS Resolution 1 July 2022; ACC orders; DFS/RBI secretariat support and Government-fixed sitting fees (₹50,000 per sitting).",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive body governed by Resolution terms and ACC orders."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "DFS Resolution 1 July 2022; consistency check against 044_rbi.json (FSRASC selects RBI Governor/DGs & financial regulators SEBI/IRDAI/PFRDA; PESB selects general CPSEs).",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Strictly aligned with 044_rbi.json: FSIB recommends WTDs/NECs for PSBs, FIs (NABARD/SIDBI/NHB/EXIM/NaBFID), and PSIs ONLY—does NOT select RBI Governor/DGs."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "P.J. Nayak Committee (2014) → BBB (2016) → Delhi High Court ruling (Oct 2021) setting aside BBB selections for PSU general insurers → FSIB (1 July 2022).",
+      "sources": [
+        "https://indiankanoon.org/",
+        "https://fsib.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Oct 2021 Delhi High Court competence ruling under General Insurance Business (Nationalisation) framework that triggered replacement of BBB by FSIB."
+    }
+  },
+  "unresolved_flags": []
+}

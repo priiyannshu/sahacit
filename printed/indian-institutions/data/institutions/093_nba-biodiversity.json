@@ -1,0 +1,76 @@
+{
+  "id": "nba-biodiversity",
+  "order": 93,
+  "part": 5,
+  "name": "National Biodiversity Authority, SBB & BMC",
+  "acronym": "NBA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Biological Diversity Act, 2002 (Act No. 18 of 2003, assented 5 Feb 2003) — Sections 8 (NBA), 22 (State Biodiversity Boards — SBBs), and 41 (Biodiversity Management Committees — BMCs), operationalizing India's 3-tier Convention on Biological Diversity (CBD) & Nagoya Protocol governance.",
+    "key_amendments": "Biological Diversity (Amendment) Act, 2023 (Act No. 10 of 2023; assented 3 Aug 2023, w.e.f. 1 April 2024): (1) expanded NBA ex-officio seats from 10 to 16 + added 4 SBB rotational reps & full-time Member-Secretary (Sec. 8(4) & Sec. 10A); (2) exempted registered AYUSH practitioners, vaids/hakims, codified traditional knowledge & cultivated medicinal plants for domestic entities from ABS/prior intimation; (3) clarified IPR rules for foreign-controlled Indian entities; (4) mandated 7–11 member BMCs (Sec. 41(1B)); (5) decriminalized Secs. 3/4/6/7 contraventions into Adjudicating Officer monetary penalties (Sec. 55 & Sec. 55A) with 60-day NGT appeals (Sec. 55A(4)).",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "2003 (1 October 2003)",
+    "headquarters": "Chennai, Tamil Nadu (Sec. 8(3); 2023 Amendment empowers Central Govt to set up regional offices)",
+    "essential_summary": "Apex statutory biodiversity regulator headquartered in Chennai (with SBBs in States and BMCs in local bodies) governing Access and Benefit Sharing (ABS), bio-piracy prevention, IPR clearances on Indian bio-resources, and People's Biodiversity Registers."
+  },
+  "composition": {
+    "chairperson": "Chairperson — eminent person with adequate knowledge, expertise & experience in conservation, sustainable use of biological diversity & fair and equitable benefit-sharing, appointed by Central Govt (Sec. 8(4)(a)); acts as Chief Executive (Sec. 10).",
+    "members": "27 total after 2023 Amendment (Sec. 8(4)(a)–(e)): (a) Chairperson (1); (b) 16 ex-officio members from Central Ministries/Institutions (incl. MoEFCC [Env & Forests], ICFRE, Agricultural Research & Education, Agriculture & Farmers Welfare, AYUSH, Biotechnology, Earth Sciences, Panchayati Raj, S&T, CSIR, Tribal Affairs, etc. — expanded from 10); (c) 4 representatives from State Biodiversity Boards on rotation; (d) 5 non-official expert/scientist/legal/stakeholder members; and (e) full-time Member-Secretary (Chief Coordinating Officer & Convener under Sec. 10A).",
+    "eligibility_rules": "Chairperson must be an eminent biodiversity/ABS expert (Sec. 8(4)(a)); 5 non-official members under Sec. 8(4)(d) drawn from conservation/ABS experts (incl. legal experts), scientists, industry, conservers & TK-holders; Member-Secretary under Sec. 8(4)(e) must have biodiversity conservation experience.",
+    "internal_wings": "3-Tier Statutory Architecture: (1) NBA (National, Chennai + authorized regional offices; serves as SBB for UTs under Sec. 22(2)); (2) State Biodiversity Boards — SBBs (Sec. 22: Chair + up to 5 ex-officio State officials + up to 5 expert members); (3) Biodiversity Management Committees — BMCs (Sec. 41: mandatory in every rural/urban local body; 7–11 members under Sec. 41(1B) maintaining People's Biodiversity Registers — PBRs)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC) for NBA (State Govts for SBBs; local bodies for BMCs).",
+    "selection_committee": "Central Government executive appointment/nomination (no independent statutory Selection Panel).",
+    "selection_short": "Central Govt direct appointment (no independent panel)",
+    "tenure": "Chairperson: 3 years (Biological Diversity Rules, 2024, Rule 4, superseding 2003/2004 Rules); non-official members: not exceeding 3 years at a time (Rule 6).",
+    "age_limit": "Chairperson upper age cap: 65 years (Biological Diversity Rules, 2024, Rule 4).",
+    "reappointment_and_post_retirement": "Chairperson eligible for re-appointment subject to the 65-year upper age cap (Biological Diversity Rules, 2024, Rule 4 — no statutory one-term cap); no statutory post-retirement employment bar.",
+    "reappointment_short": "Re-appointment eligible (cap 65 yrs, 2024 Rules); no cooling-off bar",
+    "resignation_to": "Central Government (in writing with at least 1 month's notice under Biological Diversity Rules, 2024, Rule 4).",
+    "removal_procedure": "Under Sec. 11, Central Govt may remove Chairperson or any NBA member on 5 grounds: (a) adjudged insolvent, (b) convicted of offence involving moral turpitude, (c) physically or mentally incapable, (d) abused position prejudicially to public interest, or (e) acquired prejudicial financial/other interest.",
+    "removal_short": "Central Govt removal on 5 statutory grounds (Sec. 11)",
+    "funding_and_salary": "National Biodiversity Fund (Sec. 27) fed by Central grants (MoEFCC), ABS benefit-sharing fees/royalties & charges; State Biodiversity Funds (Sec. 32) & Local Biodiversity Funds (Sec. 43) support SBBs & BMCs."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Foreign & IPR Gatekeeping (Secs. 3, 4, 6 & 19)", "text": "Prior NBA approval mandatory for non-citizens, NRIs, foreign-incorporated or foreign-controlled Indian entities (2023 Amend) accessing biological resources/associated TK for research, commercial use, or transfer of research results, and for ANY person applying for IPR on Indian biological resources."},
+      {"label": "SBB Prior Intimation & Domestic ABS (Secs. 7 & 23–24)", "text": "Indian entities (unless exempted) must give prior intimation to SBB before commercial utilization; SBBs regulate domestic ABS & advise State Govts (NBA exercises SBB role for UTs, delegable to a person, group or body under 2023 Amend)."},
+      {"label": "2023 AYUSH & Codified TK Exemptions (Sec. 7 Proviso)", "text": "Exempts local people/communities, growers/cultivators of biodiversity & cultivated medicinal plants, registered AYUSH practitioners/vaids/hakims practicing for sustenance/livelihood, and users of codified traditional knowledge (Drugs & Cosmetics Act First Schedule)."},
+      {"label": "BMCs & Biodiversity Heritage Sites (Secs. 37 & 41)", "text": "BMCs document local biodiversity, cultivars, domesticated breeds & TK in People's Biodiversity Registers (PBRs); State Govts notify Biodiversity Heritage Sites (BHS) in consultation with local bodies under Sec. 37."}
+    ],
+    "power_nature": "Statutory Regulatory, Licensing & Quasi-Financial ABS Authority; post-2023 Amendment enforcement runs through civil Adjudicating Officers rather than criminal courts.",
+    "special_powers": "NBA may oppose foreign IPR grants on Indian bio-resources abroad (Sec. 18(4)); Adjudicating Officer (Joint Secretary / State Secretary rank under Sec. 55A) holds inquiries and imposes penalties of ₹1 lakh–₹50 lakh (scaled up to ecological/economic damage, plus up to ₹1 crore for continuing breach under Sec. 55).",
+    "jurisdiction_limits_and_exclusions": "Does NOT govern plant breeders' new variety registration (PPV&FRA #102), value-added products/normally traded commodities notified by Central Govt (Sec. 40), or wild-animal hunting/PA clearances (WPA 1972).",
+    "reporting_chain": "Annual Report & CAG-audited accounts laid before Parliament (Secs. 28–30); penalties credited to Biodiversity Funds.",
+    "appellate_pathway": "Under Sec. 52A (via NGT Act 2010) and Sec. 55A(3)–(4) (inserted by 2023 Amendment, w.e.f. 1 April 2024), appeals against NBA/SBB benefit-sharing orders OR Adjudicating Officer penalty orders lie to the National Green Tribunal (NGT) within 60 days (Sec. 55A(4), with no statutory pre-deposit; 30+60 days under Sec. 52A/NGT Sec. 16)."
+  },
+  "genesis": {
+    "founding_committee": "Enacted to fulfill India's obligations under the UN Convention on Biological Diversity (CBD, Rio 1992) and Nagoya Protocol (2010) on Access and Benefit Sharing (ABS).",
+    "landmark_cases": [
+      {"label": "Divya Pharmacy v. Union of India (Uttarakhand HC, Dec 2018)", "text": "Upheld SBBs' statutory power to demand Fair and Equitable Benefit Sharing (FEBS) even from purely domestic Indian companies—holding BD Act 2002 protects local communities from domestic as well as foreign bio-exploitation."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Headquarters Trap (Chennai, NOT New Delhi!)", "text": "NBA is headquartered in CHENNAI (Sec. 8(3))—unlike NBWL, NTCA, CZA, WCCB, CAMPA, CPCB & NGT which are in New Delhi!"},
+      {"label": "2023 Amendment Composition & AYUSH Exemption Trap", "text": "Act 10 of 2023 (w.e.f. 1 April 2024) expanded NBA ex-officio seats from 10 to 16 (adding Panchayati Raj, AYUSH, etc.), added 4 SBB reps + Member-Secretary (Sec. 10A), and exempted codified traditional knowledge & registered AYUSH practitioners (NOT foreign entities!)."},
+      {"label": "Decriminalization & 60-Day NGT Appeal Trap", "text": "2023 Amendment decriminalized Secs. 3/4/6/7 offences into Adjudicating Officer penalties (₹1L–₹50L; up to ₹1 cr continuing) appealable to NGT within 60 days (Sec. 55A(4))."},
+      {"label": "NBA vs. PPV&FRA Twin Trap", "text": "NBA (MoEFCC, Chennai) governs bio-resource access & ABS under BD Act 2002; PPV&FRA (#102, Agriculture Ministry, New Delhi) registers plant varieties & Farmers' Rights under PPV&FR Act 2001."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NBA (Sec. 8)", "SBB (Sec. 22)", "BMC (Sec. 41)"],
+      "rows": [
+        ["Level & HQ", "National (Chennai; covers UTs too)", "State level (all States)", "Local body (Gram Panchayat & urban bodies)"],
+        ["Regulates Whom?", "Foreigners, NRIs, foreign-controlled entities & ALL IPRs", "Domestic Indian companies (prior intimation & ABS)", "Local PBR documentation & ABS consultation"],
+        ["Composition", "Chair + 16 ex-off + 4 SBB + 5 experts + Member-Secy", "Chair + <=5 ex-officio + <=5 experts", "7 to 11 members (2023 Amendment Sec. 41(1B))"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Biodiversity Boards (SBBs, Sec. 22) in States (NBA acts for UTs) and local Biodiversity Management Committees (BMCs, Sec. 41).",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "Biological Diversity Act 2002 (2023 Amendment); UN CBD & Nagoya Protocol; Drugs & Cosmetics Act 1940; NGT (#88); PPV&FRA (#102); CAMPA (#94)."
+  }
+}

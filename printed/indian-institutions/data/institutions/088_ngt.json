@@ -1,0 +1,79 @@
+{
+  "id": "national-green-tribunal",
+  "order": 88,
+  "part": 5,
+  "name": "National Green Tribunal",
+  "acronym": "NGT",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "National Green Tribunal Act, 2010 (Act No. 19 of 2010, assented 2 June 2010, w.e.f. 18 October 2010; Sec. 3); specialized fast-track quasi-judicial environmental tribunal (India became 3rd country globally after Australia & New Zealand to establish a specialized green tribunal).",
+    "key_amendments": "Taxation Laws (Amendment) Act, 2017 (Sec. 18) repealed the Water Cess Act, 1977 w.e.f. GST rollout (1 July 2017). Jan Vishwas Act, 2023 (Air Act/EPA/PLI Act), Biological Diversity (Amendment) Act, 2023 (Sec. 55A(4), w.e.f. 1 April 2024), and Water (Amendment) Act, 2024 (Sec. 45C, 10% pre-deposit) added 60-day NGT appeals against Adjudicating Officers' penalty orders. After SC in Madras Bar Association v. UoI (Nov 2025, 2025 INSC 1330) struck down the Tribunal Reforms Act, 2021's 4-yr cap, 50-yr age floor & 2-name panels, Parliament enacted the Tribunals Reforms Act, 2026 (Act No. 17 of 2026; assented 13 Aug 2026, w.e.f. 25 Aug 2026), repealing the 2021 Act, establishing the National Tribunals Commission (NTC) & substituting Sec. 10A of the NGT Act.",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "2010 (18 October)",
+    "headquarters": "Principal Bench: New Delhi; 4 Zonal Benches: Bhopal (Central), Pune (West), Kolkata (East), Chennai (South)",
+    "essential_summary": "Adjudicates civil environmental disputes, compensation, and statutory appeals (including 60-day Adjudicating Officer penalty appeals) under Schedule-I environmental laws (6 active Acts; Water Cess Act 1977 repealed in 2017) based on Sustainable Development, Precautionary & Polluter Pays principles."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson — must be a sitting or retired Judge of the Supreme Court of India OR Chief Justice of a High Court ('is, or has been' under Sec. 5(1)).",
+    "members": "Minimum 10 and Maximum 20 full-time Judicial Members + Minimum 10 and Maximum 20 full-time Expert Members (equal minimum/maximum parity under Sec. 4(1)).",
+    "eligibility_rules": "Judicial Member (Sec. 5(1)): sitting or retired Judge of SC, or CJ/Judge of a High Court. Expert Member (Sec. 5(2)): (a) Master of Science (physical or life sciences) WITH a Doctorate degree (Ph.D.), OR Master of Engineering/Technology, plus 15 yrs experience in the relevant field (incl. 5 yrs practical experience in environment & forests) in a reputed national-level institution; OR (b) 15 yrs administrative experience incl. 5 yrs handling environmental matters in Central/State Govt or a reputed national/State-level institution.",
+    "internal_wings": "Principal Bench (New Delhi) + 4 Zonal Benches (Bhopal, Pune, Kolkata, Chennai); circuit sittings held at Shimla, Shillong, Jodhpur & Kochi."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC), governed by Sec. 10A as substituted by Tribunals Reforms Act, 2026 & the National Tribunals Commission (NTC)",
+    "selection_committee": "Under Tribunals Reforms Act, 2026 (substituted Sec. 10A), appointments of Chairperson & Members are made by the Central Govt (within 3 months) on recommendations of Search-cum-Selection Committees constituted by the judiciary-led National Tribunals Commission (NTC), recommending 1 primary candidate + 1 waitlisted candidate per vacancy (NTC Chair & Judicial Members are themselves appointed in consultation with CJI).",
+    "selection_short": "Central Govt via NTC Search-cum-Selection Committee (1 name + waitlist)",
+    "tenure": "5 years (NGT Act Sec. 7; restored by Tribunals Reforms Act, 2026 via substituted Sec. 10A), subject to upper age cap.",
+    "age_limit": "Chair: 70 yrs | Judicial & Expert Members: 67 yrs (standardized by Tribunals Reforms Act, 2026; 50-yr minimum age floor dropped).",
+    "reappointment_and_post_retirement": "Eligible for reappointment under Tribunals Reforms Act, 2026 (substituted Sec. 10A, overriding original NGT Act Sec. 7 bar) subject to performance evaluation (and Chairperson consultation for Members) within the 70/67 age caps. Post-retirement (NGT Act Sec. 5(4) & proviso): barred for 2 years from accepting employment with any person who has been a party to a proceeding before NGT—HOWEVER, Central/State Govts, local authorities, statutory authorities, statutory corporations & Government companies are expressly EXEMPT (Sec. 5(3) bars holding other office during tenure).",
+    "reappointment_short": "Reappointment allowed (2026 Act); 2-yr bar on NGT-party jobs (Govt exempt)",
+    "resignation_to": "Central Government (in writing)",
+    "removal_procedure": "Under NGT Act Sec. 10(1)(a)–(e), Central Govt may remove Chairperson or Members on 5 statutory grounds: (a) adjudged insolvent, (b) conviction involving moral turpitude, (c) physical/mental incapacity, (d) prejudicial financial/other interest, or (e) abuse of position prejudicial to public interest. Under Sec. 10(2)–(4), Chair/Judicial Member removal requires an inquiry by a Supreme Court Judge & consultation with CJI (Expert Member after hearing); under Tribunals Reforms Act, 2026 (substituted Sec. 10A), the National Tribunals Commission (NTC) oversees complaint screening & disciplinary inquiries.",
+    "removal_short": "Sec. 10(1)(a)–(e) grounds; SC Judge inquiry + CJI / NTC oversight (2026 Act)",
+    "funding_and_salary": "Charged through MoEFCC budgetary grants; salaries/allowances governed under Tribunals Reforms Act, 2026 (cannot be varied to disadvantage after appointment). Environmental Relief Fund (Sec. 24 / Public Liability Insurance Act) receives compensation awards."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Schedule I Jurisdiction (6 Active + 1 Repealed Act)", "text": "Covers civil disputes & appeals ONLY under 7 Schedule-I enactments: (1) Water Act 1974, (2) Water Cess Act 1977 (REPEALED by Sec. 18, Taxation Laws (Amendment) Act, 2017; survives only for legacy pre-repeal matters), (3) Forest (Conservation) Act 1980, (4) Air Act 1981, (5) Environment (Protection) Act 1986, (6) Public Liability Insurance Act 1991, and (7) Biological Diversity Act 2002."},
+      {"label": "3 Statutory Guiding Principles (Sec. 20)", "text": "Must apply: (i) Principle of Sustainable Development, (ii) Precautionary Principle, and (iii) Polluter Pays Principle."},
+      {"label": "Statutory Limitation & Filing Windows", "text": "Sec. 14 (Original civil dispute): 6 months (+60 days grace); Sec. 15 (Compensation & restitution): 5 years (+60 days grace); Sec. 16 (Appellate against EC/SPCB/Forest orders): 30 days (+60 days grace). New 60-day appeals against Adjudicating Officers' penalty orders under Jan Vishwas Act, 2023 (Air/EPA/PLI), Biological Diversity (Amendment) Act, 2023 (Sec. 55A(4)), and Water (Amendment) Act, 2024 (Sec. 45C, requiring 10% penalty pre-deposit). Disposal target: 6 months (Sec. 18(3))."},
+      {"label": "Natural Justice Flexibility (Sec. 19)", "text": "Not bound by strict procedural rules of Code of Civil Procedure (CPC) 1908 or Indian Evidence Act / Bharatiya Sakshya Adhiniyam—guided by Principles of Natural Justice."}
+    ],
+    "power_nature": "Quasi-Judicial Binding Decree & Compensation Powers (orders executable as Civil Court decrees; under Sec. 26(1), individual non-compliance carries imprisonment up to 3 years, OR fine up to ₹10 crore, or both, plus ₹25,000/day continuing fine; company proviso imposes fine up to ₹25 crore plus ₹1 lakh/day continuing fine).",
+    "special_powers": "Suo motu jurisdiction UPHELD by SC (Ankita Sinha 2021); possesses Civil Court powers for summoning, discovery & commissions; can award compensation, environmental restitution & impose heavy environmental damages.",
+    "jurisdiction_limits_and_exclusions": "EXPLICITLY EXCLUDED FROM SCHEDULE I: (1) Wildlife (Protection) Act, 1972; (2) Indian Forest Act, 1927; (3) Forest Rights Act (FRA), 2006. Only civil cases involving 'substantial question relating to environment'—NO criminal trials.",
+    "reporting_chain": "Decisions binding on parties/authorities; administrative parent ministry is MoEFCC, while centralized selection, performance review & complaint inquiry oversight sit with the independent National Tribunals Commission (NTC) under the Tribunals Reforms Act, 2026.",
+    "appellate_pathway": "Direct appeal to Supreme Court of India within 90 days (Sec. 22). High Courts retain Art. 226/227 constitutional writ review (Madhya Pradesh HC Advocates Bar Assoc. v. UoI 2022)."
+  },
+  "genesis": {
+    "founding_committee": "186th Report of the Law Commission of India (Sept 2003); Supreme Court directives in M.C. Mehta v. UoI (1986) & A.P. Pollution Control Board v. Prof. M.V. Nayudu (1999, 2001).",
+    "landmark_cases": [
+      {"label": "Municipal Corp. of Greater Mumbai v. Ankita Sinha (2021)", "text": "SC held NGT holds suo motu powers to initiate environmental proceedings even without a formal petitioner."},
+      {"label": "MP High Court Advocates Bar Assoc. v. UoI (2022)", "text": "SC confirmed Sec. 22 direct appeal to SC does NOT oust High Courts' Art. 226/227 writ jurisdiction (Basic Structure)."},
+      {"label": "Madras Bar Association v. UoI (Nov 2025) & 2026 Act", "text": "SC (2025 INSC 1330) struck down the 2021 Act's 50-yr minimum age, 4-yr term & 2-name SCSC panels and directed creating an NTC; Parliament operationalized this via the Tribunals Reforms Act, 2026 (Act No. 17 of 2026, Aug 2026), establishing the NTC, restoring 5-yr terms (70/67 caps), permitting reappointment & mandating 1-name + waitlist panels."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Excluded Forest & Wildlife Acts Trap (Classic!)", "text": "NGT covers Forest (Conservation) Act 1980, NOT Indian Forest Act 1927, NOT Wildlife (Protection) Act 1972, and NOT Forest Rights Act 2006! Also note Water Cess Act 1977 in Schedule I was REPEALED in 2017 (6 active Acts remain)."},
+      {"label": "Post-Retirement & Ph.D. Eligibility Trap", "text": "Sec. 5(4) 2-yr bar only bars employment with parties to NGT proceedings—Central/State Govts, statutory bodies & Govt companies are EXPRESSLY EXEMPT! Also, M.Sc. Expert Members MUST hold a Ph.D. (Sec. 5(2)(a))."},
+      {"label": "CPC & Evidence Exemption Trap", "text": "NGT has Civil Court powers (summoning, decree execution), yet is NOT bound by CPC 1908 procedure or Evidence rules—it follows Natural Justice."},
+      {"label": "High Court Appeal Trap", "text": "Statutory appeals under Sec. 22 go DIRECTLY to the Supreme Court (within 90 days), bypassing High Courts—yet HCs retain constitutional Art. 226 writ jurisdiction."},
+      {"label": "Four Statutory Limitation Timers", "text": "6 months (Sec. 14 dispute +60d) vs 5 years (Sec. 15 compensation +60d) vs 30 days (Sec. 16 appeal +60d) vs 60 days (Adjudicating Officer penalty appeals under Jan Vishwas 2023, BD Amend 2023 & Water Amend 2024 with 10% pre-deposit)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NGT", "CPCB", "NBWL"],
+      "rows": [
+        ["Nature", "Quasi-judicial Tribunal (NGT Act 2010)", "Statutory Pollution Regulator (Water Act 1974)", "Statutory Wildlife Advisory Apex (WPA 1972)"],
+        ["Chair", "Sitting or retired SC Judge / HC Chief Justice", "Central Govt-appointed Chairman (Env/Admin)", "Prime Minister (ex-officio Chair)"],
+        ["Covers WPA 1972?", "NO (explicitly excluded from Schedule I)", "NO (covers Water/Air/EPA standards)", "YES (apex wildlife/protected-area clearances)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (No State Green Tribunals; NGT covers entire country through 1 Principal + 4 Zonal Benches).",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NGT Act 2010; Tribunals Reforms Act 2026; EPA 1986; Water Act 1974 (2024 Amend); Air Act 1981; Forest Conservation Act 1980; Biological Diversity Act 2002 (2023 Amend); Jan Vishwas Act 2023; CPCB (#95); NBWL (#89); WCCB (#92)."
+  }
+}

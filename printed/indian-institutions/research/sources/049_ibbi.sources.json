@@ -1,0 +1,90 @@
+{
+  "id": "ibbi",
+  "order": 49,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4a",
+  "verified_by": "verifier-4a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Insolvency and Bankruptcy Code, 2016 (Act 31 of 2016, Part IV Secs. 188–195; Board est. 1 Oct 2016); IBC (Amendment) Act, 2021 (Pre-pack); Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026, assented 6 Apr 2026, majority provisions w.e.f. 26 May 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://ibbi.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Act 6 of 2026 introduced CIIRP (Chapter IV-A Secs. 58A–58K), enabling frameworks for group/cross-border insolvency (awaiting separate commencement notifications), Sec. 3(31) statutory-dues clarification, and Sec. 220(7)–(8) NCLAT appeal against IBBI DC orders."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Corporate Affairs — IBC 2016); IBC 2016 Sec. 188(4) (Head Office National Capital Region — New Delhi).",
+      "sources": [
+        "https://www.mca.gov.in/",
+        "https://ibbi.gov.in/",
+        "https://cabsec.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "MCA (NOT Ministry of Finance) is nodal ministry; HQ in New Delhi (NCR)."
+    },
+    "composition_and_eligibility": {
+      "citation": "IBC 2016 Sec. 189(1)(a)–(d) & Sec. 189(2).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://ibbi.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "10-member Board: 1 Chair + 3 ex-officio CG officers (≥Joint Secretary from Finance, Corporate Affairs, Law) + 1 ex-officio RBI officer + 5 CG nominated members (≥3 whole-time)."
+    },
+    "selection_and_appointment": {
+      "citation": "IBC 2016 Sec. 189(3); IBBI (Salary, Allowances and other Terms and Conditions of Service of Chairperson and Members) Rules, 2016.",
+      "sources": [
+        "https://ibbi.gov.in/",
+        "https://www.mca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Search-cum-Selection Committee headed by Cabinet Secretary recommends Chair and nominated members for ACC approval."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "IBC 2016 Sec. 189(4); IBBI (Salary, Allowances and other Terms and Conditions of Service of Chairperson and Members) Rules, 2016, Rule 3(3).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://indiankanoon.org/",
+        "https://ibbi.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "5-yr term or age 65 (both Chair & WTMs), eligible for reappointment; Rule 3(3) imposes 1-yr post-retirement govt-sanction bar; clarified IBC Sec. 189 & IBBI Rules 2016 do not specify a fixed statutory resignation notice period for Board members."
+    },
+    "removal_and_salary": {
+      "citation": "IBC 2016 Sec. 190(a)–(d) & proviso, Sec. 222 (Fund of the Board), Sec. 223, Sec. 225 & Sec. 226.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://ibbi.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 190 removal grounds (undischarged bankrupt, incapacity, moral turpitude conviction, abuse of position) with mandatory hearing."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "IBC 2016 Secs. 196, 217–220, Sec. 220(7)–(8) (inserted by Act 6 of 2026), Sec. 227 & Sec. 229; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://ibbi.gov.in/",
+        "https://nclat.nic.in/",
+        "https://prsindia.org/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "IBBI DC orders appealable to NCLAT within 30 days (+15 days condonable) under Sec. 220(7)–(8); IBBI regulates service providers while NCLT/DRT adjudicate insolvency cases."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Bankruptcy Law Reforms Committee (BLRC, T.K. Viswanathan, Nov 2015); Swiss Ribbons Pvt. Ltd. v. UoI (2019); CoC of Essar Steel v. Satish Kumar Gupta (2019); Navneet Gupta v. IBBI (NCLAT 2026).",
+      "sources": [
+        "https://ibbi.gov.in/",
+        "https://nclat.nic.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Navneet Gupta v. IBBI (NCLAT 2026) confirmed complainants qualify as 'persons aggrieved' under Sec. 220(7)."
+    }
+  },
+  "unresolved_flags": []
+}

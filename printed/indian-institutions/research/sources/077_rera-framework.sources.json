@@ -1,0 +1,85 @@
+{
+  "id": "rera-framework",
+  "order": 77,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5b",
+  "verified_by": "verifier-5b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Real Estate (Regulation and Development) Act, 2016 (Act No. 16 of 2016, assented 25 Mar 2016; enforced 1 May 2016 / 1 May 2017); Tribunals Reforms Act, 2026 (Act 17 of 2026, First Schedule)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://mohua.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed no Central RERA statutory amendment through 2026 and verified Tribunals Reforms Act, 2026 (Act 17 of 2026) First Schedule does NOT include State REATs—so REATs remain State-governed under Secs. 43–50."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Housing and Urban Affairs (MoHUA — chairs Central Advisory Council under Sec. 41); State/UT RERAs & REATs in State/UT capitals",
+      "sources": [
+        "https://mohua.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoHUA chairs CAC and State/UT Govts establish State RERAs/REATs."
+    },
+    "composition_and_eligibility": {
+      "citation": "RERA, 2016 Secs. 21, 22, 41(2)–(4), 45, 46",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://mohua.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified CAC composition (Union HUA Minister + Central Ministries + NITI/NHB/HUDCO + 5 States + 5 RERAs + <=10 stakeholders), State RERA (Chair + >=2 whole-time members; 20/15 yrs exp), and REAT (HC Judge Chair + Judicial + Tech/Admin members)."
+    },
+    "selection_and_appointment": {
+      "citation": "RERA, 2016 Secs. 22 & 46(3)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://mohua.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Selection Committee for both RERA & REAT: Chief Justice of HC (or nominee) + Housing Secretary + Law Secretary."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "RERA, 2016 Secs. 23(1), 27, 47(1), 50",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://mohua.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected two errors in draft's Sec. 27/50 summary: (1) Secs. 27 & 50 impose a permanent (not 2-year) post-cessation bar on associated private real-estate employment/representation/non-public info use; (2) the proviso EXPLICITLY EXEMPTS employment under Central/State Govt, local authority, statutory authority/corporation, or non-promoter Govt Company (draft had inverted this as a bar)."
+    },
+    "removal_and_salary": {
+      "citation": "RERA, 2016 Secs. 24(2), 26(1)–(2), 48(2), 49(1)–(2), 75, 77–78",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://mohua.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 3-month resignation notice, mandatory inquiry by High Court Judge for incapacity/conflict/abuse removal (Secs. 26(2), 49(2)), CAG audit (Sec. 77), and Legislature laying (Sec. 78)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "RERA, 2016 Secs. 3(2), 4(2)(l)(D), 14(3), 35, 40, 43(5), 58, 59–64, 79",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://mohua.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified >500 sq m OR >8 apartments threshold, 70% escrow account, 5-yr defect liability (30-day rectification), REAT appeal (60 days + 30%–100% promoter pre-deposit), and High Court appeal (60 days on substantial question of law, Sec. 58)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Newtech Promoters v. State of UP (2021); Pioneer Urban v. UoI (2019); Tejas J. Shah & Amisha T. Shah v. Mantri Technology Constellations Pvt. Ltd. (SC, 27 July 2026)",
+      "sources": [
+        "https://sci.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified exact SC judgment date and holding in Tejas J. Shah v. Mantri Technology Constellations (27 July 2026) limiting IBC Sec. 14 moratorium strictly to the Corporate Debtor."
+    }
+  },
+  "unresolved_flags": []
+}

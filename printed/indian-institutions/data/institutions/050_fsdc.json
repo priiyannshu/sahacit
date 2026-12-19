@@ -1,0 +1,99 @@
+{
+  "id": "fsdc",
+  "order": 50,
+  "part": 3,
+  "name": "Financial Stability and Development Council",
+  "acronym": "FSDC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Cabinet / Ministry of Finance Executive Resolution dated 30 December 2010 (non-statutory, non-constitutional apex inter-regulatory forum; replaced the High-Level Coordination Committee on Financial Markets — HLCCFM).",
+    "key_amendments": "Reconstituted in May 2018 via MoF notification (adding Minister of State for DEA, Revenue Secretary, MCA Secretary, MeitY Secretary & IBBI Chairperson); expanded in August 2020 to include the Chairperson of IFSCA as a member.",
+    "nodal_ministry": "Ministry of Finance (Department of Economic Affairs — DEA)",
+    "established_year": "2010 (30 December)",
+    "headquarters": "New Delhi (Secretariat housed in Department of Economic Affairs, Ministry of Finance; no separate statutory office)",
+    "essential_summary": "Non-statutory apex inter-regulatory council chaired by the Union Finance Minister to oversee macro-financial stability, regulatory coordination, financial inclusion, and systemic risk monitoring."
+  },
+  "composition": {
+    "chairperson": "Union Minister of Finance (ex-officio Chairperson of the full Council). Crucially, the **FSDC Sub-Committee** is chaired by the **Governor of the RBI**.",
+    "members": "Ex-officio Full Council Members: Union Finance Minister (Chair); MoS (Finance/DEA); RBI Governor; Finance/DEA Secretary; DFS Secretary; Revenue Secretary; MCA Secretary; MeitY Secretary; Chief Economic Adviser (CEA); Chairpersons of SEBI, IRDAI, PFRDA, IBBI & IFSCA (added Aug 2020). FSDC Secretary (Senior/Special Adviser, DEA) serves as Member-Secretary; DG CERT-In & domain officials participate as invitees.",
+    "eligibility_rules": "Strictly ex-officio membership tied to the statutory or executive office held; no separate statutory qualifications or individual nominations.",
+    "internal_wings": "FSDC Sub-Committee (chaired by RBI Governor; includes regulator heads, RBI Deputy Governors & Finance/MCA officials—meets more frequently for systemic risk & conglomerate oversight); Inter-Regulatory Technical Group (IRTG) and Technical Groups on Financial Inclusion & Literacy and Cyber Resilience."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (ex-officio designation by Cabinet/MoF Executive Resolution)",
+    "selection_committee": "None (ex-officio council constituted by executive notification; no Search-cum-Selection Committee).",
+    "selection_short": "None (Ex-officio by MoF Resolution)",
+    "tenure": "Coterminous with the underlying statutory or governmental office held (no fixed Council term).",
+    "age_limit": "None (governed by the rules of each member's underlying office).",
+    "reappointment_and_post_retirement": "Not applicable (strictly ex-officio forum; no separate Council reappointment or post-retirement rules).",
+    "reappointment_short": "N/A (Ex-officio; coterminous with parent post)",
+    "resignation_to": "Not applicable (membership ceases automatically upon vacating the underlying post).",
+    "removal_procedure": "Not applicable (ex-officio; Council membership and mandate are modified by Central Govt executive resolution).",
+    "removal_short": "N/A (Ex-officio; MoF Executive Resolution)",
+    "funding_and_salary": "No separate fund or salaries; serviced administratively by the Department of Economic Affairs (Ministry of Finance) from regular departmental budgets."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Macro-Prudential & Conglomerate Supervision",
+        "text": "Monitors systemic financial stability, global spillovers, and large financial conglomerates without infringing the statutory autonomy of sectoral regulators."
+      },
+      {
+        "label": "Inter-Regulatory Coordination & Digital Resilience",
+        "text": "Resolves jurisdictional overlaps across RBI, SEBI, IRDAI, PFRDA, IBBI & IFSCA; coordinates Financial Sector Cyber Security Strategy (with CERT-In/MeitY), seamless KYC, and unclaimed-asset reduction drives."
+      },
+      {
+        "label": "Financial Development, Inclusion & Literacy",
+        "text": "Coordinates national financial inclusion and literacy strategies and manages India's policy interface with international bodies like the Financial Stability Board (FSB)."
+      }
+    ],
+    "power_nature": "Non-Statutory Advisory & Coordinating Executive Forum (operates by consensus; decisions are implemented by respective regulators under their own statutes).",
+    "special_powers": "None (possesses NO statutory adjudicatory, licensing, penal, or Civil Court powers).",
+    "jurisdiction_limits_and_exclusions": "Cannot override or issue binding statutory directions under RBI Act, SEBI Act, IRDA Act, PFRDA Act, IBC, or IFSCA Act; does not regulate individual firms or adjudicate disputes.",
+    "reporting_chain": "Deliberations feed into Union Ministry of Finance and Cabinet policy coordination; no statutory mandate to lay annual reports before Parliament.",
+    "appellate_pathway": "None (non-statutory consultative council; issues no appealable quasi-judicial orders)."
+  },
+  "genesis": {
+    "founding_committee": "Raghuram Rajan Committee on Financial Sector Reforms (2008) proposed a dedicated apex forum for macro-financial stability post-2008 Global Financial Crisis, replacing HLCCFM in Dec 2010.",
+    "landmark_cases": [
+      {
+        "label": "Non-Statutory Autonomy Balance (2010 Resolution)",
+        "text": "Structured deliberately as an executive coordinating body rather than a statutory super-regulator so that RBI's monetary/banking independence and SEBI/IRDAI/PFRDA/IBBI/IFSCA mandates remain intact."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Executive vs Statutory Trap (Classic UPSC PYQ!)",
+        "text": "FSDC is **NEITHER Constitutional NOR Statutory**—it was created by a 30 December 2010 **Cabinet/MoF Executive Resolution**!"
+      },
+      {
+        "label": "Chair Swap Trap (Council vs Sub-Committee)",
+        "text": "**Union Finance Minister** chairs the FSDC, whereas the **RBI Governor** chairs the **FSDC Sub-Committee**!"
+      },
+      {
+        "label": "Super-Regulator Autonomy Trap",
+        "text": "FSDC does **NOT** supersede or override the statutory powers of RBI, SEBI, IRDAI, PFRDA, IBBI, or IFSCA—it operates strictly as an inter-regulatory coordinating body."
+      },
+      {
+        "label": "Expanded Membership Trap",
+        "text": "Expanded in 2018 (MoS DEA, Revenue Secy, MCA Secy, MeitY Secy, IBBI Chair) and Aug 2020 (IFSCA Chair)—NITI Aayog CEO and CAG are NOT regular members."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "FSDC", "FSDC Sub-Committee", "FSIB (#64)"],
+      "rows": [
+        ["Legal Status", "Executive Body (Dec 2010 Resolution)", "Executive Sub-Organ of FSDC", "Executive Body (2022 Resolution; replaced BBB)"],
+        ["Chairperson", "Union Finance Minister", "Governor of the RBI", "Central Govt-appointed Chairperson"],
+        ["Core Mandate", "Macro-financial stability & inter-regulatory policy", "Operational systemic-risk & conglomerate review", "Selects WTDs/heads of PSBs, PSIs & FIs"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State-Level Coordination Committees (SLCCs) chaired by RBI Regional Directors monitor unauthorized deposit-taking across States.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "MoF Resolution 2010; RBI (#44); SEBI (#45); IRDAI (#46); PFRDA (#47); IFSCA (#48); IBBI (#49); FSIB (#64); CERT-In (#118)."
+  }
+}

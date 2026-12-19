@@ -1,0 +1,87 @@
+{
+  "id": "cci",
+  "order": 66,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5a",
+  "verified_by": "verifier-5a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Competition Act, 2002 (Act 12 of 2003); Competition (Amendment) Act, 2007; Finance Act, 2017; Competition (Amendment) Act, 2023 (Act 9 of 2023, assented 11 Apr 2023; phased w.e.f. 18 May 2023, 6 Mar 2024 & 10 Sept 2024); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cci.gov.in/",
+        "https://prsindia.org/billtrack/the-competition-amendment-bill-2022",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Act 9 of 2023 assent (11 Apr 2023), added exact 6 Mar 2024 commencement date for Settlement (Sec. 48A) & Commitment (Sec. 48B) alongside 18 May 2023 and 10 Sept 2024 merger-control rollout, global turnover penalty, and Act 17 of 2026 Item 13 First Schedule governance of NCLAT."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Corporate Affairs); Competition Act, 2002 Sec. 7(2)–(3) (Head office Delhi; Regional Offices Mumbai, Chennai, Kolkata).",
+      "sources": [
+        "https://www.cci.gov.in/",
+        "https://www.mca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "MCA is nodal; 3 Regional Offices."
+    },
+    "composition_and_eligibility": {
+      "citation": "Competition Act, 2002 Sec. 8(1)–(2) & Sec. 16(1) (as amended by Competition (Amendment) Act, 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "1 Chairperson + 2 to 6 whole-time Members; 15 yrs experience / HC Judge eligibility; 'technology' added to Sec. 8(2) & Sec. 9(1)(d) in 2023; DG appointed by CCI with prior CG approval under amended Sec. 16(1)."
+    },
+    "selection_and_appointment": {
+      "citation": "Competition Act, 2002 Sec. 9(1)(a)–(d) (as amended in 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Statutory Selection Committee chaired by CJI or nominee + MCA Secretary + Law Secretary + 2 experts."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Competition Act, 2002 Sec. 10(1) & Sec. 12 (as amended by Act 9 of 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "5-year term, 65-year age ceiling, eligible for reappointment; 2-year post-retirement bar on CCI-party/counsel roles under amended Sec. 12 with Government/statutory/local authority/Govt-company exemption."
+    },
+    "removal_and_salary": {
+      "citation": "Competition Act, 2002 Sec. 11(1)–(3), Sec. 47 & Sec. 51.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cci.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Sec. 11(2) count and clause structure from '5 grounds' to the exact 6 statutory clauses (a)–(f), separating clause (f) physical/mental incapacity from clause (e); SC inquiry under Sec. 11(3) applies to clauses (d) and (e)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Competition Act, 2002 Secs. 3, 4, 5, 6, 19, 27, 28, 31, 32, 36, 41, 46, 48A, 48B, 49, 53A, 53B (25% pre-deposit), 53T & 54; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.cci.gov.in/",
+        "https://prsindia.org/billtrack/the-competition-amendment-bill-2022"
+      ],
+      "status": "VERIFIED",
+      "notes": "60-day appeal to NCLAT (Sec. 53B) with mandatory 25% pre-deposit under 2023 Amendment, then 60-day appeal to SC (Sec. 53T)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Raghavan Committee Report (2000); CCI v. SAIL (2010); Excel Crop Care Ltd. v. CCI (2017); CCI v. Bharti Airtel Ltd. (2018).",
+      "sources": [
+        "https://www.cci.gov.in/",
+        "https://main.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified SC holdings in SAIL (Sec. 26(1) non-appealable), Excel Crop Care (overridden by 2023 global turnover amendment), and Bharti Airtel (TRAI primary jurisdiction on telecom facts)."
+    }
+  },
+  "unresolved_flags": []
+}

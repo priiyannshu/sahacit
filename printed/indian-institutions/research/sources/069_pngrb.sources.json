@@ -1,0 +1,86 @@
+{
+  "id": "pngrb",
+  "order": 69,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5a",
+  "verified_by": "verifier-5a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Petroleum and Natural Gas Regulatory Board Act, 2006 (Act 19 of 2006, assented 31 Mar 2006, Board est. 1 Oct 2007); Jan Vishwas (Amendment of Provisions) Act, 2026 (Act 8 of 2026, Serial No. 61, w.e.f. 2 June 2026 via S.O. 2796(E)); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026) governing APTEL.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://pngrb.gov.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Act 19 of 2006 and APTEL governance under Act 17 of 2026; added Jan Vishwas Act, 2026 (Act 8 of 2026, w.e.f. 2 June 2026 via S.O. 2796(E)) omitting Sec. 44."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Allocation of Business Rules, 1961 (Ministry of Petroleum and Natural Gas); PNGRB Act, 2006 Sec. 3(4) (Head Office New Delhi).",
+      "sources": [
+        "https://pngrb.gov.in/",
+        "https://mopng.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "MoPNG is nodal; HQ in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "PNGRB Act, 2006 Sec. 3(3)(a)–(c) & Sec. 4(1).",
+      "sources": [
+        "https://pngrb.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "1 Chair + 1 Member (Legal) + 3 other full-time Members; HC Judge / ILS / legal experience criteria for Member (Legal)."
+    },
+    "selection_and_appointment": {
+      "citation": "PNGRB Act, 2006 Sec. 4(2)(i)–(v).",
+      "sources": [
+        "https://pngrb.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "5-member Search Committee chaired by Member, Planning Commission (functionally NITI Aayog post-2015) + Secretaries of MoPNG, DEA, Commerce & Legal Affairs."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "PNGRB Act, 2006 Sec. 5(2) & proviso/Explanation (tenure, age, no reappointment), Sec. 5(5) (resignation) & Sec. 5(6) (post-retirement bars).",
+      "sources": [
+        "https://pngrb.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Fixed wrong subsection citations: 5-yr / 65-yr cap and no-reappointment proviso (with Member→Chair Explanation) sit in Sec. 5(2) (not Sec. 5(1), which is conflict-of-interest check); resignation sits in Sec. 5(5) and post-retirement govt-job/2-yr commercial-employment bars sit in Sec. 5(6) (not Sec. 5(5)/Sec. 6)."
+    },
+    "removal_and_salary": {
+      "citation": "PNGRB Act, 2006 Sec. 5(4), Sec. 7 & proviso, Sec. 39.",
+      "sources": [
+        "https://pngrb.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Fixed salary/conditions citation to Sec. 5(4); verified Sec. 7 removal grounds (a)–(e) and inquiry proviso for (d)/(e)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "PNGRB Act, 2006 Secs. 11, 13, 16, 22, 24, 25(2), 28, 30, 33, 37, 41 & 42; Tribunals Reforms Act, 2026.",
+      "sources": [
+        "https://pngrb.gov.in/",
+        "https://aptel.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Upstream E&P excluded (DGH); Sec. 30 designates APTEL (30-day appeal under Sec. 33) → SC within 90 days (Sec. 37)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "APM Dismantling Reforms; PNGRB v. Indraprastha Gas Ltd. (2015).",
+      "sources": [
+        "https://main.sci.gov.in/",
+        "https://pngrb.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 2015 SC holding barring PNGRB from fixing retail MRP / CGD network tariff."
+    }
+  },
+  "unresolved_flags": []
+}

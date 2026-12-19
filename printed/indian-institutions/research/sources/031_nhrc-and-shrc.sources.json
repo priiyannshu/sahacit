@@ -1,0 +1,90 @@
+{
+  "id": "nhrc-and-shrc",
+  "order": 31,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2b",
+  "verified_by": "verifier-2b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Protection of Human Rights Act, 1993 (Act 10 of 1994, Sec. 3–30, 36); PHR (Amendment) Act, 2006 (Act 43 of 2006); PHR (Amendment) Act, 2019 (Act 19 of 2019).",
+      "sources": [
+        "https://nhrc.nic.in/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 1993 Act and 2019 Amendment Act 19 of 2019 modifications; corrected item (5) in key_amendments to reflect PHRA Sec. 21(7)–(8) accurately (Central Govt may confer UT HR functions on any SHRC, except Delhi handled directly by NHRC—previously misstated as empowering NHRC)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Ministry of Home Affairs); Established 12 Oct 1993; HQ: Manav Adhikar Bhawan, GPO Complex, INA, New Delhi.",
+      "sources": [
+        "https://nhrc.nic.in/",
+        "https://www.mha.gov.in/",
+        "https://cabsec.gov.in/rules-of-business/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MHA nodal ministry and Manav Adhikar Bhawan HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "PHRA 1993 Sec. 3(2)–(3) (as amended 2019) & Sec. 21 (SHRC).",
+      "sources": [
+        "https://nhrc.nic.in/",
+        "https://prsindia.org/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 5 full-time members (incl. 3 human rights experts with at least 1 woman) + 7 deemed ex-officio members solely for Sec. 12(b)–(j) functions."
+    },
+    "selection_and_appointment": {
+      "citation": "PHRA 1993 Sec. 4(1) (NHRC 6-member Selection Committee) & Sec. 22(1) (SHRC Selection Committee + CJI consultation proviso for sitting judges).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nhrc.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed PM-led 6-member panel (note: RS Deputy Chairman, NOT RS Chairman/VP) and CM-led SHRC panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "PHRA 1993 Sec. 6(1)–(3) & Sec. 24(1)–(3) (as amended by Act 19 of 2019).",
+      "sources": [
+        "https://nhrc.nic.in/",
+        "https://prsindia.org/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 3-year term, 70-year cap, eligibility for reappointment (2019), and continuing absolute bar on further Union/State government employment under Sec. 6(3)/24(3)."
+    },
+    "removal_and_salary": {
+      "citation": "PHRA 1993 Sec. 5 (NHRC) & Sec. 23 (SHRC — removal by President after SC inquiry); Sec. 8 & 26 (Salaries).",
+      "sources": [
+        "https://nhrc.nic.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed SHRC members are appointed by and resign to Governor, yet can be removed ONLY by the President after Supreme Court inquiry."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "PHRA 1993 Sec. 12, 13, 14, 18, 19 (Armed Forces), 20, 28, 30 (Human Rights Courts), 36(1)–(2) (1-yr limitation & parallel bar).",
+      "sources": [
+        "https://nhrc.nic.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1-year limitation bar (Sec. 36(2)), Sec. 19 Armed Forces procedure (report from Central Govt + 3-month ATR), and recommendatory nature."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "UN Paris Principles (1993); NHRC v. State of Arunachal Pradesh (1996); Paramjit Kaur v. State of Punjab (1999); EEVFAM v. UoI (2016–2017).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/",
+        "https://nhrc.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Paris Principles origin and SC jurisprudence on Sec. 36(2) exception on SC referral and Armed Forces inquiry constraints."
+    }
+  },
+  "unresolved_flags": []
+}

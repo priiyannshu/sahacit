@@ -1,0 +1,87 @@
+{
+  "id": "icar-and-icmr",
+  "order": 117,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6b",
+  "verified_by": "verifier-6b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Both registered Societies under Societies Registration Act, 1860: ICAR (16 July 1929 as Imperial CAR -> renamed Indian CAR; DARE created 15 Dec 1973); ICMR (1911 as IRFA -> redesignated ICMR 1949; DHR created 2007).",
+      "sources": [
+        "https://icar.org.in/",
+        "https://dare.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://dhr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified twin Society status and DARE (1973) / DHR (2007) parent departments."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "ICAR: DARE, Min. of Agriculture & Farmers Welfare (Krishi Bhavan, New Delhi); ICMR: DHR, Min. of Health & Family Welfare (V. Ramalingaswami Bhawan, Ansari Nagar, New Delhi).",
+      "sources": [
+        "https://icar.org.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified ministries and New Delhi headquarters."
+    },
+    "composition_and_eligibility": {
+      "citation": "ICAR: Union Agriculture Minister (President of ICAR Society, Rule 4); DG ICAR = Secy DARE (Chair of Governing Body, Rule 35); 113 institutes + 731 KVKs. | ICMR: Union Health Minister (President of Governing Council); MoS Health/DHR (1st VP); DG ICMR = Secy DHR (2nd VP of Governing Council & Chairperson of Executive Council); Senior DDG (Admin) = Member-Secretary of Executive Council (Rule 26); Scientific Advisory Board; 27+ permanent institutes/centres.",
+      "sources": [
+        "https://icar.org.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected ICMR governance: apex organ is Governing Council (with DG ICMR as 2nd VP) alongside Executive Council (chaired by DG ICMR, with Senior DDG [Admin] as Member-Secretary per Rule 26)."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government / ACC executive appointment on recommendation of Search-cum-Selection Committees under Agriculture / Health Ministries.",
+      "sources": [
+        "https://icar.org.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive ACC appointments."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Fixed ACC contractual/deputation tenure (typically 3 years or up to superannuation/extension); scientific superannuation 60–62 yrs extendable by ACC.",
+      "sources": [
+        "https://icar.org.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive tenure norms verified."
+    },
+    "removal_and_salary": {
+      "citation": "Executive order of Central Government / ACC; Parliamentary grants-in-aid via DARE and DHR Demands for Grants (CFI, votable); audited by CAG.",
+      "sources": [
+        "https://icar.org.in/",
+        "https://dhr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Votable grants-in-aid verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "ICAR: agri/livestock/fisheries R&D, SAUs accreditation, KVK extension (excludes MSP fixation by CACP & GM release by GEAC). ICMR: biomedical/disease R&D, National Ethics Guidelines (excludes drug licensing by CDSCO & medical college regulation by NMC). Staff disputes to CAT (#123); Art. 226/32 Writs.",
+      "sources": [
+        "https://icar.org.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified regulatory exclusions."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "ICAR: Royal Commission on Agriculture (1928) -> 1929 Society -> Gajendragadkar Committee (1972) -> DARE (1973); P.K. Ramachandra Iyer v. UoI (1984 SC, ICAR is Art. 12 'State'). ICMR: 1911 IRFA -> 1949 ICMR -> 2007 DHR.",
+      "sources": [
+        "https://icar.org.in/",
+        "https://www.icmr.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified P.K. Ramachandra Iyer (1984) and founding committees."
+    }
+  },
+  "unresolved_flags": []
+}

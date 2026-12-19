@@ -1,0 +1,89 @@
+{
+  "id": "geac",
+  "order": 97,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3b",
+  "verified_by": "verifier-3b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Environment (Protection) Act, 1986 (Secs. 6, 8, 25); Rules for the Manufacture, Use, Import, Export and Storage of Hazardous Micro-organisms / Genetically Engineered Organisms or Cells, 1989 (G.S.R. 1037(E), 5 Dec 1989, Rule 4(4)); renamed via G.S.R. 613(E) (issued 16 July 2010, w.e.f. 22 July 2010); Jan Vishwas Act, 2023 (EPA Sec. 15/15C civil penalties ₹10,000–₹15 lakh).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://geacindia.gov.in/",
+        "https://moef.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 1989 Rules basis; refined G.S.R. 613(E) issue/effective dates (16 July / 22 July 2010) and added exact Jan Vishwas 2023 EPA Sec. 15 penalty range (₹10,000 to ₹15 lakh + ₹10,000/day)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (MoEFCC); Indira Paryavaran Bhawan, New Delhi.",
+      "sources": [
+        "https://geacindia.gov.in/",
+        "https://moef.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoEFCC nodal ministry (distinct from DBT under Ministry of S&T, which houses RCGM)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Rules 1989, Rule 4(4) (Chair: Addl/Special Secretary, MoEFCC; Co-Chair: DBT nominee; 24 members from ICAR, ICMR, CSIR, DGHS, CPCB, Central ministries & domain experts).",
+      "sources": [
+        "https://geacindia.gov.in/",
+        "https://dbtindia.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed Rule 4(4) Chair/Co-Chair split, 24-member structure, and 6-tier 1989 Rules authority architecture (RDAC, IBSC, RCGM, GEAC, SBCC, DLC)."
+    },
+    "selection_and_appointment": {
+      "citation": "Rules 1989, Rule 4(4) (nomination/reconstitution by MoEFCC).",
+      "sources": [
+        "https://geacindia.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed executive ministry nomination without independent Selection Panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Periodic MoEFCC reconstitution notifications (3-year expert terms; ex-officio members serve by office held).",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://geacindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 3-year reconstitution practice for non-official experts."
+    },
+    "removal_and_salary": {
+      "citation": "Central Govt (MoEFCC) reconstitution/removal power; serviced through MoEFCC budget; SC (2024) directed strict expert credential verification.",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoEFCC budgetary servicing and 2024 SC expert-vetting mandate."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Rules 1989, Rule 4(4) & Rule 19 (30-day appeal against GEAC/SBCC orders to MoEFCC-appointed Appellate Authority); NGT Act, 2010 Sec. 16(g) (EPA Sec. 5 appeals); FSS Act, 2006 Sec. 22–23 (GM food labeling under FSSAI).",
+      "sources": [
+        "https://geacindia.gov.in/",
+        "https://indiankanoon.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Rule 19 30-day MoEFCC Appellate Authority alongside NGT EPA Sec. 5 jurisdiction and FSSAI GM food split."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Aruna Rodrigues v. UoI (W.P.(C) 260/2005); Gene Campaign & Anr. v. UoI & Ors. (W.P.(C) 115/2004, 23 July 2024 SC split verdict: Justice B.V. Nagarathna vs Justice Sanjay Karol on DMH-11 GM Mustard + unanimous directions for National Policy on GM Crops).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 23 July 2024 split verdict, larger-bench referral, and unanimous National Policy & FSS Act Sec. 23 directions."
+    }
+  },
+  "unresolved_flags": []
+}

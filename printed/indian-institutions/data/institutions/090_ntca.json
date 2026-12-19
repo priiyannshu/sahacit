@@ -1,0 +1,77 @@
+{
+  "id": "ntca",
+  "order": 90,
+  "part": 5,
+  "name": "National Tiger Conservation Authority",
+  "acronym": "NTCA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Wild Life (Protection) Act, 1972 — Chapter IVB (Sections 38L–38X), inserted via the Wild Life (Protection) Amendment Act, 2006 (Act 39 of 2006, w.e.f. 4 September 2006) to give statutory backing to Project Tiger.",
+    "key_amendments": "Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, w.e.f. 1 April 2023) amended Sec. 38L(2)(o) (replacing 'Inspector General of Forests or an officer of the equivalent rank' with 'an officer not below the rank of Inspector General of Forests' having >=10 yrs tiger/wildlife experience as Member-Secretary) and inserted Sec. 38XA clarifying Chapter IVB operates in addition to (not in derogation of) National Park/Sanctuary protections.",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "2006 (statutory NTCA w.e.f. 4 September 2006; Project Tiger launched 1973)",
+    "headquarters": "New Delhi (regional offices at Bengaluru, Guwahati & Nagpur)",
+    "essential_summary": "Statutory apex body under MoEFCC, chaired by the Union Environment Minister, responsible for approving Tiger Conservation Plans, safeguarding inviolate Critical Tiger Habitats, funding Project Tiger reserves, and preventing unauthorized boundary changes or denotification."
+  },
+  "composition": {
+    "chairperson": "Union Minister in-charge of the Ministry of Environment, Forest and Climate Change — ex-officio Chairperson (Sec. 38L(2)(a)); MoS in MoEFCC is Vice-Chairperson (Sec. 38L(2)(b)).",
+    "members": "29 members under Sec. 38L(2)(a)–(o): (a) Union Env Minister (Chair, 1); (b) MoS Env (Vice-Chair, 1); (c) 3 MPs (2 elected by Lok Sabha + 1 by Rajya Sabha); (d) 8 experts/professionals in wildlife conservation & welfare of people living in tiger reserves (at least 2 from tribal development); (e) Secretary, MoEFCC (1); (f) DGF & Special Secretary (1); (g) Director, Wild Life Preservation (1); (h) 6 Chief Wild Life Wardens from tiger reserve States in rotation for 3 yrs; (i) Joint Secretary & Legislative Counsel, Law & Justice (1); (j) Secretary, Tribal Affairs (1); (k) Secretary, Social Justice & Empowerment (1); (l) Chairperson, NCST (1); (m) Chairperson, NCSC (1); (n) Secretary, Panchayati Raj (1); (o) Officer not below rank of IGF with >=10 yrs tiger/wildlife management experience (Member-Secretary, 1).",
+    "eligibility_rules": "8 non-official experts under Sec. 38L(2)(d) must hold prescribed qualifications in wildlife conservation and welfare of reserve-dwelling people (minimum 2 from tribal development); Member-Secretary under Sec. 38L(2)(o) requires >=10 years experience in tiger reserve or wildlife management.",
+    "internal_wings": "NTCA Secretariat (New Delhi) + 3 Regional Offices (Bengaluru, Guwahati, Nagpur) + State-level Tiger Conservation Foundations (mandatory under Sec. 38X) and Steering Committees chaired by Chief Ministers (Sec. 38U)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC) constitutes NTCA and appoints nominated experts & Member-Secretary; ex-officio members & Chairs sit by office.",
+    "selection_committee": "Central Govt nomination for 8 experts & Member-Secretary; 2 LS + 1 RS MPs elected by respective Houses; ex-officio officials & NCST/NCSC Chairs sit statutorily (no independent Selection Panel).",
+    "selection_short": "Central Govt nomination + elected MPs + ex-officio posts",
+    "tenure": "Nominated expert members under Sec. 38L(2)(d) hold office for not exceeding 3 years (Sec. 38M(1)); 6 rotating CWLWs serve 3-year rotation; ex-officio members serve co-terminus with office.",
+    "age_limit": "No statutory upper age cap in WPA 1972 for NTCA Chair/experts (officials governed by Central service retirement at 60 yrs).",
+    "reappointment_and_post_retirement": "No statutory bar on re-nomination of experts or post-tenure employment under Secs. 38L–38M.",
+    "reappointment_short": "No statutory bar on re-nomination or post-tenure work",
+    "resignation_to": "Central Government (in writing under Sec. 38M(1)).",
+    "removal_procedure": "Under Sec. 38M(2), Central Govt may remove a nominated expert member on 6 grounds: (a) undischarged insolvent, (b) conviction involving moral turpitude, (c) unsound mind declared by competent court, (d) refuses to act or becomes incapable, (e) absent from 3 consecutive meetings without leave, or (f) abused position prejudicially to public interest (requires reasonable opportunity of being heard).",
+    "removal_short": "Central Govt removal on 6 statutory grounds (Sec. 38M(2))",
+    "funding_and_salary": "Parliamentary grants & Centrally Sponsored Scheme (Project Tiger / Integrated Development of Wildlife Habitats) via MoEFCC; State-level Tiger Conservation Foundations (Sec. 38X) retain tourism/eco-development revenues."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Tiger Conservation Plans & Land Use Veto (Sec. 38O(1)(a)–(b))", "text": "Approves State Tiger Conservation Plans (TCPs) prepared under Sec. 38V and evaluates/disallows ecologically unsustainable land uses (mining, industry, non-forestry projects) inside tiger reserves."},
+      {"label": "Core/Buffer Notification & Relocation Safeguards (Sec. 38V)", "text": "State Govts notify Tiger Reserves on NTCA recommendation, demarcating inviolate Core/Critical Tiger Habitats (CTH) and Buffer Zones (buffer limits in consultation with Gram Sabha); CTH relocation requires prior FRA 2006 rights settlement and voluntary, informed consent."},
+      {"label": "Boundary & Denotification Lock (Sec. 38W)", "text": "No Tiger Reserve boundary alteration without NTCA recommendation AND NBWL approval (Sec. 38W(1)); no State denotification except in public interest with approval of BOTH NTCA and NBWL (Sec. 38W(2))."},
+      {"label": "Monitoring, Tourism & Estimation (Sec. 38O(1)(c)–(f))", "text": "Sets normative ecotourism standards, conducts All-India Tiger Estimation (every 4 yrs), runs M-STrIPES patrolling/mortality audits, and manages human-wildlife conflict outside PAs."}
+    ],
+    "power_nature": "Statutory Regulatory, Planning & Funding Authority (binding TCP approval, normative standards & joint boundary/denotification veto with NBWL; issues statutory directions under Sec. 38O(2)).",
+    "special_powers": "Mandatory prior concurrence for Tiger Reserve alteration/denotification (Sec. 38W) and corridor diversion (Sec. 38O(1)(g)); non-derogation safeguard for NP/Sanctuary protections (Sec. 38XA, 2022 Amend).",
+    "jurisdiction_limits_and_exclusions": "Limited to Tiger Reserves, tiger corridors & tiger/co-predator conservation—does NOT regulate zoos (CZA) or prosecute trans-border wildlife smuggling directly (WCCB/State Forest Dept).",
+    "reporting_chain": "Annual report & audited accounts laid before both Houses of Parliament (Secs. 38R–38S); reports administratively to MoEFCC.",
+    "appellate_pathway": "NTCA decisions/TCP disputes challenged before High Courts (Art. 226) or Supreme Court (Art. 32)—NOT NGT (WPA 1972 excluded from NGT Schedule I)."
+  },
+  "genesis": {
+    "founding_committee": "Tiger Task Force ('Joining the Dots', Sunita Narain Committee, 2005), set up after the 2004–05 Sariska tiger local extinction crisis, recommended elevating Project Tiger (1973) into a statutory NTCA + WCCB.",
+    "landmark_cases": [
+      {"label": "Ajay Dubey v. National Tiger Conservation Authority (2012)", "text": "SC enforced strict demarcation of Core (Critical Tiger Habitat) and Buffer zones by States and prompted NTCA's 2012 Comprehensive Tourism Guidelines phasing commercial resorts out of core areas."},
+      {"label": "In Re: T.N. Godavarman (Corbett Illegal Felling & Safari Ruling, March 2024)", "text": "SC barred tiger safaris inside core/critical tiger habitats, permitting safaris only in buffer/fringe areas using rescued/conflict animals under NTCA/CZA oversight."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "NTCA Chair vs. NBWL Chair Swap", "text": "NTCA is statutorily chaired by the Union Environment Minister (Sec. 38L), whereas NBWL is chaired by the Prime Minister (Sec. 5A)! Also note NCST & NCSC Chairs are ex-officio NTCA members."},
+      {"label": "Who Notifies a Tiger Reserve?", "text": "The STATE Government notifies a Tiger Reserve under Sec. 38V(1) on the recommendation of NTCA—NOT the Central Government alone!"},
+      {"label": "Alteration vs. Denotification Trap (Sec. 38W)", "text": "Alteration of boundaries needs NTCA recommendation + NBWL approval (Sec. 38W(1)); Denotification requires public interest + approval of BOTH NTCA and NBWL (Sec. 38W(2))."},
+      {"label": "2022 Amendment Member-Secretary & Sec. 38XA Trap", "text": "Act 18 of 2022 updated Sec. 38L(2)(o) to 'not below the rank of IGF' and inserted Sec. 38XA so Tiger Reserve rules operate in addition to (not replacing) Sanctuary/NP protections."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NTCA (Sec. 38L)", "NBWL (Sec. 5A)", "WCCB (Sec. 38Y)"],
+      "rows": [
+        ["Chairperson", "Union Environment Minister (statutory)", "Prime Minister (statutory)", "Director of Wildlife Preservation (statutory)"],
+        ["MPs / Commissions", "3 MPs + NCST Chair + NCSC Chair", "3 MPs + Chief of Army Staff", "None (multi-service deputation)"],
+        ["Core Role", "Tiger Reserves, TCPs, CTH/Buffer & Project Tiger grants", "Apex wildlife policy & PA clearances", "Wildlife crime intel, border policing & CITES"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State-level Steering Committees (Sec. 38U, chaired by Chief Minister) and reserve-specific Tiger Conservation Foundations (Sec. 38X).",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "WPA 1972 (2006 & 2022 Amendments); Project Tiger (1973); FRA 2006; NBWL (#89); CZA (#91); WCCB (#92)."
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "supreme-court-of-india",
+  "order": 7,
+  "part": 1,
+  "name": "Supreme Court of India & Judicial Collegium",
+  "acronym": "SC",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part V, Chapter IV — Articles 124–147 (plus Art. 32 Writ Jurisdiction, Art. 71 Pres/VP election disputes, Art. 348 Court language); Supreme Court (Number of Judges) Act, 1956 (as amended by Act No. 14 of 2026); Judges (Inquiry) Act, 1968; SC Judges (Salaries & Conditions of Service) Act, 1958; Supreme Court Rules, 2013. (Note: Judicial Collegium is NOT in Constitution text—evolved via Second & Third Judges Cases.)",
+    "key_amendments": "15th Amend. (1963: Art. 124(2A) Parliament decides age-determination authority); 42nd/43rd/44th Amends. (1976–78: Art. 139A transfer of cases & Art. 134A appeal certificates); 99th Amend. & NJAC Act, 2014 (struck down 4:1 in 4th Judges Case 2015); SC (Salaries & Conditions) Amend. Act, 2018; SC (Number of Judges) Amend. Act, 2019 (31 -> 34); SC (Number of Judges) Amend. Act, 2026 (Act No. 14 of 2026, replacing May 2026 Ordinance: raised puisne judges 33 -> 37, total strength 34 -> 38 w.e.f. 16 May 2026).",
+    "nodal_ministry": "Independent Judiciary (Administrative interface: Ministry of Law & Justice — Department of Justice; independent SC Registry under Art. 146)",
+    "established_year": "1950 (Inaugurated 28 January 1950; succeeded Federal Court of India [1937] & Privy Council appellate jurisdiction)",
+    "headquarters": "Tilak Marg, New Delhi (Seat: Delhi under Art. 130, unless CJI appoints other place(s) with President's approval)",
+    "essential_summary": "Apex guardian of the Constitution, final court of appeal in India's integrated single-hierarchy judiciary, exclusive federal arbiter (Art. 131), and guarantor of Fundamental Rights (Art. 32); judicial appointments operate via the judicially evolved 1+4 / 1+2 Collegium."
+  },
+  "composition": {
+    "chairperson": "Chief Justice of India (CJI — 'Master of the Roster' with exclusive administrative prerogative to constitute Benches & allocate cases; first among equals on judicial side).",
+    "members": "Sanctioned strength: 38 Judges (1 CJI + 37 puisne Judges under SC (Number of Judges) Amendment Act, 2026 [Act 14 of 2026], raised from 34). Temporary additions: Acting CJI (Art. 126), Ad-hoc Judges from HCs when quorum lacks (Art. 127 — CJI + President's prior consent + HC CJ consultation), and Retired SC/qualified HC Judges (Art. 128 — CJI + President's prior consent).",
+    "eligibility_rules": "Art. 124(3): Citizen of India AND (a) High Court Judge for >=5 years, OR (b) High Court Advocate for >=10 years, OR (c) Distinguished jurist in the opinion of the President (none appointed from jurist category so far). NO minimum age is prescribed in the Constitution.",
+    "internal_wings": "Supreme Court Collegium (1+4: CJI + 4 senior-most SC Judges for SC appointments & HC judge transfers; 1+2: CJI + 2 senior-most SC Judges for HC judge appointments); Constitution Benches (min 5 Judges under Art. 145(3) for substantial Constitutional interpretation / Art. 143); SC Registry headed by Secretary-General (Art. 146); Supreme Court Legal Services Committee."
+  },
+  "lifecycle": {
+    "appointing_authority": "Appointed by President of India under Art. 124(2) by warrant under hand and seal; Oath administered by President (or person appointed by President) under Third Schedule.",
+    "selection_committee": "Judicial Collegium (evolved via Second Judges Case 1993 & Third Judges Case 1998; governed by Memorandum of Procedure [MoP]): 1+4 Collegium (CJI + 4 senior-most SC Judges) recommends SC appointments (and HC transfers); if >=2 Collegium judges object, CJI cannot recommend. CJI appointment follows seniority convention (senior-most SC Judge).",
+    "selection_short": "President on 1+4 Judicial Collegium recommendation (CJI: seniority)",
+    "tenure": "Holds office until attaining 65 years of age (Art. 124(2) — NO fixed year tenure!).",
+    "age_limit": "Retirement at 65 years (NO minimum age prescribed in Constitution).",
+    "reappointment_and_post_retirement": "No reappointment as SC Judge post-65 (may sit temporarily under Art. 128 with President's consent). STRICT PLEADING BAR (Art. 124(7)): Retired SC Judge CANNOT plead or act in ANY court or before ANY authority anywhere in India (stricter than HC judges under Art. 220). No constitutional bar on post-retirement tribunal/commission/executive posts.",
+    "reappointment_short": "Retires at 65; barred from pleading in any Indian court (Art. 124(7))",
+    "resignation_to": "President of India in writing (Art. 124(2)(a)).",
+    "removal_procedure": "Art. 124(4)–(5) & Judges (Inquiry) Act, 1968 — ONLY for 'proved misbehaviour or incapacity': Motion in EITHER House signed by >=100 LS MPs OR >=50 RS MPs -> Speaker/Chairman may admit or refuse -> if admitted, 3-member Inquiry Committee (1 SC Judge + 1 HC Chief Justice + 1 distinguished jurist) investigates -> if guilty, motion must pass BOTH Houses in the SAME session by SPECIAL MAJORITY (majority of total membership + 2/3rd present & voting) -> Presidential removal order.",
+    "removal_short": "1968 Act Inquiry (100 LS / 50 RS) + Special Maj. both Houses same session",
+    "funding_and_salary": "CJI: ₹2,80,000/month; SC Judge: ₹2,50,000/month (2018 Amendment Act). Salaries, pensions & all SC administrative expenses (Art. 146(3)) are CHARGED on Consolidated Fund of India (Art. 112(3)(d)) and cannot be varied to their disadvantage after appointment."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Original Federal & Writ Jurisdiction (Art. 131 & Art. 32)",
+        "text": "Art. 131: Exclusive original jurisdiction in federal disputes (Centre vs States, Centre+State vs State, State vs State). Art. 32: 'Heart and soul' (Dr. Ambedkar) — original (concurrent with HC Art. 226) Writ jurisdiction (Habeas Corpus, Mandamus, Prohibition, Quo Warranto, Certiorari) exclusively for Fundamental Rights; Art. 71 exclusive Pres/VP election disputes."
+      },
+      {
+        "label": "Appellate & Special Leave Jurisdiction (Art. 132–136)",
+        "text": "Hears Constitutional (Art. 132), Civil (Art. 133), and Criminal (Art. 134) appeals on HC certificate (Art. 134A) or statutory criminal right; exercises plenary discretionary Special Leave Petition (SLP) jurisdiction under Art. 136 against ANY judgment/order of ANY court or tribunal in India."
+      },
+      {
+        "label": "Advisory, Review, Transfer & Complete Justice",
+        "text": "Art. 143 Advisory Opinion to President (143(1) public question: discretionary; 143(2) pre-Constitution treaty: mandatory to answer; opinion non-binding); Art. 137 Review + Curative Petition (Rupa Ashok Hurra 2002); Art. 139A transfer of cases; Art. 142 plenary power to pass decrees for 'complete justice'."
+      },
+      {
+        "label": "Court of Record, Binding Law & Rule-Making",
+        "text": "Art. 129 Court of Record with power to punish for contempt of itself (and subordinate courts); Art. 141 law declared binding on ALL Indian courts (SC itself is not bound by its own prior rulings); Art. 145 rule-making (min 5 Judges for Constitution/Art. 143 Benches under Art. 145(3))."
+      }
+    ],
+    "power_nature": "Supreme Constitutional Court, Final Appellate Authority & Protector of Basic Structure and Fundamental Rights.",
+    "special_powers": "Judicial Review & Basic Structure Doctrine (Kesavananda Bharati 1973); Art. 142 'Complete Justice' orders; Art. 129 Contempt power; Collegium primacy in higher-judiciary appointments & transfers.",
+    "jurisdiction_limits_and_exclusions": "Art. 131 excludes private citizens' suits, pre-Constitution treaties/covenants, ordinary commercial disputes, and Art. 262 Inter-State River Water Disputes. Art. 136(2) EXCLUDES courts/tribunals constituted under Armed Forces laws from SLP (though writ/supervisory remedies exist in limited cases). Art. 32 cannot enforce non-Fundamental statutory/legal rights (unlike HC Art. 226). Art. 145(3) requires >=5 Judges for substantial Constitutional interpretation.",
+    "reporting_chain": "Independent Constitutional Organ (not accountable to Executive or Legislature in judicial functions); judges removable solely under Art. 124(4).",
+    "appellate_pathway": "Final court of appeal in India: Review Petition (Art. 137) -> Curative Petition (Rupa Ashok Hurra 2002, circulated to 3 senior-most judges + original bench) -> no further judicial appeal."
+  },
+  "extra_tables": [
+    {
+      "title": "Evolution of Judicial Appointments & Master of the Roster Jurisprudence",
+      "headers": ["Case / Amendment", "Bench / Act", "Core Principle Settled"],
+      "rows": [
+        ["First Judges Case (S.P. Gupta, 1981)", "7-Judge Bench", "'Consultation' under Art. 124(2)/217 != 'Concurrence'; gave primacy to Executive."],
+        ["Second Judges Case (SCAORA, 1993)", "9-Judge Bench", "Overruled 1981; 'Consultation' = Concurrence; birthed 1+2 Collegium; CJI seniority rule."],
+        ["Third Judges Case (Spl. Ref. 1, 1998)", "9-Judge Bench", "Expanded Collegium to 1+4 (SC appts & HC transfers) and 1+2 (HC appts); >=2 dissents veto."],
+        ["Fourth Judges Case (NJAC, 2015)", "5-Judge (4:1)", "Struck down 99th Amend. & NJAC Act, 2014 as violating Basic Structure; revived Collegium."],
+        ["Master of Roster (Asok Pande / Shanti Bhushan, 2018)", "Division Benches", "CJI INDIVIDUALLY (NOT the 1+4 Collegium) is Master of the Roster for constituting Benches & allocating cases."]
+      ]
+    },
+    {
+      "title": "Supreme Court Jurisdictions & Key Exclusions — Prelims Reference",
+      "headers": ["Jurisdiction (Article)", "Scope", "Key Exclusions / Conditions"],
+      "rows": [
+        ["Original Federal (Art. 131)", "Centre–State & Inter-State legal disputes.", "Excludes private parties, pre-1950 treaties, Art. 262 Water Disputes, FC matters."],
+        ["Writ Jurisdiction (Art. 32)", "5 Writs for Fundamental Rights ONLY.", "Narrower than HC Art. 226 (which covers non-FR legal rights too); SC cannot refuse valid FR petition."],
+        ["Special Leave (Art. 136)", "Discretionary appeal from ANY court/tribunal.", "EXCLUDES Armed Forces courts/tribunals under Art. 136(2)."],
+        ["Advisory (Art. 143)", "Presidential reference on law/fact or treaty.", "143(1) may decline; 143(2) must answer; opinion NEVER binding on President."],
+        ["Review & Curative (Art. 137)", "Re-examines own judgment; Curative post-review.", "Curative (Rupa Ashok Hurra 2002) limited to natural justice breach / bias."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Constituent Assembly of India (Ad-hoc Committee on the Supreme Court; integrated single judiciary replacing Federal Court of India [1937] and Privy Council).",
+    "landmark_cases": [
+      {
+        "label": "Kesavananda Bharati v. State of Kerala (1973, 13-Judge)",
+        "text": "Established the Basic Structure Doctrine: Parliament's Art. 368 amending power cannot alter or destroy the basic features of the Constitution (judicial review, federalism, secularism, judicial independence)."
+      },
+      {
+        "label": "Minerva Mills (1980) & L. Chandra Kumar (1997, 7-Judge)",
+        "text": "Affirmed Judicial Review under Art. 32/226 is part of the Basic Structure; tribunals cannot oust High Court Art. 226/227 writ jurisdiction."
+      },
+      {
+        "label": "Rupa Ashok Hurra v. Ashok Hurra (2002, 5-Judge)",
+        "text": "Created the Curative Petition as an extraordinary post-review remedy to prevent abuse of process or gross violation of natural justice."
+      },
+      {
+        "label": "Lok Prahari v. UoI (2021 & Jan 2025)",
+        "text": "Operationalized Art. 224A ad-hoc HC judge guidelines for pendency; in Jan 2025, SC kept the 20% vacancy trigger in abeyance, allowing 2–5 ad-hoc HC judges (up to 10% of sanctioned strength) mainly for criminal appeals."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "2026 Sanctioned Strength Update (38, NOT 34!)",
+        "text": "The Supreme Court (Number of Judges) Amendment Act, 2026 (Act No. 14 of 2026, w.e.f. 16 May 2026) raised puisne judges from 33 to 37—making total sanctioned strength 38 (1 CJI + 37 Judges), superseding the 2019 Act's 34-judge cap."
+      },
+      {
+        "label": "Collegium Composition & Master of Roster Split",
+        "text": "Collegium is NOT mentioned in the Constitution. It uses 1+4 (CJI + 4 senior judges) for SC appointments and HC judge transfers, but 1+2 (CJI + 2 senior judges) for HC appointments. For bench allocation, CJI INDIVIDUALLY—not the Collegium—is Master of the Roster."
+      },
+      {
+        "label": "Removal & 'Impeachment' Terminology Trap",
+        "text": "Constitution uses 'impeachment' ONLY for the President (Art. 61), NOT for SC/HC judges ('removal', Art. 124(4)). Motion requires 100 LS or 50 RS signatures (Judges (Inquiry) Act, 1968), Speaker/Chairman CAN refuse admission, and both Houses must pass in the SAME session."
+      },
+      {
+        "label": "Post-Retirement Practice vs Govt Office Trap",
+        "text": "Art. 124(7) bars retired SC judges from pleading/acting in ANY Indian court or authority, yet imposes NO constitutional bar on holding statutory, tribunal, or political offices (NHRC, Lokpal, Governor, RS MP)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "Supreme Court of India", "High Courts (Art. 214–231)"],
+      "rows": [
+        ["Sanctioned Strength & Retirement Age", "38 (1 CJI + 37 Judges, 2026 Act); retires at 65 years (Art. 124(2)).", "Determined by President per HC; retires at 62 years (Art. 217(1), 15th Amend.)."],
+        ["Collegium & Writ Scope", "1+4 Collegium; Art. 32 Writs for Fundamental Rights ONLY.", "1+2 SC Collegium (+ HC Collegium); Art. 226 Writs for FRs AND legal rights."],
+        ["Post-Retirement Bar & Removal", "Barred from ALL Indian courts (Art. 124(7)); Art. 124(4) removal.", "Can practice in SC & OTHER HCs (Art. 220); Art. 217(1)(b) invokes Art. 124(4) same removal."]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "High Courts & Subordinate Judiciary (Part VI, Art. 214–237 — entry #8): 25 High Courts across India form a single integrated judicial hierarchy beneath the Supreme Court.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Part V Ch. IV; SC (Number of Judges) Act 1956 (as amended 2026); Judges (Inquiry) Act 1968; SC Rules 2013; High Courts (#8); President (#1); Tribunals (#121–123)."
+  }
+}

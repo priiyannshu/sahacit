@@ -1,0 +1,75 @@
+{
+  "id": "qci-and-npc",
+  "order": 84,
+  "part": 4,
+  "name": "Quality Council of India & National Productivity Council",
+  "acronym": "QCI / NPC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Autonomous",
+    "basis": "Both are autonomous non-profit societies registered under the Societies Registration Act, 1860 (non-statutory). QCI was established in 1997 as a Public-Private Partnership (PPP) by the Government of India and three apex industry bodies (ASSOCHAM, CII, FICCI); NPC was established in 1958 by the Government of India.",
+    "key_amendments": "QCI: Pursuant to the 1996 Union Cabinet national accreditation framework, NABL was transferred from Dept of Science & Technology (DST) to DIPP (20 June 2016) and QCI (27 July 2016), and formally merged into QCI (15 June 2017) as a constituent board; QCI expanded into ONDC/ZED/Swachh Survekshan assessments. NPC: Expanded into Industry 4.0, green productivity & circular economy benchmarking under DPIIT.",
+    "nodal_ministry": "Ministry of Commerce and Industry (Department for Promotion of Industry and Internal Trade — DPIIT)",
+    "established_year": "NPC: 1958 | QCI: 1997",
+    "headquarters": "New Delhi (both)",
+    "essential_summary": "Twin autonomous societies under DPIIT driving India's quality and productivity architecture: QCI (1997 PPP) operates the national accreditation ecosystem (NABCB, NABL, NABH, NABET, NBQP), while NPC (1958) drives productivity research and represents India in the Tokyo-based Asian Productivity Organization (APO)."
+  },
+  "composition": {
+    "chairperson": "QCI: Non-executive Chairperson nominated/appointed by the Prime Minister of India on recommendations of the industry to the Government; Secretariat led by Secretary General. NPC: Union Minister of Commerce & Industry is ex-officio President; Secretary, DPIIT is ex-officio Chairman; Director General (IAS/senior officer) is CEO.",
+    "members": "QCI: 38-member Governing Council with equal tripartite representation from Government, Industry (ASSOCHAM, CII, FICCI), and consumers/stakeholders. NPC: Autonomous multipartite Governing Body with tripartite representation from employers' organizations, workers' unions, and Central/State Governments plus technical/professional institutions.",
+    "eligibility_rules": "Governed by respective Memoranda of Association & Rules under the Societies Registration Act, 1860 (no statutory Act qualifications).",
+    "internal_wings": "QCI 5 Constituent Boards: NABCB (Certification & Inspection Bodies), NABL (Testing & Calibration Labs), NABH (Hospitals & Healthcare Providers), NABET (Education, Training & EIA Consultants), NBQP (Quality Promotion); plus PPID/ZED/e-Governance assessment cells. NPC: Regional Directorates, Dr. Ambedkar Institute of Productivity (Chennai) & sector divisions."
+  },
+  "lifecycle": {
+    "appointing_authority": "QCI Chair: Prime Minister of India (on industry recommendation); QCI Council: GoI + ASSOCHAM/CII/FICCI. NPC: Union Minister (President) & Secretary DPIIT (Chairman) ex-officio; DG appointed by Central Govt (ACC/DPIIT).",
+    "selection_committee": "Executive / Society Rules-governed nominations (no statutory selection committee)",
+    "selection_short": "PM nomination (QCI Chair) / Ex-officio DPIIT (NPC)",
+    "tenure": "QCI Chairperson: appointed for a 3-year term (eligible for reappointment/extension across multiple terms under Society MoA & Rules); QCI Governing Council typically 3 years. NPC DG governed by Central deputation rules (President/Chair coterminous with Ministerial/Secretary office).",
+    "age_limit": "Standard Central civil service retirement (60 yrs) for NPC DG; Society Rules for QCI non-executive Chair.",
+    "reappointment_and_post_retirement": "Governed by respective Society Rules / Central deputation norms; no statutory bar.",
+    "reappointment_short": "Society Rules / Central deputation norms",
+    "resignation_to": "QCI Chairperson: Prime Minister / DPIIT (per Society Rules); NPC DG: Central Government (DPIIT).",
+    "removal_procedure": "Governed by Society Memorandum/Rules and Central deputation repatriation rules (no statutory impeachment/tribunal process).",
+    "removal_short": "Society Rules / Central Govt repatriation",
+    "funding_and_salary": "QCI: Self-sustaining fee-based accreditation & project/assessment revenues alongside GoI support (initial corpus from GoI + CII/FICCI/ASSOCHAM). NPC: DPIIT grants-in-aid + consultancy/training/certification revenues."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "QCI — National Accreditation Ecosystem", "text": "Operates NABCB, NABL, NABH, NABET, and NBQP to accredit labs, hospitals, certification bodies, schools/training institutes, and EIA consultants to ISO/international standards."},
+      {"label": "QCI — Quality Missions & Assessments", "text": "Implements MSME ZED (Zero Defect Zero Effect) certification, Swachh Survekshan / Swachh Bharat quality assessments, Gunvatta Gurukul, and ONDC/DPIIT quality initiatives."},
+      {"label": "NPC — Productivity & APO Representation", "text": "Conducts productivity benchmarking, energy/environmental audits, Industry 4.0 & skill consulting, and represents India as founding member in the Asian Productivity Organization (APO, Tokyo; DPIIT Secy = APO Director, NPC DG = Alternate Director)."}
+    ],
+    "power_nature": "Non-Statutory Autonomous Accreditation, Quality Assessment & Advisory/Consultancy Societies.",
+    "special_powers": "Voluntary/contractual and scheme-mandated third-party accreditation (e.g., MoEFCC requires NABET accreditation for EIA consultants; medical/testing labs seek NABL; hospitals seek NABH)—no criminal/penal powers.",
+    "jurisdiction_limits_and_exclusions": "QCI does NOT formulate mandatory Indian Standards or run compulsory ISI/Hallmark statutory enforcement (that is BIS #73 under BIS Act 2016); QCI handles third-party *accreditation* and conformity-assessment ecosystems.",
+    "reporting_chain": "Both submit annual reports and audited accounts to DPIIT (Ministry of Commerce and Industry).",
+    "appellate_pathway": "Internal accreditation appeals/grievance panels under each QCI Board (NABCB/NABL/NABH/NABET) per ISO/IEC norms; civil courts / High Court writ jurisdiction where public duty is engaged."
+  },
+  "genesis": {
+    "founding_committee": "QCI: Established in 1997 by Union Cabinet decision (following a 1992–1996 Expert/Inter-Ministerial Committee on National Quality Council) as a joint GoI–Industry PPP. NPC: Established in 1958 by Govt of India; India became a founding member of APO Tokyo in 1961.",
+    "landmark_cases": [
+      {"label": "NABL Merger (2016–2017) & EIA Accreditation", "text": "June–July 2016 GoI office orders transferred NABL from DST to DIPP and QCI (formal society merger completed 15 June 2017), consolidating laboratory accreditation alongside NABCB/NABH/NABET under one roof."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Statutory vs Autonomous Society Trap", "text": "NEITHER QCI nor NPC is a statutory body! Both are autonomous registered societies under the Societies Registration Act, 1860 (unlike BIS #73, which is statutory under BIS Act 2016!)."},
+      {"label": "QCI Chair Appointment Trap (PM vs Minister)", "text": "The Chairperson of QCI is appointed/nominated by the PRIME MINISTER (on industry recommendation), whereas NPC's President is the Commerce & Industry Minister and Chairman is Secretary, DPIIT!"},
+      {"label": "QCI vs BIS Trap", "text": "BIS (#73, under Min. of Consumer Affairs) sets national product/service STANDARDS (ISI, Hallmark); QCI (under DPIIT, MoCI) handles ACCREDITATION of labs (NABL), hospitals (NABH), certification bodies (NABCB) & EIA consultants (NABET)!"},
+      {"label": "NPC & APO Tokyo Trap", "text": "NPC (NOT NITI Aayog or QCI) is India's nodal body for the Tokyo-based Asian Productivity Organization (APO)—DPIIT Secretary is India's APO Director."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "QCI (#84)", "NPC (#84)", "BIS (#73)"],
+      "rows": [
+        ["Legal Status", "Autonomous Society (1997 PPP)", "Autonomous Society (1958)", "Statutory (BIS Act, 2016)"],
+        ["Nodal Ministry", "DPIIT (Min. of Commerce & Industry)", "DPIIT (Min. of Commerce & Industry)", "Min. of Consumer Affairs"],
+        ["Head & Core Role", "PM-nominated Chair | Accreditation (NABCB/NABL/NABH/NABET)", "Commerce Min. Pres. / DPIIT Secy Chair | Productivity & APO Tokyo", "Consumer Affairs Min. Pres. | National Standards (ISI/Hallmark)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Productivity Councils (affiliated with NPC across States); QCI works nationally without separate State QCIs.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Societies Registration Act 1860; BIS Act 2016 (#73); ZED Scheme; Swachh Survekshan; Asian Productivity Organization (APO)."
+  }
+}

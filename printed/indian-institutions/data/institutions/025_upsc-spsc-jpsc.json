@@ -1,0 +1,100 @@
+{
+  "id": "upsc-spsc-jpsc",
+  "order": 25,
+  "part": 2,
+  "name": "Union & State Public Service Commissions",
+  "acronym": "UPSC / SPSC",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part XIV, Chapter II — Articles 315–323 (UPSC & SPSC are Constitutional bodies directly created by Art. 315(1); Joint State Public Service Commission [JSPSC] under Art. 315(2) is STATUTORY, created by an Act of Parliament on resolution of concerned State Legislatures).",
+    "key_amendments": "15th Amend. Act, 1963: added Art. 316(1A) empowering President/Governor to appoint an Acting Chairman; 41st Amend. Act, 1976: amended Art. 316(2) raising retirement age of SPSC & JSPSC Chairperson/Members from 60 to 62 years (UPSC remains 65 years); UPSC (Exemption from Consultation) Regulations, 1958 (amended periodically).",
+    "nodal_ministry": "Independent Constitutional Body (Administrative liaison: Ministry of Personnel, Public Grievances and Pensions — DoPT, under GoI Allocation of Business Rules, 1961)",
+    "established_year": "1950 (26 Jan 1950 via Art. 378 conversion of Federal PSC; roots in Public Service Commission est. 1 Oct 1926 under GoI Act 1919 / Lee Commission 1924 & Federal PSC 1937 under GoI Act 1935)",
+    "headquarters": "Dholpur House, Shahjahan Road, New Delhi (UPSC); respective State capitals (SPSCs)",
+    "essential_summary": "Independent merit-recruiting agencies ('watchdogs of merit system') conducting examinations for All India Services, Central/State Civil Services, and advising governments on recruitment principles, promotions, and civil-service disciplinary matters."
+  },
+  "composition": {
+    "chairperson": "Chairperson (plus Acting Chairperson appointed under Art. 316(1A) from among existing members during vacancy/absence).",
+    "members": "Constitution does NOT fix strength (Art. 318 empowers President for UPSC/JSPSC and Governor for SPSC to determine member count and service conditions; UPSC typically has Chairman + up to 10 Members).",
+    "eligibility_rules": "NO academic or specific professional degree prescribed in Constitution—ONLY the 'Half-Membership Rule' (Art. 316(1) proviso): AS NEARLY AS MAY BE ONE-HALF of the members of every Commission must be persons who have held office for AT LEAST 10 YEARS either under the Government of India or under the Government of a State.",
+    "internal_wings": "UPSC Secretariat headed by Secretary; Examination Wing, Recruitment Wing, Services Wing (DPCs & Disciplinary cases), and Confidential/Interview Boards; State PSC Secretariats at State level."
+  },
+  "lifecycle": {
+    "appointing_authority": "UPSC & JSPSC: President of India (Art. 316(1)); SPSC: Governor of the State (Art. 316(1)).",
+    "selection_committee": "Executive appointment by President (on Union CoM advice) / Governor (on State CoM advice) — no statutory selection committee.",
+    "selection_short": "President (UPSC/JSPSC) | Governor (SPSC)",
+    "tenure": "6 years from entering office (Art. 316(2)) — applies uniformly to UPSC, SPSC, and JSPSC.",
+    "age_limit": "65 years (UPSC) | 62 years (SPSC & JSPSC — raised from 60 by 41st Amend. 1976), whichever earlier.",
+    "reappointment_and_post_retirement": "NO reappointment to the SAME office (Art. 316(3)). Strict Art. 319 post-retirement employment matrix: (a) UPSC Chair = TOTAL BAR on further Union/State govt employment; (b) SPSC Chair = eligible ONLY for UPSC Chair/Member or another SPSC Chair; (c) UPSC Member = eligible ONLY for UPSC Chair or any SPSC Chair; (d) SPSC Member = eligible ONLY for UPSC Chair/Member or Chair of same/another SPSC.",
+    "reappointment_short": "Same-post reappointment barred (Art. 316(3)); strict Art. 319 ladder",
+    "resignation_to": "President (UPSC & JSPSC) | Governor of the State (SPSC) — writing under own hand (Art. 316(2)(a)).",
+    "removal_procedure": "ALL three (UPSC, SPSC, and JSPSC!) are removed ONLY by the PRESIDENT (Governor CANNOT remove SPSC members!): (1) Misbehaviour (Art. 317(1)): President refers to Supreme Court under Art. 145; SC inquiry finds misbehaviour → binding on President! (During SC inquiry, President suspends UPSC/JSPSC member whereas GOVERNOR suspends SPSC member under Art. 317(2)); (2) Direct Presidential removal without SC inquiry (Art. 317(3)): adjudged insolvent, engages in paid outside employment, or unfit by infirmity of mind/body; Art. 317(4) deems interest in govt contract as misbehaviour.",
+    "removal_short": "President ONLY (even for SPSC!) after SC inquiry (Art. 317)",
+    "funding_and_salary": "Expenses of UPSC (salaries, allowances, pensions of members & staff) are CHARGED on Consolidated Fund of India (Art. 322); SPSC expenses CHARGED on Consolidated Fund of State. Service conditions cannot be varied to disadvantage after appointment (Art. 318 proviso)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Competitive Examinations & Recruitment (Art. 320(1)–(2))", "text": "Conducts exams for All India Services (IAS, IPS, IFoS) & Central Services (Group A & B). Under Art. 315(4), UPSC also serves a State's needs on Governor's request with President's approval; under Art. 320(2), UPSC assists 2+ States in framing/operating joint recruitment schemes if requested."},
+      {"label": "Mandatory Consultation Advisory Role (Art. 320(3))", "text": "Consulted on: (a) recruitment methods for civil services/posts; (b) principles for appointments, promotions & transfers; (c) disciplinary matters affecting Union/State civil servants (including memorials/petitions); (d) legal defense cost claims; and (e) injury pension awards."},
+      {"label": "Extension of Jurisdiction (Art. 321)", "text": "Parliament (for UPSC) or State Legislature (for SPSC) may by law confer additional functions regarding Union/State services or any local authority, corporate body, or public institution."}
+    ],
+    "power_nature": "Advisory on policy/disciplinary matters (recommendations under Art. 320(3) are NOT legally binding on Govt—yet rejections must be justified to Parliament/Legislature under Art. 323).",
+    "special_powers": "Independent constitutional insulation via security of tenure (Art. 317), charged expenditure (Art. 322), and strict post-retirement rules (Art. 319). Note: President/Governor may specify matters where consultation is NOT required via Regulations laid before Parliament/Legislature for 14 days (Art. 320(3) proviso & (5)).",
+    "jurisdiction_limits_and_exclusions": "Does NOT handle: (1) Reservation of appointments/posts for backward classes (Art. 16(4) / Art. 320(4)) or SC/ST claims (Art. 335); (2) Group C & non-gazetted posts (handled by SSC); (3) Cadre management, training, or service rules (handled by DoPT / Capacity Building Commission); (4) Temporary/officiating appointments <=1 yr, Chairpersons of commissions/tribunals, or high diplomatic posts exempted under 1958 Regulations. JSPSC can serve 2+ States ONLY via Parliamentary Act after State Legislature resolutions (Art. 315(2)).",
+    "reporting_chain": "Art. 323: UPSC presents Annual Report to President → laid before Parliament with a memorandum explaining non-acceptance cases; SPSC reports to Governor → laid before State Legislature; JSPSC submits annual report to Governor of EACH participating State.",
+    "appellate_pathway": "Recruitment/service disputes go to Central Administrative Tribunal (CAT) / State Administrative Tribunals (SATs) or High Courts (Art. 226) → Supreme Court."
+  },
+  "extra_tables": [
+    {
+      "title": "UPSC vs SPSC vs Joint SPSC (JSPSC) — Constitutional & Statutory Matrix",
+      "headers": ["Dimension", "UPSC", "State PSC (SPSC)", "Joint SPSC (JSPSC)"],
+      "rows": [
+        ["Creation & Status", "Constitutional (Art. 315(1))", "Constitutional (Art. 315(1))", "STATUTORY (Parliament Act on State Legislatures' resolution — Art. 315(2))"],
+        ["Appointment & Age Cap", "President | 6 yrs / 65 yrs", "Governor | 6 yrs / 62 yrs (41st Amend.)", "President | 6 yrs / 62 yrs (41st Amend.)"],
+        ["Suspension (SC Ref.)", "President (Art. 317(2))", "GOVERNOR (Art. 317(2))", "President (Art. 317(2))"],
+        ["Removal Power", "President ONLY (Art. 317)", "PRESIDENT ONLY (NOT Governor!)", "President ONLY (Art. 317)"],
+        ["Annual Report (Art. 323)", "To President → Parliament", "To Governor → State Legislature", "To Governor of EACH participating State → respective Legislatures"]
+      ]
+    },
+    {
+      "title": "Article 319 Post-Retirement Employment Matrix (Classic UPSC Prelims Trap)",
+      "headers": ["Outgoing Post", "Eligible For After Ceasing Office", "Barred From"],
+      "rows": [
+        ["UPSC Chairman (Art. 319(a))", "NONE (ineligible for ANY further Union or State govt employment)", "UPSC Member/Chair, SPSC Chair/Member, or ANY Union/State post"],
+        ["UPSC Member (Art. 319(c))", "UPSC Chairman OR Chairman of ANY SPSC", "Reappointment as UPSC Member or ANY other Union/State post"],
+        ["SPSC Chairman (Art. 319(b))", "UPSC Chairman, UPSC Member, OR Chairman of ANY OTHER SPSC", "Reappointment in same SPSC or ANY other Union/State post"],
+        ["SPSC Member (Art. 319(d))", "UPSC Chairman, UPSC Member, OR Chairman of THAT or ANY OTHER SPSC", "Reappointment as SPSC Member or ANY other Union/State post"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Lee Commission (Royal Commission on the Superior Civil Services in India, 1924) → led to Central Public Service Commission (1 Oct 1926); GoI Act, 1935 created Federal PSC (1937) & Provincial PSCs; Constitution Art. 315–323 (1950).",
+    "landmark_cases": [
+      {"label": "State of U.P. v. Manbodhan Lal Srivastava (1957, Constitution Bench)", "text": "Held that Art. 320(3)(c) consultation with UPSC/SPSC on disciplinary matters is DIRECTORY, not mandatory; failure to consult does NOT invalidate disciplinary action or confer an enforceable right on a civil servant."},
+      {"label": "In Re: Reference under Art. 317(1) (Mehar Singh Saini, HPSC, 2010)", "text": "Clarified that the President is bound by the Supreme Court's inquiry report under Art. 317(1), and SC inquiry safeguards constitutional independence of PSCs against political interference."},
+      {"label": "Hargovind Pant v. Raghukul Tilak (1979, Constitution Bench)", "text": "Distinguished constitutional offices from 'employment under Government'—holding that appointment as a State Governor is a constitutional office, NOT 'employment under Government of India' barred by Art. 319(d)!"}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "SPSC Appointment vs Removal Split Trap", "text": "An SPSC Chairperson/Member is APPOINTED by the Governor, RESIGNS to the Governor, and is SUSPENDED by the Governor during an SC inquiry—yet can be REMOVED ONLY by the PRESIDENT (NOT the Governor!) under Art. 317."},
+      {"label": "JSPSC Constitutional vs Statutory Trap", "text": "Unlike UPSC and SPSC (created directly by Art. 315(1)), a Joint State Public Service Commission (JSPSC) is a STATUTORY body created by an Act of Parliament upon resolutions of concerned State Legislatures (Art. 315(2))."},
+      {"label": "Governor / Constitutional Office vs Art. 319 Trap", "text": "Art. 319 bars 'employment under the Government of India or a State'. In Hargovind Pant (1979), SC ruled the office of Governor is an independent constitutional office, NOT government employment under Art. 319."},
+      {"label": "Reservation & Group C Exclusions Trap", "text": "UPSC is NOT consulted on reservation policy for backward classes (Art. 320(4)), nor does it recruit Group C/non-gazetted staff (handled by SSC) or manage IAS cadres/training (handled by DoPT / Capacity Building Commission)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "UPSC (Part XIV, Art. 315)", "Staff Selection Commission (SSC)"],
+      "rows": [
+        ["Legal Status", "Constitutional Body (Art. 315–323)", "Executive Body (1975 Resolution under DoPT)"],
+        ["Recruitment Mandate", "All India Services & Central Civil Services Group A & B (gazetted)", "Central Group B (non-gazetted) & Group C posts"],
+        ["Advisory & Removal", "Consulted on promotions/discipline (Art. 320); SC inquiry removal", "Purely recruiting agency; executive control"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Public Service Commissions (SPSCs) in States (Art. 315(1), 6 yrs / 62 yrs); Joint SPSC (JSPSC) by Parliamentary Act on State resolutions (Art. 315(2), e.g., temporary Haryana–Punjab arrangement in 1966).",
+    "upsc_categories": ["Polity"],
+    "linked_acts_and_missions": "Constitution Art. 315–323, 309–312; 15th & 41st Amendments; All India Services Act, 1951; SSC & Capacity Building Commission (#43); CAT (#123); CVC (#27)."
+  }
+}

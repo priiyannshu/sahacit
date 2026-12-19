@@ -1,0 +1,75 @@
+{
+  "id": "zonal-councils-and-nec",
+  "order": 19,
+  "part": 1,
+  "name": "Zonal Councils & North Eastern Council",
+  "acronym": "ZC / NEC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Zonal Councils (5): Part III (Sections 15–22) of States Reorganisation Act, 1956. North Eastern Council (NEC): North Eastern Council Act, 1971 (Act No. 84 of 1971, operational Nov 1972).",
+    "key_amendments": "NEC (Amendment) Act, 2002 (Act No. 68 of 2002: added Sikkim as 8th member [removed from Eastern Zonal Council] & designated NEC as statutory Regional Planning Body); June 2018 Union Cabinet restructuring (nominated Union Home Minister as ex-officio Chairman of NEC & MoS/Minister of DoNER as Vice-Chairman, replacing previous DoNER Chair arrangement).",
+    "nodal_ministry": "Zonal Councils: Ministry of Home Affairs (Inter-State Council Secretariat); NEC: Ministry of Development of North Eastern Region (DoNER) [chaired ex-officio by Union Home Minister]",
+    "established_year": "1957 (5 Zonal Councils constituted under 1956 Act); 1972 (Nov — NEC operationalized)",
+    "headquarters": "Zonal Councils Secretariat: Inter-State Council Secretariat, Vigyan Bhawan Annexe, New Delhi | NEC Secretariat: Nongrim Hills, Shillong (Meghalaya)",
+    "essential_summary": "Twin statutory regional-federal forums: five Zonal Councils under the 1956 Act promote inter-State coordination, while the North Eastern Council (1971/2002) serves as the statutory regional planning and security-development body for all 8 North-Eastern States including Sikkim."
+  },
+  "composition": {
+    "chairperson": "Union Home Minister is the common ex-officio Chairperson of ALL five Zonal Councils (Sec. 16, 1956 Act) AND (since June 2018 Cabinet restructuring) ex-officio Chairperson of the NEC. Vice-Chair: Zonal Councils rotate annually among member State Chief Ministers (1 yr each); NEC Vice-Chairperson is Union Minister / MoS (I/C) for DoNER.",
+    "members": "Each Zonal Council (Sec. 16): Union Home Minister + Chief Ministers of member States + 2 other Ministers nominated by Governor of each State + Administrator of each included UT (plus non-voting Advisers: 1 NITI Aayog nominee, Chief Secretaries & Development Commissioners). NEC (Sec. 3, 1971 Act as amended 2002): Governors & Chief Ministers of 8 NE States (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura) + 3 members nominated by the President; Sec. 3(3) provides President nominates Chairman, exercised via June 2018 Cabinet restructuring designating Union Home Minister ex-officio Chair & DoNER Minister Vice-Chair.",
+    "eligibility_rules": "Ex-officio Constitutional/Ministerial holders (Union Home Minister, DoNER Minister, Governors, CMs, State Ministers, UT Administrators) plus 3 Presidential nominees in NEC.",
+    "internal_wings": "Zonal Councils: Standing Committees of Chief Secretaries (screen agenda before Council meets); Inter-State Council Secretariat (MHA) services all 5 ZCs. NEC: NEC Secretariat (Shillong) with planning, sector & technical divisions."
+  },
+  "lifecycle": {
+    "appointing_authority": "Statutory ex-officio membership; 2 State Ministers per ZC nominated by State Governor; 3 NEC members nominated by President of India; 2018 NEC Chair/Vice-Chair restructuring via Union Cabinet.",
+    "selection_committee": "None (ex-officio + Governor/Presidential nominations)",
+    "selection_short": "Statutory Ex-officio + Pres. Nominees (NEC)",
+    "tenure": "Permanent statutory bodies; individual membership is coterminous with office held (ZC CM Vice-Chair rotates every 1 year).",
+    "age_limit": "None",
+    "reappointment_and_post_retirement": "Coterminous with respective Ministerial/Gubernatorial/UT office.",
+    "reappointment_short": "Coterminous with office held",
+    "resignation_to": "Not applicable to ex-officio seats (NEC Presidential nominees resign to President).",
+    "removal_procedure": "Ex-officio seats cease on leaving office; NEC Presidential nominees hold office per Presidential pleasure/appointment order.",
+    "removal_short": "Ceases on leaving office",
+    "funding_and_salary": "Zonal Councils carry no independent scheme budget (serviced by Inter-State Council Secretariat, MHA grants). NEC receives dedicated Plan/Central Sector allocations (NESIDS / Schemes of NEC) through Ministry of DoNER."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Zonal Councils — Five Geographic Zones (Sec. 15, 1956 Act)", "text": "(1) Northern (Haryana, HP, Punjab, Rajasthan, J&K, NCT Delhi, Chandigarh, Ladakh); (2) Central (Chhattisgarh, MP, UP, Uttarakhand); (3) Eastern (Bihar, Jharkhand, Odisha, West Bengal); (4) Western (Goa, Gujarat, Maharashtra, Dadra & Nagar Haveli and Daman & Diu); (5) Southern (AP, Karnataka, Kerala, Tamil Nadu, Telangana, Puducherry; A&N Islands & Lakshadweep are special invitees)."},
+      {"label": "Inter-State Cooperation & Border/Resource Issues (Sec. 21)", "text": "ZCs discuss & make recommendations on common economic/social planning, border disputes, linguistic minorities, inter-state transport, power/water sharing, and internal security coordination."},
+      {"label": "NEC — Statutory Regional Planning Body (Sec. 4, 1971 Act / 2002 Amend.)", "text": "Formulates unified and coordinated regional plans for the 8 NE States (including Sikkim), prioritizes regional infrastructure (roads, power, airports, bamboo/tourism), monitors project execution, and reviews security & public order maintenance in the North East."}
+    ],
+    "power_nature": "Zonal Councils: Strictly Advisory & Deliberative (recommendations are NOT binding). NEC: Advisory + Statutory Regional Planning & Project-Funding Body (finances regional infrastructure via DoNER).",
+    "special_powers": "Under Sec. 19 of 1956 Act, two or more Zonal Councils may hold Joint Meetings when matters affect states across multiple zones. Under 2002 Amendment, NEC explicitly reviews measures for maintenance of security and public order alongside regional planning.",
+    "jurisdiction_limits_and_exclusions": "North-Eastern States are NOT members of the 5 Zonal Councils (governed by NEC instead). Zonal Councils cannot adjudicate binding river-water disputes (Inter-State River Water Disputes Act, 1956 Tribunals) or issue legally enforceable directives.",
+    "reporting_chain": "Zonal Councils: Proceedings forwarded to Central & State Governments via Inter-State Council Secretariat (MHA). NEC: Annual Report / plans coordinated through Ministry of DoNER & Union Home Ministry.",
+    "appellate_pathway": "Non-adjudicatory forums; unresolved inter-State legal disputes go directly to Supreme Court under Art. 131 original jurisdiction."
+  },
+  "genesis": {
+    "founding_committee": "Jawaharlal Nehru's 1955 proposal during Parliamentary debates on the States Reorganisation Commission (SRC) report to counter linguistic regionalism; NEC created in 1971 alongside North-Eastern Areas (Reorganisation) Act, 1971.",
+    "landmark_cases": [
+      {"label": "Statutory Evolution (No Major SC Litigation)", "text": "Function as non-justiciable cooperative-federalism dialogue platforms; SC has repeatedly encouraged cooperative mechanisms like ISC/ZCs before invoking Art. 131 litigation."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Constitutional vs Statutory Trap (ISC vs ZC/NEC)", "text": "Inter-State Council (#18) is CONSTITUTIONAL (Art. 263, chaired by PM), whereas Zonal Councils (1956 Act) and NEC (1971 Act) are STATUTORY bodies chaired by the Union Home Minister!"},
+      {"label": "Sikkim & Eastern Zonal Council Trap", "text": "Sikkim is NO LONGER in the Eastern Zonal Council — the NEC (Amendment) Act, 2002 transferred Sikkim into the 8-member North Eastern Council!"},
+      {"label": "2018 NEC Chair Trap (Home Minister vs DoNER)", "text": "Prior to 2018, the Minister of DoNER chaired NEC; since June 2018 Union Cabinet restructuring, the UNION HOME MINISTER is ex-officio Chairman of NEC and the DoNER Minister is Vice-Chairman!"},
+      {"label": "Who Sits in ZCs vs NEC Trap", "text": "State GOVERNORS sit as members on the NEC (alongside CMs), whereas State Governors do NOT sit on Zonal Councils (only CMs + 2 State Ministers + UT Administrators sit on ZCs)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Zonal Councils (5 Zones)", "North Eastern Council (NEC)"],
+      "rows": [
+        ["Parent Statute", "States Reorganisation Act, 1956 (Part III)", "North Eastern Council Act, 1971 (amended 2002)"],
+        ["Chair & Vice-Chair", "Chair: Union Home Minister | Vice-Chair: CM (1-yr rotation)", "Chair: Union Home Minister (2018) | Vice-Chair: DoNER Minister"],
+        ["Composition & Role", "CMs + 2 Ministers/State + UT Admins (NO Governors); purely advisory", "Governors + CMs of 8 States + 3 Pres. nominees; regional planning & funding"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "States organized into 5 Zonal Councils (Northern, Central, Eastern, Western, Southern) + 8-State North Eastern Council.",
+    "upsc_categories": ["Polity", "Geography", "Current Affairs"],
+    "linked_acts_and_missions": "States Reorganisation Act 1956; NEC Act 1971 & 2002 Amend.; NESIDS; Inter-State Council (#18); NITI Aayog (#20); 6th Schedule ADCs (#15)."
+  }
+}

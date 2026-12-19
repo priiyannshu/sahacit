@@ -1,0 +1,87 @@
+{
+  "id": "cbdt",
+  "order": 59,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4c",
+  "verified_by": "verifier-4c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Central Boards of Revenue Act, 1963 (Act 54 of 1963, Sec. 3, effective 1 Jan 1964); Income-tax Act, 2025 (Act 30 of 2025, assented 21 Aug 2025, effective 1 Apr 2026 — 536 sections, 23 chapters, 16 schedules); Income-tax Rules, 2026 (G.S.R. 198(E), 20 Mar 2026); Black Money Act, 2015; Prohibition of Benami Property Transactions Act, 1988; Tribunals Reforms Act, 2026 (Act 17 of 2026, assented 13 Aug 2026, effective 25 Aug 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://incometaxindia.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Income-tax Act, 2025 (Act 30 of 2025, 536 sections, 23 chapters, 16 schedules) effective 1 April 2026 replacing Income-tax Act, 1961. Added exact Income-tax Rules, 2026 notification (G.S.R. 198(E) dated 20 March 2026 under Sec. 533, 333 rules) and Tribunals Reforms Act, 2026 assent date (13 Aug 2026)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Central Boards of Revenue Act, 1963; GoI (Allocation of Business) Rules, 1961 (Ministry of Finance, Department of Revenue); North Block, New Delhi.",
+      "sources": [
+        "https://dor.gov.in/",
+        "https://incometaxindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Dept of Revenue (MoF) nodal control and North Block HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Central Boards of Revenue Act, 1963 Sec. 3(2) (not exceeding 7 persons: 1 Chairperson + up to 6 Members); CBDT (Chairman and Members) Recruitment Rules, 2017 (Art. 309 proviso); Apex Scale Level 17 (Special Secretary / Secretary equivalent).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://dor.gov.in/",
+        "https://incometaxindia.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed max 7 statutory cap (Chair + 6 Members), IRS (Income Tax) Pr. CCIT feeder cadre, and Apex Scale Level 17 equivalence. Updated composition.eligibility_rules with exact 2017 Recruitment Rules residual-service clause (minimum 6 months on date of vacancy for Chairman—relaxable by Govt if no Member qualifies—and 1 year for Member appointments)."
+    },
+    "selection_and_appointment": {
+      "citation": "CBDT (Chairman and Members) Recruitment Rules, 2017; Department of Revenue empanelment approved by Appointments Committee of the Cabinet (ACC).",
+      "sources": [
+        "https://dor.gov.in/",
+        "https://incometaxindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Appointed by Central Govt (ACC) from eligible senior IRS-IT officers."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Fundamental Rules (superannuation at 60 years) & ACC appointment/extension orders; CCS post-retirement service rules.",
+      "sources": [
+        "https://dor.gov.in/",
+        "https://incometaxindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified superannuation at 60 years and ACC extension / CCS post-retirement norms; residual-service threshold verified under composition_and_eligibility."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Services (CCA) Rules; Constitution Art. 311; Dept of Revenue budgetary grant & 7th CPC Level 17 Apex Scale pay.",
+      "sources": [
+        "https://dor.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Standard CCS/Art. 311 service safeguards."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Central Boards of Revenue Act, 1963 Sec. 4(2) (30-day parliamentary laying of rules); Income-tax Act, 2025 Sec. 239 (instructions to subordinate authorities) & Sec. 533; Tribunals Reforms Act, 2026 (First Schedule: ITAT, 5-yr term, 70/67 age caps).",
+      "sources": [
+        "https://incometaxindia.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Replaced generic 'Sec. 119 / successor-provision' reference in mandate.core_functions[0] with exact Sec. 239 of the Income-tax Act, 2025 (successor to Sec. 119 of 1961 Act), plus G.S.R. 198(E) dated 20 Mar 2026 under Sec. 533 for Income-tax Rules, 2026. Verified NaFAC/NFAC, ITAT coverage under First Schedule of Tribunals Reforms Act, 2026 & NTC, and indirect/agricultural tax exclusions."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Central Board of Revenue Act, 1924; Direct Taxes Administration Enquiry Committee (1958–59); UCO Bank v. CIT (1999); Union of India v. Azadi Bachao Andolan (2003).",
+      "sources": [
+        "https://incometaxindia.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 1963 bifurcation history and landmark SC rulings on binding nature of beneficial CBDT circulars and DTAA circulars."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,103 @@
+{
+  "id": "isro-inspace-nsil",
+  "order": 112,
+  "part": 6,
+  "name": "ISRO, Department of Space, IN-SPACe & NSIL",
+  "acronym": "ISRO / IN-SPACe",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Extra-constitutional, non-statutory executive architecture under the Allocation of Business Rules, 1961 (Art. 77(3)): Cabinet Secretariat Resolution (June 1972) establishing Space Commission & Department of Space (DoS), bringing ISRO (formed 15 Aug 1969) under DoS in Sept 1972; Cabinet approval (24 June 2020) creating IN-SPACe as an autonomous single-window agency under DoS; NSIL incorporated (6 March 2019) as a wholly-owned CPSE under Companies Act, 2013; Indian Space Policy, 2023.",
+    "key_amendments": "1962 (INCOSPAR under DAE); 15 Aug 1969 (ISRO established); June/Sept 1972 (Space Commission & DoS created directly under PM); 1992 (Antrix Corp. Ltd.); March 2019 (NSIL incorporated); June 2020 (IN-SPACe created); April 2023 (Indian Space Policy, 2023 demarcating DoS, ISRO, IN-SPACe & NSIL roles); Feb 2024 (FDI Policy liberalized: up to 100% automatic for components/ground segment, 74% automatic for satellite manufacturing/operation & data, 49% automatic for launch vehicles/spaceports); 2025–2026 (revised Space Activities Bill under inter-ministerial consultation to accord IN-SPACe statutory backing).",
+    "nodal_ministry": "Department of Space (DoS) — directly under the Prime Minister (AoB Rules, 1961)",
+    "established_year": "1969 (ISRO, 15 Aug; INCOSPAR 1962) | 1972 (DoS & Space Commission) | 2019 (NSIL) | 2020 (IN-SPACe)",
+    "headquarters": "ISRO & DoS: Antariksh Bhavan, Bengaluru | NSIL: Bengaluru | IN-SPACe: Bopal, Ahmedabad",
+    "essential_summary": "India's four-pillar civil space ecosystem under the Prime Minister: Space Commission & DoS steer policy; ISRO drives frontier R&D and exploration; IN-SPACe acts as single-window promoter, regulator, and authorizer for private Non-Government Entities (NGEs); and NSIL serves as DoS's commercial production and marketing CPSE."
+  },
+  "composition": {
+    "chairperson": "Space Commission & ISRO: Secretary, DoS concurrently serves as Chairperson, Space Commission and Chairman, ISRO (by convention) | IN-SPACe: Chairperson (member of Space Commission) | NSIL: Chairman & Managing Director (CMD).",
+    "members": "Space Commission (originally 4–7 members under June 1972 Res. No. 83/1/1/72-CF, subsequently expanded to ~13 full-time and part-time members): Chairperson (Secy DoS), Principal Secretary to PM, Cabinet Secretary, National Security Advisor, Foreign Secretary, Principal Scientific Adviser, Chairperson IN-SPACe, Secretaries (Expenditure, DPIIT), Member (Finance) [ex-officio Secy DoS for finance], plus eminent scientists/academic heads. | IN-SPACe: Chairperson + technical, safety, legal, and industry-promotion representatives across functional directorates. | NSIL: Board of Directors appointed by Central Government.",
+    "eligibility_rules": "Executive and CPSE board appointments under Appointments Committee of the Cabinet (ACC) / PESB norms (for NSIL); no statutory qualification statute governs ISRO/Space Commission/IN-SPACe pending enactment of the Space Activities Bill.",
+    "internal_wings": "ISRO Centres: VSSC & LPSC (Thiruvananthapuram), URSC & ISTRAC (Bengaluru), SDSC-SHAR (Sriharikota), SAC (Ahmedabad), NRSC (Hyderabad), HSFC (human spaceflight), IIRS (Dehradun) | DoS Autonomous Bodies: PRL (Ahmedabad), NARL (Gadanki), NE-SAC (Shillong), SCL (Mohali) | IN-SPACe Directorates: Promotion Directorate (PD), Technical Directorate (TD), Program Management & Authorisation Directorate (PMAD), Monitoring functions | Commercial Arms: NSIL (2019) & legacy Antrix Corp. Ltd. (1992)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government / Appointments Committee of the Cabinet (ACC) headed by the Prime Minister (for Secy DoS / Chairman ISRO, IN-SPACe Chairperson, and NSIL CMD).",
+    "selection_committee": "ACC (PM + Union Home Minister) on recommendations of Cabinet Secretary / Search-cum-Selection Panels (PESB/ACC for NSIL); no statutory selection committee.",
+    "selection_short": "Executive appointment by ACC / PM (no statutory panel)",
+    "tenure": "Fixed contractual/deputation tenure specified in ACC order (typically 2–3 years, extendable at Government discretion; Member (Finance) & ex-officio members serve co-terminus with parent post).",
+    "age_limit": "No statutory upper age cap (civil-service superannuation rules apply, with ACC extensions beyond 60 permissible in public interest).",
+    "reappointment_and_post_retirement": "Extendable / reappointable at Central Government discretion; no statutory cooling-off or post-retirement bar beyond Central Civil Services / CPSE conduct rules.",
+    "reappointment_short": "Extendable by ACC; no statutory bar",
+    "resignation_to": "Prime Minister / Department of Space (Competent Authority).",
+    "removal_procedure": "Executive order of the Prime Minister / ACC (pleasure doctrine / service & CPSE board rules; no impeachment or statutory inquiry threshold).",
+    "removal_short": "Executive pleasure of PM / ACC",
+    "funding_and_salary": "DoS, ISRO, and IN-SPACe are funded via Parliamentary Demands for Grants (Consolidated Fund of India — votable, NOT charged); NSIL operates as a Schedule-A CPSE generating commercial revenues under DoS."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Space Commission & DoS — Apex Policy & International Coordination",
+        "text": "Formulates national space policy, executes Indian Space Policy 2023, allocates budgets, and coordinates sovereign security and international space treaties/UN bodies."
+      },
+      {
+        "label": "ISRO — Frontier R&D, Exploration & Tech Transfer",
+        "text": "Focuses on advanced R&D, next-generation launch vehicles, Gaganyaan human spaceflight, planetary missions (Chandrayaan, Aditya-L1), and handing over mature operational systems to Indian industry."
+      },
+      {
+        "label": "IN-SPACe — Single-Window NGE Regulator & Promoter",
+        "text": "Authorizes Non-Government Entities (NGEs) to build/launch rockets, operate satellites, ground stations, and spaceports; facilitates shared access to ISRO testing/launch infrastructure and Earth Observation PPP frameworks."
+      },
+      {
+        "label": "NSIL — Commercialization & Industry-Led Production",
+        "text": "Owns and operates commercial space assets, aggregates user demand, transfers ISRO technologies, contracts commercial satellite launches, and leads industry consortia for PSLV/LVM3 production."
+      }
+    ],
+    "power_nature": "Executive Policy, R&D, Commercial (NSIL) & Regulatory-Authorization (IN-SPACe) Architecture (non-statutory pending Space Activities Bill).",
+    "special_powers": "IN-SPACe exercises mandatory single-window authorization and supervision over private space launches, satellite operations, and spaceports in India; Space Commission Member (Finance) may refer financial disagreements with Chair to PM & Finance Minister.",
+    "jurisdiction_limits_and_exclusions": "Civilian/peaceful space programme under DoS (military/defence space operations coordinate with Defence Space Agency under MoD/CDS); IN-SPACe regulates NGEs under Space Policy 2023 guidelines without statutory penal-tribunal powers until the Space Activities Bill is enacted; telecom spectrum/orbital slot licensing also interfaces with DoT/WPC.",
+    "reporting_chain": "ISRO, IN-SPACe, and NSIL operate under DoS; Space Commission & DoS report directly to the Prime Minister and lay Annual Reports/Demands for Grants before Parliament.",
+    "appellate_pathway": "Administrative review within IN-SPACe / DoS; executive authorizations and regulatory actions are subject to Writ jurisdiction under Art. 226 (High Courts) / Art. 32 (Supreme Court)."
+  },
+  "genesis": {
+    "founding_committee": "Dr. Vikram Sarabhai & Dr. Homi J. Bhabha pioneered INCOSPAR (1962) under DAE; superseded by ISRO (15 Aug 1969) and elevated to an independent Department of Space & Space Commission in June 1972; 2020–2023 reforms unbundled R&D (ISRO), regulation/promotion (IN-SPACe), and commerce (NSIL).",
+    "landmark_cases": [
+      {
+        "label": "Devas Multimedia Pvt. Ltd. v. Antrix Corp. Ltd. (SC, 2022)",
+        "text": "Supreme Court upheld winding up of Devas on grounds of fraud in the 2005 S-band satellite-capacity deal with Antrix, shaping institutional separation between ISRO R&D and commercial contracting (NSIL)."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "IN-SPACe vs NSIL Role & HQ Swap Trap",
+        "text": "IN-SPACe (created 2020, HQ AHMEDABAD) is the autonomous single-window REGULATOR & PROMOTER for private NGEs; NSIL (created 2019, HQ BENGALURU) is the COMMERCIAL CPSE arm of DoS—do NOT swap their headquarters or roles."
+      },
+      {
+        "label": "Direct PM Charge vs S&T Ministry Trap",
+        "text": "DoS and Space Commission sit DIRECTLY under the Prime Minister—NOT under the Ministry of Science & Technology (DST/DSIR)."
+      },
+      {
+        "label": "Executive Status Trap (No Space Act Yet)",
+        "text": "Neither ISRO nor IN-SPACe is currently a statutory body created by an Act of Parliament; both operate via executive/Cabinet resolutions and Indian Space Policy 2023 while the revised Space Activities Bill awaits enactment."
+      },
+      {
+        "label": "2024 Space FDI Ceilings Trap",
+        "text": "Feb 2024 FDI liberalization allows 100% automatic FDI for satellite components/systems & ground/user segments, 74% automatic for satellite manufacturing/operation & data products, and 49% automatic for launch vehicles & spaceports."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "ISRO", "IN-SPACe", "NSIL"],
+      "rows": [
+        ["Established & Status", "15 Aug 1969; Executive R&D agency under DoS", "June 2020; Autonomous single-window agency under DoS", "6 Mar 2019; CPSE under Companies Act, 2013"],
+        ["Headquarters", "Bengaluru (Antariksh Bhavan)", "Ahmedabad (Bopal)", "Bengaluru"],
+        ["Primary Mandate", "R&D, deep-space exploration, strategic missions", "Authorize, promote & supervise private NGEs", "Commercial launches, satellite services & tech transfer"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None as regulators (Space is Union List); several States maintain State Remote Sensing Application Centres cooperating with NRSC/ISRO.",
+    "upsc_categories": ["Science and Technology", "Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "Indian Space Policy, 2023; Revised Space Activities Bill (draft); FDI Policy 2024 (Space); Gaganyaan, Chandrayaan, Aditya-L1; AEC & DAE (#113); PMO & PSA (#4); DRDO (#114)."
+  }
+}

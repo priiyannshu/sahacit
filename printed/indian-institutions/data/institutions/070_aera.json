@@ -1,0 +1,95 @@
+{
+  "id": "aera",
+  "order": 70,
+  "part": 4,
+  "name": "Airports Economic Regulatory Authority",
+  "acronym": "AERA",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Airports Economic Regulatory Authority of India Act, 2008 (Act No. 27 of 2008, assented 5 Dec 2008; Authority established 12 May 2009; Sec. 3).",
+    "key_amendments": "Finance Act, 2017 (merged AERA Appellate Tribunal [AERAAT] into TDSAT w.e.f. 26 May 2017); AERA (Amendment) Act, 2019 (Act No. 27 of 2019, assented 6 Aug 2019: raised 'major airport' annual passenger threshold from 1.5 million to 3.5 million under Sec. 2(i), and inserted Sec. 13(1A) barring AERA from re-determining tariffs already fixed in concession bidding documents); AERA (Amendment) Act, 2021 (Act No. 28 of 2021, assented 12 Aug 2021: amended Sec. 2(i) to insert 'or a group of airports', enabling bundling of profitable and smaller/UDAN airports for tariff regulation); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026) governs TDSAT via NTC.",
+    "nodal_ministry": "Ministry of Civil Aviation (MoCA)",
+    "established_year": "2009 (12 May; Act 2008)",
+    "headquarters": "New Delhi",
+    "essential_summary": "India's independent economic regulator for 'major airports' (>3.5 million annual passengers, or a notified airport/group of airports), fixing aeronautical service tariffs, Development Fees, User Development Fees (UDF), and service quality standards."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 4(1)(a)); exercises general superintendence and presides over meetings (Sec. 7).",
+    "members": "1 Chairperson + not more than 2 whole-time Members appointed by the Central Government (Sec. 4(1), max 3-member Authority).",
+    "eligibility_rules": "Sec. 4(2): Persons of ability and integrity having adequate knowledge and professional experience in aviation, economics, law, commerce, or consumer affairs.",
+    "internal_wings": "Tariff & Economic Regulation, Policy & Statistics, Legal, and Administration divisions supported by Secretary (Sec. 9)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Civil Aviation / ACC), from a 2-name panel recommended by the statutory Selection Committee (Sec. 5)",
+    "selection_committee": "Statutory Selection Committee under Sec. 5(1): (a) Cabinet Secretary — Chairman; (b) Secretary, Ministry of Civil Aviation; (c) Secretary, Dept. of Legal Affairs (Ministry of Law & Justice); (d) Secretary, Ministry of Defence; and (e) one expert nominated by Ministry of Civil Aviation. Recommends panel of 2 names per vacancy within 1 month (Sec. 5(3)–(4)).",
+    "selection_short": "5-member Cabinet Sec.-chaired Selection Committee (incl. Defence Sec., Sec. 5) → CG",
+    "tenure": "5 years (Sec. 6(1))",
+    "age_limit": "Chairperson: 65 years | Other Members: 62 years (asymmetric statutory ceiling under Sec. 6(1) proviso!)",
+    "reappointment_and_post_retirement": "Chairperson and Members are strictly NOT eligible for reappointment (Sec. 6(1)). Post-retirement (Sec. 6(5)): for 2 years after ceasing to hold office, (a) ineligible for further employment under Central/State Governments and (b) barred from accepting any commercial employment (including private); under (c), barred from representing any person before AERA in any other manner.",
+    "reappointment_short": "NOT eligible for reappointment (65/62 split); 2-yr govt & commercial-employment bar (Sec. 6(5))",
+    "resignation_to": "Central Government (written notice)",
+    "removal_procedure": "Under Sec. 8(1), Central Govt may remove Chairperson/Member on 6 grounds: (a) adjudged insolvent; (b) convicted of moral turpitude offence; (c) physical/mental incapacity; (d) acquired prejudicial financial/other interest; (e) abused position rendering continuance prejudicial to public interest; or (f) engaged in other paid employment. Removal for proved misbehaviour or incapacity requires a formal inquiry ordered by Central Govt under prescribed procedure (Sec. 8(2); suspension pending inquiry under Sec. 8(3)).",
+    "removal_short": "Central Govt (Sec. 8); prescribed inquiry for misbehaviour/incapacity",
+    "funding_and_salary": "AERA Fund (Sec. 34: Central Govt grants, fees & charges); accounts audited by CAG (Sec. 35). Salaries/allowances governed by Central Govt Rules (Sec. 6(2)–(4))."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Aeronautical Tariff Determination (Sec. 13(1))",
+        "text": "Determines tariffs for aeronautical services at major airports (landing, parking, housing, baggage/cargo handling, ground safety) every 5-year control period, plus Development Fees (under AAI Act Sec. 22A) and User Development Fees (UDF) / Passenger Service Fees."
+      },
+      {
+        "label": "Major Airport & Airport Grouping Scope (Sec. 2(i), 2019 & 2021 Amends)",
+        "text": "Covers airports with annual passenger throughput >3.5 million (raised from 1.5M in 2019), plus any airport or 'group of airports' (added in 2021) notified by Central Govt to enable cross-subsidized PPP/UDAN clusters."
+      },
+      {
+        "label": "Performance Monitoring & Concession Guardrail (Sec. 13(1A))",
+        "text": "Monitors airport service quality performance standards; under 2019 Sec. 13(1A), cannot re-determine tariffs/UDF already pre-determined in transparent concession bidding documents."
+      }
+    ],
+    "power_nature": "Quasi-Judicial & Economic Tariff-Setting Authority (binding 5-year tariff orders; Sec. 38 penalties for non-compliance).",
+    "special_powers": "Civil Court powers under Sec. 13(4) (summoning, discovery, commissions); power to call for information and audit regulatory asset bases (RAB); Central Govt retains binding policy-direction power under Sec. 42.",
+    "jurisdiction_limits_and_exclusions": "Regulates ONLY economic/tariff aspects of 'major airports' (>3.5M passengers or notified group)—does NOT fix airline ticket fares, does NOT regulate aviation safety/licensing (DGCA), does NOT regulate airport security (BCAS), and does NOT re-open tariffs embedded in bid concessions (Sec. 13(1A), 2019 Amend). Non-major airports (<3.5M) have tariffs set by MoCA/AAI.",
+    "reporting_chain": "Submits Annual Report to Central Government (MoCA), laid before Parliament (Sec. 37); accounts audited by CAG.",
+    "appellate_pathway": "Orders or decisions of AERA → Telecom Disputes Settlement and Appellate Tribunal (TDSAT) within 30 days (Sec. 18; AERAAT merged into TDSAT by Finance Act 2017; TDSAT governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC) → Supreme Court of India within 90 days (Sec. 31(3), condonable for sufficient cause)."
+  },
+  "genesis": {
+    "founding_committee": "Naresh Chandra Committee (2003) on Civil Aviation Policy recommended an independent airport tariff regulator during PPP privatization of Delhi (DIAL) and Mumbai (MIAL) airports.",
+    "landmark_cases": [
+      {
+        "label": "Consumer Online Foundation v. Union of India (2011)",
+        "text": "SC held that Development Fees at Delhi/Mumbai PPP airports are statutory levies under Sec. 22A AAI Act that cannot be charged by private operators without prior Central Govt/AERA approval, reinforcing AERA's tariff oversight."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "3.5 Million & Group of Airports Trap",
+        "text": "Major airport threshold was raised from 1.5M to 3.5 MILLION passengers in 2019 (Act 27 of 2019), and 2021 (Act 28 of 2021) added 'group of airports' so smaller airports can be bundled with major hubs!"
+      },
+      {
+        "label": "65 vs 62 Asymmetric Age Cap & TDSAT Trap",
+        "text": "AERA has an asymmetric age limit: 65 yrs for Chairperson vs 62 yrs for Members (Sec. 6(1)), and NO reappointment! Appeals go to TDSAT (AERAAT was abolished/merged in 2017), NOT NCLAT or APTEL!"
+      },
+      {
+        "label": "Defence Secretary on Selection Panel Trap",
+        "text": "Unusually for a civil regulator, AERA's Sec. 5 Selection Committee includes the DEFENCE SECRETARY (alongside Cabinet Secretary Chair, Civil Aviation Sec, Legal Affairs Sec & 1 expert)!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "AERA", "DGCA", "BCAS"],
+      "rows": [
+        ["Core Mandate", "Airport economic tariffs, UDF & RAB (major airports)", "Aviation safety, airworthiness & pilot/airline licensing", "Civil aviation security & anti-hijacking/sabotage"],
+        ["Enabling Act", "AERA Act, 2008 (2019 & 2021 Amends.)", "Bharatiya Vayuyan Adhiniyam, 2024 (Sec. 3)", "Bharatiya Vayuyan Adhiniyam, 2024 (Sec. 5)"],
+        ["Appellate Body", "TDSAT (30 days, Sec. 18) → SC (90 days, Sec. 31)", "Appellate Officer → Central Govt (30d, Sec. 33)", "Appellate Officer → Central Govt (30d, Sec. 33)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Airways, aircraft & aerodromes sit under Union List Entry 29).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "AERA Act 2008 (2019 & 2021 Amends.); AAI Act 1994; Tribunals Reforms Act 2026; DGCA/BCAS (#71); TDSAT (#122); UDAN Regional Connectivity Scheme."
+  }
+}

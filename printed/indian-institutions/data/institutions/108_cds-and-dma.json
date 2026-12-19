@@ -1,0 +1,76 @@
+{
+  "id": "cds-and-dma",
+  "order": 108,
+  "part": 6,
+  "name": "Chief of Defence Staff & Department of Military Affairs",
+  "acronym": "CDS / DMA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Created via Union Cabinet / CCS approval on 24 December 2019 and operationalized via amendment to the Government of India (Allocation of Business) Rules, 1961 on 30 December 2019 (establishing Department of Military Affairs [DMA] as the 5th Department of Ministry of Defence); tri-service disciplinary command backed by Inter-Services Organisations (Command, Control and Discipline) Act, 2023 (Act No. 28 of 2023, w.e.f. 10 May 2024).",
+    "key_amendments": "June 6, 2022 gazette amendments to Army Rules, 1954, Naval Ceremonial, Conditions of Service and Miscellaneous Regulations, 1963 & Air Force Regulations, 1964 (expanding CDS eligibility to serving/retired 3-star officers <62 yrs); Inter-Services Organisations (Command, Control and Discipline) Act, 2023 (Act 28 of 2023, assented 15 Aug 2023, w.e.f. 10 May 2024) & ISO Rules, 2025 (w.e.f. 27 May 2025).",
+    "nodal_ministry": "Ministry of Defence (CDS serves ex-officio as Secretary, Department of Military Affairs — 5th Department of MoD alongside DoD, DDP, DDR&D, DESW)",
+    "established_year": "2019 (approved 24 Dec 2019; AoB Rules 30 Dec 2019; first CDS assumed office 1 Jan 2020)",
+    "headquarters": "South Block / Integrated Defence Staff HQ, New Delhi",
+    "essential_summary": "Four-star apex tri-service military officer who serves simultaneously as Principal Military Adviser to Raksha Mantri, Permanent Chairman of the Chiefs of Staff Committee (COSC), and Secretary of the Department of Military Affairs (DMA) to drive jointness and theatreisation—without exercising direct military command over the three Service Chiefs."
+  },
+  "composition": {
+    "chairperson": "Chief of Defence Staff (CDS) — four-star General/Admiral/Air Chief Marshal rank, acting as Permanent Chairman of the Chiefs of Staff Committee (COSC) and Secretary to the Government of India (DMA).",
+    "members": "DMA is staffed by both military officers and civilian bureaucrats under the CDS; COSC comprises CDS (Permanent Chair) + Chief of the Army Staff + Chief of the Naval Staff + Chief of the Air Staff; Integrated Defence Staff (HQ IDS) serves as secretariat.",
+    "eligibility_rules": "Under June 2022 Service Rule amendments: any serving OR retired four-star Chief OR three-star officer (Lieutenant General, Vice Admiral, Air Marshal) of the regular Army, Navy, or Air Force who has NOT attained the age of 62 years on the date of appointment.",
+    "internal_wings": "Integrated Defence Staff (HQ IDS), Andaman & Nicobar Command (ANC, est. 2001), Strategic Forces Command (SFC), Defence Cyber Agency, Defence Space Agency, Armed Forces Special Operations Division (AFSOD), National Defence Academy (NDA) and joint training institutions—governed for discipline/command by the ISO Act, 2023."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government / Appointments Committee of the Cabinet (ACC) on recommendation of Ministry of Defence.",
+    "selection_committee": "No statutory selection panel (chosen by Central Government / ACC from eligible serving or retired 3-star/4-star officers).",
+    "selection_short": "Central Govt (ACC) from serving/retired 3- or 4-star officers",
+    "tenure": "No fixed statutory term; government notification allows service extensions in public interest up to the upper age limit of 65 years.",
+    "age_limit": "<62 years at appointment (June 2022 Rules); upper age cap of 65 years.",
+    "reappointment_and_post_retirement": "Post-CDS employment: barred from holding any government office after demitting office as CDS, and barred from any private employment for 5 years without prior government approval (charter condition).",
+    "reappointment_short": "Extension up to 65 yrs; barred from post-CDS govt office & 5-yr private cooling-off",
+    "resignation_to": "President of India / Central Government (Ministry of Defence).",
+    "removal_procedure": "Service pleasure / Central Government disciplinary and service regulations (no Parliamentary impeachment).",
+    "removal_short": "Central Govt / Service Regulations",
+    "funding_and_salary": "4-star service pay & allowances (equal in rank to the three Service Chiefs, though 'first among equals' as Permanent Chairman COSC); DMA budget is VOTED by Parliament under Ministry of Defence Demands for Grants."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Department of Military Affairs (DMA) Charter (AoB Rules)", "text": "Handles Armed Forces of the Union (Army, Navy, Air Force), Integrated HQ of MoD, Territorial Army, works/training/transfers/postings, revenue procurement (EXCLUDING capital acquisitions), and promoting jointness in logistics, planning, and operations."},
+      {"label": "Tri-Service Integration & Theatre Commands", "text": "Mandated to facilitate restructuring of military commands for optimal resource utilization by establishing Joint/Integrated Theatre Commands (ITCs) across land, maritime, and air-defence domains, backed by the ISO Act, 2023 & May 2025 Rules."},
+      {"label": "Principal Military Adviser & Nuclear Command Role", "text": "Acts as Principal Military Adviser to Raksha Mantri on all tri-service matters (Service Chiefs continue advising on single-service matters), serves as Permanent Chairman COSC, administers tri-service agencies/cyber/space commands, and acts as Military Adviser to the Nuclear Command Authority (NCA)."}
+    ],
+    "power_nature": "Executive Military-Administrative & Advisory Authority (exercises Secretarial executive control over DMA subjects and Permanent Chairmanship of COSC; heads ISO/tri-service agencies).",
+    "special_powers": "Under the Inter-Services Organisations (Command, Control and Discipline) Act, 2023 (Act 28 of 2023, w.e.f. 10 May 2024) and ISO Rules, 2025 (w.e.f. 27 May 2025), Commanders-in-Chief and Officers-in-Command of Inter-Services Organisations (such as ANC and joint academies) now exercise unified disciplinary and administrative powers over Army, Navy, and Air Force personnel serving under them without reverting personnel to parent units.",
+    "jurisdiction_limits_and_exclusions": "CDS does NOT exercise direct military operational command over the three Service Chiefs (Army, Navy, Air Force Chiefs retain command of their respective Services). Crucially, DMA does NOT handle MAJOR CAPITAL ACQUISITIONS or Defence Policy/Border Roads/Coast Guard—those remain with the Department of Defence (DoD) under the Defence Secretary!",
+    "reporting_chain": "Reports to the Minister of Defence (Raksha Mantri) and advises the Cabinet Committee on Security (CCS) & Nuclear Command Authority (NCA).",
+    "appellate_pathway": "Service/disciplinary orders under ISO Act, 2023 follow parent Service Acts (Army Act 1950, Navy Act 1957, Air Force Act 1950) → Armed Forces Tribunal (AFT, governance/5-yr term/NTC selection reformed by Tribunals Reforms Act, 2026 [Act 17 of 2026]) → Supreme Court (under AFT Act, 2007 / Art. 136)."
+  },
+  "genesis": {
+    "founding_committee": "Kargil Review Committee (1999) → Group of Ministers (2001, initially deferred CDS) → Naresh Chandra Task Force (2012, proposed Permanent Chairman COSC) → Lt Gen D.B. Shekatkar Committee (2016, recommended 4-star CDS) → CCS approval (24 Dec 2019).",
+    "landmark_cases": [
+      {"label": "ISO Act, 2023 & Service Act Integration", "text": "Enacted to overcome the statutory silo under the Army Act 1950, Navy Act 1957, and Air Force Act 1950 that barred an officer of one service from disciplining personnel of another in tri-service formations."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Operational Command & Service Chiefs Trap", "text": "CDS does NOT exercise military command over the three Service Chiefs; CDS is 'first among equals' (4-star rank) while Service Chiefs retain command over their respective forces."},
+      {"label": "DMA vs. DoD Capital Acquisition Trap", "text": "Department of Military Affairs (headed by CDS) handles revenue/service matters and jointness, EXCEPT CAPITAL ACQUISITIONS—major capital defence procurement and overall Defence Policy remain with the Department of Defence (headed by IAS Defence Secretary)!"},
+      {"label": "2022 Eligibility Trap (3-Star & Retired Officers)", "text": "Since June 2022 Service Rule amendments, eligibility is NOT restricted to serving 4-star Service Chiefs—serving OR retired 3-star officers (Lt Gen/Vice Admiral/Air Marshal) under 62 years of age are eligible!"},
+      {"label": "ISO Act, 2023 Commencement Trap", "text": "The Inter-Services Organisations (Command, Control and Discipline) Act, 2023 does NOT repeal or replace the Army, Navy, or Air Force Acts—it empowers ISO Commanders-in-Chief to exercise disciplinary powers under those existing Acts (Act w.e.f. 10 May 2024; Rules w.e.f. 27 May 2025)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Department of Military Affairs (DMA)", "Department of Defence (DoD)"],
+      "rows": [
+        ["Department Head", "Chief of Defence Staff (CDS, 4-star Military Officer)", "Defence Secretary (Civil Servant / IAS)"],
+        ["Core Jurisdiction", "Army, Navy, Air Force, Territorial Army, jointness, theatreisation", "Defence Policy, Defence of India, Parliament, Border Roads, Coast Guard"],
+        ["Procurement Split", "Revenue procurement & service-specific works ONLY", "MAJOR CAPITAL ACQUISITIONS (Defence Acquisition Council / DPB)"],
+        ["Created", "30 December 2019 (5th Department of MoD)", "1947 (Original core Department of MoD)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Defence of India & Armed Forces are exclusively Union List Entries 1–2).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Inter-Services Organisations (Command, Control and Discipline) Act, 2023 & Rules 2025; Army Act 1950; Navy Act 1957; Air Force Act 1950; Tribunals Reforms Act, 2026 (Act 17 of 2026); NSC/NSA (#107); DRDO (#114); Armed Forces Tribunal (#123)."
+  }
+}

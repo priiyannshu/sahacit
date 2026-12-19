@@ -1,0 +1,31 @@
+# Pilot Adversarial Audit Report (5 Benchmark Entries)
+
+> **Audited Scope**: `#005` Parliament, `#021` ECI, `#044` RBI, `#088` NGT, `#092` WCCB  
+> **Method**: 5 independent Adversarial Verifier subagents (`High` effort) cross-examined the untouched pilot JSONs against Tier 1/Tier 2 primary sources (`indiacode.nic.in`, `legislative.gov.in`, `egazette.gov.in`, `sci.gov.in`, `rbi.org.in`, `sansad.in`, `prsindia.org`, `pib.gov.in`, `cabsec.gov.in`).  
+> **Sidecar Provenance**: [`research/sources/`](sources/) (`005_parliament.sources.json`, `021_eci.sources.json`, `044_rbi.sources.json`, `088_ngt.sources.json`, `092_wccb.sources.json`).
+
+---
+
+## Executive Verdict
+
+**The pilot drafts had strong structural skeletons (~80–90% accurate core facts), yet ALL 5 failed independent primary-source verification on high-trap UPSC Prelims details.**  
+Had we gone straight to book printing without an independent adversarial check, students would have memorized **reversed statutory bars, Bill-era myths, stale 2021 tribunal rules superseded in August 2026, and internal field contradictions**.
+
+| Entry | Draft Verdict | Critical Errors Caught | Key Omissions / Imprecisions |
+|---|---|---|---|
+| **#005 Parliament** | `FLAGGED` | 1 factual overgeneralization (Quorum `"incl. Presiding Officer"` is **false** for RS Chairman/VP, who is not an RS member under Art. 100(3)) | 106th Amend omitted **Art. 239AA (NCT Delhi)**; 104th Amend is titled **2019** & ended Anglo-Indian seats in **State Assemblies (Art. 333)** too; Art. 54 vs 66 nominated-MP voting split; Art. 92(2) VP zero-vote during removal; Art. 117(1) tax-amendment proviso; Art. 368(2) state ratification; BAC annual reconstitution |
+| **#021 ECI** | `FLAGGED` | **2 critical Bill-vs-Act errors** on *CEC & Other ECs Act, 2023 (Act 49 of 2023)*: Search Committee is chaired by **Minister of Law & Justice** (not Cabinet Secretary), and **Sec. 10 restored SC Judge salary parity** (Cabinet Secretary parity existed only in the Aug 2023 *introduced Bill*!) | 1989/1990/1993 multi-member timeline; Art. 71(1) SC exclusive jurisdiction over Pres/VP poll disputes; Art. 356(5) ECI certification; Sec. 16 official-act immunity; Sec. 9(2) vs Constitution post-retirement scope |
+| **#044 RBI** | `FLAGGED` | **4 factual errors**: `FSIB` vs `FSRASC` contradiction on adjacent lines; MPC external `<70` cap labeled `"convention"` when **Sec. 45ZC(1)** makes it **statutory**; `Sec. 11(1)` vs `Sec. 10` vs `Sec. 45ZE` removal/moral-turpitude rules scrambled; **RB-IOS 2021 Appellate Authority is ED-in-Charge of CEPD** (not Deputy Governor) | PRB commenced **9 May 2025** via Finance Act 2017 Secs. 152–153 (not a 2025 Amendment Act); 2 Govt Directors hold office at Central Govt pleasure (`Sec. 8(4)`); NHB/HFC 2019 transfer placed inside `"Does NOT regulate:"` *(Note: 25 Mar 2026 CPI 4±2% renewal through 31 Mar 2031 **verified true**!)* |
+| **#088 NGT** | `FLAGGED` | **Stale 2026 law + 2 factual errors + 1 meta placeholder**: Missed **Tribunals Reforms Act, 2026 (Act 17 of 2026, Aug 2026)** creating the **National Tribunals Commission (NTC)**, restoring 5-yr term / 70-67 caps & allowing reappointment; reversed **Sec. 5(3)** 2-yr cooling-off bar (it **exempts** Govt employment and bars employment with *parties to NGT proceedings*); omitted mandatory **Ph.D.** for M.Sc. Expert Members (`Sec. 5(2)(a)`); contained literal placeholder `"(check post-2025 tribunal bill)"` | Water Cess Act 1977 was **repealed in 2017**; omitted **60-day Adjudicating Officer appeals** under Jan Vishwas 2023 / Biological Diversity Amend 2023 / Water Amend 2024 (10% pre-deposit); Sec. 26 company penalty (`₹25 cr + ₹1L/day`); Sec. 10(1)(a)–(e) statutory removal grounds; Chair `"sitting or retired"` inconsistency |
+| **#092 WCCB** | `FLAGGED` | **3 factual errors**: 5 Border Units listed `"Indo-Bangladesh"` when actual units are **Moreh, Nathula, Motihari, Gorakhpur, Ramanathapuram**; conflated **2022 Amendment** CITES/invasive chapters (`Chapter VB`, `Sec. 62A`) with `Chapter IVC` (which renamed `Sec. 38Y` & changed `Central Excise` → `CGST` without touching `Sec. 38Z`); misattributed **UNEP Awards** (2018 Database/Save Kurma/Thunderbird/Wildnet; 2020 WILDNET-II; Save Kurma won **CITES Certificate of Commendation**, not Operation Clean Art) | Constitution date **6 June 2007**; omitted `Sec. 38Y(e)` **Addl. Commissioner (Customs & CGST) Joint Director** and `Sec. 38Y(d)` Joint Director title; omitted **`Sec. 5(1)`** in `Sec. 38Z(2)(i)`; duplicated `Operation Kurma`/`Save Kurma`; CZA `Sec. 38A(2)` Chair is **statutorily silent** (Govt appointment/convention, unlike NBWL/NTCA) |
+
+---
+
+## Systemic Observations Fed Into the Step 3 Swarm
+
+1. **Enacted Act vs. Introduced Bill Trap**: PRS Bill briefs frequently describe introduced Bills before Dec-session floor amendments (as happened with the ECI 2023 Act). Workers **must** verify the enacted `Act No. X of 20XX` / eGazette / IndiaCode bare text.
+2. **August 2026 Tribunals Reforms Act (`Act 17 of 2026`)**: Any tribunal or appellate body across Parts III, IV, V, VI, and VII (`NGT`, `SAT`, `NCLT/NCLAT`, `TDSAT`, `AFT`, `CAT`, etc.) must be verified against the **2026 Act & National Tribunals Commission (NTC)** framework—not left at the Nov 2025 SC judgment.
+3. **Read Bare-Act Lists & Provisos Line-by-Line**: Summarizing from memory dropped `Sec. 38Y(e)` Customs/CGST Joint Director, `Sec. 5(1)` delegation, `Sec. 5(2)(a)` M.Sc. Ph.D. requirement, and inverted `Sec. 5(3)`'s government-employment exemption.
+4. **No Blended Symmetric Generalizations**: Never compress asymmetric organs (`LS` vs `RS`, `RBI` vs `MPC` vs `PRB`, `NBWL/NTCA` vs `CZA`) into one blended sentence.
+5. **Cross-Field & Deterministic Lint Gate**: Catch `appointing_authority` vs `selection_committee` contradictions, `twin_comparison` mismatches, and hedge strings (`"check post-2025..."`) automatically via `research/audit.py`.
+6. **Pilot Fix Queue First**: All 5 pilot JSONs (`#005`, `#021`, `#044`, `#088`, `#092`) were left untouched for diagnostic clarity. The very first task of the Step 3 swarm (**Batch 0-Fix**) is patching these 5 entries from their `.sources.json` findings and promoting them to `VERIFIED`.

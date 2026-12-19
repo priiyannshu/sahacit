@@ -1,0 +1,85 @@
+{
+  "id": "central-bureau-of-investigation",
+  "order": 28,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2a",
+  "verified_by": "verifier-2a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Delhi Special Police Establishment (DSPE) Act, 1946 (Act No. 25 of 1946); MHA Resolution No. 4/31/61-T (1 April 1963); CVC Act, 2003; Lokpal Act, 2013; DSPE (Amendment) Act, 2014 (Act No. 28 of 2014); PC (Amendment) Act, 2018 (Sec. 17A); DSPE (Amendment) Act, 2021 (Act No. 45 of 2021).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cbi.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "CBI derives statutory police/investigative powers from DSPE Act 1946 despite 1963 MHA Resolution naming it CBI."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Personnel, Public Grievances and Pensions (DoPT — GoI Allocation of Business Rules, 1961); HQ CGO Complex, Lodhi Road, New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://cbi.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Nodal ministry is DoPT, NOT Ministry of Home Affairs."
+    },
+    "composition_and_eligibility": {
+      "citation": "DSPE Act, 1946 Sec. 4A (IPS panel for CBI Director), Sec. 4BA (Directorate of Prosecution appointed by Central Govt on CVC recommendation for min 2 yrs under CBI Director supervision), & Sec. 4C (SP and above selected by CVC-chaired panel).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cbi.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Sec. 4BA Director of Prosecution wording from 'DoPT concurrence with CVC' to Central Govt appointment on CVC's recommendation with min 2-yr tenure under CBI Director's supervision."
+    },
+    "selection_and_appointment": {
+      "citation": "DSPE Act, 1946 Sec. 4A (amended by Lokpal Act 2013 & Act 28 of 2014): PM (Chair) + LoP in LS (or leader of single largest opposition party) + CJI (or nominated SC Judge).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "2014 Amendment Act No. 28 of 2014 added largest opposition party leader & vacancy saving clause."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "DSPE Act, 1946 Sec. 4B(1) as amended by DSPE (Amendment) Act, 2021 (Act No. 45 of 2021): minimum 2 years tenure regardless of superannuation, extendable 1 year at a time up to max 5 years total.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "2+1+1+1 = 5 years max cap verified."
+    },
+    "removal_and_salary": {
+      "citation": "DSPE Act, 1946 Sec. 4B(2) (Director cannot be transferred without prior consent of Sec. 4A Committee); IPS/CCS pay & voted DoPT budget (not charged on CFI).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cbi.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Transfer/curtailment shield under Sec. 4B(2)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "DSPE Act, 1946 Secs. 2–6 (Sec. 4 dual superintendence CVC vs Central Govt; Sec. 6 State general/case-specific consent); PC Act Sec. 17A; INTERPOL NCB-India.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cbi.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Removed draft question-mark phrasing in Sec. 6 State consent exclusion note regarding Central Govt/PSU and Lokpal-referred probes."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "SPE (1941) & Santhanam Committee (1962–64); Vineet Narain v. UoI (1997); State of West Bengal v. CPDR (2010); Subramanian Swamy v. Director, CBI (2014) & CBI v. R.R. Kishore (2023); Dr. Jaya Thakur v. UoI (2023).",
+      "sources": [
+        "https://indiankanoon.org/",
+        "https://www.scobserver.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified CPDR (2010), Subramanian Swamy (2014) & R.R. Kishore (2023 retrospective voiding of Sec. 6A), and Jaya Thakur (2023)."
+    }
+  },
+  "unresolved_flags": []
+}

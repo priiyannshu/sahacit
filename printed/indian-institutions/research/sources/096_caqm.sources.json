@@ -1,0 +1,89 @@
+{
+  "id": "caqm",
+  "order": 96,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3b",
+  "verified_by": "verifier-3b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021 (Act No. 29 of 2021; assented 12 Aug 2021, deemed w.e.f. 13 Apr 2021), Sec. 3; Stubble Burning EC Rules 2023 & Amendment Rules 2024 (G.S.R. 690(E), 6 Nov 2024); Environment (Utilisation of Crop Residue by Thermal Power Plants) Rules, 2023; Direction No. 98 (20 Feb 2026, amended 31 July 2026, w.e.f. 1 Oct 2026); Revised GRAP Schedule (29 Sept 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-commission-for-air-quality-management-in-national-capital-region-and-adjoining-areas-bill-2021",
+        "https://caqm.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Act 29 of 2021 enactment and retrospective commencement (13 Apr 2021); added exact G.S.R. 690(E) citation for 6 Nov 2024 EC doubling (₹5k/₹10k/₹30k), Direction No. 98 (50 mg/Nm³ PM norm uniformly effective 1 Oct 2026), and 29 Sept 2026 Revised GRAP date."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (MoEFCC); CAQM HQ: Jawahar Vyapar Bhawan, Tolstoy Road, New Delhi.",
+      "sources": [
+        "https://caqm.nic.in/",
+        "https://cabsec.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoEFCC nodal ministry and Jawahar Vyapar Bhawan, New Delhi headquarters."
+    },
+    "composition_and_eligibility": {
+      "citation": "CAQM Act, 2021, Sec. 3(2)(a)–(k) (22 core members incl. Chair, MoEFCC rep, 5 States/UT, 1 full-time JS, 3 independent technical, CPCB, ISRO, 3 NGOs, NITI Aayog, Member-Secretary, 3 stakeholders) & Sec. 3(3) (Associate Members); Sec. 11 (3 Sub-Committees).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-commission-for-air-quality-management-in-national-capital-region-and-adjoining-areas-bill-2021",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified complete Sec. 3(2)(a)–(k) list and Sec. 3(3) Associate Members (MoRTH, Power, MoHUA, Petroleum & NG, Agriculture & FW, Commerce & Industry)."
+    },
+    "selection_and_appointment": {
+      "citation": "CAQM Act, 2021, Sec. 4(1) (5-member Selection Committee chaired by Union Minister of EFCC, with Ministers of Commerce & Industry, Road Transport & Highways, Science & Technology, and Cabinet Secretary).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-commission-for-air-quality-management-in-national-capital-region-and-adjoining-areas-bill-2021"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 5-member Selection Committee under Sec. 4(1)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "CAQM Act, 2021, Sec. 6 (3 years or 70 years age, whichever is earlier; eligible for re-appointment).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/billtrack/the-commission-for-air-quality-management-in-national-capital-region-and-adjoining-areas-bill-2021"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 3-yr term, 70-yr age cap, and re-appointment eligibility under Sec. 6."
+    },
+    "removal_and_salary": {
+      "citation": "CAQM Act, 2021, Sec. 5(1)–(2) (resignation to Central Govt; removal by Central Govt on 6 grounds after hearing, excluding ex-officio members); Sec. 15–16 (grants & compensation).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Sec. 5(1) resignation and Sec. 5(2) 6 removal grounds with opportunity of being heard."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "CAQM Act, 2021, Sec. 12 (overriding directives over States/CPCB/SPCBs), Sec. 14(1) (5 yrs / ₹1 cr penalty WITH farmer stubble-burning exemption proviso), Sec. 15 (farmer EC), Sec. 18 (appeal strictly to NGT), Sec. 22–23.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://indiankanoon.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed Sec. 14(1) farmer criminal exemption proviso, Sec. 15 farmer EC, Sec. 18 NGT appellate pathway, and added exact 29 Sept 2026 Revised GRAP 48-action stage split (25/8/10/5)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "M.C. Mehta v. UoI (1998 EPCA -> 2020 dissolution); Aditya Dubey v. UoI (2020–2021 SC winter air pollution orders).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed EPCA-to-CAQM transition and SC monitoring context."
+    }
+  },
+  "unresolved_flags": []
+}

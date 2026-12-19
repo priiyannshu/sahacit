@@ -1,0 +1,77 @@
+{
+  "id": "finance-commission",
+  "order": 16,
+  "part": 1,
+  "name": "Finance Commission of India",
+  "acronym": "FC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part XII, Articles 280 & 281 (quasi-judicial body constituted every 5 years or earlier); Finance Commission (Miscellaneous Provisions) Act, 1951 (Act No. 33 of 1951).",
+    "key_amendments": "73rd & 74th Amend. Acts, 1992 (added Art. 280(3)(bb) & (c): FC must recommend measures to augment State Consolidated Funds for Panchayats & Municipalities based on State Finance Commission recommendations); 101st Amend. Act, 2016 (GST architecture); 16th Finance Commission (constituted 31 Dec 2023; submitted report 17 Nov 2025; tabled in Parliament 1 Feb 2026 for 2026–31 award period).",
+    "nodal_ministry": "Independent Constitutional Body (Administrative liaison: Ministry of Finance, Dept. of Economic Affairs — Finance Commission Division)",
+    "established_year": "1951 (22 Nov — 1st Finance Commission constituted)",
+    "headquarters": "New Delhi (Jawahar Vyapar Bhawan / temporary Secretariat per Commission cycle)",
+    "essential_summary": "Quinquennial constitutional fiscal arbiter recommending vertical & horizontal devolution of central divisible taxes, Art. 275 grants-in-aid, disaster financing, and local-body fund augmentation for five-year award periods."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson — selected from among persons who have had experience in public affairs (Sec. 3(a), 1951 Act).",
+    "members": "Chairperson + 4 other Members (total 5; appointed by President, Art. 280(1)). Members may be appointed on a full-time or part-time basis as specified in the Presidential appointment order.",
+    "eligibility_rules": "Constitution leaves qualifications to Parliament (Art. 280(2)). Under Sec. 3 of 1951 Act, the 4 Members must be selected from persons who: (a) are, or have been, or are qualified to be Judges of a High Court; OR (b) have special knowledge of the finances and accounts of Government; OR (c) have had wide experience in financial matters and in administration; OR (d) have special knowledge of economics. Disqualifications (Sec. 5): unsound mind, undischarged insolvent, moral turpitude conviction, or conflicting financial/other interest.",
+    "internal_wings": "Temporary Commission Secretariat (Secretary to FC, Joint Secretaries, Economic/Statistical Advisers) wound up after report submission; Finance Commission Division (DEA, Ministry of Finance) tracks action taken between Commissions."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India (Art. 280(1) — warrant under hand and seal on Union CoM advice)",
+    "selection_committee": "None specified in Constitution or 1951 Act (Union Council of Ministers / Ministry of Finance selects & President appoints).",
+    "selection_short": "President (on Union CoM advice; no panel)",
+    "tenure": "Specified in the Presidential order constituting each Commission (typically ~2 years to prepare 5-year award report; body is NOT permanent — reconstituted every 5 years or earlier).",
+    "age_limit": "No upper age limit in Constitution or 1951 Act",
+    "reappointment_and_post_retirement": "EXPLICITLY ELIGIBLE for reappointment under Section 6 of the Finance Commission (Miscellaneous Provisions) Act, 1951. Neither Constitution nor Act bars post-retirement government employment.",
+    "reappointment_short": "Eligible for reappointment (Sec. 6, 1951 Act); no post-ret. bar",
+    "resignation_to": "President of India (letter addressed to President, Sec. 6 proviso, 1951 Act)",
+    "removal_procedure": "President must satisfy absence of conflicting financial/other interest before appointment and from time to time (Sec. 4); no special Parliamentary impeachment procedure prescribed in Art. 280 or 1951 Act (ceases/vacates on Sec. 5 disqualifications or order terms).",
+    "removal_short": "Presidential order / Sec. 4–5 disqualifications (no impeachment)",
+    "funding_and_salary": "Salaries & allowances governed by Central Govt rules under Sec. 7 of 1951 Act (Finance Commission (Salaries and Allowances) Rules, 1951); Commission expenditure voted under Ministry of Finance grants."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Vertical & Horizontal Tax Devolution (Art. 280(3)(a))", "text": "Recommends distribution of net proceeds of Union taxes between Union and States (16th FC 2026–31 retained 41% vertical share) and inter-se State allocation (16th FC horizontal weights: Income Distance 42.5%, Population [2011] 17.5%, Contribution to GDP 10% [new], Area 10%, Demographic Performance 10%, Forest & Ecology 10%; Tax & Fiscal Effort dropped)."},
+      {"label": "Grants-in-Aid Principles (Art. 280(3)(b))", "text": "Governs principles for statutory grants-in-aid out of Consolidated Fund of India to States in need of assistance under Art. 275 (distinct from discretionary Art. 282 grants)."},
+      {"label": "Local Body Resource Augmentation (Art. 280(3)(bb)/(c))", "text": "Recommends measures to augment State Consolidated Funds to supplement Panchayat & Municipality resources based on State Finance Commission (SFC) recommendations (16th FC discontinued Revenue Deficit Grants and sector/state-specific grants, focusing on Local Body & Disaster Management grants; Union Budget 2026–27 allocated Rs. 1.4 lakh cr FC grants)."},
+      {"label": "Sound Finance References (Art. 280(3)(d))", "text": "Examines any other matter referred by President in the interests of sound finance (e.g., Disaster Management Act funds NDRF/SDRF, fiscal deficit/debt path, power sector reforms)."}
+    ],
+    "power_nature": "Advisory / Recommendatory (quasi-judicial inquiry procedure; recommendations are NOT legally binding on Union Govt, though convention respects core tax-sharing awards).",
+    "special_powers": "Under Section 8 of the 1951 Act, FC determines its own procedure and has ALL powers of a Civil Court under CPC 1908 while trying a suit regarding: (a) summoning/enforcing witness attendance, (b) requiring document production, and (c) requisitioning public records from any court/office.",
+    "jurisdiction_limits_and_exclusions": "Does NOT recommend GST tax rates or exemptions (exclusive domain of GST Council, Art. 279A); does NOT decide Centrally Sponsored Scheme / discretionary Art. 282 transfers; is NOT a permanent standing body.",
+    "reporting_chain": "Submits Report to President of India; under Art. 281, President MUST cause every recommendation + an Explanatory Memorandum of action taken to be laid before BOTH Houses of Parliament.",
+    "appellate_pathway": "Recommendations are advisory (accepted/modified by Union Cabinet & Parliament via Appropriation/Finance Acts); statutory/constitutional disputes between Union and States lie under SC original jurisdiction (Art. 131)."
+  },
+  "genesis": {
+    "founding_committee": "Drafting Committee of Constituent Assembly (Art. 280 modeled on Australian Commonwealth Grants Commission & pre-1950 Otto Niemeyer / Sarkar Committees); 1st FC constituted Nov 1951.",
+    "landmark_cases": [
+      {"label": "State of West Bengal v. Union of India (1962) / Art. 275 vs 282", "text": "Clarified Union-State fiscal distribution and distinct constitutional roles of Art. 275 statutory FC grants versus Art. 282 public-purpose discretionary grants."},
+      {"label": "R.C. Poudyal / Art. 280–281 Federal Practice", "text": "Recognized FC as the balancing wheel of fiscal federalism; Planning Commission's 2015 replacement by NITI Aayog ended dual-channel plan/non-plan overlap, restoring FC centrality."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Reappointment & Qualifications Trap", "text": "FC members ARE explicitly eligible for reappointment (Sec. 6, 1951 Act)! Moreover, exact qualifications of Chairman (public affairs) and 4 members are set by the 1951 Parliamentary Act — NOT written inside Art. 280 itself."},
+      {"label": "Binding vs Advisory Trap", "text": "FC is a constitutional, quasi-judicial body (Civil Court powers under Sec. 8), yet its recommendations are ADVISORY (not binding on Govt), though Art. 281 mandates tabling with an Action Taken Memorandum."},
+      {"label": "16th FC (2026–31) Formula Shift Trap", "text": "16th FC retained 41% vertical devolution (tabled 1 Feb 2026), ADDED 'Contribution to GDP' (10%) as a new parameter, DROPPED 'Tax & Fiscal Efforts' (2.5% in 15th FC), raised Population (2011) to 17.5%, and trimmed Income Distance (42.5%) & Area (10%)."},
+      {"label": "FC vs SFC vs GST Council Trap", "text": "Union FC does NOT bypass SFCs — Art. 280(3)(bb)/(c) requires FC to base local-body augmentation recommendations on State Finance Commission reports."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Union Finance Commission (Art. 280)", "State Finance Commission (Art. 243I / 243Y)"],
+      "rows": [
+        ["Appointed By & Interval", "President of India every 5 years (or earlier)", "Governor of State every 5 years"],
+        ["Composition & Eligibility", "Chair + 4 Members (fixed by Art. 280 & 1951 Act)", "Determined entirely by State Legislature law"],
+        ["Report Laid Before", "Both Houses of Parliament (Art. 281)", "State Legislature (Art. 243I(4))"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Finance Commissions (Art. 243I & 243Y) constituted quinquennially in every State for State-to-PRI/ULB devolution.",
+    "upsc_categories": ["Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "Finance Commission (Misc. Provisions) Act 1951; Art. 275 & 282; FRBM Act 2003; GST Council (#17); NITI Aayog (#20); PRIs (#13); ULBs (#14)."
+  }
+}

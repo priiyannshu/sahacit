@@ -1,0 +1,87 @@
+{
+  "id": "zonal-councils-and-nec",
+  "order": 19,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1c",
+  "verified_by": "verifier-1c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "States Reorganisation Act, 1956 Part III (Sections 15–22); North Eastern Council Act, 1971 (Act No. 84 of 1971) as amended by NEC (Amendment) Act, 2002 (Act No. 68 of 2002); June 2018 Union Cabinet restructuring of NEC.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1650",
+        "https://interstatecouncil.gov.in/",
+        "https://necouncil.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI Allocation of Business Rules, 1961 (Ministry of Home Affairs / Inter-State Council Secretariat for ZCs; Ministry of DoNER for NEC, chaired by Union Home Minister since June 2018).",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://necouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "States Reorganisation Act, 1956 Sec. 16 (Union Home Minister Chair, CMs + 2 State Ministers + UT Admins; rotating 1-yr CM Vice-Chair; non-voting Advisers); NEC Act, 1971 Sec. 3 (as amended 2002: Governors & CMs of 8 NE States incl. Sikkim + 3 Presidential nominees; Sec. 3(3) President nominates Chairman) + June 2018 Cabinet order (Union Home Minister ex-officio Chair, DoNER Minister Vice-Chair).",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://necouncil.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified NEC Act Sec. 3(3) statutory rule (President nominates Chairman) exercised via June 2018 Union Cabinet restructuring designating Union Home Minister as ex-officio Chairman & DoNER Minister as Vice-Chairman."
+    },
+    "selection_and_appointment": {
+      "citation": "Statutory ex-officio holders; 2 Ministers per State nominated by Governor (1956 Act Sec. 16); 3 NEC members nominated by President (NEC Act Sec. 3); Home Minister/DoNER NEC roles per June 2018 Union Cabinet decision.",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://necouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Permanent statutory bodies; individual seats coterminous with Ministerial/Gubernatorial/UT office; ZC Vice-Chair rotates among CMs every 1 year (1956 Act Sec. 16(2)).",
+      "sources": [
+        "https://interstatecouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Ex-officio officeholders (no separate ZC/NEC salary); ZC secretariat funded via MHA/ISC grants; NEC projects funded via Ministry of DoNER.",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://necouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "States Reorganisation Act, 1956 Sec. 15 (5 Zones), Sec. 19 (Joint Meetings), Sec. 21 (advisory functions); NEC Act, 1971 Sec. 4 (regional planning & security review for 8 NE States); Inter-State River Water Disputes excluded (separate Art. 262 Tribunals).",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://necouncil.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "States Reorganisation Commission debates (1955–56); North-Eastern Areas (Reorganisation) Act, 1971 & NEC Act, 1971.",
+      "sources": [
+        "https://interstatecouncil.gov.in/",
+        "https://necouncil.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

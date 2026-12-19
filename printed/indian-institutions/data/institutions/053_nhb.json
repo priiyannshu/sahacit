@@ -1,0 +1,75 @@
+{
+  "id": "nhb",
+  "order": 53,
+  "part": 3,
+  "name": "National Housing Bank",
+  "acronym": "NHB",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The National Housing Bank Act, 1987 (Act No. 53 of 1987, enacted 23 Dec 1987; commenced operations 9 July 1988) to operate as a principal agency to promote housing finance institutions at local and regional levels and provide financial and other support to them.",
+    "key_amendments": "Finance Act, 2018 (Act No. 13 of 2018, Part IX Secs. 164–167, w.e.f. 1 June 2018): enacted transfer of 100% RBI equity (₹1,450 crore, transfer completed 19 March 2019) to Central Government, reduced RBI Board seats from 2 to 1 (Sec. 166), and deleted statutory RBI consultation for director appointments/removals (Secs. 166–167). Finance (No. 2) Act, 2019 (Act No. 23 of 2019, w.e.f. 9 Aug 2019): transferred primary regulatory powers over Housing Finance Companies (HFCs) from NHB to RBI, classifying HFCs as a category of NBFCs while NHB retains refinance and operational supervision.",
+    "nodal_ministry": "Ministry of Finance (Department of Financial Services — DFS)",
+    "established_year": "1988 (9 July 1988)",
+    "headquarters": "New Delhi",
+    "essential_summary": "India's apex statutory All-India Financial Institution (AIFI) for housing finance—100% Central Government owned since 2019, providing housing refinance, managing the Urban Infrastructure Development Fund (UIDF) for Tier-2/Tier-3 cities, publishing NHB RESIDEX, and conducting operational supervision of HFCs under RBI's regulatory framework."
+  },
+  "composition": {
+    "chairperson": "Chairman and Managing Director (Sec. 6(1)(a) — same person may be appointed to both offices; post-2019 executive leadership operates as Managing Director recommended by FSIB).",
+    "members": "Board of Directors (Sec. 6(1), post-Finance Act 2018): Chairman & Managing Director + 2 expert directors (housing, architecture, engineering, sociology, finance, law, management, corporate planning) + 2 institutional/scheduled-bank housing-finance directors + 2 elected non-govt shareholder directors (if any) + 1 RBI Director (reduced from 2 in 2018) + 3 Central Govt Officials + 2 State Govt Officials.",
+    "eligibility_rules": "Expert/experienced directors must hold domain expertise in housing, urban development, finance, law, or scheduled bank/housing finance operations. Sec. 8 disqualifies insolvents, persons of unsound mind, and moral-turpitude convicts.",
+    "internal_wings": "Refinance Operations Division; Supervision Division (off-site surveillance & Sec. 34 NHB Act inspections); Urban Infrastructure Development Fund (UIDF) Secretariat; NHB RESIDEX Housing Price Index Cell."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (post-Finance Act 2018, statutory requirement for prior RBI consultation in Sec. 6(2) was omitted; FSIB recommends Managing Director to ACC).",
+    "selection_committee": "Financial Services Institutions Bureau (FSIB) evaluates and recommends Managing Director → Appointments Committee of the Cabinet (ACC) → Central Government.",
+    "selection_short": "FSIB → Central Govt (ACC)",
+    "tenure": "Chairman/Managing Director & nominated directors (Sec. 7): term specified by Central Government (typically up to 3–5 years for MD), eligible for reappointment.",
+    "age_limit": "No fixed numerical upper age cap in NHB Act, 1987 (governed by FSIB/ACC executive appointment terms).",
+    "reappointment_and_post_retirement": "Chairman, Managing Director, and nominated directors ARE eligible for reappointment under Sec. 7.",
+    "reappointment_short": "Eligible for reappointment (Sec. 7)",
+    "resignation_to": "Central Government (written notice, Sec. 7).",
+    "removal_procedure": "Post-Finance Act 2018 (amending Sec. 7(1), (3) & (4)): Central Government may directly terminate term or remove Chairman, Managing Director, or directors before expiry (with requisite notice or salary/allowances in lieu) WITHOUT prior RBI consultation (the earlier 'in consultation with the Reserve Bank' clause was deleted in 2018). Vacate office upon Sec. 8 disqualifications.",
+    "removal_short": "Central Govt directly (2018 Amend removed RBI consultation)",
+    "funding_and_salary": "100% Government of India owned (₹1,450 crore capital transferred from RBI in 2019); funded via Priority Sector Lending (PSL) shortfall allocations (Rural Housing Fund, Urban Housing Fund, UIDF), market bonds, and Central Govt/multilateral lines. Regulated by RBI as an AIFI."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Apex Housing Refinance", "text": "Extends long-term refinance to Housing Finance Companies (HFCs), Scheduled Commercial Banks, RRBs, Co-operative Banks, and Small Finance Banks for retail housing, affordable housing, and green/energy-efficient housing."},
+      {"label": "Operational Supervision of HFCs (post-2019 split)", "text": "While RBI holds regulatory, registration (Sec. 29A), and licensing power over HFCs since 9 August 2019, NHB retains refinance and operational supervision—including statutory inspections of HFCs under Sec. 34 of the NHB Act and off-site supervisory reporting."},
+      {"label": "Urban Infrastructure Development Fund (UIDF) & RESIDEX", "text": "Manages the UIDF (announced in Union Budget 2023–24 with ₹10,000 crore/year from PSL shortfalls, on RIDF lines) for public urban infrastructure in Tier-2 and Tier-3 cities; publishes NHB RESIDEX (India's first official housing price index, launched 2007)."}
+    ],
+    "power_nature": "Apex Statutory Development Financial Institution (AIFI) for Housing Refinance, UIDF Fund Management & Delegated HFC Operational Supervision (regulated by RBI).",
+    "special_powers": "Statutory power to inspect housing finance companies (Sec. 34 NHB Act) at any time or when directed by RBI; collects housing market data across India for NHB RESIDEX.",
+    "jurisdiction_limits_and_exclusions": "Since 9 August 2019 (Finance (No. 2) Act, 2019), NHB NO LONGER regulates or grants registration/licenses to HFCs—those powers belong exclusively to RBI (treating HFCs as a category of NBFCs). NHB does NOT provide direct retail home loans to individual homebuyers.",
+    "reporting_chain": "Submits Annual Report and audited accounts to Central Government (laid before Parliament) and RBI; submits HFC supervisory findings to RBI.",
+    "appellate_pathway": "Regulated by RBI as an AIFI; HFC regulatory/registration orders lie with RBI/Central Govt/High Court writ rather than NHB."
+  },
+  "genesis": {
+    "founding_committee": "High Level Group on Housing Finance chaired by Dr. C. Rangarajan (1987), announced in Union Budget 1987–88 and enacted via NHB Act, 1987.",
+    "landmark_cases": [
+      {"label": "2019 Ownership & HFC Regulatory Split", "text": "Finance Act 2018 & Finance (No. 2) Act 2019 ended RBI's dual conflict as NHB owner/regulator and shifted HFC regulation to RBI (9 Aug 2019), aligning HFCs with NBFC prudential norms."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "HFC Regulator Trap (NHB vs RBI)", "text": "NHB is NO LONGER the regulator of Housing Finance Companies! Since 9 August 2019 (Finance (No. 2) Act, 2019), RBI regulates HFCs (as NBFCs), while NHB retains refinance and operational supervision (Sec. 34 inspections)."},
+      {"label": "RBI Ownership Trap", "text": "NHB is NO LONGER an RBI subsidiary! RBI divested its entire 100% stake (₹1,450 cr) to the Central Government in 2019 (matching NABARD's 2018 divestment)."},
+      {"label": "UIDF vs RIDF Trap", "text": "RIDF (rural infrastructure, 1995–96) is managed by NABARD; UIDF (urban infrastructure in Tier-2 & Tier-3 cities, 2023–24, ₹10,000 cr/yr from PSL shortfalls) is managed by NHB!"},
+      {"label": "Headquarters Trap", "text": "NHB is headquartered in NEW DELHI (not Mumbai like RBI/NABARD/EXIM/NaBFID, and not Lucknow like SIDBI)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NHB (#53)", "RBI (#44) on HFCs", "NABARD (#51)"],
+      "rows": [
+        ["HFC Regulation & Licensing", "Transferred OUT in Aug 2019", "Primary Regulator & Registering Authority (since 9 Aug 2019)", "N/A (handles RRBs/Rural Co-ops)"],
+        ["Supervision & Refinance", "Refinance + operational supervision (Sec. 34 inspections)", "Prudential norms (NBFC-HFC Master Directions)", "Refinance + Sec. 35(6) BR Act inspection"],
+        ["PSL-Shortfall Infra Fund", "UIDF (Tier-2 & Tier-3 urban infra)", "Sets PSL shortfall allocation rules", "RIDF (rural infrastructure)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Housing Boards and State Urban Development Agencies implement Tier-2/Tier-3 UIDF projects financed via NHB.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NHB Act 1987; Finance Act 2018; Finance (No. 2) Act 2019 (9 Aug 2019 HFC shift); UIDF (Budget 2023–24); NHB RESIDEX; PMAY (Housing for All); RBI (#44); NABARD (#51); RERA (#77)."
+  }
+}

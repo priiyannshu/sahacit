@@ -1,0 +1,88 @@
+{
+  "id": "anrf",
+  "order": 115,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6b",
+  "verified_by": "verifier-6b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Anusandhan National Research Foundation Act, 2023 (Act No. 25 of 2023; commenced 5 February 2024), repealing Science and Engineering Research Board (SERB) Act, 2008 (Act No. 9 of 2009); 2024–2026 PAIR, PM-ECRG, MAHA & ₹1L cr RDI Scheme rollouts.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/",
+        "https://www.anrfonline.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Commencement date (5 Feb 2024) and SERB Act 2008 repeal verified."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Science and Technology (Department of Science and Technology — DST); HQ: New Delhi.",
+      "sources": [
+        "https://dst.gov.in/",
+        "https://www.anrfonline.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified DST nodal placement."
+    },
+    "composition_and_eligibility": {
+      "citation": "Governing Board (Sec. 5): PM (ex-officio President), S&T & Education Ministers (ex-officio Vice-Presidents), PSA (ex-officio Member-Secretary), ex-officio Members (NITI Aayog S&T Member; Secretaries of DST, DSIR, DBT, Higher Education) + nominated Members (<=5 industry, 1 Humanities/Social Sciences, <=6 S&T/innovation experts). Executive Council (Sec. 7): PSA (ex-officio Chair, Sec. 7(2)(a)) + Secretaries (DST, DBT, DSIR, Higher Education Sec. 7(2)(f), DHR, DARE, DRDO, DAE) + CEO (Sec. 11, rank >= Additional Secretary).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://anrf.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "100% aligned with #004 PMO & PSA entry (Sec. 5 & Sec. 7(2)(a))."
+    },
+    "selection_and_appointment": {
+      "citation": "President of Governing Board (PM) nominates non-ex-officio Board members (Sec. 5), constitutes Executive Council (Sec. 7), and appoints CEO (Sec. 11).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://anrf.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Presidential nomination authority under the Act."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Nominated Governing Board members: 3-year tenure under ANRF Rules, eligible for reappointment; ex-officio members co-terminus; no statutory age cap in Act.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.anrfonline.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "3-year nominated tenure and reappointment verified."
+    },
+    "removal_and_salary": {
+      "citation": "Executive removal / rule-based vacation; ₹50,000 crore 5-year target outlay (2023–28: ₹14,000 cr Govt grant + ₹36,000 cr non-govt/private/philanthropic); Sec. 13 statutory Funds; Sec. 14 budget approval; audited by CAG.",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://prsindia.org/",
+        "https://dst.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "₹50,000 cr outlay split verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Grant-making & strategic R&D coordination (PM-ECRG, PAIR, MAHA, RDI Scheme) across sciences, engineering & humanities/social sciences; does NOT operate own labs or regulate universities; Art. 226 / Art. 32 Writ review.",
+      "sources": [
+        "https://www.anrfonline.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified flagship programmes and exclusions."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "NEP 2020 & O/o PSA (PM-STIAC) blueprint enacted as ANRF Act, 2023 (Act 25 of 2023).",
+      "sources": [
+        "https://www.psa.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No adverse SC/HC litigation overturning ANRF Act."
+    }
+  },
+  "unresolved_flags": []
+}

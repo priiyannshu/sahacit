@@ -1,0 +1,88 @@
+{
+  "id": "dgtr",
+  "order": 85,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5c",
+  "verified_by": "verifier-5c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 amendment dated 7 May 2018 (notified/operational 17 May 2018); Customs Tariff Act, 1975 (Secs. 8B, 9, 9A, 9B, 9C); FTDR Act, 1992 (Sec. 9A); Tribunals Reforms Act, 2026 (Act 17 of 2026, Sl. No. 1 First Schedule governing CESTAT).",
+      "sources": [
+        "https://www.dgtr.gov.in",
+        "https://www.indiacode.nic.in",
+        "https://www.pib.gov.in",
+        "https://prsindia.org"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Executive status via Allocation of Business Rules amendment (May 2018) exercising statutory Designated Authority powers under Customs Tariff Act 1975 & FTDR Act Sec. 9A; CESTAT governed by Tribunals Reforms Act, 2026."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department of Commerce, Ministry of Commerce and Industry; HQ Jeevan Tara Building, New Delhi.",
+      "sources": [
+        "https://www.dgtr.gov.in",
+        "https://commerce.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "DGTR sits under Dept of Commerce, whereas duty imposition sits with Dept of Revenue (MoF)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Customs Tariff (Identification, Assessment and Collection of Anti-Dumping Duty...) Rules, 1995 (Designated Authority not below Joint Secretary rank; headed by DGTR of Special/Addl Secretary rank; multi-disciplinary ITS/ICoAS/IES/IRS staff).",
+      "sources": [
+        "https://www.dgtr.gov.in",
+        "https://www.indiacode.nic.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Single-head integrated directorate."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Staffing Scheme / Appointments Committee of the Cabinet / Department of Commerce.",
+      "sources": [
+        "https://www.dgtr.gov.in",
+        "https://commerce.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Civil service posting; no independent statutory selection panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Central Civil Services / AIS deputation rules (60-year retirement; no fixed statutory tenure for DGTR).",
+      "sources": [
+        "https://www.dgtr.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "No special statutory post-retirement bar."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Services / AIS rules; Department of Commerce budgetary grant.",
+      "sources": [
+        "https://www.dgtr.gov.in",
+        "https://commerce.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive transfer/repatriation."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Customs Tariff Act, 1975, Secs. 8B, 9, 9A, 9C (90-day appeal to CESTAT); Customs Act, 1962, Sec. 130E(b) (direct appeal from CESTAT to Supreme Court on rate of duty/valuation); Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.dgtr.gov.in",
+        "https://cestat.gov.in",
+        "https://www.indiacode.nic.in",
+        "https://prsindia.org"
+      ],
+      "status": "VERIFIED",
+      "notes": "DGTR only recommends duties; Dept of Revenue (MoF) imposes. Sec. 9C -> CESTAT -> Sec. 130E(b) SC verified."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "May 2018 merger of DGAD + DG Safeguards + DGFT QR safeguards; Union of India v. Kumho Petrochemicals Co. Ltd. (2017).",
+      "sources": [
+        "https://www.pib.gov.in",
+        "https://www.dgtr.gov.in",
+        "https://www.sci.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Kumho Petrochemicals (2017) sunset review timeline precedent verified."
+    }
+  },
+  "unresolved_flags": []
+}

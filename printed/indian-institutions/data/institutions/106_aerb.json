@@ -1,0 +1,76 @@
+{
+  "id": "aerb",
+  "order": 106,
+  "part": 5,
+  "name": "Atomic Energy Regulatory Board",
+  "acronym": "AERB",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Currently operating under the 15 November 1983 Presidential Notification issued under Sec. 27 (exercising safety powers under Secs. 16–17) of the Atomic Energy Act, 1962 (Act No. 33 of 1962), supplemented by EPA 1986 rules. Enacted statutory upgrade: Chapter IV (Secs. 17–22) of the Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act, 2025 (Act No. 39 of 2025; assented 20 Dec 2025, gazetted 21 Dec 2025) elevates AERB to an independent statutory body corporate and repeals the Atomic Energy Act, 1962 & CLND Act, 2010 upon Sec. 1(2) commencement (caveat: both Sec. 1(2) Gazette commencement notification and final SHANTI Rules, 2026 remain pending as of Nov 2026).",
+    "key_amendments": "Earlier NSRA Bills (2011, 2013) lapsed in Parliament. In Dec 2025, Parliament enacted the SHANTI Act, 2025 (Act No. 39 of 2025) granting AERB statutory status, enabling private/JV civil nuclear participation, creating the Atomic Energy Redressal Advisory Council (AERAC, Sec. 47) & designating APTEL (Sec. 49) as appellate tribunal, and establishing the Nuclear Damage Claims Commission. On 14 August 2026, DAE and AERB released Draft SHANTI Rules, 2026 and Draft SHANTI Regulations, 2026 for public consultation (through 4 Sep 2026); caveat: pending Sec. 1(2) commencement & final Rules Gazette notification as of Nov 2026, the Atomic Energy Act, 1962 and 1983 Presidential Order remain operationally in force.",
+    "nodal_ministry": "Currently reports to Atomic Energy Commission (AEC) / linked to DAE under PM (1983 Order); Independent Statutory Regulator upon SHANTI Act, 2025 commencement",
+    "established_year": "1983 (15 November, Presidential Order; statutory SHANTI Act 2025 enacted Dec 2025, pending commencement)",
+    "headquarters": "Mumbai, Maharashtra (Niyamak Bhavan, Anushaktinagar; Regional Regulatory Centres across India)",
+    "essential_summary": "India's national nuclear and radiological safety regulator—currently operating under the Atomic Energy Act, 1962 & 15 Nov 1983 Presidential Order, and enacted for statutory body-corporate elevation under the SHANTI Act, 2025 (pending Sec. 1(2) commencement & final Rules 2026 notification as of Nov 2026)—licensing and inspecting nuclear power plants, fuel-cycle facilities, and medical/industrial radiation users."
+  },
+  "composition": {
+    "chairperson": "Under currently in-force 1983 Order: 1 full-time Chairman (senior nuclear scientist/engineer appointed by Central Govt/ACC). Post-commencement SHANTI Act, 2025 (Sec. 17(2)–(3)): 1 Chairperson of eminence in nuclear energy.",
+    "members": "Currently in force (1983 Order): 1 full-time Chairman + 1 ex-officio Member + 3 part-time Members + Member-Secretary (5-member Board + Member-Secy). Post-commencement SHANTI Act, 2025 Sec. 17(2) (pending Sec. 1(2) notification): 1 Chairperson + 1 Whole-time Member (nuclear energy eminence) + up to 7 Part-time Members with nuclear, radiation safety, health, environment, or engineering expertise.",
+    "eligibility_rules": "Currently governed by 1983 Presidential Order & ACC norms; upon SHANTI Act Sec. 1(2) commencement, persons of ability, integrity & standing with domain expertise (Chairperson & Whole-time Member must be persons of eminence in nuclear energy, Sec. 17(3)).",
+    "internal_wings": "Safety Review Committee for Operating Plants (SARCOP), Safety Review Committee for Applications of Radiation (SARCAR), Advisory Committee on Nuclear & Radiation Safety (ACNRS), Safety Research Institute (SRI, Kalpakkam), and Regional Regulatory Centres (Delhi, Kolkata, Chennai)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government / ACC (currently under 1983 Order; via Gazette under SHANTI Act 2025 Sec. 17(2) once commenced)",
+    "selection_committee": "Currently executive/ACC appointment on DAE/AEC recommendation (1983 Order). Upon SHANTI Act 2025 commencement: Search-cum-Selection Committee constituted by the Atomic Energy Commission (AEC) under Sec. 17(4).",
+    "selection_short": "ACC via AEC/DAE (1983 Order in force) | AEC Search Panel (SHANTI 2025, pending)",
+    "tenure": "Currently ACC-governed (typically 3 yrs / extendable under 1983 Order). Post-commencement SHANTI Act 2025 Sec. 18 & Draft Rules 2026 (Rule 117, caveat: unnotified draft): 3 years, extendable by up to 3 years (total 6 years).",
+    "age_limit": "Currently governed by ACC / Central civil service norms (1983 Order). Caveat — under Draft SHANTI Rules, 2026 (Rule 117, pending final Gazette notification as of Nov 2026): Chairperson 70 years; Whole-time Member 65 years; Part-time Members 70 years (Govt may extend with recorded reasons).",
+    "reappointment_and_post_retirement": "Currently governed by ACC extension norms (1983 Order). Under SHANTI Act Sec. 18 & Draft Rule 117 (pending final Rules notification): extendable up to 6 yrs total; appointees must retire/resign from prior Govt/company/entity office before assuming Chair or WTM office; cooling-off/conflict norms per Rules 2026.",
+    "reappointment_short": "ACC extensions (1983 Order) | 3+3=6 yrs (SHANTI framework, pending Rules)",
+    "resignation_to": "Central Government (in writing; codified in SHANTI Act Sec. 19 upon commencement)",
+    "removal_procedure": "Currently Central Govt / ACC pleasure under 1983 Presidential Order. Upon SHANTI Act 2025 commencement (Sec. 19): Central Govt may remove Chairperson or Member for insolvency, moral turpitude conviction, physical/mental incapacity, or conflict/abuse of interest after affording opportunity of hearing.",
+    "removal_short": "ACC pleasure (1983 Order in force) | Sec. 19 hearing-backed removal (SHANTI 2025)",
+    "funding_and_salary": "Budgetary grants under DAE (1983 Order) & statutory licensing fees under SHANTI Act Sec. 18 / Rules 2026 upon commencement."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Safety Codes, Licensing & Authorizations", "text": "Develops nuclear and radiation safety codes/standards and grants staged consents (siting, construction, commissioning, operation, decommissioning) for nuclear power plants, research reactors, and fuel-cycle facilities (and SHANTI-enabled private/JV licensees upon Sec. 1(2) commencement)."},
+      {"label": "Radiation Protection & Medical/Industrial Oversight", "text": "Regulates ~1 lakh+ diagnostic X-ray, radiotherapy, nuclear medicine, and industrial radiography facilities nationwide under Atomic Energy (Radiation Protection) Rules."},
+      {"label": "Inspections, Enforcement & Emergency Preparedness", "text": "Conducts periodic/surprise safety inspections, suspends or revokes consents/licences for non-compliance, enforces radioactive waste safety, and approves off-site emergency preparedness."},
+      {"label": "AEC Accountability vs SHANTI Statutory Transition", "text": "Currently operates under AEC oversight (1983 Order); upon SHANTI Act 2025 Sec. 1(2) commencement, transitions to statutory body-corporate accountability to Central Govt & Parliament."}
+    ],
+    "power_nature": "Nuclear & Radiological Safety Consenting, Inspection & Enforcement Board (currently under Atomic Energy Act 1962 / 1983 Presidential Order; elevated to Statutory Body Corporate under SHANTI Act 2025 Chapter IV upon Sec. 1(2) commencement).",
+    "special_powers": "Power to inspect nuclear/radiation installations, seize/seal unsafe radiation equipment, suspend or revoke licences/consents, and impose regulatory directives/penalties under Atomic Energy Act 1962 / EPA rules (and SHANTI Act 2025 upon commencement).",
+    "jurisdiction_limits_and_exclusions": "Regulates CIVILIAN nuclear & radiological safety—DEFENCE / strategic weapons facilities remain outside civilian regulatory purview; does NOT determine nuclear tariff or promote commercial nuclear generation (that is NPCIL/BHAVINI/DAE).",
+    "reporting_chain": "Currently reports to the Atomic Energy Commission (AEC) under 1983 Order; upon SHANTI Act 2025 commencement, accountable independently to Central Govt & Parliament.",
+    "appellate_pathway": "Currently (under 1962 Act / 1983 Order): administrative review/Central Govt & High Court/Supreme Court Writ jurisdiction (Art. 226/32). Post-SHANTI Act 2025 Sec. 1(2) commencement (caveat: pending notification): review before Atomic Energy Redressal Advisory Council (AERAC, Sec. 47) → appeal to Appellate Tribunal for Electricity (APTEL, Sec. 49, with Technical Members – Atomic Energy) → Supreme Court (Sec. 52)."
+  },
+  "genesis": {
+    "founding_committee": "Dr. Raja Ramanna / AEC initiative (1983 Presidential Notification); CAG (2012) & IAEA IRRS critiques flagged lack of statutory independence; after NSRA Bills (2011, 2013) lapsed, Parliament enacted the SHANTI Act, 2025 (Dec 2025) granting AERB statutory status.",
+    "landmark_cases": [
+      {"label": "G. Sundarrajan v. Union of India (SC, 2013 — Kudankulam)", "text": "Supreme Court upheld Kudankulam nuclear power plant safety clearances by AERB/MoEFCC while urging high safety vigilance and radiation monitoring."},
+      {"label": "E.A.S. Sarma & Ors. v. Union of India (SC PIL, 2026 — SHANTI Act Challenge)", "text": "Public interest challenge to SHANTI Act, 2025 (Act 39 of 2025) questioning regulatory independence under Sec. 17(4), which lets the Atomic Energy Commission constitute AERB's Search-cum-Selection Committee."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "2025 Statutory Upgrade & Commencement Trap (Major Current Affairs!)", "text": "For 42 years (1983–2025), UPSC books taught that AERB was NON-STATUTORY (1983 Presidential Order). In Dec 2025, the SHANTI Act, 2025 (Act 39 of 2025) elevated AERB to STATUTORY status and repealed the 1962 Act & CLND Act 2010 upon Sec. 1(2) commencement (still awaiting final commencement & Rules notification as of Nov 2026!)."},
+      {"label": "AEC vs DAE & Selection Panel Trap", "text": "Historically AERB reported to the Atomic Energy Commission (AEC), NOT directly to NPCIL/DAE; even under SHANTI Act 2025 Sec. 17(4), AERB's Search-cum-Selection Committee is constituted by the AEC!"},
+      {"label": "AERAC -> APTEL Appellate Tribunal Trap", "text": "Instead of creating a separate Nuclear Appellate Tribunal, SHANTI Act 2025 pairs the Atomic Energy Redressal Advisory Council (AERAC, Sec. 47) with the Appellate Tribunal for Electricity (APTEL, Sec. 49) — adding Technical Members (Atomic Energy) — with final appeal to the Supreme Court (Sec. 52)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "AERB", "AEC & DAE (#113)", "CERC / APTEL (#68)"],
+      "rows": [
+        ["Legal Status", "Statutory (SHANTI Act 2025, pending Sec. 1(2) commencement; in force: 1983 Order)", "Executive Commission (1958 Res.) & Dept. (1954) under PM", "Statutory Electricity Regulator & Appellate Tribunal"],
+        ["Core Role", "Civilian nuclear & radiological safety licensing & inspection", "Nuclear policy, R&D (BARC), strategic & power policy", "Power tariffs; APTEL hears SHANTI nuclear appeals (Sec. 49)"],
+        ["Headquarters", "Mumbai (Niyamak Bhavan)", "Mumbai (AEC/DAE HQ)", "New Delhi"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Nuclear & radiation safety is exclusively Union List Entry 6; States have no nuclear safety boards, though State Radiation Safety Directorates assist medical X-ray compliance).",
+    "upsc_categories": ["Science and Technology", "Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "SHANTI Act 2025 (Act 39 of 2025); Draft SHANTI Rules & Regulations 2026; Atomic Energy Act 1962 & CLND Act 2010 (repealed on commencement); EPA 1986; IAEA; AEC & DAE (#113); CERC (#68)."
+  }
+}

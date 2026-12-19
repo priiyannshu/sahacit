@@ -1,0 +1,85 @@
+{
+  "id": "upsc-spsc-jpsc",
+  "order": 25,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2a",
+  "verified_by": "verifier-2a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part XIV Ch. II, Art. 315–323 (Art. 315(1) UPSC/SPSC Constitutional; Art. 315(2) JSPSC Statutory via Parliament Act on State Legislatures' resolution); 15th Amend. (1963, Art. 316(1A)); 41st Amend. (1976, Art. 316(2) SPSC/JSPSC age 60→62).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-315-public-service-commissions-for-the-union-and-for-the-states/",
+        "https://www.constitutionofindia.net/articles/article-316-appointment-and-term-of-office-of-members/",
+        "https://upsc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 15th and 41st Amendments plus Art. 315(2) statutory distinction for JSPSC."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Independent Constitutional Body (Administrative liaison: Ministry of Personnel, Public Grievances and Pensions — DoPT under GoI Allocation of Business Rules, 1961); HQ Dholpur House, New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://upsc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Established 26 Jan 1950 under Art. 378 from Federal PSC (roots in 1926 PSC)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 316(1) proviso (nearly 1/2 members with >=10 years govt service; no other degree/qualification prescribed) & Art. 318 (President/Governor determines strength & conditions).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-316-appointment-and-term-of-office-of-members/",
+        "https://upsc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Exact strength left to President (UPSC/JSPSC) or Governor (SPSC)."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 316(1): President appoints UPSC & JSPSC Chair/Members; Governor appoints SPSC Chair/Members.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-316-appointment-and-term-of-office-of-members/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive appointment; no statutory selection committee."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 316(2) (6 yrs or 65 yrs UPSC / 62 yrs SPSC & JSPSC), Art. 316(3) (same-post reappointment barred), & Art. 319(a)–(d) post-retirement ladder.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-319-prohibition-as-to-the-holding-of-offices-by-members-of-commission-on-ceasing-to-be-such-members/",
+        "https://www.constitutionofindia.net/articles/article-316-appointment-and-term-of-office-of-members/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact text of Art. 319(a)–(d)."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 317 (President ONLY removes UPSC, SPSC & JSPSC members on SC inquiry for misbehaviour or directly for insolvency/paid employment/infirmity; Governor suspends SPSC member pending SC inquiry under Art. 317(2)), Art. 318 proviso, Art. 322 (CFI/State CF charged expenses).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-317-removal-and-suspension-of-a-member-of-a-public-service-commission/",
+        "https://www.constitutionofindia.net/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Governor can suspend SPSC member during SC reference, but ONLY President can remove."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 320, 321, 323; UPSC (Exemption from Consultation) Regulations, 1958; Art. 320(4) reservation exclusion; CAT/SAT/HC/SC appellate route.",
+      "sources": [
+        "https://upsc.gov.in/",
+        "https://www.constitutionofindia.net/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Art. 323 requires memorandum explaining non-acceptance of advice laid before Parliament/State Legislature."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Lee Commission (1924) & GoI Acts 1919/1935; State of U.P. v. Manbodhan Lal Srivastava (1957); Hargovind Pant v. Raghukul Tilak (1979); In Re: Reference under Art. 317(1) — Mehar Singh Saini, HPSC (2010).",
+      "sources": [
+        "https://indiankanoon.org/",
+        "https://upsc.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Removed misattributed 'Hargovind Pant' from the 2010 Mehar Singh Saini Art. 317(1) HPSC Reference label; Hargovind Pant (1979) is the Art. 319(d) Governor case."
+    }
+  },
+  "unresolved_flags": []
+}

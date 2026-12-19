@@ -1,0 +1,77 @@
+{
+  "id": "national-akademis-and-ignca",
+  "order": 133,
+  "part": 7,
+  "name": "National Cultural Akademis (Sahitya, Sangeet Natak, Lalit Kala) & IGNCA",
+  "acronym": "Akademis / IGNCA",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Autonomous",
+    "basis": "Non-statutory autonomous institutions under Ministry of Culture (NOT created by Acts of Parliament): Sahitya Akademi, Sangeet Natak Akademi (SNA), and Lalit Kala Akademi (LKA) are autonomous Societies registered under the Societies Registration Act, 1860; Indira Gandhi National Centre for the Arts (IGNCA) is an autonomous Trust created by a Deed of Declaration (24 March 1987).",
+    "key_amendments": "Governed by their respective Memoranda of Association (MoA) / Constitutions and IGNCA Deed of Declaration (1987); reviewed by the P.N. Haksar High-Powered Committee (1988–90) on institutional autonomy and governance; Sahitya Akademi expanded recognized languages to 24 (22 Eighth Schedule languages + English + Rajasthani).",
+    "nodal_ministry": "Ministry of Culture (NOT Ministry of Education!)",
+    "established_year": "SNA: 1952 (inaugurated 28 Jan 1953) | Sahitya Akademi: 1954 (12 Mar) | LKA: 1954 (5 Aug; reg. 1957) | IGNCA: 1985 (launched) / 24 Mar 1987 (Trust registered)",
+    "headquarters": "New Delhi — All 3 Akademis at Rabindra Bhavan (Ferozeshah Road); IGNCA at Janpath Building (Janpath)",
+    "essential_summary": "Apex non-statutory autonomous cultural institutions under Ministry of Culture promoting literature (Sahitya), performing arts (Sangeet Natak), visual arts (Lalit Kala), and multidisciplinary arts research/archives (IGNCA)."
+  },
+  "composition": {
+    "chairperson": "Asymmetric heads: Sahitya Akademi President is ELECTED by its General Council (from a panel of max 3 names forwarded by Executive Board); SNA Chairman & LKA Chairman are APPOINTED by the President of India; IGNCA Board of Trustees is headed by a President/Chairman (assisted by a Member Secretary as academic & executive head).",
+    "members": "Three Akademis: Managed by General Councils (comprising State/UT/University/subject nominees, Fellows, and Govt reps) + Executive Boards + Finance Committees. IGNCA: Apex Board of Trustees (eminent arts/culture figures + ex-officio Secretary & Financial Adviser, Ministry of Culture) + Executive Committee drawn from Trustees + Member Secretary.",
+    "eligibility_rules": "Set out in each Akademi's MoA/Constitution and IGNCA Trust Deed (distinguished writers, performing/visual artists, scholars, and ex-officio Culture Ministry reps; no statutory parliamentary qualifications).",
+    "internal_wings": "SNA: National School of Drama (spun off independently 1975), Kathak Kendra, Jawaharlal Nehru Manipur Dance Academy, Kutiyattam/Sattriya centres. Sahitya Akademi: 4 Regional Offices + Translation/Archives wings. LKA: Garhi Studios & 5 Regional Centres. IGNCA: 7 functional divisions (Kala Nidhi, Kala Kosa, Janapada Sampada, Kaladarsana, Sutradhara, Media Centre, Conservation Lab) + National Mission for Manuscripts."
+  },
+  "lifecycle": {
+    "appointing_authority": "SNA & LKA Chairmen: President of India | Sahitya Akademi President: Elected by General Council | IGNCA Trustees/President: Central Govt / Trust Deed nominations.",
+    "selection_committee": "Asymmetric processes: Sahitya Akademi Executive Board forwards max 3-name panel to General Council for election; SNA/LKA Chairmen appointed by President of India (via Ministry of Culture/ACC process); IGNCA governed by Trust Deed appointments.",
+    "selection_short": "Sahitya: Elected by General Council | SNA/LKA: President of India | IGNCA: Trust Deed",
+    "tenure": "SNA Chairman & General Council: 5 yrs | Sahitya Akademi General Council/President: 5 yrs | LKA Chairman: 3 yrs (ordinarily 1 term; eligible for 2nd non-consecutive term of exceptional merit, max 6 yrs total; Govt takeover/supersession capped at ≤3 yrs) | IGNCA Trustees/Executive terms governed by Trust Deed (10-yr/5-yr cycles per Trust rules).",
+    "age_limit": "No statutory Parliamentary upper age limit; governed by respective MoA/Trust Deed and Central autonomous-body norms.",
+    "reappointment_and_post_retirement": "Governed by respective MoAs / Trust Deeds (no statutory Parliamentary bar on post-retirement govt employment).",
+    "reappointment_short": "MoA / Trust Deed rules (no statutory bar)",
+    "resignation_to": "General Council / Executive Board (Sahitya); President of India / Ministry of Culture (SNA, LKA); Board of Trustees / Central Govt (IGNCA).",
+    "removal_procedure": "Governed by respective Society Rules / MoAs / IGNCA Trust Deed and Central Govt grant-in-aid/supersession powers where applicable.",
+    "removal_short": "Society MoA / Trust Deed / Central Govt grant rules",
+    "funding_and_salary": "Fully funded via Central Govt grants-in-aid under Ministry of Culture (plus publications, exhibitions, and Trust corpus for IGNCA); Financial Advisers appointed by Govt of India."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Sahitya Akademi (Letters — 24 Languages)", "text": "Promotes Indian literature, translation, and literary dialogue; confers Sahitya Akademi Awards (24 languages: 22 Eighth Schedule + English + Rajasthani), Yuva Puraskar, Bal Sahitya Puraskar, Bhasha Samman, and Fellowships."},
+      {"label": "Sangeet Natak Akademi (Performing Arts)", "text": "Preserves and promotes music, dance, drama, and folk/tribal traditions; confers Sangeet Natak Akademi Awards, Fellowships (Akademi Ratna), and Ustad Bismillah Khan Yuva Puraskar; maintains UNESCO Intangible Cultural Heritage inventories."},
+      {"label": "Lalit Kala Akademi (Visual Arts)", "text": "Promotes painting, sculpture, printmaking, and ceramics; organizes the Triennale-India and National Exhibition of Art; confers Akademi Awards and Fellowships."},
+      {"label": "IGNCA (Multidisciplinary Arts & Manuscripts)", "text": "Multidisciplinary research, documentation, and digital archiving of visual/performing arts, tribal/folk traditions, and cultural heritage; hosts the National Mission for Manuscripts (NMM) and Kaladarsana exhibitions."}
+    ],
+    "power_nature": "Non-Statutory Cultural Patronage, Award-Conferring, Archival & Academic Autonomy (zero regulatory or coercive legal powers).",
+    "special_powers": "None (autonomous cultural societies/trust; cannot issue binding regulatory orders, censor works, or enforce statutory conservation like ASI).",
+    "jurisdiction_limits_and_exclusions": "NONE of the three Akademis or IGNCA are statutory bodies; they do NOT regulate commercial publishing/media (PCI/PRGI), films (CBFC), or Centrally Protected Monuments (ASI/NMA). Sahitya Akademi Awards cover 24 languages (NOT just the 22 Eighth Schedule languages!).",
+    "reporting_chain": "Annual Reports & audited accounts submitted to Ministry of Culture and laid before Parliament.",
+    "appellate_pathway": "Internal General Council / Executive Board / Board of Trustees → Ministry of Culture → High Court writ jurisdiction (Art. 226) as State instrumentalities under Art. 12."
+  },
+  "genesis": {
+    "founding_committee": "Established following post-independence Maulana Abul Kalam Azad / Ministry of Education cultural resolutions (1952–54; later transferred to Ministry of Culture). Reviewed by Bhabha Committee (1964), Khosla Committee (1972), and P.N. Haksar High-Powered Committee (1988–90).",
+    "landmark_cases": [
+      {"label": "Haksar Committee Report (1990) & Autonomy Jurisprudence", "text": "P.N. Haksar Committee evaluated the three Akademis and NSD, shaping reforms on artistic autonomy, decentralization, and democratic General Council governance; courts treat fully Ministry-funded Akademis as 'other authorities' under Art. 12."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Autonomous vs. Statutory & Ministry Trap", "text": "All 3 Akademis (Societies) and IGNCA (Trust) are NON-STATUTORY autonomous bodies under the MINISTRY OF CULTURE (NOT Ministry of Education, despite Sahitya/SNA originally starting under Education in 1952–54)!"},
+      {"label": "Sahitya Akademi Elected President & 24 Languages Trap", "text": "Unlike SNA and LKA (whose Chairpersons are appointed by the President of India), Sahitya Akademi's President is ELECTED by its General Council! And Sahitya Akademi recognizes 24 languages: 22 Eighth Schedule languages + English + Rajasthani."},
+      {"label": "Tenure Split (SNA 5 yrs vs. LKA 3 yrs) & IGNCA Trust Trap", "text": "SNA Chairman has a 5-yr term, whereas LKA Chairman has a 3-yr term (ordinarily 1 term; a 2nd term of exceptional merit cannot be consecutive, max 6 yrs total; '≤3 yrs' governs Govt supersession). IGNCA is an Autonomous TRUST (1987 Deed of Declaration) headquartered at Janpath, NOT a Society at Rabindra Bhavan."},
+      {"label": "Sahitya Akademi vs. Jnanpith Award Trap", "text": "Sahitya Akademi Awards are conferred by the autonomous Government-funded Sahitya Akademi in 24 languages, whereas the Jnanpith Award is a private literary award instituted by Bharatiya Jnanpith (1961, only 22 Eighth Schedule languages + English from 2018)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Body (All Ministry of Culture)", "Legal Form & Est.", "Head & Selection", "Tenure & HQ"],
+      "rows": [
+        ["Sahitya Akademi", "Autonomous Society (1954)", "President — ELECTED by General Council", "5 yrs (General Council) · Rabindra Bhavan"],
+        ["Sangeet Natak Akademi", "Autonomous Society (1952/1953)", "Chairman — Appointed by President of India", "5 yrs · Rabindra Bhavan"],
+        ["Lalit Kala Akademi", "Autonomous Society (1954/1957)", "Chairman — Appointed by President of India", "3 yrs (non-consec. 2nd term max 6 yrs) · Rabindra Bhavan"],
+        ["IGNCA", "Autonomous Trust (24 Mar 1987)", "Board of Trustees President + Member Secy", "Trust Deed terms · Janpath Building, New Delhi"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Sahitya, Sangeet Natak, and Lalit Kala Akademis (established by State Govts under Culture Depts), plus 7 Zonal Cultural Centres (ZCCs: Patiala, Udaipur, Prayagraj, Kolkata, Dimapur, Nagpur, Thanjavur) under Ministry of Culture.",
+    "upsc_categories": ["History and Art and Culture", "Polity"],
+    "linked_acts_and_missions": "Societies Registration Act, 1860; National Mission for Manuscripts; UNESCO Intangible Cultural Heritage; ASI (#132); NCERT (#128)."
+  }
+}

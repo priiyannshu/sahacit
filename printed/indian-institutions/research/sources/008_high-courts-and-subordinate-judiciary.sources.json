@@ -1,0 +1,92 @@
+{
+  "id": "high-courts-and-subordinate-judiciary",
+  "order": 8,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1b",
+  "verified_by": "verifier-1b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part VI Ch. V (Art. 214–231) & Ch. VI (Art. 233–237), Part VIII (Art. 241); 7th (1956), 15th (1963), 42nd (1976), 44th (1978), and 99th (2014, struck down 2015) Constitutional Amendments; Gram Nyayalayas Act, 2008 (Act 4 of 2009, w.e.f. 2 Oct 2009).",
+      "sources": [
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf",
+        "https://www.constitutionofindia.net/articles/article-214/",
+        "https://www.indiacode.nic.in/",
+        "https://dashboard.doj.gov.in/gn/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 25 High Courts (including Andhra Pradesh HC as 25th, 2019), Art. 214–237 constitutional provisions, and Gram Nyayalayas Act, 2008."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 214, 229, 231; Government of India (Allocation of Business) Rules, 1961 (Ministry of Law and Justice, Department of Justice); 25 High Courts with Principal Seats and Permanent/Circuit Benches.",
+      "sources": [
+        "https://doj.gov.in/",
+        "https://cabsec.gov.in/report_document/allocationbusinessrule/completeaobrules/english/1_Upload_4265.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Department of Justice administrative interface and exact 25 High Courts territorial/UT jurisdiction mapping (Gauhati 4 States; Bombay MH+Goa+DNHDD; P&H PB+HR+Chd; J&K+Ladakh; Calcutta WB+A&N; Madras TN+Puducherry; Kerala KL+Lakshadweep; Delhi NCT; 17 single-State HCs)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 216, 217(2), 224, 224A, 233, 234, 236; Gram Nyayalayas Act, 2008 Sec. 5–6; Bhumika Trust v. UoI (2026 INSC 904, 21 Aug 2026) modifying All India Judges Association (2025 INSC 735, 20 May 2025).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-217/",
+        "https://www.constitutionofindia.net/articles/article-224/",
+        "https://www.constitutionofindia.net/articles/article-233/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Art. 217(2) excludes 'distinguished jurist'; Art. 233 requires 7 yrs advocate/pleader for direct District Judge recruitment; Bhumika Trust (21 Aug 2026, 2026 INSC 904) reduced Civil Judge (Jr. Div.) mandatory Bar practice from 3 years to 1 year with fresh-graduate transitional relief up to 31 March 2027."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 217(1), 222, 233, 234; Third Judges Case (Special Reference No. 1 of 1998); DoJ Memorandum of Procedure; Gram Nyayalayas Act, 2008 Sec. 5–6.",
+      "sources": [
+        "https://doj.gov.in/",
+        "https://www.sci.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed SC Collegium split: CJI + 2 seniormost SC judges for HC Judge appointments vs CJI + 4 seniormost SC judges (+ both HC CJs) for Art. 222 transfers."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 217(1) (15th Amend. Act, 1963: 62 years), Art. 220 (practice restriction on permanent Judges), Art. 224(1)/(3) (2-year cap on Additional Judges, 62-yr ceiling), Art. 224A.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-217/",
+        "https://www.constitutionofindia.net/articles/article-224/",
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 62-year retirement age and Art. 220 distinction allowing permanent HC Judges to plead only in SC and other HCs (while Additional Judges face no Art. 220 bar)."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 112(3)(d)(iii) (pensions charged on CFI), Art. 202(3)(d) (salaries charged on State CF), Art. 217(1)(b), Art. 218, Art. 221, Art. 235; Judges (Inquiry) Act, 1968; High Court Judges (Salaries and Conditions of Service) Act, 1954 (2018 Amend.).",
+      "sources": [
+        "https://doj.gov.in/",
+        "https://www.constitutionofindia.net/articles/article-235/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified CJ salary Rs 2,50,000/mo and Judge salary Rs 2,25,000/mo charged on State Consolidated Fund vs HC pensions charged on Consolidated Fund of India; HC Judge removal parity with SC Judge."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 215, 226, 227(4), 228, 235; RPA 1951 Sec. 80A; Gram Nyayalayas Act, 2008 Sec. 9, 11, 13, 19, 24–27, 33(7), 34(6).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-226/",
+        "https://www.constitutionofindia.net/articles/article-235/",
+        "https://dashboard.doj.gov.in/gn/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Art. 226 wider subject scope vs Art. 32, Art. 227(4) Armed Forces exclusion, and Gram Nyayalayas Act Sec. 33(7)/34(6) 30-day appeal finality (no second statutory appeal, Art. 32/226 preserved)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Indian High Courts Act, 1861; Law Commission 114th Report (1986); L. Chandra Kumar v. UoI (1997); Lok Prahari v. UoI (2021 & 30 Jan 2025); All India Judges Assn. (2025 INSC 735); Bhumika Trust v. UoI (2026 INSC 904).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://doj.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Jan 2025 Lok Prahari Art. 224A relaxation (2–5 ad-hoc judges, max 10% sanctioned strength) and Aug 2026 Bhumika Trust modification."
+    }
+  },
+  "unresolved_flags": []
+}

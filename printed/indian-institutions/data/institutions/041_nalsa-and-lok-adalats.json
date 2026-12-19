@@ -1,0 +1,122 @@
+{
+  "id": "nalsa-and-lok-adalats",
+  "order": 41,
+  "part": 2,
+  "name": "National Legal Services Authority & Lok Adalats",
+  "acronym": "NALSA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Constitutional Directive Principle Anchor: Article 39A (inserted by 42nd Constitutional Amendment Act, 1976 — free legal aid & equal justice) + Articles 14 & 22(1). Statutory enactment: Legal Services Authorities Act, 1987 (Act No. 39 of 1987, enforced 9 November 1995 — celebrated as National Legal Services Day); NALSA Rules, 1995.",
+    "key_amendments": "Legal Services Authorities (Amendment) Act, 1994 (refined enforcement before 9 Nov 1995 commencement); Legal Services Authorities (Amendment) Act, 2002 (Act No. 37 of 2002, w.e.f. 11 June 2002) inserted Chapter VI-A (Sections 22A–22E) establishing Permanent Lok Adalats (PLAs) for Public Utility Services; Central Govt Notification S.O. 803(E) dated 20 March 2015 raised PLA pecuniary jurisdiction ceiling from ₹10 lakh to ₹1 crore.",
+    "nodal_ministry": "Ministry of Law and Justice (Department of Justice — administrative & budgetary interface; operationally steered by Apex Judiciary)",
+    "established_year": "1995 (Act passed 1987; enforced 9 Nov 1995; NALSA constituted Dec 1995)",
+    "headquarters": "New Delhi (Jaisalmer House, Mansingh Road)",
+    "essential_summary": "Statutory nationwide legal-aid network operationalizing Art. 39A through free legal services (Sec. 12), consensus-based Lok Adalats (Secs. 19–21), and compulsory conciliation-cum-adjudicatory Permanent Lok Adalats for Public Utility Services (Secs. 22A–22E)."
+  },
+  "composition": {
+    "chairperson": "Patron-in-Chief: Chief Justice of India (CJI) ex-officio (Sec. 3(2)(a)). Executive Chairman: A serving or retired Judge of the Supreme Court nominated by the President in consultation with the CJI (Sec. 3(2)(b); by established convention, the 2nd senior-most SC Judge).",
+    "members": "NALSA (Central Authority) has NOT more than 12 members (NALSA Rules, 1995 Rule 3): Patron-in-Chief (CJI) + Executive Chairman + Ex-officio members (Secretary, Dept of Justice; Secretary, Dept of Expenditure; 2 Chairmen of State Legal Services Authorities nominated by Central Govt in consultation with CJI) + nominated eminent members from law/social work/legal services. Administered by Member-Secretary (Sec. 3(3)).",
+    "eligibility_rules": "Executive Chairman: Serving or retired SC Judge (Sec. 3(2)(b)). Member-Secretary: Person with legal/judicial experience (not below District Judge rank / prescribed under Rule 4). PLA Chairman (Sec. 22B(2)): Serving or retired District Judge / Additional District Judge or higher judicial officer + 2 persons with adequate experience in public utility services.",
+    "internal_wings": "4-tier statutory delivery pyramid: (1) NALSA + Supreme Court Legal Services Committee (SCLSC, Sec. 3A, chaired by a sitting SC Judge); (2) State Legal Services Authorities (SLSAs, Sec. 6 — Governor-constituted, HC CJ Patron-in-Chief, sitting/retired HC Judge Executive Chairman) + High Court LSCs (Sec. 8A); (3) District LSAs (DLSAs, Sec. 9 — District Judge ex-officio Chair); (4) Taluk LSCs (Sec. 11A) + Lok Adalats (Sec. 19) + Permanent Lok Adalats (Sec. 22B)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Executive Chairman: President of India in consultation with CJI (Sec. 3(2)(b)). Other Members & Member-Secretary: Central Government in consultation with CJI (Sec. 3(2)(c) & Sec. 3(3)).",
+    "selection_committee": "Presidential / Central Government appointment in mandatory consultation with the Chief Justice of India (no external Search/LoP panel).",
+    "selection_short": "President / Central Govt in consultation with CJI",
+    "tenure": "Nominated Members of NALSA: 2 years (NALSA Rules, 1995 Rule 7(1)); CJI & ex-officio officials serve ex-officio; Executive Chairman (usually 2nd senior-most SC Judge) serves until retirement/CJI elevation or specified term.",
+    "age_limit": "Governed by parent judicial/civil service retirement age (SC Judge 65 yrs; HC Judge 62 yrs); no separate upper age cap in 1987 Act for nominated non-official members.",
+    "reappointment_and_post_retirement": "Under NALSA Rules 1995 Rule 7(1), a nominated member is eligible for re-nomination for NOT MORE THAN ONE additional term (max 2 terms). No statutory bar on post-term public offices.",
+    "reappointment_short": "Nominated members: max 1 re-nomination (2 terms total)",
+    "resignation_to": "President of India / Central Government (as appointing authority under Sec. 3 / NALSA Rules 1995)",
+    "removal_procedure": "Under NALSA Rules, 1995 Rule 7(2), a member of the Central Authority nominated by the Central Government under Rule 3(3) may be removed by the Central Government if, in its opinion, it is not desirable to continue them as a member; judicial officeholders follow parent judicial tenure.",
+    "removal_short": "Central Govt under Rule 7(2) (if continuation not desirable)",
+    "funding_and_salary": "National Legal Aid Fund (Sec. 15) fed by Central Government grants (after Parliamentary appropriation, Sec. 14), private/corporate donations, and court-ordered costs. State Legal Aid Fund (Sec. 16) & District Legal Aid Fund (Sec. 17) operate analogously. Patron-in-Chief & serving judges draw no extra salary."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Free & Competent Legal Services (Secs. 4 & 12)",
+        "text": "Frames national legal-aid policies, distributes grants to SLSAs/NGOs, runs Legal Aid Clinics & Paralegal Volunteers, and guarantees free legal aid to 8 statutory Sec. 12 categories: (a) SC/ST members; (b) victims of trafficking/begar (Art. 23); (c) women & children; (d) persons with disabilities (mental/physical); (e) victims of mass disaster, ethnic violence, caste atrocity, flood, drought, earthquake or industrial disaster; (f) industrial workmen; (g) persons in custody/protective/juvenile/psychiatric homes; and (h) persons below prescribed annual income ceiling (₹5 lakh for Supreme Court; State ceilings typically ₹1–3 lakh)."
+      },
+      {
+        "label": "Regular & National Lok Adalats (Secs. 19–21)",
+        "text": "Organizes periodic & National Lok Adalats at SC, HC, District & Taluk levels for pre-litigation and pending civil/compoundable criminal/matrimonial/MACT disputes. Operates purely via mutual compromise/settlement; NO court fee is payable (and court fees already paid in pending suits are REFUNDED under Sec. 21(1))."
+      },
+      {
+        "label": "Permanent Lok Adalats for Public Utility Services (Secs. 22A–22E)",
+        "text": "Handles pre-litigation disputes up to ₹1 crore involving Public Utility Services (transport, postal/telegraph/telephone, power/light/water supply, public conservancy/sanitation, hospital/dispensary, insurance, plus govt-notified banking/housing/education services). Conducts mandatory conciliation first (Sec. 22C(4)–(7)); ONLY if settlement fails does PLA adjudicate on merits by majority vote (Sec. 22C(8))."
+      }
+    ],
+    "power_nature": "Dual-Track Statutory Mechanism: (1) Regular Lok Adalats = purely consensual conciliatory forum (ZERO adjudicatory power); (2) Permanent Lok Adalats = compulsory pre-litigation conciliation PLUS binding merits adjudication if conciliation fails.",
+    "special_powers": "Every award of BOTH Regular Lok Adalats (Sec. 21) and Permanent Lok Adalats (Sec. 22E) is deemed a DECREE OF A CIVIL COURT, is FINAL and BINDING on all parties, and NO APPEAL lies against it to any court. Under Sec. 22 & Sec. 22D, Lok Adalats/PLAs have Civil Court powers (summoning, affidavits, documents, public records) while NOT being bound by CPC 1908 or Evidence Act/BSA.",
+    "jurisdiction_limits_and_exclusions": "BOTH Regular Lok Adalats (Sec. 19(5) proviso) and Permanent Lok Adalats (Sec. 22C(1) first proviso) have ZERO jurisdiction over NON-COMPOUNDABLE criminal offences. Regular Lok Adalat CANNOT decide a case without parties' consent (must return unsettled case to court). PLA jurisdiction is barred if a party has already approached a regular court before the PLA application (Sec. 22C(1)), and is capped at ₹1 crore.",
+    "reporting_chain": "Accounts audited by CAG; submits reports and coordinates with Central Govt (Dept of Justice) and Supreme Court.",
+    "appellate_pathway": "NO statutory appeal lies against any Lok Adalat or Permanent Lok Adalat award (Secs. 21(2) & 22E(4)). The SOLE judicial remedy is a Writ Petition before the High Court under Art. 226/227 (and thereafter Art. 136 SLP to SC) on narrow grounds of fraud, coercion, lack of jurisdiction, or breach of statutory procedure."
+  },
+  "extra_tables": [
+    {
+      "title": "Regular Lok Adalat (Secs. 19–21) vs. Permanent Lok Adalat (Secs. 22A–22E) — High-Yield Prelims Matrix",
+      "headers": ["Feature", "Regular Lok Adalat (1987 Act)", "Permanent Lok Adalat (2002 Amendment)"],
+      "rows": [
+        ["Nature & Permanency", "Periodic / campaign-based (also Mobile & National Lok Adalats)", "Permanent standing 3-member bench (Chairman + 2 utility experts)"],
+        ["Subject Matter", "Pending court cases + pre-litigation civil & compoundable criminal cases", "Pre-litigation Public Utility Services ONLY (transport, telecom, power, water, hospital, insurance, etc.)"],
+        ["Pecuniary Limit", "NO statutory monetary ceiling", "Up to ₹1 Crore (raised from ₹10 lakh via 2015 Central Govt notification)"],
+        ["Non-Compoundable Offences", "Strictly EXCLUDED (Sec. 19(5) proviso)", "Strictly EXCLUDED (Sec. 22C(1) proviso)"],
+        ["If Settlement Fails", "CANNOT adjudicate—returns case to regular court / advises litigation", "ADJUDICATES on merits by majority vote (Sec. 22C(8)) AFTER mandatory conciliation"],
+        ["Finality & Appeal", "Civil court decree; final, binding, NO appeal (only Art. 226/227 writ)", "Civil court decree; final, binding, NO appeal (only Art. 226/227 writ)"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Justice P.N. Bhagwati Committee (1971 Gujarat Legal Aid Committee; Expert Committee 1973 with Justice V.R. Krishna Iyer; CILAS 1980) led to insertion of Art. 39A (42nd Amend. 1976) and enactment of Legal Services Authorities Act, 1987.",
+    "landmark_cases": [
+      {
+        "label": "State of Punjab v. Jalour Singh (2008)",
+        "text": "Held that Regular Lok Adalats have NO adjudicatory or judicial function—they only facilitate compromise; an award without parties' consent is void, and awards can be challenged ONLY via Art. 226/227 writ (no regular appeal)."
+      },
+      {
+        "label": "Bar Council of India v. Union of India (2012)",
+        "text": "Upheld the constitutionality of Chapter VI-A (2002 Amendment) & Permanent Lok Adalats, holding that mandatory pre-litigation conciliation + merits adjudication for public utility services under ₹10L/₹1Cr does not violate Art. 14 or judicial independence."
+      },
+      {
+        "label": "Canara Bank v. G.S. Jayarama (2022)",
+        "text": "Ruled that Sec. 22C(4)–(7) conciliation steps are MANDATORY before a Permanent Lok Adalat can invoke Sec. 22C(8) merits adjudication; bypassing conciliation renders the PLA award illegal."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "CJI vs 2nd Senior-Most SC Judge Trap",
+        "text": "The CJI is NALSA's Patron-in-Chief—NOT Executive Chairman! The Executive Chairman is a serving/retired SC Judge nominated by the President in consultation with CJI (by convention, the 2nd senior-most SC Judge)."
+      },
+      {
+        "label": "Regular vs Permanent Lok Adalat Adjudication Trap",
+        "text": "A Regular Lok Adalat CANNOT decide a dispute on merits if compromise fails (must return it to court); ONLY a Permanent Lok Adalat (2002 Amendment, Public Utility Services <= ₹1 crore) can decide on merits AFTER mandatory conciliation fails!"
+      },
+      {
+        "label": "Non-Appealable Civil Decree & Non-Compoundable Bar",
+        "text": "Lok Adalat awards carry the force of a Civil Court decree and NO appeal lies against them (only Art. 226/227 writ). Neither Regular nor Permanent Lok Adalats can touch non-compoundable criminal offences."
+      },
+      {
+        "label": "Sec. 12 Free Legal Aid Universality Trap",
+        "text": "Income ceiling applies ONLY under Sec. 12(h); women, children, SC/ST members, PwDs, trafficking/begar victims, disaster victims, industrial workmen, and persons in custody get free legal aid IRRESPECTIVE of income!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Lok Adalat (1987 Act)", "Gram Nyayalaya (2008 Act)"],
+      "rows": [
+        ["Legal Anchor", "Legal Services Authorities Act, 1987 (Secs. 19–22E)", "Gram Nyayalayas Act, 2008 (mobile village courts)"],
+        ["Presiding Authority", "Judicial Officer + Advocate/Social Worker (non-adjudicatory except PLA)", "Nyayadhikari (First Class Judicial Magistrate rank)"],
+        ["Criminal Jurisdiction", "Compoundable offences ONLY (no trial/punishment)", "Summary trial of specified petty offences (up to 2 yrs imprisonment)"],
+        ["Appellate Remedy", "NO appeal (final award; only Art. 226/227 writ)", "Appeal lies to Sessions Court (criminal) / District Court (civil) within 30 days"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Legal Services Authorities (SLSAs — 37 across States/UTs), District Legal Services Authorities (DLSAs), Taluk LSCs, and State Permanent Lok Adalats.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Art. 39A (42nd Amend. 1976); Legal Services Authorities Act 1987 (2002 Amend.); Tele-Law & Nyaya Bandhu (DISHA Scheme); Mediation Act 2023; Supreme Court (#7); Law Commission (#42)."
+  }
+}

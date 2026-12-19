@@ -1,0 +1,100 @@
+{
+  "id": "special-officer-linguistic-minorities",
+  "order": 38,
+  "part": 2,
+  "name": "Special Officer for Linguistic Minorities",
+  "acronym": "CLM",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part XVII (Official Language), Chapter IV (Special Directives) — Article 350B, inserted by the Constitution (Seventh Amendment) Act, 1956.",
+    "key_amendments": "Original 1950 Constitution had NO Special Officer for Linguistic Minorities. Inserted by 7th Constitutional Amendment Act, 1956 (alongside Art. 350A on mother-tongue primary education); office established in July 1957. Administrative control shifted to Ministry of Minority Affairs upon its creation in 2006.",
+    "nodal_ministry": "Ministry of Minority Affairs (administrative interface; originally under Ministry of Home Affairs, later Welfare/Social Justice)",
+    "established_year": "1957 (July 1957, pursuant to Art. 350B inserted in 1956)",
+    "headquarters": "New Delhi (HQ shifted back effective 1 June 2015 from Prayagraj/Allahabad, where the HQ was located for decades following its July 1957 creation) + 3 Regional Offices at Belagavi (Karnataka), Chennai (Tamil Nadu), and Kolkata (West Bengal).",
+    "essential_summary": "Single-member constitutional watchdog under Art. 350B investigating constitutional and nationally agreed safeguards for linguistic minorities across States/UTs and reporting to the President."
+  },
+  "composition": {
+    "chairperson": "Single Constitutional Officer — the Special Officer for Linguistic Minorities, designated as the Commissioner for Linguistic Minorities (CLM).",
+    "members": "Single-member constitutional office (Art. 350B(1)). Assisted administratively by a Deputy Commissioner & Assistant Commissioner at HQ and Assistant Commissioners heading the 3 Regional Offices (Belagavi, Chennai, Kolkata).",
+    "eligibility_rules": "CONSTITUTIONAL SILENCE: Article 350B prescribes NO qualifications (neither judicial, academic, nor administrative) for appointment as Special Officer.",
+    "internal_wings": "Headquarters unit plus 3 Regional Offices: Belagavi (Western/part-Southern zone), Chennai (Southern zone), and Kolkata (Eastern/North-Eastern zone), each headed by an Assistant Commissioner."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India (Art. 350B(1))",
+    "selection_committee": "No constitutional or statutory selection committee; appointed by the President on Central Government (Ministry of Minority Affairs) recommendation.",
+    "selection_short": "President (on Central Govt advice; no statutory panel)",
+    "tenure": "Not fixed by Constitution; determined by Central Government executive orders (typically deputation/specified term).",
+    "age_limit": "Not prescribed in the Constitution (governed by Central Govt service/deputation rules).",
+    "reappointment_and_post_retirement": "Constitution is completely silent on reappointment and post-retirement employment bars.",
+    "reappointment_short": "Constitution silent (no bar on reappointment or post-ret. jobs)",
+    "resignation_to": "President of India (via Ministry of Minority Affairs)",
+    "removal_procedure": "CONSTITUTIONAL SILENCE: Article 350B prescribes NO removal procedure, tenure protection, or Parliamentary impeachment (governed by Presidential/Central Govt conditions of service).",
+    "removal_short": "Constitution silent (President / Central Govt service terms)",
+    "funding_and_salary": "Not specified in Constitution; salaries, allowances & office expenses are voted through Ministry of Minority Affairs budget (NOT charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Investigate Constitutional Safeguards (Art. 350B(2))",
+        "text": "Investigates all matters relating to constitutional safeguards for linguistic minorities—specifically Art. 29 (script/culture conservation), Art. 30 (minority educational institutions), Art. 347 (recognition of state language on substantial population demand), Art. 350 (grievance representation in any Union/State language), and Art. 350A (mother-tongue primary instruction)."
+      },
+      {
+        "label": "Monitor Nationally Agreed Safeguards & Report",
+        "text": "Monitors 1956/1961 Chief Ministers' Conference & Provincial Education Ministers' three-language/textbook/official-translation safeguards via questionnaires, field visits & conferences; submits annual/periodic reports to the President."
+      }
+    ],
+    "power_nature": "Constitutional Investigative & Persuasive/Advisory Authority (ZERO binding or adjudicatory enforcement power).",
+    "special_powers": "NONE — does NOT possess Civil Court powers (unlike NCSC, NCST, NCBC, or NCM); relies entirely on investigation, persuasion, State liaison, and Presidential/Parliamentary reporting.",
+    "jurisdiction_limits_and_exclusions": "Covers ONLY linguistic minorities (NOT religious minorities, which fall under NCM Act 1992); cannot summon witnesses on oath, compel documents, strike down State language laws, or issue binding directives.",
+    "reporting_chain": "Submits reports to the President (via Ministry of Minority Affairs); under Art. 350B(2), President causes all reports to be laid before EACH House of Parliament AND sent to the Governments of the States concerned.",
+    "appellate_pathway": "Non-binding advisory/investigative reports (no appellate tribunal); linguistic minority grievances requiring legal relief go via Art. 226 (High Court) / Art. 32 (Supreme Court)."
+  },
+  "genesis": {
+    "founding_committee": "States Reorganisation Commission (SRC, 1953–55 — Fazl Ali Commission) recommended an agency to safeguard linguistic minorities after linguistic reorganisation of States, enacted via 7th Constitutional Amendment Act, 1956.",
+    "landmark_cases": [
+      {
+        "label": "D.A.V. College v. State of Punjab (1971)",
+        "text": "Held that a linguistic minority for Art. 30(1) must be determined with reference to the population of the concerned State (where the language spoken is distinct from the State's majority language), NOT the whole of India."
+      },
+      {
+        "label": "T.M.A. Pai Foundation v. State of Karnataka (2002)",
+        "text": "11-Judge bench reaffirmed that States are the unit for determining both linguistic and religious minority status under Art. 30."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Part XVII vs Part XVI Trap",
+        "text": "Art. 350B sits in Part XVII (Official Language, Chapter IV Special Directives)—NOT Part XVI (Special Provisions for Certain Classes, where NCSC/NCST/NCBC sit) and NOT Part III (Fundamental Rights)!"
+      },
+      {
+        "label": "Constitutional Silence & No Civil Court Powers Trap",
+        "text": "Unlike NCSC (Art. 338) or NCST (Art. 338A), Art. 350B prescribes ZERO qualifications, tenure, salary, or removal safeguards AND confers NO Civil Court powers on the Special Officer."
+      },
+      {
+        "label": "Religious vs Linguistic Minorities Split",
+        "text": "Religious minorities are overseen by NCM (statutory, 1992 Act); linguistic minorities are overseen by the Special Officer / CLM (constitutional, Art. 350B). Both sit under the Ministry of Minority Affairs."
+      },
+      {
+        "label": "Original vs 7th Amendment Trap",
+        "text": "Art. 350B (and Art. 350A) were NOT in the original 1950 Constitution—they were added by the 7th Amendment Act, 1956 on SRC recommendation."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Special Officer for Linguistic Minorities (CLM)", "National Commission for Minorities (NCM)"],
+      "rows": [
+        ["Basis", "Constitutional — Art. 350B (7th Amend. 1956)", "Statutory — NCM Act, 1992"],
+        ["Target Group", "Linguistic minorities (State-level language groups)", "6 Central-notified religious minorities (Sec. 2(c))"],
+        ["Composition", "Single Officer (1 CLM) + 3 Regional Offices", "7-member body (Chair + VC + 5 Members)"],
+        ["Civil Court Powers", "NO (investigative & reporting only)", "YES (Sec. 9(4) for complaint inquiries)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Nodal Officers / State Minorities Departments & State Linguistic Minorities Committees (no parallel constitutional State Special Officers under Art. 350B).",
+    "upsc_categories": ["Polity", "History and Art and Culture"],
+    "linked_acts_and_missions": "Constitution Art. 29, 30, 347, 350, 350A, 350B; 7th Constitutional Amendment Act 1956; States Reorganisation Commission (1955); NCM (#37)."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "drdo",
+  "order": 114,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6b",
+  "verified_by": "verifier-6b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Executive R&D organization formed in 1958 (amalgamating Technical Development Establishments with 1948 Defence Science Organisation); Dept. of Defence Research and Development (DDR&D) created in 1980 under Ministry of Defence (AoB Rules, 1961); RTI Act, 2005 Sec. 24 & Second Schedule exemption; Prof. K. VijayRaghavan Committee Report (2024) & 2024–2026 phased reforms.",
+      "sources": [
+        "https://www.drdo.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 1958 creation, 1980 DDR&D creation, and VijayRaghavan Committee reform roadmap."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Defence (Department of Defence Research and Development — DDR&D); HQ: DRDO Bhawan, Rajaji Marg, New Delhi.",
+      "sources": [
+        "https://www.drdo.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified MoD placement (distinct from PM-headed DoS/DAE)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Secretary DDR&D concurrently serves as Chairman, DRDO (SA to RM separated in 2015); 7 Technology Cluster DGs + functional DGs + ~41–52 laboratories/establishments, 5 DYSLs, DIA-CoEs; governed by DRDS rules & ACC norms.",
+      "sources": [
+        "https://www.drdo.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Cluster structure and lab range (~41 main labs / up to 52 establishments) verified."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government / Appointments Committee of the Cabinet (ACC) on Ministry of Defence proposal; no statutory selection committee.",
+      "sources": [
+        "https://www.drdo.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive ACC appointment."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Fixed ACC contractual/deputation tenure (typically 2–3 years, extendable); DRDS retirement at 60 years (extendable by ACC); CCS (Pension) Rules cooling-off norms apply.",
+      "sources": [
+        "https://www.drdo.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive tenure rules verified."
+    },
+    "removal_and_salary": {
+      "citation": "Executive order of Central Government / ACC; funded via MoD (DDR&D) Demands for Grants voted by Parliament (CFI, non-charged); 25% R&D budget opened to industry/startups/academia.",
+      "sources": [
+        "https://www.mod.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified funding and budget opening."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Indigenous defence R&D, ToT to DPSUs/private DcPPs, TDF grants, test ranges; RTI Act Sec. 24 Second Schedule exemption (excluding corruption/human rights allegations); service disputes to CAT (#123), Writs under Art. 226/32.",
+      "sources": [
+        "https://www.drdo.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified RTI Sec. 24 proviso and non-command/non-procurement exclusions."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1948 DSO (Dr. D.S. Kothari) -> 1958 DRDO -> 1980 DDR&D -> 1983 IGMDP -> 2024 VijayRaghavan Committee Report (proposing PM-chaired DTC & ~10 consolidated labs); RTI Sec. 24 Second Schedule proviso jurisprudence.",
+      "sources": [
+        "https://www.drdo.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified historical evolution and reform status."
+    }
+  },
+  "unresolved_flags": []
+}

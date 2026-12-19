@@ -1,0 +1,90 @@
+{
+  "id": "asi",
+  "order": 132,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7b",
+  "verified_by": "verifier-7b",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Attached Office of Ministry of Culture (est. 1861); Ancient Monuments and Archaeological Sites and Remains (AMASR) Act, 1958 (Act 24 of 1958) as amended by AMASR (Amendment and Validation) Act, 2010 (Secs. 20A, 20B, 20F, 20G, 20-O); Antiquities and Art Treasures Act, 1972 (Act 52 of 1972); proposed AMASR buffer-zone Bills remain unenacted; UNESCO WHS 2024 (Moidams) & 2025 (Maratha Military Landscapes).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://asi.nic.in/",
+        "https://www.culture.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified attached-office status, 2010 AMASR zones/NMA, unenacted AMASR amendment bills, and 2024–2025 UNESCO WHS additions."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Culture (NOT Ministry of Tourism); Dharohar Bhawan, Tilak Marg, New Delhi.",
+      "sources": [
+        "https://www.culture.gov.in/",
+        "https://asi.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Culture administrative control and New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Director General (DG, ASI) heading Central archaeological service across 38 Circles (37 regular Circles + 1 Leh Mini-Circle); DG ASI sits ex-officio on NMA (AMASR Sec. 20F), whereas former ASI/Culture/State Govt officers are barred from NMA Chair/Member roles u/s 20F(3) proviso.",
+      "sources": [
+        "https://asi.nic.in/",
+        "https://www.indiacode.nic.in/",
+        "https://www.nma.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified exact 37 regular Circles + 1 Leh Mini-Circle = 38 Circles breakdown and NMA Sec. 20F(3) ex-ASI disqualification."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government (Ministry of Culture / ACC for DG ASI; UPSC/departmental recruitment for archaeological cadre; NMA whole-time/part-time members use Sec. 20G Selection Committee: Cabinet Secretary [Chair] + Secretary Culture + Secretary Urban Development).",
+      "sources": [
+        "https://asi.nic.in/",
+        "https://www.culture.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact Sec. 20G NMA Selection Committee composition (Cabinet Secretary, Culture Secretary, Urban Development Secretary)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Standard Central Civil Service / ACC deputation rules & 60-yr superannuation (AMASR Act specifies no fixed tenure for DG ASI, unlike NMA's 3-yr non-renewable term u/s 20F(3)).",
+      "sources": [
+        "https://asi.nic.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed ASI civil service tenure vs NMA 3-yr non-renewable statutory term."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Services (CCA) Rules / ACC orders; Ministry of Culture budgetary grants + monument ticketing & National Culture Fund.",
+      "sources": [
+        "https://www.culture.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed CCS removal rules and Ministry of Culture budget funding."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "AMASR Act 1958 (3,686 CPMs; 100m Prohibited Sec. 20A; 200m Regulated Sec. 20B; NMA NOC authority; Sec. 20-O civil court bar); Antiquities Act 1972 Sec. 2(1)(a) (100 yrs vs 75 yrs manuscripts); UNESCO nodal agency (44 WHS); excludes State-protected monuments & NMA's independent NOC grant role.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://asi.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified 3,686 CPMs, 37+1 Circles, 100m/200m zones, 100/75-yr thresholds, 43rd/44th UNESCO WHS inscriptions, and added Sec. 20-O civil court bar."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Founded 1861 (Alexander Cunningham, Lord Canning); Ancient Monuments Preservation Act, 1904 (Sir John Marshall, Lord Curzon); Rajeev Mankotia v. Secy. to President (1997) 3 SCR 421; M.C. Mehta v. UoI (Taj Trapezium Zone, 1996).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://asi.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1861 founding, 1904 Act, Rajeev Mankotia (Shimla Viceregal Lodge), and Taj Trapezium Zone rulings."
+    }
+  },
+  "unresolved_flags": []
+}

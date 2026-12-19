@@ -1,0 +1,79 @@
+{
+  "id": "ncsc",
+  "order": 32,
+  "part": 2,
+  "name": "National Commission for Scheduled Castes",
+  "acronym": "NCSC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Constitution of India Part XVI, Article 338 (substituted by 65th Amend. Act, 1990; bifurcated by 89th Amend. Act, 2003 w.e.f. 19 Feb 2004); NCSC Chairperson, Vice-Chairperson and Members (Conditions of Service and Tenure) Rules, 2004.",
+    "key_amendments": "1978: multi-member non-statutory Commission; 65th Constitutional Amendment Act, 1990 (w.e.f. 12 Mar 1992): created constitutional combined NCSC&ST replacing Special Officer; 89th Constitutional Amendment Act, 2003 (w.e.f. 19 Feb 2004): bifurcated into separate NCSC (Art. 338) and NCST (Art. 338A); 102nd Amendment Act, 2018: removed NCSC's residual mandate over OBCs (shifted to NCBC under Art. 338B) while retaining Anglo-Indian safeguard mandate under Art. 338(10).",
+    "nodal_ministry": "Ministry of Social Justice and Empowerment",
+    "established_year": "2004 (19 Feb — separate NCSC post-89th Amend.; Special Officer since 1950)",
+    "headquarters": "Lok Nayak Bhawan, Khan Market, New Delhi",
+    "essential_summary": "Constitutional watchdog investigating and monitoring all constitutional and legal safeguards for Scheduled Castes (and Anglo-Indians under Art. 338(10)), participating in socio-economic planning, and inquiring into specific rights-deprivation complaints."
+  },
+  "composition": {
+    "chairperson": "Chairperson (under 2004 Rules: eminent socio-political worker belonging to the Scheduled Castes who inspires confidence among SCs).",
+    "members": "Chairperson + Vice-Chairperson + 3 other Members (5 total, Art. 338(2)).",
+    "eligibility_rules": "Art. 338(2) leaves qualifications, conditions of service & tenure to Presidential Rules. Under NCSC Rules, 2004: ability, integrity & standing with selfless service to SCs; Vice-Chairperson & at least 2 other Members belong to SCs; AT LEAST ONE Member must be a woman.",
+    "internal_wings": "Secretariat at New Delhi (Secretary to GoI rank) with Atrocities & Protection of Civil Rights Wing, Service Safeguards Wing, Economic & Social Development Wing, Research/Policy Unit, and State Offices across India."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India by warrant under his hand and seal (Art. 338(3)).",
+    "selection_committee": "None prescribed in Art. 338 or 2004 Rules; appointed by President on Union Cabinet / Ministry of Social Justice & Empowerment advice.",
+    "selection_short": "President by warrant under hand & seal (Cabinet advice; no panel)",
+    "tenure": "3 years from date of assumption of office (NCSC Conditions of Service and Tenure Rules, 2004).",
+    "age_limit": "No upper age limit prescribed in Article 338 or the 2004 Rules.",
+    "reappointment_and_post_retirement": "Eligible for reappointment for a maximum of TWO terms (2004 Rules). Neither Constitution nor Rules impose a blanket post-retirement government-employment bar.",
+    "reappointment_short": "Max 2 terms (2004 Rules); no post-retirement govt employment bar",
+    "resignation_to": "President of India (writing under own hand, 2004 Rules).",
+    "removal_procedure": "Article 338 leaves tenure and removal silent in the Constitution, delegating conditions of service and tenure to Presidential Rules under Art. 338(2) — unlike CAG/ECI/UPSC (Art. 317), removal protection is NOT constitutionally entrenched. Governed by the NCSC Chairperson, Vice-Chairperson and Members (Conditions of Service and Tenure) Rules, 2004 (notified 20 Feb 2004; removed by President under Rules/conditions — caveat: verbatim Gazette text of the 2004 Rules' removal clause is unindexed online, so exact parity or divergence with NCST Rules, 2004 Rule 8 [which requires an SC inquiry under Art. 145(1)(j) for Chairperson misbehaviour] awaits direct Gazette text inspection).",
+    "removal_short": "President under Art. 338(2) / 2004 Rules (no Art. 317/124 entrenchment; Rules removal text unindexed)",
+    "funding_and_salary": "Chairperson accorded Cabinet Minister rank/status; Vice-Chairperson accorded Minister of State rank; Members hold rank/pay of Secretary to GoI (under Presidential Rules). Budget voted via Ministry of Social Justice & Empowerment."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Safeguards Monitoring (Art. 338(5)(a))", "text": "Investigates and monitors all matters relating to constitutional and other legal safeguards for Scheduled Castes and evaluates their working."},
+      {"label": "Specific Complaint Inquiry (Art. 338(5)(b))", "text": "Inquires into specific complaints regarding deprivation of rights and safeguards of Scheduled Castes (including service/reservation grievances and atrocity follow-up)."},
+      {"label": "Planning Advice & Reports (Art. 338(5)(c)–(e))", "text": "Participates & advises on socio-economic development planning for SCs; submits annual (and special) reports to President on safeguard working and recommended measures."},
+      {"label": "Mandatory Policy Consultation (Art. 338(9))", "text": "Union AND every State Government MUST consult NCSC on all major policy matters affecting Scheduled Castes (constitutional mandate!)."}
+    ],
+    "power_nature": "Investigatory, Advisory & Recommendatory ONLY (findings and service/compensation recommendations are NOT binding executable decrees).",
+    "special_powers": "Under Art. 338(8), NCSC exercises all powers of a Civil Court trying a suit while investigating or inquiring into any complaint (summoning attendance from any part of India, examining on oath, requiring discovery/production of documents, receiving affidavits, requisitioning public records, issuing commissions). Under Art. 338(10), 'Scheduled Castes' in Art. 338 continues to include the ANGLO-INDIAN community (OBCs removed by 102nd Amendment 2018).",
+    "jurisdiction_limits_and_exclusions": "Cannot adjudicate disputes like a civil/service court or issue binding stay orders, reinstate dismissed employees, or award executable back-wages (SC settled law). Does NOT cover Scheduled Tribes (NCST) or SEBCs/OBCs (transferred to NCBC in 2018).",
+    "reporting_chain": "Reports to President of India → President lays before each House of Parliament with Action-Taken Memorandum (Art. 338(6)); reports relating to any State forwarded to Governor → laid before State Legislature (Art. 338(7)).",
+    "appellate_pathway": "NCSC recommendations are non-binding → aggrieved individuals or authorities seek judicial remedy before High Court (Art. 226) / Central Administrative Tribunal (service matters) / Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "Original Art. 338 Special Officer for SCs & STs (1950); upgraded to constitutional multi-member NCSC&ST (65th Amend. 1990); bifurcated via 89th Amend. 2003.",
+    "landmark_cases": [
+      {"label": "All India Indian Overseas Bank SC & ST Employees' Welfare Assn. v. UoI (1996)", "text": "SC held Art. 338(8) grants only procedural civil court powers for inquiry—NCSC cannot issue interim injunctions, stay orders, or binding directives."},
+      {"label": "Collector, Bilaspur v. Ajit P.K. Jogi (2011) & Mumbai Port Authority v. NCSC", "text": "Reaffirmed NCSC cannot cancel caste certificates on merits or direct executable financial payouts/service reversions; its role is strictly recommendatory."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Anglo-Indian Residual Mandate Trap", "text": "Even after the 102nd Amendment (2018) shifted OBCs to NCBC (Art. 338B) and 104th Amendment (2019) ended Anglo-Indian nominated seats, Art. 338(10) STILL mandates NCSC to safeguard the ANGLO-INDIAN community!"},
+      {"label": "Civil Court Power Trap", "text": "Art. 338(8) gives NCSC civil court powers ONLY for investigation/inquiry (summons, documents, affidavits)—it CANNOT pass binding judicial orders or stay transfers/promotions."},
+      {"label": "Mandatory Consultation Trap", "text": "Under Art. 338(9), BOTH the Union and State Governments MUST consult NCSC on all major policy matters affecting SCs (even though final recommendations are non-binding)."},
+      {"label": "Constitutional vs Rules Removal Trap", "text": "Art. 338 fixes only the 1+1+3 structure and President's warrant—NOT tenure (3 yrs), 2-term cap, women quota, or removal procedure, which all sit in the NCSC Rules, 2004 under Art. 338(2) (caveat: unlike NCST Rules, 2004 Rule 8, the 2004 NCSC Rules' verbatim removal clause is unindexed in public online portals)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NCSC (Art. 338)", "NCST (Art. 338A)", "NCBC (Art. 338B)"],
+      "rows": [
+        ["Amendment Origin", "65th (1990) / 89th (2003)", "89th Amendment (2003)", "102nd Amendment (2018)"],
+        ["Nodal Ministry", "Social Justice & Empowerment", "Tribal Affairs", "Social Justice & Empowerment"],
+        ["Composition", "Chair + VC + 3 Members", "Chair + VC + 3 Members", "Chair + VC + 3 Members"],
+        ["Tenure & Cap", "3 yrs / max 2 terms (2004 Rules)", "3 yrs / max 2 terms (2004 Rules)", "3 yrs / max 2 terms (2018 Rules)"],
+        ["Extra Constitutional Role", "Covers Anglo-Indians (Art. 338(10))", "PESA/Forest/Tribal-land focus", "SEBC Central List + 105th State List split"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No uniform constitutional State Commissions under Art. 338; several States maintain statutory State SC/ST Commissions; NCSC State Offices monitor state compliance and Art. 338(7) sends State reports to Governor.",
+    "upsc_categories": ["Polity", "History and Art and Culture"],
+    "linked_acts_and_missions": "NCST (#33); NCBC (#34); NHRC (#31); SC/ST (Prevention of Atrocities) Act, 1989; Protection of Civil Rights Act, 1955."
+  }
+}

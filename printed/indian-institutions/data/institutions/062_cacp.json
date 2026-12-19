@@ -1,0 +1,74 @@
+{
+  "id": "cacp",
+  "order": 62,
+  "part": 3,
+  "name": "Commission for Agricultural Costs and Prices",
+  "acronym": "CACP",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Established on 8 January 1965 via Government of India Resolution No. 6-2/65-C(E) as the Agricultural Prices Commission (APC); renamed Commission for Agricultural Costs and Prices (CACP) via Resolution No. 14028/1/85-Econ. Admn. dated 18 March 1985. Functions as an attached non-statutory office of the Department of Agriculture & Farmers Welfare. (Note: Sugarcane Fair and Remunerative Price [FRP] recommended by CACP is enforced statutorily under Sugarcane (Control) Order, 1966 via Essential Commodities Act, 1955).",
+    "key_amendments": "1985 renaming from APC to CACP (Resolution dated 18 March 1985) with expanded Terms of Reference covering input-output parity & cost structures; 2009 amendment to Sugarcane (Control) Order, 1966 replaced Statutory Minimum Price (SMP) with Fair and Remunerative Price (FRP); Union Budget 2018–19 institutional policy locked MSP at minimum 1.5 times all-India weighted average Cost of Production (A2+FL).",
+    "nodal_ministry": "Ministry of Agriculture and Farmers Welfare (Department of Agriculture & Farmers Welfare)",
+    "established_year": "1965 (8 January as APC; renamed CACP 18 March 1985)",
+    "headquarters": "New Delhi (Krishi Bhawan)",
+    "essential_summary": "Attached expert advisory commission recommending Minimum Support Prices (MSP) for 22 mandated agricultural crops and Fair & Remunerative Price (FRP) for sugarcane—analyzed via A2, A2+FL, and C2 cost concepts—for final approval by the Cabinet Committee on Economic Affairs (CCEA)."
+  },
+  "composition": {
+    "chairperson": "Chairman, CACP — agricultural economist/senior expert appointed by Central Government.",
+    "members": "5-position Commission: 1 Chairman + 1 Member Secretary + 1 Official Member + 2 Non-Official Members (representatives of the farming community with active background in agricultural production, economics, or marketing).",
+    "eligibility_rules": "Chairman & Member Secretary: eminent agricultural economists or IES/ISS officers / Ph.D. in Agricultural Economics/Statistics (Member Secretary deputation max age 56 yrs at application, Level 14). Non-official members: persons with practical experience & notable achievement in farming/agricultural economy.",
+    "internal_wings": "Price Policy Divisions for Kharif Crops, Rabi Crops, Sugarcane, Raw Jute, and Copra; Cost of Cultivation / Comprehensive Scheme coordination with State Agricultural Universities (SAUs) & Directorate of Economics & Statistics (DES)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Department of Agriculture & Farmers Welfare, approved by ACC for senior/Chairman posts).",
+    "selection_committee": "Executive / Ministry selection & Search-cum-Selection / Central Staffing norms (no separate statutory selection panel).",
+    "selection_short": "Dept of Agri & Farmers Welfare / Central Staffing → ACC",
+    "tenure": "The founding 1965 and 1985 Government Resolutions prescribe NO codified statutory tenure for Chairman, Official Member, or Non-Official Members—tenure is governed by individual Central Government/ACC appointment orders (Non-Official Members typically serve 3 years; Member Secretary deputation/contract up to 5 years).",
+    "age_limit": "Founding 1965/1985 Resolutions prescribe NO codified upper age cap for Chairman, Official Member, or Non-Official Members (governed by executive appointment orders / standard central service norms); Member Secretary deputation applicants are capped at 56 years on closing date.",
+    "reappointment_and_post_retirement": "Eligible for reappointment/extension as per Government appointment orders; no statutory post-retirement bar.",
+    "reappointment_short": "Eligible per executive terms; no statutory bar",
+    "resignation_to": "Central Government (Department of Agriculture & Farmers Welfare)",
+    "removal_procedure": "Executive / Central Government pleasure and CCS service/deputation rules (non-statutory attached office).",
+    "removal_short": "Central Govt executive / CCS rules",
+    "funding_and_salary": "Budgetary grant under Department of Agriculture & Farmers Welfare (MoA&FW), voted by Parliament."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "MSP Recommendations for 22 Mandated Crops", "text": "Submits annual Price Policy Reports recommending Minimum Support Prices for 14 Kharif crops (paddy, jowar, bajra, maize, ragi, tur/arhar, moong, urad, groundnut, soybean, sunflower, sesamum, nigerseed, cotton), 6 Rabi crops (wheat, barley, gram, masur/lentil, rapeseed-mustard, safflower), and 2 commercial crops (copra & raw jute)."},
+      {"label": "Sugarcane FRP Recommendation", "text": "Recommends Fair and Remunerative Price (FRP) for sugarcane (linked to basic sugar recovery rate), legally enforceable on sugar mills under Sugarcane (Control) Order, 1966."},
+      {"label": "Cost of Cultivation Modeling (A2, A2+FL, C2)", "text": "Evaluates A2 (actual paid-out cash/kind costs), A2+FL (A2 + imputed value of unpaid family labour—MSP floor set at >=1.5x A2+FL since 2018–19), and C2 (A2+FL + imputed rental value of owned land & interest on owned fixed capital)."},
+      {"label": "Non-Price Policy & Procurement Advisories", "text": "Advises on terms of trade between agriculture and non-agriculture sectors, demand-supply balances, buffer stocks, and crop diversification."}
+    ],
+    "power_nature": "Purely Advisory / Recommendatory Attached Office (CACP recommendations are NOT binding; final MSP/FRP decisions are taken and announced by the Cabinet Committee on Economic Affairs [CCEA] chaired by the Prime Minister).",
+    "special_powers": "Receives primary farm-level cost-of-cultivation survey data from State Agricultural Universities and holds statutory/policy consultations with State Governments and farmer bodies before submitting 5 seasonal reports.",
+    "jurisdiction_limits_and_exclusions": "CACP CANNOT announce or enforce MSP itself (CCEA decides), CANNOT directly procure crops (FCI, NAFED, CCI, and JCI execute procurement), and does NOT cover horticultural perishables (tomato, onion, potato) or plantation crops (tea, coffee, rubber, spices—except copra/coconut indexed derivatives like de-husked coconut and toria indexed to rapeseed-mustard).",
+    "reporting_chain": "Submits 5 seasonal Price Policy Reports (Kharif, Rabi, Sugarcane, Raw Jute, Copra) to Department of Agriculture & Farmers Welfare → placed before Cabinet Committee on Economic Affairs (CCEA).",
+    "appellate_pathway": "None (executive advisory reports are policy inputs; statutory FRP payment disputes under Sugarcane (Control) Order, 1966 lie before State Cane Commissioners / High Court writ review)."
+  },
+  "genesis": {
+    "founding_committee": "Foodgrain Prices Committee headed by L.K. Jha (1964) recommended an independent technical agency to advise on foodgrain prices, leading to the Agricultural Prices Commission (APC) via Resolution No. 6-2/65-C(E) on 8 Jan 1965 (renamed CACP on 18 Mar 1985).",
+    "landmark_cases": []
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "MSP Approval Trap (CACP vs CCEA)", "text": "CACP ONLY RECOMMENDS MSPs and sugarcane FRP—it does NOT fix or announce them! Final approval belongs to the Cabinet Committee on Economic Affairs (CCEA) chaired by the Prime Minister."},
+      {"label": "22 Crops + Sugarcane FRP Trap", "text": "CACP recommends MSP for 22 mandated crops (14 Kharif + 6 Rabi + 2 commercial: copra & raw jute) PLUS FRP for sugarcane (total 23!). Note: Toria and de-husked coconut are fixed by Dept of Agriculture based on mustard/copra MSPs—NOT separate CACP crops."},
+      {"label": "Statutory vs Non-Statutory Trap", "text": "CACP is a NON-STATUTORY executive attached office, and MSP has NO statutory guarantee—EXCEPT Sugarcane FRP, which IS legally binding on sugar mills under the Sugarcane (Control) Order, 1966 (Essential Commodities Act, 1955)!"},
+      {"label": "A2+FL vs C2 Cost Trap", "text": "GoI's 1.5x MSP guarantee (since 2018–19) is calculated over A2+FL (paid-out costs + imputed family labour), whereas Swaminathan Commission (NCF) had recommended 1.5x over C2 (which also adds imputed land rent & interest on owned capital)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "CACP (#62)", "Food Corporation of India — FCI (#74)"],
+      "rows": [
+        ["Legal Status & Ministry", "Executive attached office (MoA&FW)", "Statutory corporation (Food Corporations Act, 1964; Consumer Affairs/Food)"],
+        ["Core Role", "Computes farm costs (A2+FL/C2) & recommends MSP/FRP", "Physical procurement, storage & PDS distribution of foodgrains"],
+        ["Authority", "Advisory recommendations to CCEA", "Executes open-ended MSP procurement & buffer stocking"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Agricultural Price Commissions / State Agricultural Universities (collect primary Cost of Cultivation Scheme farm data).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Essential Commodities Act 1955; Sugarcane (Control) Order 1966; FCI (#74); NABARD (#51); NCDC (#63); PM-AASHA / e-NAM."
+  }
+}

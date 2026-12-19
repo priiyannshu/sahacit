@@ -1,0 +1,93 @@
+{
+  "id": "icai-and-sister-institutes",
+  "order": 126,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7a",
+  "verified_by": "verifier-7a",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Chartered Accountants Act, 1949 (Act 38 of 1949); Cost Accountants Act, 1959 (Act 23 of 1959, renamed 2012); Company Secretaries Act, 1980 (Act 56 of 1980); Companies Act, 2013 Sec. 132(4)(a) proviso (NFRA exclusivity); CA, CWA & CS (Amendment) Act, 2022 (Act 12 of 2022, assented 18 April 2022, w.e.f. 10 May 2022 via S.O. 2184(E)).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/",
+        "https://prsindia.org/",
+        "https://www.icai.org/",
+        "https://www.icsi.edu/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Act 12 of 2022 assent/commencement (S.O. 2184(E), 10 May 2022) and NFRA Sec. 132(4)(a) linkage matching 065_nfra.json."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Corporate Affairs); HQs: ICAI New Delhi, ICMAI Kolkata, ICSI New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.mca.gov.in/",
+        "https://www.icai.org/",
+        "https://icmai.in/",
+        "https://www.icsi.edu/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MCA nodal ministry and ICMAI HQ in Kolkata vs ICAI/ICSI in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "CA Act 1949 Secs. 9, 12, 21A (3-member BoD: non-member Presiding Officer + 1 Council + 1 CG nominee), 21B (5-member DC: non-member Presiding Officer + 2 Council + 2 CG nominees); Cost Accountants Act 1959 Sec. 9 (15+5); CS Act 1980 Sec. 9 (15+5); Coordination Committee Sec. 9A (2022 Act, chaired by MCA Secretary).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.icai.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 40 (32+8) for ICAI, 20 (15+5) each for ICMAI & ICSI, Sec. 9A Coordination Committee chaired by MCA Secretary, and post-2022 non-member Presiding Officers on BoD & DC."
+    },
+    "selection_and_appointment": {
+      "citation": "Sec. 9 elected Fellows + MCA-nominated members; Sec. 21A/21B non-member Presiding Officers & external members appointed by Central Govt from Council panels (Act 12 of 2022).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 2022 disciplinary nomination mechanics."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "CA Act 1949 Sec. 10 (as amended by Act 12 of 2022: max 2 consecutive terms, subject to Sec. 10(2) transitional savings), Sec. 12 (1-yr President/VP), Sec. 14 (4-yr Council term, raised from 3 yrs by 2022 Act); no statutory upper age limit.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.icai.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected pre-2022 vs post-2022 error: Act 12 of 2022 extended Council tenure to 4 years (Sec. 14) while REDUCING the consecutive-term ceiling under Sec. 10 from 3 consecutive terms to 2 consecutive terms (2x4 = 8 years, not 3x4 = 12 years)."
+    },
+    "removal_and_salary": {
+      "citation": "CA Act 1949 Sec. 13 (resignation/3 consecutive absences/roll removal), Sec. 30D–30E (CG policy directions); self-funded via member/exam/firm fees.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.icai.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified self-funding without routine budgetary grant."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Companies Act 2013 Sec. 118(10), Sec. 132(4)(a) proviso (NFRA exclusivity), Secs. 133, 141, 148, 204; CA Act Secs. 21C, 22A (5-member Appellate Authority), 22G (90-day appeal), 28A (QRB).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nfra.gov.in/",
+        "https://www.icai.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified consistent with 065_nfra.json and 065_nfra.sources.json."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Indian Accountancy Board (1932) & 1948 Expert Committee; ICAI v. L.K. Ratna (1986); Deloitte Haskins & Sells LLP v. UoI (Delhi HC, Feb 2025) / Sec. 132(4)(a) exclusivity.",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://nfra.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified historical genesis and L.K. Ratna natural justice precedent."
+    }
+  },
+  "unresolved_flags": []
+}

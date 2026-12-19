@@ -1,0 +1,88 @@
+{
+  "id": "press-council-of-india",
+  "order": 129,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7b",
+  "verified_by": "verifier-7b",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Press Council Act, 1978 (Act 37 of 1978, Secs. 4–7, 13–16, 20); preceded by Press Council Act, 1965 (est. 16 Nov 1966; repealed via Dec 1975 Ordinance & Press Council (Repeal) Act, 1976); Press and Registration of Periodicals (PRP) Act, 2023 (Act 51 of 2023, commenced 1 March 2024) Sec. 15 (Appellate Board).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.presscouncil.nic.in/",
+        "https://prgi.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified 1965→1976 repeal→1978 revival history and added PRP Act 2023 Act No. 51 of 2023 & 1 March 2024 commencement date."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Information and Broadcasting (MIB); Soochna Bhawan, New Delhi.",
+      "sources": [
+        "https://www.presscouncil.nic.in/",
+        "https://mib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MIB liaison and New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Press Council Act, 1978 Sec. 5(1) & 5(3): Chairman + 28 members (13 Working Journalists [6 editors, 7 others; min 3+4 Indian languages], 6 Management [2 big, 2 medium, 2 small], 1 News Agency, 3 UGC/BCI/Sahitya Akademi nominees, 5 MPs [3 LS + 2 RS]).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.presscouncil.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact 1+28=29 statutory breakdown under Sec. 5(3)."
+    },
+    "selection_and_appointment": {
+      "citation": "Press Council Act, 1978 Sec. 5(2): Chairman nominated by Committee of RS Chairman (VP), LS Speaker, and 1 elected PCI member (notified by Central Govt in Gazette).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.presscouncil.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 3-member Selection Committee under Sec. 5(2) excluding PM/LoP/CJI."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Press Council Act, 1978 Sec. 6(1) & 6(7): 3-year term (Chairman continues up to 6 months until reconstitution); retiring member eligible for re-nomination for NOT MORE THAN ONE consecutive term (Harbhajan Singh v. PCI, 2002 — gap allows fresh nomination); Act prescribes no upper age limit.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.presscouncil.nic.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verifier-7B corrected 'max 2 terms total' overgeneralization: per Harbhajan Singh v. PCI (2002), Sec. 6(7) bars more than one consecutive re-nomination for a retiring member, not re-nomination after a break."
+    },
+    "removal_and_salary": {
+      "citation": "Press Council Act, 1978 Sec. 6(2) (cessation on Sec. 14 censure), Sec. 6(3) (MP seat cessation), Sec. 7 (salaried Chairman; allowances for members), Sec. 16 (Central Govt grants + newspaper fees).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.presscouncil.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed immediate cessation on censure u/s 6(2) and funding structure."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Press Council Act, 1978 Sec. 13 (press freedom/standards), Sec. 14 (warn/admonish/censure; finality u/s 14(3)), Sec. 15(1) (CPC civil court powers) & Sec. 15(2) (prohibits compelling disclosure of news sources); PRP Act 2023 Sec. 15 (60-day appeals vs PRGI); excludes TV/OTT/digital-only media.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.presscouncil.nic.in/",
+        "https://prgi.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified print-only boundary, moral censure only, and Sec. 15(2) news-source protection."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "First Press Commission (1954, Justice G.S. Rajadhyaksha); Sakal Papers v. UoI (1962); Bennett Coleman & Co. v. UoI (1973); Ajay Goswami v. UoI (2007).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.presscouncil.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed First Press Commission origin and Art. 19(1)(a) press-freedom rulings."
+    }
+  },
+  "unresolved_flags": []
+}

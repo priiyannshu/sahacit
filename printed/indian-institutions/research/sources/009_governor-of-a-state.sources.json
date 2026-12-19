@@ -1,0 +1,90 @@
+{
+  "id": "governor-of-a-state",
+  "order": 9,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1b",
+  "verified_by": "verifier-1b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part VI Ch. II (Art. 153–167), Ch. III (Art. 174–176, 192), Ch. IV (Art. 200–201, 213), Part XVIII (Art. 356), Part XIX (Art. 361); Constitution (Seventh Amendment) Act, 1956 (Art. 153 proviso & Art. 158(3A)); Governors (Emoluments, Allowances and Privileges) Act, 1982 (Act 43 of 1982).",
+      "sources": [
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf",
+        "https://www.constitutionofindia.net/articles/article-153/",
+        "https://www.constitutionofindia.net/articles/article-200/",
+        "https://www.constitutionofindia.net/articles/article-213/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Art. 153–167, 200–201, 213, 356, 361, 7th Amendment (common Governor), and 42nd Amendment contrast (Art. 74 amended vs Art. 163 unamended)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 153–155; Government of India (Allocation of Business) Rules, 1961 (Ministry of Home Affairs liaison for Governors/UTs).",
+      "sources": [
+        "https://cabsec.gov.in/report_document/allocationbusinessrule/completeaobrules/english/1_Upload_4265.pdf",
+        "https://www.constitutionofindia.net/articles/article-154/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed constitutional State Executive Head with MHA administrative liaison at Union level."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 157 (Citizen + 35 yrs), Art. 158 (no MP/MLA/MLC, no office of profit), Art. 159 (oath before HC Chief Justice), Art. 163, Art. 371 series; Sarkaria Commission Report (1988).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-157/",
+        "https://www.constitutionofindia.net/articles/article-159/",
+        "https://www.constitutionofindia.net/articles/article-163/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Explicitly distinguishes constitutional eligibility (Art. 157–158) from non-binding Sarkaria conventions (outsider + CM consultation)."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 155 (President appoints by warrant under hand and seal on Union CoM advice); Art. 239 (UT Administrator).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-155/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Presidential warrant appointment without election or statutory selection committee."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 156(1)–(3) (5-yr normal term subject to President's pleasure; continues until successor enters office), Art. 157 (min 35 yrs, no upper age cap).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-156/",
+        "https://www.constitutionofindia.net/articles/article-157/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Art. 156(3) proviso continuity and absence of upper age cap or reappointment bar."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 156(1)–(2), Art. 158(3)–(4), Art. 158(3A), Art. 202(3)(a); Governors (Emoluments, Allowances and Privileges) Act, 1982 Sec. 3 (as amended 2018: Rs 3,50,000/month); B.P. Singhal v. UoI (2010).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-156/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Rs 3.50 lakh/month charged on State Consolidated Fund (allocated across States under Art. 158(3A) for common Governors) and B.P. Singhal limits on President's pleasure."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 161, 163–166, 174–176, 192, 200, 201, 213(1) proviso, 243K, 316–317, 356, 361; Maru Ram v. UoI (1980); Special Reference No. 1 of 2025 (2025 INSC 1333).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-161/",
+        "https://www.constitutionofindia.net/articles/article-200/",
+        "https://www.constitutionofindia.net/articles/article-213/",
+        "https://www.constitutionofindia.net/articles/article-356/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Art. 200 first-proviso re-passage rule in extra_tables and traps: Special Reference No. 1 of 2025 (5-Judge Bench, 20 Nov 2025) held Governor cannot withhold assent a second time on a re-passed Bill, and must either grant assent OR reserve for President (modifying 2-Judge TN v. Governor bar on reservation)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Sarkaria Commission (1988); Punchhi Commission (2010); S.R. Bommai v. UoI (1994); Nabam Rebia (2016); State of Punjab v. Principal Secy to Governor (2023 INSC 1017, 10 Nov 2023); State of Tamil Nadu v. Governor of Tamil Nadu (2025 INSC 481, 8 Apr 2025); Special Reference No. 1 of 2025 (2025 INSC 1333, 20 Nov 2025).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.scobserver.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Expanded Special Reference No. 1 of 2025 (2025 INSC 1333) summary to specify Art. 200's 3 options (rejecting 4th option / pocket veto) and post-return option to assent OR reserve for President, alongside rejecting rigid timelines & Art. 142 deemed assent while permitting limited mandamus."
+    }
+  },
+  "unresolved_flags": []
+}

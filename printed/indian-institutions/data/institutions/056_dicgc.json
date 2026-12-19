@@ -1,0 +1,75 @@
+{
+  "id": "dicgc",
+  "order": 56,
+  "part": 3,
+  "name": "Deposit Insurance and Credit Guarantee Corporation",
+  "acronym": "DICGC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Deposit Insurance and Credit Guarantee Corporation Act, 1961 (Act No. 47 of 1961, enacted 7 Dec 1961). Deposit Insurance Corporation commenced 1 Jan 1962; merged with Credit Guarantee Corporation of India Ltd. on 15 July 1978 to form DICGC as a 100% wholly-owned subsidiary of RBI (Secs. 3 & 4).",
+    "key_amendments": "Deposit Insurance Limit Enhanced (4 Feb 2020): DICGC (with Central Govt approval under Sec. 16(1)) raised deposit insurance coverage five-fold from ₹1 lakh to ₹5 lakh per depositor per bank (principal + interest combined). DICGC (Amendment) Act, 2021 (Act No. 30 of 2021): inserted Sec. 18A mandating time-bound 90-day interim payouts when RBI places an insured bank under moratorium/All-Inclusive Directions (AID) under Sec. 35A BR Act, 1949, and refined Sec. 21 repayment rules.",
+    "nodal_ministry": "Ministry of Finance (DFS) [100% wholly-owned statutory subsidiary of Reserve Bank of India]",
+    "established_year": "1962 (DIC 1962; merged into DICGC on 15 July 1978)",
+    "headquarters": "Mumbai, Maharashtra",
+    "essential_summary": "100% RBI-owned statutory deposit insurer protecting eligible bank depositors up to ₹5 lakh per depositor per bank—strengthened in 2021 via Section 18A's mandatory 90-day interim payout window during RBI moratoriums, while strictly excluding NBFCs, PACS, inter-bank, and government deposits."
+  },
+  "composition": {
+    "chairperson": "Chairman (Sec. 6(1)(a)) — Governor of the RBI, OR a Deputy Governor of the RBI nominated by the RBI (pursuant to Central Board Committee decision); in standing statutory practice, an RBI Deputy Governor serves as ex-officio Chairman.",
+    "members": "Board of Directors (Sec. 6(1) — 8 members): 1 Chairman (RBI Governor or nominated RBI Deputy Governor) + 1 RBI Deputy Governor/Officer nominated by RBI (Sec. 6(1)(b)) + 1 Central Govt Officer (Sec. 6(1)(c)) + 5 Directors nominated by Central Govt in consultation with RBI (Sec. 6(1)(d)–(e): 3 experts in commercial banking, insurance, commerce, industry, or finance + 2 experts in co-operative banking or co-operation).",
+    "eligibility_rules": "Sec. 6(1)(d)–(e) require domain expertise in banking, insurance, commerce, industry, finance, or co-operative banking; Sec. 6(3)–(5) disqualify insolvents, persons of unsound mind, and those convicted of offences involving moral turpitude.",
+    "internal_wings": "Deposit Insurance Operations & Claims Settlement Division; Depositor List Verification & Sec. 18A Interim Payout Unit; Deposit Insurance Fund (DIF) Management."
+  },
+  "lifecycle": {
+    "appointing_authority": "RBI (Chairman under Sec. 6(1)(a) & 1 RBI Officer under Sec. 6(1)(b)); Central Government (1 Govt Officer under Sec. 6(1)(c), and 5 non-official Directors in consultation with RBI under Sec. 6(1)(d)–(e)).",
+    "selection_committee": "No separate external statutory selection panel (RBI Central Board/Governor & Central Govt nominations under Sec. 6(1)).",
+    "selection_short": "RBI & Central Govt nominations (Sec. 6(1))",
+    "tenure": "RBI & Govt official directors hold office at the nominating authority's pleasure (Sec. 6(2)(i)); 5 non-official nominated directors hold office for up to 3 years (Sec. 6(2)(ii)), capped at max 6 continuous years.",
+    "age_limit": "No numerical upper age cap in DICGC Act, 1961 (RBI/Central Govt service & nomination norms apply).",
+    "reappointment_and_post_retirement": "5 non-official directors ARE eligible for renomination, subject to a strict statutory ceiling of maximum 6 continuous years (Sec. 6(2) proviso).",
+    "reappointment_short": "Eligible up to 6 continuous years (Sec. 6(2))",
+    "resignation_to": "Nominating authority (RBI / Central Government).",
+    "removal_procedure": "Directors nominated under Sec. 6(1)(b)–(e) hold office during the pleasure of the nominating authority (RBI or Central Government, Sec. 6(2)(i)); seats automatically vacate upon Sec. 6(3)–(5) disqualifications (insolvency, unsound mind, moral-turpitude conviction).",
+    "removal_short": "Pleasure of RBI / Central Govt + Sec. 6 disqualifications",
+    "funding_and_salary": "Authorized capital ₹50 crore (100% issued & subscribed by RBI under Sec. 4). Funded via risk-based/flat-rate deposit insurance premiums paid entirely by insured banks (NOT by depositors!) into the Deposit Insurance Fund (DIF), plus investment income."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Deposit Insurance Coverage (Sec. 16 — ₹5 Lakh Cap)", "text": "Insures deposits (savings, fixed, current, recurring) up to ₹5,00,000 per depositor per bank (principal + interest combined, held in the same right and capacity) across all Commercial Banks (incl. foreign bank branches in India, SFBs, Payments Banks), Local Area Banks, RRBs, and eligible State/Central/Urban Co-operative Banks."},
+      {"label": "90-Day Interim Payout on Moratorium (Sec. 18A — 2021 Amendment)", "text": "When RBI places an insured bank under All-Inclusive Directions (AID) / withdrawal restrictions (Sec. 35A BR Act): (1) bank submits verified depositor-wise claims list within 45 days; (2) DICGC verifies and pays depositors up to ₹5 lakh within 90 days total from restriction start (extendable by up to 90 days by RBI for amalgamation/reconstruction)."},
+      {"label": "Priority Repayment Recovery (Sec. 21)", "text": "Once DICGC settles depositor claims under liquidation, amalgamation, or Sec. 18A interim payout, the liquidator/insured/transferee bank must repay that amount to DICGC on priority out of asset realizations."}
+    ],
+    "power_nature": "Statutory Deposit Insurance Corporation (100% RBI subsidiary) with mandatory bank registration, premium collection, and binding claim settlement obligations.",
+    "special_powers": "Mandatory insurance registration for every eligible commercial/co-operative bank (banks CANNOT opt out); power to levy penal interest on delayed premiums; priority recovery rights under Sec. 21; power to defer/adjust Sec. 21 repayments to facilitate bank revival.",
+    "jurisdiction_limits_and_exclusions": "Strictly EXCLUDED from DICGC coverage (Sec. 2(g) / Sec. 16): (1) Deposits in NBFCs; (2) Primary Agricultural Credit Societies (PACS); (3) Inter-bank deposits; (4) Deposits of Central Government, State Governments, and Foreign Governments; (5) Deposits received outside India; (6) Any deposit specifically exempted by DICGC with prior RBI approval. Note: DICGC insures bank deposits up to ₹5 lakh—it does NOT insure mutual funds, shares, or bank locker contents.",
+    "reporting_chain": "Submits Annual Report, balance sheet, and auditor's report to RBI (within 3 months of closing accounts) and Central Government, which lays them before both Houses of Parliament (Sec. 32).",
+    "appellate_pathway": "Claim disputes between depositors/banks and DICGC lie via statutory representation / High Court writ review."
+  },
+  "genesis": {
+    "founding_committee": "Triggered by the 1960 failures of Palai Central Bank and Laxmi Bank; Deposit Insurance Corporation Act, 1961 created DIC (1962), later merged with Credit Guarantee Corporation of India (est. 1971) on 15 July 1978 to form DICGC.",
+    "landmark_cases": [
+      {"label": "PMC Bank Crisis & 2021 Sec. 18A Reform", "text": "Earlier, DICGC paid depositors ONLY upon final liquidation/winding-up, trapping depositors in multi-year moratoriums; the 2021 Amendment inserted Sec. 18A to guarantee 90-day interim payouts upon AID/moratorium."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "RBI Subsidiary vs Independent Body Trap", "text": "Unlike NABARD/NHB (divested by RBI in 2018–19), DICGC REMAINS a 100% wholly-owned subsidiary of RBI (authorized capital ₹50 cr) and is chaired by an RBI Deputy Governor (Sec. 6(1)(a))!"},
+      {"label": "NBFC & PACS Exclusion Trap", "text": "Deposits with NBFCs and Primary Agricultural Credit Societies (PACS) are NOT insured by DICGC! Inter-bank deposits and Central/State/Foreign Govt deposits are also EXCLUDED."},
+      {"label": "Per-Bank vs Per-Branch & Premium Payer Trap", "text": "The ₹5 lakh cap (principal + interest combined, since 4 Feb 2020) applies per depositor PER BANK in the same right/capacity (NOT per branch!), and insurance premiums are paid by the BANKS—never deducted from depositors."},
+      {"label": "90-Day Payout Timeline Trap (Sec. 18A)", "text": "Under the 2021 Amendment (Sec. 18A), the insured bank gets 45 days to submit the depositor list, and DICGC must pay within 90 DAYS total from the RBI moratorium/AID date (NOT 90 days after liquidation!)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "DICGC (#56)", "RBI (#44)", "CGTMSE (SIDBI Trust)"],
+      "rows": [
+        ["Legal Relationship", "100% RBI-owned Statutory Subsidiary (1961 Act)", "Parent Central Bank (1934 Act)", "Credit Guarantee Trust (SIDBI + MoMSME, 2000)"],
+        ["Core Protection", "Insures bank deposits up to ₹5 lakh/depositor/bank", "Regulates banks & imposes Sec. 35A AID/moratorium", "Guarantees collateral-free MSME loans by banks/NBFCs"],
+        ["Covered Entities", "Commercial banks, RRBs, Co-op banks (NO NBFCs/PACS)", "Commercial banks, Co-ops, NBFCs, HFCs, AIFIs", "Member Lending Institutions lending to MSEs"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (deposit insurance is Union List banking jurisdiction; covers State/District/Urban Co-operative Banks across all States/UTs).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "DICGC Act 1961; DICGC (Amendment) Act 2021 (Sec. 18A); Banking Regulation Act 1949 (Sec. 35A); RBI (#44); NABARD (#51)."
+  }
+}

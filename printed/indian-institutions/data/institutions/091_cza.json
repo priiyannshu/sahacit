@@ -1,0 +1,76 @@
+{
+  "id": "cza",
+  "order": 91,
+  "part": 5,
+  "name": "Central Zoo Authority",
+  "acronym": "CZA",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Wild Life (Protection) Act, 1972 — Chapter IVA (Sections 38A–38J), inserted via the Wild Life (Protection) Amendment Act, 1991 (Act 44 of 1991, w.e.f. 2 October 1991); CZA constituted in February 1992.",
+    "key_amendments": "Recognition of Zoo Rules, 2009 superseded the 1992 rules; Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, w.e.f. 1 April 2023) rationalized Schedules (updating Sec. 38I cross-references to Schedule I) and added CITES Chapter VB alongside zoo captive-animal checks.",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "1992 (February; under 1991 Amendment)",
+    "headquarters": "New Delhi",
+    "essential_summary": "Statutory regulator under MoEFCC governing recognition, minimum animal housing/veterinary standards, conservation breeding, and animal acquisition/exchange across all zoos in India."
+  },
+  "composition": {
+    "chairperson": "Union Environment Minister chairs by Central Government appointment/convention — CRITICAL: Sec. 38A(2)(a) is statutorily silent on Chair rank, stating only 'a chairperson' appointed by the Central Government (unlike NBWL Sec. 5A & NTCA Sec. 38L).",
+    "members": "Under Sec. 38A(2)(a)–(c): (a) a Chairperson; (b) not exceeding 10 members; and (c) a Member-Secretary — all appointed by the Central Government.",
+    "eligibility_rules": "WPA 1972 Sec. 38A prescribes no fixed statutory qualification quotas or seats for MPs/NGOs; Central Government appoints forest/veterinary/conservation officials and domain experts.",
+    "internal_wings": "Technical Committee, Veterinary Committee, Evaluation & Monitoring Units, and Zoo Database / Conservation Breeding Coordination Cell (New Delhi)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC)",
+    "selection_committee": "Direct Central Government appointment under Sec. 38A(2) (no statutory Selection Panel).",
+    "selection_short": "Central Govt direct appointment (no statutory panel)",
+    "tenure": "Not exceeding 3 years for Chairperson and members other than Member-Secretary (Sec. 38B(1)).",
+    "age_limit": "No statutory upper age cap in WPA 1972 (officials/Member-Secretary governed by Central civil service rules).",
+    "reappointment_and_post_retirement": "No statutory bar on reappointment or post-tenure employment under Sec. 38B.",
+    "reappointment_short": "No statutory bar on reappointment or post-tenure work",
+    "resignation_to": "Central Government (in writing under Sec. 38B(1)).",
+    "removal_procedure": "Under Sec. 38B(2)(a)–(f), Central Govt shall remove Chairperson or member if: (a) undischarged insolvent, (b) convicted & sentenced for moral turpitude, (c) unsound mind declared by court, (d) refuses to act/incapable, (e) absent from 3 consecutive meetings without leave, or (f) abused position prejudicially to public interest (reasonable opportunity of being heard required under (f)).",
+    "removal_short": "Central Govt removal on 6 statutory grounds (Sec. 38B(2))",
+    "funding_and_salary": "Central Zoo Authority Fund (Sec. 38E) credited with Parliamentary grants/loans via MoEFCC plus fees/charges; salaries & allowances prescribed by rules (Sec. 38B(4))."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Mandatory Zoo Recognition (Secs. 38C(c) & 38H)", "text": "Specifies minimum housing, upkeep & veterinary standards (Recognition of Zoo Rules, 2009), evaluates zoos, and grants, suspends, or derecognizes zoos (no zoo can operate without CZA recognition)."},
+      {"label": "Captive Animal Acquisition/Transfer Gatekeeper (Sec. 38I)", "text": "No zoo can acquire, sell, or transfer any Schedule I wild/captive animal without prior CZA permission; transfers allowed only from/to recognized zoos (conservation breeding centres exempt from recognized-zoo-only restriction)."},
+      {"label": "Conservation Breeding & Research (Sec. 38C(d)–(g))", "text": "Identifies endangered species for ex-situ captive breeding, coordinates conservation breeding programmes & biotechnological research, and trains zoo personnel."},
+      {"label": "Visitor Anti-Teasing Safeguard (Sec. 38J)", "text": "Enforces statutory prohibition against teasing, molesting, injuring, feeding animals, littering, or making loud noises inside zoos."}
+    ],
+    "power_nature": "Statutory Regulatory, Licensing & Standard-Setting Authority (binding zoo recognition & Schedule I transfer permissions).",
+    "special_powers": "Power to derecognize non-compliant zoos (forcing closure/relocation of animals under Sec. 38H) and veto Schedule I zoo exchanges (Sec. 38I).",
+    "jurisdiction_limits_and_exclusions": "Strictly ex-situ captive zoos & rescue centres under Recognition of Zoo Rules—does NOT regulate in-situ National Parks/Sanctuaries (NBWL), Tiger Reserves (NTCA), or domestic animal welfare/circuses generally (AWBI).",
+    "reporting_chain": "Prepares Annual Report & audited accounts laid before both Houses of Parliament by Central Govt (Secs. 38F–38G); reports administratively to MoEFCC.",
+    "appellate_pathway": "Orders refusing, suspending, or cancelling zoo recognition under Sec. 38H are appealable to the Central Government within 30 days under Sec. 38H(7)–(8) (delay condonable for sufficient cause) & Recognition of Zoo Rules, 2009, or challenged via Writ in High Court (Art. 226)—NOT NGT (WPA 1972 excluded from NGT Schedule I)."
+  },
+  "genesis": {
+    "founding_committee": "Wild Life (Protection) Amendment Act, 1991 (Act 44 of 1991) inserted Chapter IVA to enforce the 1983 National Wildlife Action Plan & National Zoo Policy standards across Indian zoos.",
+    "landmark_cases": [
+      {"label": "Navin M. Raheja v. Union of India (2001)", "text": "Following Nandankanan Zoo tiger deaths & Hyderabad zoo skinning incident, SC engaged CZA to enforce strict veterinary, enclosure & safety standards across Indian zoos."},
+      {"label": "In Re: T.N. Godavarman (Corbett Tiger Safari Ruling, March 2024)", "text": "SC directed CZA & NTCA oversight to restrict any permitted tiger safaris to buffer/fringe zones with rescued/conflict animals rather than core habitats."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Statutory Chair Silence Trap (Classic!)", "text": "Unlike NBWL (PM, Sec. 5A) and NTCA (Union Env Minister, Sec. 38L), WPA 1972 Sec. 38A(2) is STATUTORILY SILENT on the CZA Chair's rank ('a chairperson' appointed by Central Govt)—Union Env Minister chairs by appointment/convention!"},
+      {"label": "No Circus/Pet Shop Mandate Trap", "text": "CZA regulates zoos under WPA 1972 (ex-situ conservation), NOT performing animals/circuses or pet-shop cruelty under PCA Act 1960 (which belongs to AWBI #103)."},
+      {"label": "Member Count & 1991 Origin Trap", "text": "CZA was created in 1991 (constituted Feb 1992)—older than NBWL (2003), NTCA (2006) & WCCB (2007)—with max 10 members besides Chair & Member-Secretary."}
+    ],
+    "twin_comparison": {
+      "headers": ["Body (WPA 1972)", "Chairperson (Act vs Convention)", "Core Domain"],
+      "rows": [
+        ["CZA (Sec. 38A)", "Union Env Minister (convention; Sec. 38A(2) silent)", "Ex-situ zoo recognition, standards & animal exchange"],
+        ["NTCA (Sec. 38L)", "Union Env Minister (statutorily mandated)", "In-situ Tiger Reserves, TCPs & Project Tiger funding"],
+        ["WCCB (Sec. 38Y)", "Director of Wildlife Preservation (statutory)", "Wildlife crime intelligence, borders & CITES"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Zoo Authorities / State Forest Departments (e.g., Zoo Authority of Karnataka, Tamil Nadu Zoo Authority) operating zoos subject to central CZA recognition.",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "WPA 1972 (1991 & 2022 Amendments); Recognition of Zoo Rules 2009; National Zoo Policy 1998; NBWL (#89); NTCA (#90); WCCB (#92); AWBI (#103)."
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "dicgc",
+  "order": 56,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4b",
+  "verified_by": "verifier-4b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Deposit Insurance and Credit Guarantee Corporation Act, 1961 (Act No. 47 of 1961, enacted 7 Dec 1961); 1978 merger (15 July 1978); DICGC (Amendment) Act, 2021 (Act No. 30 of 2021, w.e.f. 1 Sept 2021, Sec. 18A)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.dicgc.org.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Act 47 of 1961, 15 July 1978 merger, 4 Feb 2020 ₹5 lakh limit, and 2021 Sec. 18A amendment (w.e.f. 1 Sept 2021)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Finance (DFS); 100% RBI subsidiary; Headquarters: Mumbai",
+      "sources": [
+        "https://www.dicgc.org.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Consistent with 044_rbi.json: 100% RBI wholly-owned subsidiary headquartered in Mumbai."
+    },
+    "composition_and_eligibility": {
+      "citation": "DICGC Act, 1961 Sec. 6(1)(a)–(e) & Sec. 6(3)–(5)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.dicgc.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact Sec. 6(1) board (RBI Governor/Deputy Governor Chair + 1 RBI officer + 1 Central Govt officer + 5 non-official directors: 3 banking/finance/commerce + 2 co-operative banking)."
+    },
+    "selection_and_appointment": {
+      "citation": "DICGC Act, 1961 Sec. 6(1)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.dicgc.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "RBI and Central Govt (in consultation with RBI) nomination rules verified."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "DICGC Act, 1961 Sec. 6(2)(i)–(ii) & proviso",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.dicgc.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Official directors at nominating authority pleasure; 5 non-official directors up to 3 yrs, eligible up to max 6 continuous yrs."
+    },
+    "removal_and_salary": {
+      "citation": "DICGC Act, 1961 Secs. 3, 4, 6(2)–(5)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.dicgc.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "₹50 cr authorized capital fully subscribed by RBI; pleasure removal + statutory disqualifications verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "DICGC Act, 1961 Secs. 2(g), 16, 18A, 18A(7)(a), 21 & 32; RBI FAQ",
+      "sources": [
+        "https://www.dicgc.org.in/",
+        "https://www.rbi.org.in/",
+        "https://prsindia.org/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added Sec. 32 citation for 3-month annual accounts/report submission to RBI and laying before each House of Parliament. Verified ₹5 lakh cap (4 Feb 2020), Sec. 18A 90-day interim payout (45d bank list + 90d total payout, extendable <=90d by RBI under Sec. 18A(7)(a)), Sec. 21 priority repayment, and Sec. 2(g)/Sec. 16 exclusions."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1960 Palai Central Bank & Laxmi Bank failures; DIC (1962) + CGCI (1971) 1978 merger",
+      "sources": [
+        "https://www.dicgc.org.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Historical origin and 2021 moratorium-payout reform verified."
+    }
+  },
+  "unresolved_flags": []
+}

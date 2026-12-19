@@ -1,0 +1,86 @@
+{
+  "id": "delimitation-commission",
+  "order": 22,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2a",
+  "verified_by": "verifier-2a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Art. 82, 170, 327, 329(a), 330, 332; 42nd (1976), 84th (2001), 87th (2003), and 106th (2023 — Art. 330A, 332A, 239AA, 334A) Amendments; Delimitation Commission Acts of 1952, 1962, 1972; Delimitation Act, 2002 (Act No. 33 of 2002); J&K Reorganisation Act, 2019 (Secs. 60–62) & S.O. 1015(E) (6 Mar 2020); Census 2027 Gazette notification (16 Jun 2025).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-82-readjustment-after-each-census/",
+        "https://www.constitutionofindia.net/articles/article-329-bar-to-interference-by-courts-in-electoral-matters/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Census 2027 intent notified on 16 June 2025 (reference date 1 March 2027; 1 Oct 2026 for snow-bound areas); post-2026 national Delimitation Commission awaits Census 2027 completion."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 — Ministry of Law and Justice (Legislative Department); ad-hoc body headquartered in New Delhi with ECI secretarial support.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://www.eci.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Legislative Department administers Delimitation Act, 2002 and electoral law subjects under AoB Rules."
+    },
+    "composition_and_eligibility": {
+      "citation": "Delimitation Act, 2002 Sec. 3 (Chairperson: sitting/retired SC Judge; CEC or EC nominated by CEC; State Election Commissioner) & Sec. 5 (10 Associate Members per State: 5 LS MPs + 5 MLAs with no voting/signing rights).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.eci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 3 Explanation provides Governor's nominee for Meghalaya, Mizoram & Nagaland."
+    },
+    "selection_and_appointment": {
+      "citation": "Delimitation Act, 2002 Sec. 3 (Central Government notification appointing SC Judge Chairperson + ex-officio CEC/EC & SEC) & Sec. 5 (Speakers nominate Associate Members).",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No multi-party statutory selection panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Delimitation Act, 2002 (ad-hoc/temporary commission dissolving upon completion of delimitation orders; no statutory upper age limit or post-assignment bar).",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Temporary body constituted periodically per enabling Act."
+    },
+    "removal_and_salary": {
+      "citation": "Delimitation Act, 2002 Sec. 6 (Central Govt fills casual vacancies of Chairperson/members under Sec. 3; Speakers fill associate member vacancies under Sec. 5; no impeachment clause); expenditure borne by Ministry of Law & Justice grants (not charged on CFI).",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected bare-act section citation from Sec. 4 (Duties of Commission) to Sec. 6 (Casual vacancies)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Delimitation Act, 2002 Secs. 7–10; Constitution Art. 329(a); RPA 1950 Sec. 8A (used by ECI for 2023 Assam delimitation).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.constitutionofindia.net/articles/article-329-bar-to-interference-by-courts-in-electoral-matters/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Sec. 7(2) -> Sec. 7(1) for CPC Civil Court powers (Sec. 7(2) is power to call for information) and Sec. 6 -> Sec. 7(4) for majority opinion among 3 voting members. Orders under Sec. 10 have force of law and are laid before LS/Assemblies without Parliamentary amendment power."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1952, 1963, 1973, 2002 national Commissions + 2020 J&K Commission; Meghraj Kothari v. Delimitation Commission (1967); Haji Abdul Gani Khan v. UoI (2023); Kishorchandra Chhanganlal Rathod v. UoI (2024).",
+      "sources": [
+        "https://indiankanoon.org/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Rathod (July 2024) clarified Art. 329(a) is not an absolute bar to Art. 226 judicial review in cases of manifest arbitrariness or mala fides."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,74 @@
+{
+  "id": "sidbi",
+  "order": 52,
+  "part": 3,
+  "name": "Small Industries Development Bank of India",
+  "acronym": "SIDBI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Small Industries Development Bank of India Act, 1989 (Act No. 39 of 1989, enacted 25 Oct 1989; commenced operations 2 April 1990) as the principal financial institution for promotion, financing, and development of Micro, Small and Medium Enterprises (MSMEs).",
+    "key_amendments": "SIDBI (Amendment) Act, 2000 (Act No. 7 of 2000): delinked SIDBI from erstwhile parent Industrial Development Bank of India (IDBI) in March 2000, broadened equity ownership to public sector banks/FIs/GoI, and restructured Board composition under Sec. 6. Regulated by RBI as one of India's 5 All-India Financial Institutions (AIFIs) under Basel III AIFI Master Directions (2023).",
+    "nodal_ministry": "Ministry of Finance (Department of Financial Services — DFS)",
+    "established_year": "1990 (2 April 1990)",
+    "headquarters": "Lucknow, Uttar Pradesh (rare major AIFI headquartered outside Mumbai/Delhi)",
+    "essential_summary": "Apex statutory All-India Financial Institution (AIFI) for MSME promotion, development, and refinance—distinctive for its Lucknow headquarters, multi-institutional public shareholding (NOT 100% GoI owned), and key arms including MUDRA and CGTMSE."
+  },
+  "composition": {
+    "chairperson": "Chairman and Managing Director (CMD) (Sec. 6(1)(a)) — full-time executive head appointed by Central Government.",
+    "members": "Board of Directors (Sec. 6(1)): 1 CMD + 2 Whole-Time Directors/DMDs (Sec. 6(1)(b)) + 2 Central Govt Officials (Sec. 6(1)(c)) + 3 Directors nominated by major institutional shareholders (SBI/PSBs, LIC, GIC, NABARD, etc., Sec. 6(1)(d)) + 3 Central Govt-nominated Experts (incl. 1 State Financial Corporation official, Sec. 6(1)(e)) + up to 4 elected non-govt shareholder directors (Sec. 6(1)(f)).",
+    "eligibility_rules": "Sec. 6(1)(e) expert directors must possess special knowledge/experience in science, technology, economics, industry, banking, industrial co-operatives, law, industrial finance, investment, accountancy, or marketing. Sec. 8 specifically disqualifies shareholder-elected directors under Sec. 6(1)(f) for unsound mind, undischarged/pending insolvency, moral-turpitude conviction (>=6 months imprisonment within 5 yrs of sentence expiry), or unpaid share calls (>6 months overdue).",
+    "internal_wings": "Wholly-owned / Joint Subsidiaries & Trusts: Micro Units Development and Refinance Agency Ltd. (MUDRA, est. Apr 2015); Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE, est. Aug 2000 jointly with Ministry of MSME); SIDBI Venture Capital Ltd. (SVCL); Receivables Exchange of India Ltd. (RXIL — TReDS platform, JV with NSE); India SME Technology Services Ltd."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (FSIB recommends CMD and Deputy Managing Directors → ACC approves under Sec. 6(1)(a)–(b)).",
+    "selection_committee": "Financial Services Institutions Bureau (FSIB) invites applications, interviews candidates, and recommends CMD & DMDs to Appointments Committee of the Cabinet (ACC).",
+    "selection_short": "FSIB → Central Govt (ACC)",
+    "tenure": "CMD & Whole-Time Directors (Sec. 6(2)): up to 5 years as specified by Central Govt. Institutional/Govt nominee directors (clauses (c)–(e)) hold office during nominating authority's pleasure (Sec. 6(6)). Shareholder-elected directors (clause (f)) hold 3-yr terms capped at 6 continuous years (Sec. 6(7)(b)).",
+    "age_limit": "No numerical upper age cap in SIDBI Act, 1989 (FSIB/ACC executive service age limits apply).",
+    "reappointment_and_post_retirement": "CMD and Whole-Time Directors ARE eligible for reappointment (Sec. 6(2)); shareholder-elected directors may not exceed 6 continuous years (Sec. 6(7)(b)).",
+    "reappointment_short": "CMD/WTDs eligible for reappointment",
+    "resignation_to": "Central Government (CMD/WTDs may relinquish office with >=3 months' written notice, Sec. 6(3); other directors resign in writing under Sec. 9).",
+    "removal_procedure": "Central Government may terminate CMD/WTD term prematurely via >=3 months' written notice or 3 months' salary/allowances in lieu (Sec. 6(3)) OR remove at any time after giving reasonable opportunity of showing cause (Sec. 6(5)). Shareholder-elected directors (clause (f)) are removable by majority resolution of non-govt shareholders holding >=50% of that category's equity after hearing (Sec. 6(8)). Automatic vacation upon Sec. 8 disqualifications or 3 consecutive unexcused absences (Sec. 9).",
+    "removal_short": "Central Govt (3 months' notice / show-cause); shareholder resolution for elected directors",
+    "funding_and_salary": "NOT 100% Central Govt owned: shareholding distributed across Govt of India (~20.85%), State Bank of India (~15.65%), LIC (~13.33%), NABARD (~9.36%), and other PSBs/FIs. Funded via equity, RBI PSL-shortfall/refinance allocations, market bonds, and multilateral lines. CMD/WTD pay fixed by Central Govt."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "MSME Refinance & Direct Assistance", "text": "Primary apex agency refinancing Commercial Banks, Regional Rural Banks, SFBs, NBFCs, MFIs, and State Financial Corporations (SFCs) for MSME lending, alongside targeted direct/venture and green-MSME financing."},
+      {"label": "MUDRA & CGTMSE Ecosystem", "text": "Parent of MUDRA (est. 2015) refinancing micro-enterprises under Pradhan Mantri Mudra Yojana (Shishu/Kishore/Tarun/Tarun Plus) and co-founder of CGTMSE (est. 2000 with MoMSME) providing collateral-free MSME credit guarantees."},
+      {"label": "Digital Public Infrastructure for MSMEs", "text": "Co-promoted RXIL (TReDS invoice-discounting platform), Udyami Mitra portal, MSME Pulse, and co-implements Ubharte Sitaare Fund (with EXIM Bank) for export-oriented MSMEs."}
+    ],
+    "power_nature": "Apex Statutory Development Financial Institution (All-India Financial Institution — AIFI) regulated by RBI (Sec. 45L/45N RBI Act).",
+    "special_powers": "Coordinates State Financial Corporations (SFCs) and State Industrial Development Corporations (SIDCs); implements Central Govt & RBI MSME credit-guarantee and interest-subvention schemes.",
+    "jurisdiction_limits_and_exclusions": "Mandate focused on MSMEs (NOT large heavy infrastructure like NaBFID or sovereign foreign LoCs like EXIM Bank); NOT a commercial deposit-taking retail bank; does NOT regulate banks or NBFCs (RBI regulates SIDBI as an AIFI).",
+    "reporting_chain": "Submits Annual Report and audited accounts to Central Government (laid before Parliament) and RBI.",
+    "appellate_pathway": "Regulated by RBI under AIFI Master Directions; commercial/recovery disputes follow DRT/NCLT/civil courts; service matters follow statutory/writ routes."
+  },
+  "genesis": {
+    "founding_committee": "Established by Parliament via SIDBI Act, 1989 (operational 2 April 1990) initially as a wholly-owned subsidiary of IDBI, then delinked in March 2000 via SIDBI (Amendment) Act, 2000.",
+    "landmark_cases": [
+      {"label": "Institutional Delinking (2000)", "text": "SIDBI (Amendment) Act, 2000 severed IDBI's wholly-owned control, converting SIDBI into an independent multi-institutionally owned AIFI."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Headquarters Trap (Lucknow vs Mumbai)", "text": "Unlike RBI, NABARD, EXIM Bank, NaBFID, DICGC, and NPCI (all headquartered in Mumbai) and NHB (New Delhi), SIDBI is headquartered in LUCKNOW, Uttar Pradesh!"},
+      {"label": "100% Govt Ownership Trap", "text": "NABARD, NHB, and EXIM Bank are 100% Central Govt owned—SIDBI is NOT! GoI holds ~20.85%, with major stakes held by SBI (~15.65%), LIC (~13.33%), NABARD (~9.36%), and other PSBs/FIs."},
+      {"label": "Ministry Trap (Finance vs MSME)", "text": "Even though SIDBI serves the MSME sector and co-manages CGTMSE with the Ministry of MSME, SIDBI's nodal ministry under the SIDBI Act is the Ministry of FINANCE (DFS), NOT Ministry of MSME."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "SIDBI (#52)", "MUDRA (Subsidiary)", "NABARD (#51)"],
+      "rows": [
+        ["Legal Status", "Statutory Body (SIDBI Act, 1989)", "Company (wholly owned subsidiary of SIDBI, 2015)", "Statutory Body (NABARD Act, 1981)"],
+        ["Headquarters", "Lucknow", "Mumbai", "Mumbai"],
+        ["Core Target", "Entire MSME sector + SFCs + TReDS + CGTMSE", "Micro-units / non-corporate small businesses (PMMY)", "Agriculture, rural infrastructure (RIDF) & rural co-ops/RRBs"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Financial Corporations (SFCs — est. under SFCs Act, 1951) and State Industrial Development Corporations (SIDCs) act as state-level MSME/industrial financing partners.",
+    "upsc_categories": ["Economics", "Polity"],
+    "linked_acts_and_missions": "SIDBI Act 1989; SIDBI (Amendment) Act 2000; MSME Development Act 2006; PMMY (MUDRA); CGTMSE; TReDS; RBI (#44); NABARD (#51); EXIM Bank (#54)."
+  }
+}

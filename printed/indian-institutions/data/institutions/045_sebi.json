@@ -1,0 +1,124 @@
+{
+  "id": "sebi",
+  "order": 45,
+  "part": 3,
+  "name": "Securities and Exchange Board of India",
+  "acronym": "SEBI",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Securities and Exchange Board of India Act, 1992 (Act 15 of 1992; established 12 April 1988 via executive resolution, conferred statutory powers via Ordinance on 30 Jan 1992, replaced by Act of 4 April 1992). Also administers Securities Contracts (Regulation) Act (SCRA), 1956, Depositories Act, 1996, and Companies Act, 2013 Sec. 24 (issue/transfer of securities of listed or to-be-listed companies).",
+    "key_amendments": "Securities Laws (Amendment) Acts 1995 & 1999 (adjudication & SAT); SEBI (Amendment) Act, 2002 (expanded Board 6→9 members, search & seizure, ₹25 cr penalties); Securities Laws (Amendment) Act, 2014 (Sec. 11B disgorgement Explanation, Sec. 28A tax-style recovery, Sec. 15JB settlement, Special Courts); Finance Act, 2018 (Sec. 11(4A)/11B(2) direct penalty powers, SAT Technical Members); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026) brought SAT governance under the National Tribunals Commission (NTC). Note: Securities Markets Code Bill, 2025 (consolidating SEBI Act, SCRA & Depositories Act; Standing Committee on Finance Report July 2026) remains a pending Bill.",
+    "nodal_ministry": "Ministry of Finance (Department of Economic Affairs — Capital Markets Division)",
+    "established_year": "1988 (Statutory 1992)",
+    "headquarters": "Mumbai (Bandra-Kurla Complex); Regional Offices in New Delhi, Kolkata, Chennai & Ahmedabad",
+    "essential_summary": "India's statutory securities market regulator protecting investor interests and governing stock exchanges, clearing corporations, depositories, mutual funds, REITs/InvITs, AIFs, FPIs, and corporate securities issuance."
+  },
+  "composition": {
+    "chairperson": "1 Chairman appointed by the Central Government (Sec. 4(1)(a)); exercises general superintendence and direction of SEBI's affairs (Sec. 4(3)).",
+    "members": "9-member Board (Sec. 4(1)): 1 Chairman + 2 members from officials of the Ministry/Ministries dealing with Finance and administration of the Companies Act (Finance & MCA, Sec. 4(1)(b)) + 1 member from RBI officials (Sec. 4(1)(c)) + 5 other members appointed by the Central Government of whom at least 3 shall be Whole-Time Members (Sec. 4(1)(d)).",
+    "eligibility_rules": "Chairman and the 5 Central Govt-appointed members must be persons of ability, integrity and standing who have shown capacity in dealing with problems relating to the securities market or possess special knowledge/experience of law, finance, economics, accountancy, administration, or any other discipline useful to the Board (Sec. 4(5)).",
+    "internal_wings": "Whole-Time Member (WTM) quasi-judicial benches; Adjudicating Officers (Sec. 15-I); Recovery Officers (Sec. 28A); functional departments for Market Regulation, Investment Management, Corporation Finance, Enforcement, and Commodity Derivatives (merged FMC in 2015); Regional & Local Offices."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet — ACC), on recommendation of FSRASC",
+    "selection_committee": "Financial Sector Regulatory Appointment Search Committee (FSRASC) headed by the Cabinet Secretary (includes DEA Secretary, SEBI Chairman for WTM selections, and external experts) → ACC approval.",
+    "selection_short": "FSRASC (Cab. Sec.) → Central Govt (ACC)",
+    "tenure": "Up to 5 years as specified in the appointment order (SEBI (Terms and Conditions of Service of Chairman and Members) Rules, 1992, Rule 3(2); Sec. 5(1) delegates tenure/conditions to prescribed Rules).",
+    "age_limit": "65 years upper age ceiling for Chairman and Whole-Time Members (proviso to Rule 3(2), 1992 Rules).",
+    "reappointment_and_post_retirement": "Chairman and Whole-Time Members ARE eligible for reappointment within the 65-year age limit (Rule 3(2)). Post-retirement (Rule 3(4), 1992 Rules): Chairman and Whole-Time Members cannot accept ANY employment for 1 year after demitting office except with the previous sanction of the Central Government.",
+    "reappointment_short": "Eligible (up to 65); 1-yr post-exit govt-sanction bar (Rule 3(4))",
+    "resignation_to": "Central Government (written notice of not less than 3 months under Sec. 5(2); Central Govt may also terminate services on 3 months' notice or equivalent salary).",
+    "removal_procedure": "Under Sec. 6, the Central Government SHALL remove a member if they: (a) are, or at any time have been, adjudicated insolvent; (b) are of unsound mind and stand so declared by a competent court; (c) have been convicted of an offence involving moral turpitude; or (d) have so abused their position as to render continuation detrimental to public interest (mandatory reasonable opportunity of being heard under proviso for (d)). Sec. 16 empowers binding Govt policy directions; Sec. 17 allows supersession up to 6 months in grave emergency.",
+    "removal_short": "Central Govt on Sec. 6 enumerated grounds (hearing for abuse); Sec. 17 supersession",
+    "funding_and_salary": "SEBI General Fund (Sec. 14: Central Govt grants, market registration/filing fees & charges; financially self-sustaining). Monetary penalties realized by Adjudicating Officers/Board are credited to the Consolidated Fund of India (Sec. 15JA). Salaries governed by 1992 Rules."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Investor Protection & Market Development (Sec. 11)",
+        "text": "Protects investors' interests, promotes and regulates securities markets, prohibits fraudulent and unfair trade practices (PFUTP) and insider trading, and regulates substantial acquisition of shares and takeovers."
+      },
+      {
+        "label": "Market Infrastructure & Intermediary Regulation",
+        "text": "Regulates stock exchanges, clearing corporations, and commodity derivatives under SCRA 1956 (post-2015 FMC merger), depositories (NSDL/CDSL) under Depositories Act 1996, plus mutual funds, AIFs, REITs/InvITs, FPIs, brokers, merchant bankers, and credit rating agencies."
+      },
+      {
+        "label": "Primary Issuance & Corporate Disclosure (Companies Act Sec. 24)",
+        "text": "Exercises exclusive regulatory jurisdiction over issue and transfer of securities and non-payment of dividend by listed companies or companies intending to get their securities listed."
+      },
+      {
+        "label": "Adjudication, Settlement & Recovery",
+        "text": "Conducts quasi-judicial proceedings, passes Sec. 11B disgorgement and restraint orders, levies Sec. 15A–15HB adjudication penalties, processes Sec. 15JB consent/settlement orders, and enforces recovery via Sec. 28A Recovery Officers."
+      }
+    ],
+    "power_nature": "Statutory Regulatory, Quasi-Judicial, Investigative & Penal Authority (binding SEBI Regulations, Sec. 11B directions & disgorgement, Sec. 15A–15HB penalties, Sec. 15JB settlements).",
+    "special_powers": "Sec. 11(3) Civil Court powers (discovery/production of books, summoning/examining on oath, inspection, commissions); Sec. 11(4) interim restraint/impounding; Sec. 11C search & seizure; Sec. 11B Explanation disgorgement of wrongful gains; Sec. 28A Recovery Officer powers (attachment/sale of movable/immovable property, bank attachment, arrest/detention, receiver appointment—borrowed from Income-tax Act 1961).",
+    "jurisdiction_limits_and_exclusions": "Does NOT regulate: unlisted private companies without public-issue intent (MCA/RoC); banking, NBFCs, currency & sovereign debt policy (RBI); insurance (IRDAI); pension funds/NPS (PFRDA); capital markets & funds inside GIFT City IFSC (transferred to IFSCA under Sec. 13 IFSCA Act 2019).",
+    "reporting_chain": "Submits Annual Report on activities, policies and programmes to Central Government (laid before both Houses of Parliament under Sec. 18(2)–(3)); accounts audited by CAG (Sec. 15).",
+    "appellate_pathway": "Orders of SEBI or Adjudicating Officers → Securities Appellate Tribunal (SAT) within 45 days (Sec. 15T; SAT governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC: 5-yr term, 70/67 age caps) → Supreme Court of India within 60 days on a question of law only (Sec. 15Z). Administrative/legislative circulars under Sec. 11(1) are NOT appealable to SAT (NSDL v. SEBI 2017)."
+  },
+  "extra_tables": [
+    {
+      "title": "SEBI's Statutory Toolkit & Appellate Architecture (High-Yield Prelims Matrix)",
+      "headers": ["Mechanism / Provision", "Statutory Anchor", "Key Power / Limit", "Prelims Distinction"],
+      "rows": [
+        ["Board Composition", "Sec. 4(1), SEBI Act 1992 (2002 Amend.)", "9 members: 1 Chair + 2 Finance/MCA + 1 RBI + 5 CG (≥3 WTM)", "Includes BOTH Finance & Companies Act (MCA) officials."],
+        ["Disgorgement & Directions", "Sec. 11B & Explanation (2014 Amend.)", "Restraint orders, refund & disgorgement of ill-gotten gains", "Added Explanation in 2014 to codify disgorgement power."],
+        ["Recovery Powers", "Sec. 28A (2014 Amend.)", "Recovery Officer attaches bank accounts/property or orders arrest", "Incorporates Income-tax Act 1961 recovery procedures."],
+        ["Civil Court & Search", "Sec. 11(3) & Sec. 11C", "Summoning, discovery, inspection, search & seizure", "Penalties collected go to Consolidated Fund of India (Sec. 15JA)."],
+        ["Appellate Chain", "Sec. 15T (SAT) & Sec. 15Z (SC)", "45 days to SAT → 60 days to SC (question of law only)", "Sec. 11(1) general circulars cannot go to SAT (NSDL 2017)."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Established via 12 April 1988 Executive Resolution; G.S. Patel Committee & Narasimham Committee on Financial System (1991) backed statutory empowerment, replacing the Controller of Capital Issues (Capital Issues (Control) Act, 1947 repealed in 1992).",
+    "landmark_cases": [
+      {
+        "label": "Sahara India Real Estate Corpn. Ltd. v. SEBI (2012)",
+        "text": "SC upheld SEBI's jurisdiction under Sec. 55A Companies Act 1956 (now Sec. 24, 2013 Act) & SEBI Act over hybrid OFCDs mobilized from 3 crore+ investors under the guise of private placement, ordering ₹17,400+ cr refund with 15% interest."
+      },
+      {
+        "label": "National Securities Depository Ltd. (NSDL) v. SEBI (2017)",
+        "text": "SC held that ONLY quasi-judicial orders of SEBI are appealable before SAT under Sec. 15T—general administrative or legislative circulars issued under Sec. 11(1) cannot be appealed to SAT (must invoke High Court Art. 226 writ)."
+      },
+      {
+        "label": "SEBI v. Rakhi Trading Pvt. Ltd. (2018)",
+        "text": "SC affirmed SEBI's broad enforcement authority under PFUTP Regulations to penalize synchronized, non-genuine derivatives trades lacking economic rationale."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "1988 Non-Statutory Origin Trap",
+        "text": "SEBI was NOT born statutory—it operated from April 1988 to Jan 1992 under an executive resolution before receiving statutory powers in 1992 (and replacing Controller of Capital Issues)."
+      },
+      {
+        "label": "Nodal Department & Dual-Ministry Board Trap",
+        "text": "SEBI's administrative division is DEA (Capital Markets), NOT DFS—yet Sec. 4(1)(b) places 2 officials from Finance AND Companies Act administration (MCA) on SEBI's 9-member Board."
+      },
+      {
+        "label": "Rules-Based Tenure vs Bare-Act Tenure Trap",
+        "text": "SEBI Act Sec. 5 delegates tenure (5 yrs), upper age limit (65 yrs), reappointment eligibility, and the 1-year post-retirement govt-sanction bar to the 1992 Rules (unlike IRDAI/PFRDA where these sit in the parent Act)."
+      },
+      {
+        "label": "Circular Appeal & CFI Penalty Trap",
+        "text": "General Sec. 11(1) circulars are NOT appealable to SAT (NSDL 2017), and while fees fund SEBI General Fund (Sec. 14), adjudication penalties go to Consolidated Fund of India (Sec. 15JA). Note: Securities Markets Code Bill, 2025 is still pending—not yet enacted."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "SEBI", "RBI", "IFSCA"],
+      "rows": [
+        ["Domain", "Capital/Securities Markets, Mutual Funds, REITs", "Money, Banks, NBFCs, Forex, Payments", "Unified regulator for GIFT City IFSC (Banking+Markets+Insurance)"],
+        ["Enabling Act", "SEBI Act, 1992 (HQ: Mumbai; DEA)", "RBI Act, 1934 (HQ: Mumbai; DFS)", "IFSCA Act, 2019 (HQ: Gandhinagar; DEA)"],
+        ["Appellate Body", "Securities Appellate Tribunal (SAT) → SC (Sec. 15Z)", "RBI Ombudsman → ED-in-Charge, CEPD / HC writ (no SAT)", "SAT / Respective appellate mechanism"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Securities and stock exchanges are Union List Entry 48); SEBI operates 4 Regional Offices (New Delhi, Kolkata, Chennai, Ahmedabad) and Local Offices.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "SEBI Act 1992; SCRA 1956; Depositories Act 1996; Companies Act 2013 (Sec. 24); Tribunals Reforms Act 2026; RBI (#44); IFSCA (#48); FSDC (#50); SAT (#122)."
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "ibbi",
+  "order": 49,
+  "part": 3,
+  "name": "Insolvency and Bankruptcy Board of India",
+  "acronym": "IBBI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Insolvency and Bankruptcy Code, 2016 (Act 31 of 2016, Part IV Secs. 188–195; Board established 1 October 2016).",
+    "key_amendments": "IBC Amendment Acts 2018, 2019, 2020 & 2021 (Pre-packaged Insolvency Resolution Process for MSMEs); Insolvency and Bankruptcy Code (Amendment) Act, 2026 (Act 6 of 2026; assented 6 April 2026, majority provisions w.e.f. 26 May 2026) — introduced Creditor-Initiated Insolvency Resolution Process (CIIRP, Chapter IV-A Secs. 58A–58K), enabling frameworks for group and cross-border insolvency (awaiting separate commencement notifications), clarified statutory/govt dues priority (Sec. 3(31)), strengthened CoC oversight in liquidation, and inserted Sec. 220(7)–(8) granting direct statutory appeal to NCLAT against IBBI Disciplinary Committee orders.",
+    "nodal_ministry": "Ministry of Corporate Affairs (MCA)",
+    "established_year": "2016 (1 October)",
+    "headquarters": "New Delhi (National Capital Region)",
+    "essential_summary": "India's statutory insolvency regulator overseeing Insolvency Professionals (IPs), Insolvency Professional Agencies (IPAs), Information Utilities (IUs), and Registered Valuers, and framing CIRP/liquidation regulations under IBC 2016."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 189(1)(a)).",
+    "members": "10-member Governing Board (Sec. 189(1)): 1 Chairperson + 3 ex-officio Central Govt officers (not below Joint Secretary rank) representing Ministries of Finance, Corporate Affairs, and Law (Sec. 189(1)(b)) + 1 ex-officio officer nominated by the RBI (Sec. 189(1)(c)) + 5 other members nominated by Central Govt of whom at least 3 shall be Whole-Time Members (Sec. 189(1)(d)).",
+    "eligibility_rules": "Persons of ability, integrity and standing who have shown capacity in dealing with problems relating to insolvency or bankruptcy or have special knowledge/experience of law, finance, economics, accountancy or administration (Sec. 189(2)).",
+    "internal_wings": "Disciplinary Committee (Sec. 220: Chairperson, WTMs, or officers ≥Executive Director); Registration, Research, Surveillance & Enforcement divisions; regulates 3 Insolvency Professional Agencies (IIIP-ICAI, ICSI-IIP, IPA-ICMAI), Information Utilities (NeSL) & Registered Valuers Organisations."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (ACC), on Search-cum-Selection Committee recommendation",
+    "selection_committee": "Search-cum-Selection Committee headed by Cabinet Secretary (with MCA Secretary, DEA Secretary, IBBI Chairperson for WTM selections & domain experts under Sec. 189(3) & IBBI Rules 2016) → ACC approval.",
+    "selection_short": "Cab. Sec. Search Panel → Central Govt (ACC)",
+    "tenure": "5 years for Chairperson and Sec. 189(1)(d) nominated members (Sec. 189(4)); ex-officio Central Govt & RBI members hold office coterminous with their parent positions.",
+    "age_limit": "65 years for Chairperson and Whole-Time Members (Sec. 189(4) applies uniformly to both Chair & WTMs).",
+    "reappointment_and_post_retirement": "Chairperson and Sec. 189(1)(d) members ARE eligible for reappointment within the 65-year age limit (Sec. 189(4)). Post-retirement (Rule 3(3), IBBI (Salary, Allowances and other Terms and Conditions of Service of Chairperson and Members) Rules, 2016): Chairperson and Whole-Time Members cannot accept ANY employment for 1 year after demitting office except with previous sanction of Central Government.",
+    "reappointment_short": "Eligible (up to 65); 1-yr post-exit govt-sanction bar (2016 Rules)",
+    "resignation_to": "Central Government (written resignation to appointing authority; IBC Sec. 189 & IBBI Rules, 2016 do not specify a fixed statutory notice period for Board members)",
+    "removal_procedure": "Under Sec. 190, Central Govt may remove a member from office if they: (a) are an undischarged bankrupt; (b) become physically or mentally incapable; (c) are convicted of an offence involving moral turpitude; or (d) abuse position detrimental to public interest (opportunity of being heard mandatory under proviso). Sec. 225 empowers Govt policy directions; Sec. 226 allows supersession up to 6 months.",
+    "removal_short": "Central Govt on Sec. 190 enumerated grounds (hearing mandatory)",
+    "funding_and_salary": "Fund of the Board (Sec. 222: Central Govt grants, fees, charges & income); salaries and allowances governed by IBBI Rules, 2016."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Regulation of Insolvency Ecosystem (Sec. 196)",
+        "text": "Registers, regulates, and inspects Insolvency Professionals (IPs), Insolvency Professional Agencies (IPAs), Information Utilities (IUs), and Registered Valuers (Companies Rules 2017)."
+      },
+      {
+        "label": "Insolvency Process Rulemaking",
+        "text": "Frames regulations governing Corporate Insolvency Resolution Process (CIRP), Liquidation, Pre-packaged Insolvency (MSMEs), Individual Insolvency, and the new Creditor-Initiated Insolvency Resolution Process (CIIRP) & group/cross-border norms under IBC Amendment Act, 2026."
+      },
+      {
+        "label": "Disciplinary Enforcement (Secs. 217–220)",
+        "text": "Receives complaints (Sec. 217), conducts investigations/inspections (Sec. 218), issues show-cause notices (Sec. 219), and adjudicates misconduct via Disciplinary Committees (Sec. 220: suspension, cancellation, monetary penalties up to ₹2 cr, disgorgement)."
+      }
+    ],
+    "power_nature": "Statutory Regulatory & Disciplinary Authority (regulates service providers and frames IBC process regulations; does NOT itself adjudicate insolvency petitions—NCLT/DRT serve as Adjudicating Authorities).",
+    "special_powers": "Sec. 196(3) Civil Court powers (discovery/production of books, summoning/examining on oath, inspection, commissions); Sec. 220 Disciplinary Committee disgorgement and penalty powers.",
+    "jurisdiction_limits_and_exclusions": "Does NOT adjudicate CIRP/liquidation applications or approve resolution plans (handled by NCLT for companies/LLPs and DRT for individuals/partnership firms); financial service providers remain excluded unless specifically notified under Sec. 227.",
+    "reporting_chain": "Submits Annual Report to Central Government (MCA, laid before both Houses of Parliament under Sec. 229); accounts audited by CAG (Sec. 223).",
+    "appellate_pathway": "IBBI Disciplinary Committee orders → National Company Law Appellate Tribunal (NCLAT) within 30 days (+15 days condonable) under Sec. 220(7)–(8) (inserted via IBC Amendment Act, 2026 [Act 6 of 2026]; earlier only Art. 226 HC writ lay; NCLAT governed by Tribunals Reforms Act, 2026 [Act 17 of 2026]) → Supreme Court. Note: CIRP adjudicatory orders go NCLT → NCLAT (Sec. 61) → SC (Sec. 62)."
+  },
+  "genesis": {
+    "founding_committee": "Bankruptcy Law Reforms Committee (BLRC) chaired by T.K. Viswanathan (Report Nov 2015) recommended a single unified insolvency code and an independent regulator (IBBI) separate from the adjudicating tribunals (NCLT/DRT).",
+    "landmark_cases": [
+      {
+        "label": "Swiss Ribbons Pvt. Ltd. v. Union of India (2019)",
+        "text": "SC upheld constitutional validity of IBC 2016, validated the classification between Financial and Operational Creditors, and clarified that Resolution Professionals exercise administrative—not adjudicatory—powers."
+      },
+      {
+        "label": "CoC of Essar Steel India Ltd. v. Satish Kumar Gupta (2019)",
+        "text": "SC affirmed supremacy of Committee of Creditors' 'commercial wisdom' over NCLT/NCLAT redistribution and cemented the 'clean slate' doctrine."
+      },
+      {
+        "label": "Navneet Gupta v. IBBI (NCLAT 2026)",
+        "text": "NCLAT interpreted Sec. 220(7) (inserted by IBC Amendment Act, 2026) to hold that a complainant who triggered disciplinary proceedings also qualifies as a 'person aggrieved' entitled to appeal IBBI DC orders."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Ministry of Corporate Affairs (NOT Finance!) Trap",
+        "text": "Unlike RBI, SEBI, IRDAI, PFRDA & IFSCA (all under Finance), IBBI sits under the **Ministry of Corporate Affairs (MCA)**!"
+      },
+      {
+        "label": "Regulator vs Adjudicator Separation Trap",
+        "text": "**IBBI** regulates IPs/IPAs/IUs and writes IBC regulations; **NCLT** (corporates/LLPs) and **DRT** (individuals) are the Adjudicating Authorities—IBBI does NOT admit insolvency cases!"
+      },
+      {
+        "label": "2026 Act NCLAT Appeal Trap",
+        "text": "Previously IBBI Disciplinary Committee orders could only be challenged via Art. 226 HC writs; **IBC (Amendment) Act, 2026 (Act 6 of 2026)** inserted **Sec. 220(7)–(8)** routing appeals directly to **NCLAT** (30+15 days), NOT SAT!"
+      },
+      {
+        "label": "3-Ministry Ex-Officio Board Trap",
+        "text": "Sec. 189(1)(b) puts 3 ex-officio Joint Secretary+ officials from **Finance, Corporate Affairs, AND Law** + 1 RBI officer on IBBI's 10-member Board."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "IBBI", "NFRA", "NCLT / NCLAT"],
+      "rows": [
+        ["Nature & Nodal Ministry", "Statutory Regulator (IBC 2016; MCA)", "Statutory Auditor Regulator (Companies Act Sec. 132; MCA)", "Quasi-Judicial Tribunals (Companies Act 2013; MCA)"],
+        ["Core Role", "Regulates IPs, IPAs, IUs, Valuers & IBC rules", "Sets/enforces audit standards & disciplines auditors", "Adjudicates corporate insolvency (IBC) & company disputes"],
+        ["Appellate Body", "NCLAT (Sec. 220(7), 2026 Act) → SC", "NCLAT (Sec. 132(5)) → SC (Sec. 423)", "NCLT → NCLAT → SC"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Bankruptcy & insolvency fall under Concurrent List Entry 9, unified nationally via IBC 2016 & IBBI in New Delhi).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Insolvency and Bankruptcy Code 2016; IBC (Amendment) Act 2026 (Act 6 of 2026); Tribunals Reforms Act 2026; RBI (#44); FSDC (#50); NFRA (#65); NCLT / NCLAT (#121)."
+  }
+}

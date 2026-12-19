@@ -1,0 +1,134 @@
+{
+  "id": "parliamentary-committees",
+  "order": 6,
+  "part": 1,
+  "name": "Parliamentary Committees (Financial, DRSCs & House Committees)",
+  "acronym": "Parl. Comm.",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Constitution Art. 105 (Powers, Privileges & Immunities of Houses and their Committees) & Art. 118 (Rules of Procedure); Rules of Procedure and Conduct of Business in Lok Sabha (Chapter XXVI — Rules 253–331Q, notably Rule 287 BAC, Rule 308 PAC, Rule 310 Estimates, Rule 312A COPU, Rule 331C DRSCs) & Rules of Procedure in Rajya Sabha.",
+    "key_amendments": "1921 (PAC set up under GoI Act 1919); 1950 (Estimates Committee on John Mathai recommendation); 1964 (COPU on Krishna Menon Committee recommendation); 1967 (convention of Opposition MP chairing PAC); 1993 (17 DRSCs constituted following Rules Committee reform); July 2004 (DRSCs expanded from 17 to 24); 1997/2000 (Ethics Committees instituted in RS [1997] and LS [2000]).",
+    "nodal_ministry": "Independent Legislature (Serviced by Lok Sabha & Rajya Sabha Secretariats under Speaker / RS Chairman, Art. 98)",
+    "established_year": "1950 (Constitutional Parliament framework; PAC dates to 1921, DRSCs to 1993/2004)",
+    "headquarters": "Parliament House Complex (Sansad Bhavan), New Delhi",
+    "essential_summary": "Specialized permanent (Standing) and temporary (Ad-hoc) parliamentary bodies appointed or elected by Lok Sabha and Rajya Sabha to scrutinize public finance, legislative Bills, Demands for Grants, delegated legislation, and executive accountability behind closed doors without partisan whips."
+  },
+  "composition": {
+    "chairperson": "Appointed by LS Speaker (for PAC, Estimates, COPU, LS-serviced DRSCs & LS House Committees) or RS Chairman (for RS-serviced DRSCs & RS House Committees). Speaker/RS Chairman ex-officio chairs BAC, Rules Committee & General Purposes Committee of respective House. Convention since 1967: PAC Chair is from Opposition; Estimates & COPU Chairs from ruling party/LS members.",
+    "members": "Financial Committees: PAC 22 (15 LS + 7 RS), Estimates 30 (30 LS + 0 RS), COPU 22 (15 LS + 7 RS). 24 DRSCs: 31 members each (21 LS + 10 RS; 16 under LS Speaker + 8 under RS Chairman). Joint Welfare/Scrutiny Committees: Welfare of SC/ST 30 (20 LS + 10 RS), Empowerment of Women 30 (20 LS + 10 RS), Offices of Profit 15 (10 LS + 5 RS), Salaries & Allowances of MPs 15 (10 LS + 5 RS), Library 9 (6 LS + 3 RS). House/Scrutiny Committees differ asymmetrically across LS and RS.",
+    "eligibility_rules": "Only sitting MPs of the respective House(s) can be members. MINISTER EXCLUSION RULE: No Minister can be elected or nominated to PAC, Estimates Committee, COPU, 24 DRSCs, Welfare of SC/ST, Empowerment of Women, Subordinate Legislation, Govt Assurances, or Petitions (if a member becomes Minister, they cease to be a committee member). Conversely, House-management panels (BAC, Rules, General Purposes) include Leader of House / Minister of Parliamentary Affairs.",
+    "internal_wings": "Broadly divided into: (1) Standing Committees (Financial Committees [3], DRSCs [24], Committees to Inquire [Petitions, Privileges, Ethics], Committees to Scrutinize & Control [Govt Assurances, Subordinate Legislation, Papers Laid, SC/ST Welfare, Women Empowerment, Offices of Profit], Committees relating to Day-to-Day Business [BAC, Rules, Private Members' Bills, Absence of Members], House-Keeping Committees [General Purposes, House, Library]); and (2) Ad-hoc Committees (Select Committees, Joint Select Committees on Bills, and Joint Parliamentary Committees [JPCs])."
+  },
+  "lifecycle": {
+    "appointing_authority": "Elected by respective House via Proportional Representation by Single Transferable Vote (PR-STV) for Financial Committees & SC/ST Welfare; Nominated by LS Speaker / RS Chairman for DRSCs, House Committees, and Select Committees.",
+    "selection_committee": "PR-STV election by House (PAC, Estimates, COPU, SC/ST Welfare) OR Speaker/Chairman nomination in consultation with floor leaders (24 DRSCs, BAC, Rules, Privileges, etc.).",
+    "selection_short": "PR-STV Election (Financial) / Speaker-Chair Nomination (DRSCs)",
+    "tenure": "1 year for PAC, Estimates, COPU, 24 DRSCs, Welfare of SC/ST & Empowerment of Women (reconstituted annually); BAC & several House panels hold office until new committee is nominated (BAC reconstituted annually around June in LS, Rule 287); Ad-hoc/JPCs dissolve upon submitting final report.",
+    "age_limit": "Same as MP eligibility (Min 25 LS / 30 RS; no upper age cap).",
+    "reappointment_and_post_retirement": "MPs may be re-elected or re-nominated to Committees across consecutive 1-year terms without constitutional cap.",
+    "reappointment_short": "Annual 1-yr term; unlimited re-nomination/re-election",
+    "resignation_to": "Member resigns from Committee to LS Speaker / RS Chairman (Rule 257 LS Rules).",
+    "removal_procedure": "Speaker/Chairman may discharge a member or replace vacancies; a member automatically vacates seat upon ceasing to be an MP or upon appointment as a Union Minister (where Minister bar applies).",
+    "removal_short": "Ceases on Minister appt, loss of MP seat, or Chair discharge",
+    "funding_and_salary": "No separate committee salary (MPs draw MP salaries/allowances under 1954 Act, ₹1,24,000/month basic since Mar 2025 notification); Committee Secretariat expenditure met from LS/RS Secretariat budget (voted under Parliament grants)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Post-Mortem & Pre-Expenditure Financial Scrutiny",
+        "text": "PAC (Rule 308) audits Appropriation/Finance Accounts & CAG reports ('friend, philosopher & guide' of PAC); Estimates Committee (Rule 310) acts as 'continuous economy committee' on budget estimates before/after expenditure; COPU (Rule 312A) audits PSU accounts & commercial efficiency."
+      },
+      {
+        "label": "DRSC Scrutiny of Bills, Grants & Policies",
+        "text": "24 DRSCs examine Demands for Grants of Ministries (after Budget presentation, during recess—cannot propose cut motions), Bills referred by Speaker/Chairman, Annual Reports, and National Basic Long-Term Policy Documents."
+      },
+      {
+        "label": "Delegated Legislation & Executive Assurances",
+        "text": "Committee on Subordinate Legislation scrutinizes rules/regulations framed by Executive under statutory delegation (preventing excessive delegation); Committee on Government Assurances tracks ministerial promises made on the floor; Committee on Petitions examines public grievances."
+      },
+      {
+        "label": "House Management, Privileges & Ethical Conduct",
+        "text": "BAC allocates floor time for Bills; Rules Committee updates procedural rules; Privileges Committee adjudicates breaches of Art. 105 privileges; Ethics Committees examine complaints of unethical/cash-for-query conduct; JPCs investigate major public controversies."
+      }
+    ],
+    "power_nature": "Advisory / Persuasive (Recommendations are NOT legally binding on Government or Parliament, though backed by Action Taken Reports [ATRs] and strong parliamentary convention).",
+    "special_powers": "Power to summon witnesses (civil servants, experts, citizens), call for official papers/records (Govt may withhold secret documents prejudicial to State safety/interest under Rule 270 proviso), conduct closed-door hearings free of party whips, and publish Action Taken Reports.",
+    "jurisdiction_limits_and_exclusions": "NO Minister can sit on Financial Committees or DRSCs. DRSCs CANNOT consider matters of day-to-day administration of Ministries or matters falling under another Parliamentary Committee. Estimates Committee CANNOT question underlying policy already approved by Parliament. Reports are recommendatory only; committee sittings are confidential (evidence cannot be published before report is laid).",
+    "reporting_chain": "Submit reports (and follow-up Action Taken Reports) to the House (Lok Sabha / Rajya Sabha) or to the Speaker/Chairman when House is not in session.",
+    "appellate_pathway": "Internal committee proceedings are protected under Art. 122 (courts cannot inquire into irregularity of procedure); expulsion/privilege actions by House upon Committee report are subject to narrow Judicial Review (Raja Ram Pal v. Hon'ble Speaker, 2007) for substantive illegality or Fundamental Rights breach."
+  },
+  "extra_tables": [
+    {
+      "title": "Standing Parliamentary Committees: Asymmetric Strength, Selection & Rules",
+      "headers": ["Committee", "Strength (LS + RS)", "Selection & Term", "Asymmetry / Prelims Trap"],
+      "rows": [
+        ["Public Accounts (PAC)", "22 (15 LS + 7 RS)", "PR-STV · 1 yr", "No Minister; Opposition MP Chair (1967 convention); audits CAG reports (Rule 308)."],
+        ["Estimates Committee", "30 (30 LS + 0 RS)", "PR-STV · 1 yr", "Largest committee; ZERO RS members! Ruling party Chair; 'continuous economy committee' (Rule 310)."],
+        ["Public Undertakings (COPU)", "22 (15 LS + 7 RS)", "PR-STV · 1 yr", "No Minister; Chair ALWAYS from Lok Sabha; examines PSUs & CAG PSU reports (Rule 312A)."],
+        ["24 DRSCs (Standing)", "31 each (21 LS + 10 RS)", "Nominated · 1 yr", "16 under LS Speaker + 8 under RS Chairman; No Minister; examines Grants & Bills (Rule 331C)."],
+        ["Business Advisory (BAC)", "LS: 15 | RS: 11", "Nominated · Annual/Until new", "Asymmetric size! Chaired ex-officio by Speaker / RS Chairman; Leader of House/MPA participates."],
+        ["Rules Committee", "LS: 15 | RS: 16", "Nominated · Until new", "RS has 16 vs LS 15! Chaired ex-officio by Speaker / RS Chairman."],
+        ["Subordinate Legislation", "LS: 15 | RS: 15", "Nominated · 1 yr (LS) / Until new (RS)", "Equal size (15 each), separate House panels; No Minister."],
+        ["Privileges / Petitions / Assurances / Ethics", "LS: 15 | RS: 10 (each)", "Nominated", "All four have 15 in LS vs 10 in RS; RS Ethics Committee (1997) predates LS (2000)."],
+        ["Absence of Members", "LS: 15 | RS: NONE", "Nominated · 1 yr", "Exists ONLY in Lok Sabha (leaves of absence >60 days under Art. 101(4))."],
+        ["Welfare of SC/ST / Empowerment of Women", "30 (20 LS + 10 RS) each", "SC/ST: PR-STV · Women: Nom. (1 yr)", "Joint Committees; No Minister; 20 LS + 10 RS ratio."],
+        ["Joint Committee on Offices of Profit", "15 (10 LS + 5 RS)", "Elected by Houses · Duration of LS", "Advises on Art. 102(1)(a) Office of Profit exemptions."]
+      ]
+    },
+    {
+      "title": "24 Departmentally Related Standing Committees (DRSCs) — Secretariat Split",
+      "headers": ["Under Rajya Sabha Chairman (8 Committees)", "Under Lok Sabha Speaker (16 Committees)"],
+      "rows": [
+        ["1. Commerce  2. Education, Women, Children, Youth & Sports  3. Health & Family Welfare  4. Home Affairs", "1. Agriculture, Animal Husbandry & Food Processing  2. Chemicals & Fertilizers  3. Coal, Mines & Steel  4. Communications & IT  5. Defence  6. Energy  7. External Affairs  8. Finance"],
+        ["5. Industry  6. Personnel, Public Grievances, Law & Justice  7. S&T, Environment, Forests & Climate Change  8. Transport, Tourism & Culture", "9. Consumer Affairs, Food & PDS  10. Labour, Textiles & Skill Dev.  11. Petroleum & Natural Gas  12. Railways  13. Rural Dev. & Panchayati Raj  14. Social Justice & Empowerment  15. Housing & Urban Affairs  16. Water Resources"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Montagu-Chelmsford Reforms (PAC 1921); Estimates Committee (1950); Krishna Menon Committee (COPU 1964); Rules Committees of both Houses (1993 DRSCs, expanded 2004).",
+    "landmark_cases": [
+      {
+        "label": "Raja Ram Pal v. Hon'ble Speaker, Lok Sabha (2007, 5-Judge)",
+        "text": "Upheld Parliament's power to expel MPs (following inquiry committee findings in cash-for-query), while confirming expulsion/privilege decisions remain open to limited judicial review for gross illegality or unconstitutionality."
+      },
+      {
+        "label": "Kalpana Mehta v. UoI (2018, 5-Judge)",
+        "text": "Held courts CAN take judicial notice of Parliamentary Standing Committee reports (e.g., for factual context/statutory interpretation) without violating Art. 105(2) or Art. 122, provided no MP's speech/vote is questioned."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Estimates Committee Has ZERO Rajya Sabha Members",
+        "text": "PAC (22 = 15+7) and COPU (22 = 15+7) are bicameral, whereas the Estimates Committee (30 members) is EXCLUSIVELY from Lok Sabha (0 RS members) and is the largest Financial Committee."
+      },
+      {
+        "label": "Minister Exclusion vs House Panels",
+        "text": "No Minister can be a member of PAC, Estimates, COPU, or any of the 24 DRSCs (a member becoming a Minister ceases committee membership). However, House-management panels like Business Advisory Committee & Rules Committee include Leader of House / Parliamentary Affairs Minister."
+      },
+      {
+        "label": "Advisory Power & Binding Trap",
+        "text": "Recommendations of PAC, Estimates, COPU, and DRSCs are ADVISORY ONLY—not binding on Government or Parliament (though tracked via Action Taken Reports). DRSCs cannot examine day-to-day ministerial administration."
+      },
+      {
+        "label": "Asymmetric LS vs RS Panel Sizes",
+        "text": "Absence of Members Committee exists ONLY in LS (15); Rules Committee is larger in RS (16 vs LS 15); BAC is 15 (LS) vs 11 (RS); Privileges, Petitions, Assurances & Ethics are 15 (LS) vs 10 (RS)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "Financial Committees (PAC / Estimates / COPU)", "24 DRSCs (Standing)"],
+      "rows": [
+        ["Selection Method", "Elected annually by House(s) via PR-STV.", "Nominated annually by LS Speaker (21) & RS Chairman (10)."],
+        ["Primary Focus", "Financial economy, CAG audit reports, PSU accounts & appropriation.", "Ministry-specific Bills, Demands for Grants, Annual Reports & long-term policies."],
+        ["Secretariat & Count", "Serviced by LS Secretariat (Chair always from LS; Estimates = LS-only).", "16 serviced by LS Secretariat + 8 serviced by RS Secretariat (Chair appointed by Speaker for the 16 LS panels, by RS Chairman for the 8 RS panels)."]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Legislatures constitute corresponding Financial Committees (PAC, Estimates, COPU) and House Committees under Art. 208 Rules of Procedure.",
+    "upsc_categories": ["Polity"],
+    "linked_acts_and_missions": "Constitution Art. 98, 105, 118, 122; LS Rules Ch. XXVI; Parliament (#5); CAG (#23); President (#1)."
+  }
+}

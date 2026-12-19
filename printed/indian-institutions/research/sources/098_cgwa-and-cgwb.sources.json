@@ -1,0 +1,88 @@
+{
+  "id": "cgwa-and-cgwb",
+  "order": 98,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3b",
+  "verified_by": "verifier-3b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "CGWA: Environment (Protection) Act, 1986 Sec. 3(3), Notification S.O. 38(E) (14 Jan 1997, made permanent Nov 2000); Groundwater Extraction Guidelines S.O. 3289(E) (24 Sept 2020) & Amendment S.O. 1509(E) (29 March 2023); Jan Vishwas Act, 2023. CGWB: Executive subordinate office (1970, upgraded from ETO 1954; GSI GW Wing merged 1972).",
+      "sources": [
+        "https://cgwb.gov.in/",
+        "https://jalshakti-dowr.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed statutory EPA Sec. 3(3) status of CGWA vs executive status of CGWB, plus 2020/2023 Guidelines."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Ministry of Jal Shakti, Dept of Water Resources, RD & GR); CGWA HQ: Jamnagar House, New Delhi; CGWB HQ: Bhujal Bhawan, Faridabad.",
+      "sources": [
+        "https://cgwb.gov.in/",
+        "https://jalshakti-dowr.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified key UPSC trap: Ministry of Jal Shakti (NOT MoEFCC) houses both CGWA and CGWB."
+    },
+    "composition_and_eligibility": {
+      "citation": "S.O. 38(E) (1997) & CGWB Charter: Chairman CGWB (ex-officio Chair CGWA) + 4 CGWB Members (SAM, SML, ED&MM, TT&WQ) + MoJS/MoEFCC/CWC/ONGC reps & NIH/NGRI invitees.",
+      "sources": [
+        "https://cgwb.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed ex-officio Chair linkage and 4 functional CGWB wings/members."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Civil Service / ACC / DoWR cadre appointments for CGWB Chairman & Members.",
+      "sources": [
+        "https://cgwb.gov.in/",
+        "https://jalshakti-dowr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed executive cadre/ACC appointment model."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Central Civil Service rules (60-year superannuation; permanent reconstitution for CGWA).",
+      "sources": [
+        "https://cgwb.gov.in/",
+        "https://jalshakti-dowr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 60-yr retirement age and permanent CGWA status."
+    },
+    "removal_and_salary": {
+      "citation": "Central Govt civil service rules; DoWR, RD & GR budgetary grants under Ministry of Jal Shakti.",
+      "sources": [
+        "https://jalshakti-dowr.gov.in/",
+        "https://cgwb.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Jal Shakti budgetary grants and civil service rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "S.O. 3289(E) (2020) & S.O. 1509(E) (2023) NOC regime, exemptions (farmers/agriculture, individual domestic, MSEs <10 cum/day, ≤5 cum/day drinking), Environmental Compensation (min ₹1 lakh); NGT Act 2010 Sec. 16(g) appeals.",
+      "sources": [
+        "https://cgwb.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed exemptions, State GW Authority carve-out, and NGT appellate pathway."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "M.C. Mehta v. UoI (10 Dec 1996, (1997) 11 SCC 312); Shailesh Singh NGT groundwater orders (2019–2020).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1996 SC directive establishing CGWA and NGT role behind 2020 Guidelines."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,111 @@
+{
+  "id": "trai",
+  "order": 67,
+  "part": 4,
+  "name": "Telecom Regulatory Authority of India",
+  "acronym": "TRAI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Telecom Regulatory Authority of India Act, 1997 (Act No. 24 of 1997; originally constituted 20 Feb 1997 via Ordinance replaced by the 1997 Act; mandate covers telecommunications and, since 2004, broadcasting & cable services).",
+    "key_amendments": "TRAI (Amendment) Act, 2000 (separated adjudicatory/dispute powers into TDSAT, made TRAI recommendatory + regulatory, and created 2 part-time member posts); TRAI (Amendment) Act, 2014 (Act 20 of 2014: substituted Sec. 5(8) replacing permanent govt-job bar with a 2-year bar on govt or telecom-company employment without Central Govt approval); Finance Act, 2017 (merged Cyber Appellate Tribunal & AERAAT into TDSAT); Telecommunications Act, 2023 (Act No. 44 of 2023, assented 24 Dec 2023; phased commencement across 26 June 2024, 5 July 2024 & 2025–2026 rules): Sec. 59(b) (w.e.f. 5 July 2024) amended TRAI Act Sec. 4 to permit private-sector corporate executives (≥30 yrs exp for Chair, ≥25 yrs for Members) alongside Secretary/Addl. Secretary govt officers, aligned broadcasting/telecom authorizations, and introduced Adjudicating Officer / Designated Appeals Committee tiers. Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026) governs TDSAT via the NTC.",
+    "nodal_ministry": "Ministry of Communications (Department of Telecommunications — DoT) [also serves Ministry of Information & Broadcasting for Broadcasting & Cable]",
+    "established_year": "1997 (20 February)",
+    "headquarters": "New Delhi",
+    "essential_summary": "India's independent statutory regulator for telecommunications, broadcasting, and cable services—fixing tariffs/interconnection, setting Quality of Service (QoS) standards, and advising the Central Government on spectrum, licensing, and sector competition."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 3(3)); exercises powers of general superintendence and direction over TRAI's affairs (Sec. 3(4)).",
+    "members": "Not more than 2 whole-time Members and not more than 2 part-time Members appointed by the Central Government (Sec. 3(3), as amended in 2000; max total strength = 5).",
+    "eligibility_rules": "Sec. 4 (as amended by Sec. 59(b), Telecommunications Act, 2023, w.e.f. 5 July 2024): persons of special knowledge and professional experience in telecommunication, industry, finance, accountancy, law, management, or consumer affairs. For Govt servants: must have held post of Secretary or Additional Secretary (or equivalent) to GoI/State Govt. For private-sector / non-govt appointees (new 2023/2024 pathway): must have ≥30 years professional experience (Chairperson) or ≥25 years (Member) and have served as board member or chief executive of a company in specified domains.",
+    "internal_wings": "Divisions for Telecom Services, Broadcasting & Cable Services, Interconnection & QoS, Financial & Economic Analysis, Spectrum/Licensing Policy, Legal & Enforcement, plus Regional Offices and Consumer Advocacy Groups."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet — ACC), via DoT",
+    "selection_committee": "TRAI Act, 1997 does NOT prescribe a statutory Selection Committee; appointments are made by the Central Govt on recommendation of a Cabinet Secretary-headed Search-cum-Selection Committee (ACC approval).",
+    "selection_short": "Cabinet Sec.-headed Search Panel (non-statutory) → Central Govt (ACC)",
+    "tenure": "Not exceeding 3 years as notified by Central Government (Sec. 5(2))",
+    "age_limit": "65 years upper age ceiling (Sec. 5(2))",
+    "reappointment_and_post_retirement": "TRAI Act is silent on routine reappointment beyond Sec. 5(2)'s 'not exceeding 3 years' cap (the 2000 Amendment proviso to Sec. 5(8) expressly permitted reappointment only for members vacating under the 2000 transition Sec. 5(3)). Post-retirement (Sec. 5(8) as amended in 2014): Chairperson and whole-time Members cannot, for 2 years after leaving office, accept ANY Central/State Government employment OR any appointment in a telecommunication-service company without prior Central Govt approval (narrowed from the original permanent govt-job ban).",
+    "reappointment_short": "Act silent on routine reappointment (3-yr term); 2-yr bar on govt/telecom jobs without CG approval",
+    "resignation_to": "Central Government (3 months' written notice under Sec. 5(7)(a))",
+    "removal_procedure": "Under Sec. 7(1), Central Govt may remove any Member (including Chairperson) on 5 grounds: (a) adjudged an insolvent; (b) convicted of an offence involving moral turpitude; (c) become physically or mentally incapable of acting as a member; (d) acquired prejudicial financial or other interest; or (e) so abused position as to render continuance prejudicial to public interest. Under Sec. 7(2), removal under clause (d) or (e) requires giving the member a reasonable opportunity of being heard (with inquiry procedure if prescribed under Sec. 35(2)(c) Rules; NO statutory SC Judge inquiry like CCI).",
+    "removal_short": "Central Govt (Sec. 7; hearing & prescribed inquiry for bias/abuse)",
+    "funding_and_salary": "TRAI General Fund (Sec. 22: Central Govt grants, fees & charges); accounts audited by CAG (Sec. 23). Salaries/allowances governed by Central Govt Rules (cannot be varied to disadvantage under Sec. 5(6))."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Recommendatory Functions (Sec. 11(1)(a))",
+        "text": "Makes mandatory-to-seek (though non-binding) recommendations to Central Govt/DoT on need/timing of new service providers, license terms & revocation, spectrum management efficiency, and technological improvements (Central Govt must seek TRAI views on licensing/spectrum, though it is not bound to accept them)."
+      },
+      {
+        "label": "Regulatory & Tariff Functions (Sec. 11(1)(b) & Sec. 11(2))",
+        "text": "Ensures compliance with license terms, regulates interconnection & revenue-sharing between operators, lays down Quality of Service (QoS) benchmarks, protects consumer interests, and notifies binding Telecommunication Tariff Orders (TTOs)."
+      },
+      {
+        "label": "Broadcasting & Cable Regulation",
+        "text": "Since 2004 notification under Sec. 2(1)(k), regulates DTH, cable TV, IPTV, and broadcasting tariffs/interconnection alongside Ministry of Information & Broadcasting."
+      },
+      {
+        "label": "Telecommunications Act, 2023 Alignment",
+        "text": "Harmonizes telecom/broadcasting authorizations under the new 2023 Act (replacing Indian Telegraph Act 1885 & Indian Wireless Telegraphy Act 1933), empowers action against predatory pricing, and operates alongside Digital Bharat Nidhi (replacing USOF)."
+      }
+    ],
+    "power_nature": "Recommendatory (for licensing/spectrum) + Binding Statutory Regulatory & Tariff Authority (for interconnection, tariffs, QoS, spam/DND, and broadcasting pricing).",
+    "special_powers": "Sec. 12: power to call for information, conduct investigations, and inspect books of service providers; Sec. 13: power to issue binding directions; Sec. 29–30: penalties/prosecution for contravention of directions.",
+    "jurisdiction_limits_and_exclusions": "Does NOT grant telecom licenses or allocate/auction spectrum itself (DoT / Central Govt does so under Telecommunications Act, 2023); does NOT adjudicate individual consumer complaints (Consumer Commissions) or licensor-licensee / operator-operator disputes (TDSAT under Sec. 14). Does NOT directly govern OTT content moderation (MeitY / MIB IT Rules).",
+    "reporting_chain": "Submits Annual Report & audited accounts to Central Government (DoT), laid before Parliament (Sec. 24); recommendations on tariffs/policy are published transparently.",
+    "appellate_pathway": "Orders, directions, or decisions of TRAI → Telecom Disputes Settlement and Appellate Tribunal (TDSAT) within 30 days (Sec. 14 & Sec. 14A; TDSAT governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC: 5-yr term, 70/67 caps) → Supreme Court of India within 90 days (Sec. 18, except consent orders). Note: TRAI's legislative regulations under Sec. 36 bypass TDSAT and go to High Court writ review (BSNL v. TRAI 2013)."
+  },
+  "genesis": {
+    "founding_committee": "National Telecom Policy 1994 & telecom liberalization reforms led to TRAI's creation in Feb 1997; 2000 Amendment carved out TDSAT following early jurisdiction clashes between DoT and TRAI.",
+    "landmark_cases": [
+      {
+        "label": "BSNL v. TRAI (2013)",
+        "text": "SC held that TDSAT lacks power to strike down legislative regulations framed by TRAI under Sec. 36—challenges to subordinate legislation must go to High Courts under Art. 226."
+      },
+      {
+        "label": "COAI v. TRAI (2016)",
+        "text": "SC struck down TRAI's call-drop compensation regulation as arbitrary, unreasonable, and ultra vires the TRAI Act for failing to account for faultless technical drops."
+      },
+      {
+        "label": "CCI v. Bharti Airtel Ltd. (2018)",
+        "text": "SC affirmed TRAI's primary jurisdiction to decide technical/telecom jurisdictional facts (PoIs, licensing obligations) before CCI initiates antitrust probes."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "TRAI vs TDSAT Separation Trap",
+        "text": "TRAI does NOT adjudicate disputes between telecom companies or between licensees and DoT—the 2000 Amendment stripped TRAI of adjudicatory powers and vested them in TDSAT (Sec. 14)!"
+      },
+      {
+        "label": "Telecommunications Act 2023 Private-Sector Trap",
+        "text": "Since 5 July 2024 (Sec. 59(b) of Telecommunications Act, 2023), TRAI Chair & Members NO LONGER have to be civil servants—private-sector CEOs/board members with 30 yrs (Chair) or 25 yrs (Member) experience are statutorily eligible!"
+      },
+      {
+        "label": "3-Year Term vs 5-Year Regulators Trap",
+        "text": "Unlike CCI, CERC, PNGRB, and AERA (all 5-year terms), TRAI Chair & Members have a tenure of NOT EXCEEDING 3 YEARS (Sec. 5(2)), and Sec. 5(8) (2014 Amend) allows post-retirement govt/telecom jobs after 2 years (or earlier with CG approval)!"
+      },
+      {
+        "label": "Broadcasting & Non-Binding Licensing Advice Trap",
+        "text": "TRAI regulates BOTH telecom AND broadcasting/cable (since 2004), and while Central Govt must SEEK TRAI recommendations on licensing/spectrum, those recommendations are NOT binding on DoT."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "TRAI", "TDSAT", "CCI"],
+      "rows": [
+        ["Nature", "Sectoral Regulator (TRAI Act 1997)", "Appellate & Dispute Tribunal (Sec. 14 TRAI Act)", "Economy-wide Antitrust Regulator (2002 Act)"],
+        ["Tenure / Age", "Up to 3 yrs / 65 yrs", "5 yrs / 70 (Chair) & 67 (Members) [2026 Act]", "5 yrs / 65 yrs"],
+        ["Appellate Chain", "TDSAT (orders) / HC Art. 226 (regulations)", "Supreme Court within 90 days (Sec. 18)", "NCLAT (60d) → Supreme Court (60d)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Telecommunications & Broadcasting are Union List Entry 31).",
+    "upsc_categories": ["Economics", "Polity", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "TRAI Act 1997 (2000 & 2014 Amends); Telecommunications Act 2023 (Act 44 of 2023); Tribunals Reforms Act 2026; TDSAT (#122); CCI (#66); Digital Bharat Nidhi / BharatNet."
+  }
+}

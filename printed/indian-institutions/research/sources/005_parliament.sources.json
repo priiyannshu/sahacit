@@ -1,0 +1,99 @@
+{
+  "id": "parliament-of-india",
+  "order": 5,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "pilot-draft",
+  "verified_by": "batch-0-fix-verifier",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part V Ch. II (Art. 79–122); Art. 379 (historical Provisional Parliament); Art. 239AA, 330A, 331, 332A, 333, 334, 334A; 33rd, 52nd (1985), 91st (2003), 104th (2019, eff. 25 Jan 2020), and 106th (2023) Constitutional Amendments",
+      "sources": [
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf",
+        "https://prsindia.org/billtrack/prs-products/prs-bill-summary-3397",
+        "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2289474&reg=1&lang=1",
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1992755"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected and verified: (1) 106th Amendment Act, 2023 explicitly covers Art. 330A (LS), Art. 332A (State Assemblies), Art. 239AA (Legislative Assembly of NCT of Delhi), and Art. 334A (15-year sunset post-Census/Delimitation); (2) 104th Amendment Act, 2019 (w.e.f. 25 Jan 2020) extended SC/ST reservation till 25 Jan 2030 and ended Anglo-Indian nominations in both LS (Art. 331) and State Assemblies (Art. 333) via Art. 334; (3) anchor.established_year distinguishes Constituent Assembly (1947–50), Provisional Parliament under Art. 379 (1950–52), and first elected RS (3 Apr 1952) and LS (17 Apr 1952)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 98 (Secretariat of Parliament); Government of India (Allocation of Business) Rules, 1961 (Ministry of Parliamentary Affairs)",
+      "sources": [
+        "https://www.mpa.gov.in/ministry",
+        "https://cabsec.gov.in/report_document/allocationbusinessrule/completeaobrules/english/1_Upload_4265.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed: Independent Legislature with separate Lok Sabha and Rajya Sabha Secretariats (Art. 98); Ministry of Parliamentary Affairs coordinates Government legislative business, summoning/prorogation dates, whips liaison, and assurances under AoB Rules, 1961."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 80, 81, 84, 93, 98, 102; Fourth Schedule; RPA 1951 Sec. 3, 4(c)/(cc)/(ccc), 8(3), 8(4); LS Rules (Rule 287 BAC) & RS Rules",
+      "sources": [
+        "https://www.indiacode.nic.in/bitstream/123456789/2096/5/a1951-43.pdf",
+        "https://sansad.in/rs/about/introduction",
+        "https://www.eci.gov.in/term-of-the-houses/",
+        "https://sansad.in/rs/committees/17?departmentally-related-standing-committees",
+        "https://sansad.in/getFile/LSSCOMMITTEE/Business%20Advisory%20Committee/Introduction/39.pdf?source=loksabhadocs",
+        "https://prsindia.org/billtrack/the-representation-of-the-people-second-amendment-and-validation-bill-2013"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected and verified: (1) extra_tables[1] BAC term updated to 'Until new Committee nominated (reconstituted annually around June in LS; Rule 287)'; (2) composition.eligibility_rules notes narrow RPA 1951 Sec. 4(c)/(cc)/(ccc) local-elector rules for autonomous districts of Assam, Lakshadweep, and Sikkim alongside general parliamentary-elector eligibility."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 80, 81, 89, 93, 326; RPA 1951 (as amended by Act 40 of 2003); Kuldip Nayar v. UoI (2006)",
+      "sources": [
+        "https://sansad.in/rs/about/introduction",
+        "https://prsindia.org/articles-by-prs-team/how-rajya-sabha-polls-came-to-be-open-ballot",
+        "https://cms.rajyasabha.nic.in/UploadedFiles/ElectronicPublications/Sixty%20Year%20RS_New.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed: Direct FPP election with 18+ suffrage (LS); indirect open-ballot PR-STV by elected MLAs of States and Delhi/Puducherry/J&K UTs plus 12 President-nominated members on CoM advice (RS); 2003 RPA amendment introduced open ballot and removed State domicile requirement for RS."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 83(1), 83(2), 84(b), 94 (second proviso)",
+      "sources": [
+        "https://www.eci.gov.in/term-of-the-houses/",
+        "https://sansad.in/rs/about/introduction"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed: LS 5 years (extendable 1 year at a time during Art. 352 emergency); RS permanent House with 6-year member term and 1/3rd retiring every 2 years; min age 25 (LS) / 30 (RS) with no upper age ceiling; Speaker continues until immediately before first meeting of new LS."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 67(b), 90(c), 92, 94(c), 96, 101(3) (33rd Amend. 1974), 103, 106, 112(3)(b); Tenth Schedule",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-92/",
+        "https://www.constitutionofindia.net/articles/article-96-the-speaker-or-the-deputy-speaker-not-to-preside-while-a-resolution-for-his-removal-from-office-is-under-consideration/",
+        "https://cms.rajyasabha.nic.in/UploadedFiles/LegislativeSection/LegislativeRules/English_2052022english_3092021rules_pro.pdf",
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected and verified: lifecycle.removal_procedure and traps.common_traps[2] now contrast Art. 96(2) (LS Speaker votes in first instance without casting vote during removal resolution) with Art. 92(2) (RS Chairman/VP, not an RS member, cannot vote at all during removal proceedings; Art. 92(2) is silent on Deputy Chairman)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 54, 61, 66, 75(3), 85, 100(3), 107, 108, 110, 111, 114, 117(1), 117(3), 122, 168–212, 248–253, 265, 312, 352, 368; LS Rule 198",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-100-voting-in-houses-power-of-houses-to-act-notwithstanding-vacancies-and-quorum/",
+        "https://www.constitutionofindia.net/articles/article-107/",
+        "https://www.constitutionofindia.net/articles/article-108-joint-sitting-of-both-houses-in-certain-cases/",
+        "https://www.constitutionofindia.net/articles/article-117/",
+        "https://www.constitutionofindia.net/articles/article-368/",
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf",
+        "https://sansad.in/ls/committee/introduction"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected and verified: (1) Art. 100(3) quorum specifies that LS Speaker (as an LS member) counts toward LS quorum whereas RS Chairman (VP, not an RS member) does NOT count toward RS quorum; (2) mandate.core_functions[3] distinguishes Presidential elections under Art. 54 (12 nominated RS MPs do NOT vote) from VP elections under Art. 66 (all MPs vote); (3) extra_tables[0] specifies President's prior recommendation for Financial Bill Cat. I (Art. 117(1)) amendments except reducing/abolishing any tax, and >=50% State Legislature ratification under Art. 368(2) proviso for federal provisions; (4) traps.common_traps[0] includes non-lapsing of bills passed by both Houses awaiting President's assent."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Constituent Assembly (1946–49); DRSCs 1993/2004; Sita Soren v. UoI (2024, 7-Judge); Kihoto Hollohan v. Zachillhu (1992); Keisham Meghachandra Singh (2020)",
+      "sources": [
+        "https://api.sci.gov.in/supremecourt/2014/10177/10177_2014_1_1501_51211_Judgement_04-Mar-2024.pdf",
+        "https://api.sci.gov.in/jonew/judis/39448.pdf",
+        "https://sansad.in/rs/committees/17?departmentally-related-standing-committees"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed: DRSCs established in 1993 (17 committees) and expanded to 24 in 2004; Sita Soren v. UoI (4 Mar 2024, 7-Judge Bench) unanimously overruled P.V. Narasimha Rao (1998) holding no Art. 105(2)/194(2) bribery immunity; Kihoto Hollohan (1992) subjected 10th Schedule Speaker orders to judicial review; Keisham Meghachandra Singh (2020) set 3-month reasonable outer limit."
+    }
+  },
+  "unresolved_flags": []
+}

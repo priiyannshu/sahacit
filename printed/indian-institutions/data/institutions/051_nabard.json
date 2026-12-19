@@ -1,0 +1,87 @@
+{
+  "id": "nabard",
+  "order": 51,
+  "part": 3,
+  "name": "National Bank for Agriculture and Rural Development",
+  "acronym": "NABARD",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The National Bank for Agriculture and Rural Development Act, 1981 (Act No. 61 of 1981, enacted 30 Dec 1981; commenced operations 12 July 1982). Took over agricultural credit functions of RBI and refinance functions of erstwhile Agricultural Refinance and Development Corporation (ARDC).",
+    "key_amendments": "NABARD (Amendment) Act, 2018 (Act No. 7 of 2018): transferred RBI's remaining 0.4% equity stake (₹20 crore) to Central Government making NABARD 100% Central Govt owned; increased authorized share capital six-fold from ₹5,000 crore to ₹30,000 crore (expandable further by Central Govt in consultation with RBI); explicitly expanded mandate to cover micro, small and medium enterprises (MSMEs), handlooms, and rural enterprises. Banking Regulation (Amendment) Act, 2020 expanded RBI's direct regulatory powers over Co-operative Banks while preserving NABARD's statutory inspection/supervisory role over RRBs and StCBs/DCCBs under Sec. 35(6) BR Act, 1949.",
+    "nodal_ministry": "Ministry of Finance (Department of Financial Services — DFS)",
+    "established_year": "1982 (12 July 1982)",
+    "headquarters": "Mumbai, Maharashtra (with Regional Offices across States/UTs)",
+    "essential_summary": "India's apex statutory Development Financial Institution (AIFI) for agriculture, rural development, MSMEs, and rural infrastructure—providing refinance (NOT direct retail loans to farmers), administering RIDF, and supervising Regional Rural Banks and Rural Co-operative Banks."
+  },
+  "composition": {
+    "chairperson": "Chairman (Sec. 6(1)(a)) — full-time executive head appointed by Central Government in consultation with RBI (following FSIB recommendation & ACC approval); in a vacancy, the Managing Director temporarily performs Chairman's duties (Sec. 7).",
+    "members": "Board of Directors (Sec. 6(1)): 1 Chairman + 3 Expert Directors (rural economics, rural dev., cottage/village industries, MSMEs, co-op/RRB/commercial banking) + 3 RBI Directors + 3 Central Govt Officials + 4 State Govt Officials + proportional elected non-govt shareholder directors (currently nil after 100% GoI ownership) + 1 Managing Director (Sec. 6(1)(g)). Central Govt may also appoint Whole-Time Directors / DMDs (Sec. 6(3)).",
+    "eligibility_rules": "Expert directors (Sec. 6(1)(b)) must possess special knowledge or professional experience in rural economics, rural development, village/cottage industries, MSMEs, or co-operative/RRB/commercial banking. Sec. 9 disqualifies insolvents, persons of unsound mind, moral-turpitude convicts, and those removed from Board/detrimental to public interest.",
+    "internal_wings": "Regional Offices across States & UTs; NABARD Consultancy Services (NABCONS); NABKISAN Finance Ltd.; NABSAMRUDDHI Finance Ltd.; NABVENTURES Ltd.; NABFOUNDATION; National Bank for Agriculture and Rural Development Staff College & BIRD (Bankers Institute of Rural Development, Lucknow)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government in consultation with RBI (Sec. 6(2)–(3)); executive Chairman and Deputy Managing Directors (DMDs) are recommended by FSIB and approved by ACC.",
+    "selection_committee": "Financial Services Institutions Bureau (FSIB) interviews and recommends Chairman & Whole-Time Directors/DMDs → Appointments Committee of the Cabinet (ACC) → notified by Central Government under NABARD Act, 1981.",
+    "selection_short": "FSIB → Central Govt (ACC) in consultation with RBI",
+    "tenure": "Chairman (Sec. 7(1)), MD & Whole-Time Directors (Sec. 8(1)): up to 5 years as specified by Central Government. Expert & RBI Directors (Sec. 6(1)(b)–(c)): up to 3 years (Sec. 7(2)), max 6 years continuous service. Govt/nominated directors under Sec. 6(1)(b)–(f) hold office during Central Government pleasure.",
+    "age_limit": "No rigid numerical upper age cap in NABARD Act, 1981 (executive FSIB/ACC appointment norms apply, typically 60 yrs superannuation / eligibility ceiling).",
+    "reappointment_and_post_retirement": "Chairman, MD, Whole-Time Directors & nominated Directors ARE eligible for reappointment (subject to max 6 continuous years cap for expert/RBI directors under Sec. 7 proviso).",
+    "reappointment_short": "Eligible for reappointment (experts/RBI directors capped at 6 yrs continuous)",
+    "resignation_to": "Central Government (written notice; Chairman/MD/WTD relinquishment rules under Secs. 7–10).",
+    "removal_procedure": "Chairman (Sec. 7): Central Government may terminate term prematurely with >=3 months' written notice or 3 months' salary/allowances in lieu (Sec. 7(1A)) OR remove Chairman at any time in consultation with RBI (Sec. 7(3)). MD & Whole-Time Directors (Sec. 8): Central Govt in consultation with RBI may remove after giving reasonable opportunity of showing cause (Sec. 8(2)) OR terminate prematurely via >=3 months' written notice/salary in lieu in consultation with RBI (Sec. 8(3)). Other nominated/official directors hold office at Central Govt pleasure (Sec. 7) and vacate upon Sec. 9 disqualifications or consecutive unexcused absences (Sec. 10).",
+    "removal_short": "Central Govt (Secs. 7–8: 3 months' notice / RBI consultation; show-cause for MD/WTD)",
+    "funding_and_salary": "100% Government of India owned (authorized capital ₹30,000 crore); funded via Central Govt equity, RBI/market borrowings, Rural Infrastructure Development Fund (RIDF) PSL-shortfall deposits, and bond issuances. Salaries of MD/WTDs determined by Board with prior Central Govt approval & RBI consultation (Sec. 8(1)); accounts audited by Companies Act Sec. 141(1)-qualified auditors appointed by Central Govt in consultation with RBI (Sec. 48(1), though Central Govt retains power under Sec. 48(6) to appoint CAG at any time)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Apex Agricultural & Rural Refinance", "text": "Provides short-term, medium-term, and long-term refinance to State Co-operative Banks (StCBs), District Central Co-operative Banks (DCCBs), Regional Rural Banks (RRBs), Scheduled Commercial Banks, Small Finance Banks, and State Land Development Banks for agriculture, rural infrastructure, and MSMEs."},
+      {"label": "Rural Infrastructure Development Fund (RIDF, est. 1995–96)", "text": "Administers RIDF (funded by Scheduled Commercial Banks' Priority Sector Lending shortfalls) to extend low-cost loans to State Governments and State corporations for rural irrigation, roads, bridges, drinking water, and social infrastructure; also manages LTIF, WIF, and MIF."},
+      {"label": "Supervisory Authority over RRBs & Rural Co-ops", "text": "Conducts statutory inspections of RRBs, State Co-operative Banks (StCBs), and District Central Co-operative Banks (DCCBs) under Sec. 35(6) of the Banking Regulation Act, 1949 (while RBI retains licensing, regulatory policy, and penal powers)."},
+      {"label": "Financial Inclusion, SHG-Bank Linkage & Climate Finance", "text": "Pioneered Self-Help Group (SHG)–Bank Linkage Programme (1992), Kisan Credit Card (KCC) framework (1998), E-Shakti, FPO promotion, Watershed/Tribal Development (WADI), and serves as National Implementing Entity (NIE) for Adaptation Fund (UNFCCC) and Direct Access Entity for Green Climate Fund (GCF)."}
+    ],
+    "power_nature": "Apex Development Finance Institution (All-India Financial Institution — AIFI) & Statutory Supervisory Body for RRBs and Rural Co-operative Banks (regulated by RBI under Sec. 45L/45N RBI Act).",
+    "special_powers": "Statutory inspection powers over RRBs and StCBs/DCCBs under Sec. 35(6) BR Act, 1949; free access to borrower/eligible institution records (Sec. 35 NABARD Act); administers Priority Sector Lending (PSL) shortfall funds (RIDF) on RBI directions.",
+    "jurisdiction_limits_and_exclusions": "Does NOT provide direct retail loans to individual farmers (operates via refinance to banks/co-ops/FPOs/State Govts); does NOT issue banking licenses or regulate Urban Co-operative Banks (UCBs)—RBI holds exclusive licensing and expanded UCB/co-op regulatory power (enhanced by BR Amendment Act 2020); Primary Agricultural Credit Societies (PACS) remain outside BR Act banking supervision.",
+    "reporting_chain": "Submits Annual Report, balance sheet, P&L, and auditor's report to Central Government & RBI within 4 months of closing annual accounts; Central Govt lays them before both Houses of Parliament (Sec. 48(5)).",
+    "appellate_pathway": "Regulated by RBI as an AIFI; administrative/service appeals follow statutory/writ routes; supervisory findings on RRBs/Co-ops feed into RBI regulatory enforcement under BR Act, 1949."
+  },
+  "extra_tables": [
+    {
+      "title": "NABARD vs RBI vs NCDC (Rural & Co-operative Institutional Split)",
+      "headers": ["Dimension", "NABARD", "RBI", "NCDC"],
+      "rows": [
+        ["Legal Anchor", "NABARD Act, 1981 (est. 12 July 1982)", "RBI Act, 1934 & BR Act, 1949", "NCDC Act, 1962 (est. 1963)"],
+        ["Nodal Ministry", "Ministry of Finance (DFS)", "Ministry of Finance (DFS)", "Ministry of Cooperation"],
+        ["Role on Co-ops / RRBs", "Refinance + statutory inspection of RRBs, StCBs & DCCBs (Sec. 35(6) BR Act)", "Banking licensing, CRR/SLR, regulatory policy & UCB/Co-op control (BR Amend 2020)", "Promotes/finances non-credit & agri-marketing/processing co-operatives"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "CRAFICARD (Committee to Review Arrangements for Institutional Credit for Agriculture and Rural Development, 1979) chaired by B. Sivaraman.",
+    "landmark_cases": [
+      {"label": "Statutory Evolution (1982–2018)", "text": "Originally co-owned by RBI (initially 50%, later reduced to 0.4%) and Central Govt; NABARD (Amendment) Act, 2018 eliminated RBI equity altogether (100% GoI) to cure regulator-owner conflict of interest."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Direct Retail Lending Trap", "text": "NABARD does NOT give direct loans to individual farmers—it provides REFINANCE to RRBs, Co-operative Banks, and Commercial Banks, plus infrastructure loans to State Govts via RIDF."},
+      {"label": "RBI Ownership & Capital Trap", "text": "RBI NO LONGER owns any share in NABARD! The 2018 Amendment transferred RBI's last 0.4% stake to the Central Government (100% GoI owned) and raised authorized capital from ₹5,000 cr to ₹30,000 cr."},
+      {"label": "Co-op Bank Regulation vs Supervision Trap", "text": "RBI retains banking licensing and regulatory control over Co-operative Banks (strengthened by BR Amendment Act 2020), while NABARD conducts statutory inspections of RRBs and Rural Co-ops (StCBs/DCCBs) — NOT Urban Co-op Banks (UCBs)."},
+      {"label": "Audit Trap (Sec. 48)", "text": "Unlike solely CAG-audited corporations, NABARD's annual accounts are audited by Companies Act Sec. 141(1)-qualified auditors appointed by Central Govt in consultation with RBI (Sec. 48(1)), though Central Govt may also appoint CAG at any time under Sec. 48(6). (Sec. 39 is merely Incidental Powers.)"}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "NABARD (#51)", "SIDBI (#52)", "NaBFID (#55)"],
+      "rows": [
+        ["Enabling Act & Year", "NABARD Act, 1981 (est. 1982)", "SIDBI Act, 1989 (est. 1990)", "NaBFID Act, 2021 (est. 2021)"],
+        ["Headquarters", "Mumbai", "Lucknow", "Mumbai"],
+        ["Ownership", "100% Central Govt (post-2018)", "Mixed (GoI ~20.85%, SBI, LIC, NABARD, PSBs)", "100% GoI initially (min 26% GoI floor)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Co-operative Banks (StCBs), District Central Co-operative Banks (DCCBs), and Regional Rural Banks (RRBs) operate at State/District levels under NABARD refinance & supervision.",
+    "upsc_categories": ["Economics", "Polity", "Environment and Ecology"],
+    "linked_acts_and_missions": "NABARD Act 1981; Banking Regulation Act 1949 (Secs. 35(6), 56) & BR Amend 2020; RIDF; SHG-Bank Linkage; Kisan Credit Card; Green Climate Fund / Adaptation Fund; RBI (#44); SIDBI (#52); NCDC (#63)."
+  }
+}

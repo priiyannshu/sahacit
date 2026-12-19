@@ -1,0 +1,100 @@
+{
+  "id": "governor-of-a-state",
+  "order": 9,
+  "part": 1,
+  "name": "Governor of a State",
+  "acronym": "Governor",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part VI, Chapter II — Articles 153–162 (State Executive), Art. 163–167 (Aid & Advice), Art. 174–176 (Sessions), Art. 192 (Disqualification), Art. 200–201 (Assent to Bills), Art. 213 (Ordinances), Art. 356 (President's Rule report) & Art. 361 (Immunity); Governors (Emoluments, Allowances and Privileges) Act, 1982.",
+    "key_amendments": "7th Amend. Act, 1956 (proviso to Art. 153: same person can be appointed Governor for two or more States; Art. 158(3A): President allocates emoluments among States); 42nd Amend. (1976) made CoM advice explicitly binding on President (Art. 74), whereas Art. 163 was NOT amended—preserving Governor's express/constitutional discretion.",
+    "nodal_ministry": "Independent Constitutional Head (Central liaison: Ministry of Home Affairs; State executive head at Raj Bhavan / Lok Bhavan)",
+    "established_year": "1950 (26 Jan — succeeded Provincial Governors under Govt. of India Act, 1935)",
+    "headquarters": "Raj Bhavan (State Capitals)",
+    "essential_summary": "Dual-hatted constitutional head of the State Executive (Art. 154) and federal link to the Union, holding office during the President's pleasure and exercising statutory/situational discretion where constitutionally permitted."
+  },
+  "composition": {
+    "chairperson": "Single constitutional office per State (7th Amend. 1956 allows one person to hold charge of 2+ States simultaneously; Lieutenant Governors/Administrators head UTs under Art. 239/239AA).",
+    "members": "Supported by Governor's Secretariat and State Council of Ministers headed by Chief Minister (Art. 163) which aids and advises except where Governor exercises constitutional discretion.",
+    "eligibility_rules": "Constitution (Art. 157): Citizen of India + completed 35 years of age. Conditions (Art. 158): Must NOT be MP or MLA/MLC (seat deemed vacated on entering office) and must NOT hold any office of profit. Conventions (Sarkaria Commission, 1988—NOT constitutional mandates): (1) outsider not belonging to the State, (2) active consultation with State CM before appointment.",
+    "internal_wings": "Oath administered by Chief Justice of concerned High Court (or seniormost HC Judge available, Art. 159); Special Administrative Responsibilities under Art. 371 series (371, 371A, 371C, 371F, 371H, 371J) & 5th/6th Schedules."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India by warrant under hand and seal (Art. 155 — acted on Union Council of Ministers' advice; NOT elected by people or State Legislature).",
+    "selection_committee": "None (Executive choice by Union Cabinet / Prime Minister; neither parliamentary confirmation nor statutory Selection Panel exists).",
+    "selection_short": "President (on Union CoM advice); no Selection Panel or election",
+    "tenure": "Normal term 5 years, subject to President's pleasure (Art. 156(1) & (3)); continues until successor enters office (Art. 156(3) proviso—no interregnum).",
+    "age_limit": "Minimum 35 years; NO upper retirement age ceiling.",
+    "reappointment_and_post_retirement": "Eligible for reappointment in same or another State for unlimited terms; no constitutional bar on further Union/public offices.",
+    "reappointment_short": "Reappointment permitted; no upper age limit",
+    "resignation_to": "President of India (writing under own hand, Art. 156(2)).",
+    "removal_procedure": "Holds office during the pleasure of the President (Art. 156(1)) — Constitution specifies NO impeachment procedure or grounds for removal! However, B.P. Singhal v. UoI (2010, 5-Judge Bench) held that President's pleasure is NOT arbitrary/unfettered: a Governor cannot be removed merely due to change of Union govt or ideological disagreement without valid, compelling reasons (subject to limited judicial review, though Court will not restore office if tenure already lapsed).",
+    "removal_short": "President's pleasure (no impeachment; B.P. Singhal bars arbitrary removal)",
+    "funding_and_salary": "Rs 3,50,000/month (Governors Act, 1982, as amended 2018) + rent-free official residence (Art. 158(3)). Emoluments & allowances are CHARGED on Consolidated Fund of the State (non-votable; cannot be diminished during term, Art. 158(4))—for common Governors, President allocates shares among States under Art. 158(3A)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Executive & Appointment Powers", "text": "All State executive actions are taken in Governor's name (Art. 166). Appoints CM & Ministers (Art. 164), Advocate General (Art. 165), State Election Commissioner (Art. 243K), and SPSC Chairman/Members (Art. 316—but CANNOT remove SPSC members, only President can!). Acts as ex-officio Chancellor of State Universities where State statute so provides (not an inherent constitutional role)."},
+      {"label": "Legislative & Ordinance Powers (Art. 168, 174–176, 200, 213)", "text": "Summons, prorogues & dissolves Assembly (Art. 174—on CoM advice per Nabam Rebia); addresses opening session; nominates 1/6th of Legislative Council (Art. 171(5)); acts on Bills (Art. 200) and promulgates Ordinances when Legislature is not in session (Art. 213—lapses 6 weeks after reassembly unless approved)."},
+      {"label": "Judicial / Pardoning Power (Art. 161)", "text": "Grants pardons, reprieves, respites, remissions or suspends/commutes sentences for offences under State executive-power laws. CANNOT pardon a death sentence (can only suspend/remit/commute where law permits) and has ZERO power over Court-Martial sentences (Art. 72 exclusive to President)."},
+      {"label": "Constitutional & Federal Reserve Powers", "text": "Mandatory reservation under Art. 200 second proviso of any Bill derogatory to High Court powers; sends report for President's Rule (Art. 356); exercises special Schedule V/VI & Art. 371-series responsibilities."}
+    ],
+    "power_nature": "Nominal Constitutional Head bound by State CoM aid & advice (Art. 163), EXCEPT in narrow Constitutional & Situational Discretion zones.",
+    "special_powers": "Under Art. 163(2), Governor's decision on whether a matter falls within constitutional discretion is textually stated as final—yet S.R. Bommai & Nabam Rebia held Art. 163 discretion is NOT immune from judicial review. Under Art. 361, Governor is personally immune from criminal proceedings & arrest during term and not answerable to any court for official acts.",
+    "jurisdiction_limits_and_exclusions": "Cannot remove SPSC Chair/members (only President under Art. 317) or HC Judges (Parliament/President). Cannot declare Assembly sessions invalid after Speaker reconvenes adjourned House (State of Punjab, 2023). Cannot exercise pocket/absolute veto over Bills (Special Reference No. 1 of 2025). Cannot promulgate Ordinance without President's prior instructions in three Art. 213(1) proviso cases.",
+    "reporting_chain": "Reports to President of India on constitutional breakdown (Art. 356) & Schedule V Tribal Areas administration; lays CAG, SPSC & State FC reports before State Legislature.",
+    "appellate_pathway": "Governor's Art. 161 clemency, Art. 163/174/356 acts & Art. 200 prolonged unexplained inaction are challengeable via Writ Petitions under Art. 226 (HC) / Art. 32 (SC)."
+  },
+  "extra_tables": [
+    {
+      "title": "Governor (Art. 200 / 213) vs President (Art. 111 / 201 / 123) — Assent & Veto Trap",
+      "headers": ["Dimension", "Governor (State Bills / Ordinances)", "President (Union & Reserved State Bills)"],
+      "rows": [
+        ["Bill Assent Options", "Art. 200: (1) Assent, (2) Withhold & return with message (non-Money Bill), or (3) Reserve for President. Special Reference No. 1 of 2025: NO pocket/simpliciter veto.", "Art. 111 (Union): Assent, Withhold, or Return once (suspensive). Art. 201 (Reserved State Bill): Assent, Withhold, or direct Governor to return."],
+        ["After Legislature Re-passes Bill", "Governor CANNOT withhold assent again under Art. 200 first proviso—must either grant assent OR reserve the Bill for the President (Special Reference No. 1 of 2025, clarifying TN v. Governor).", "Union Bill (Art. 111): MUST assent. Reserved State Bill (Art. 201): NOT bound to assent even after State Legislature re-passes within 6 months!"],
+        ["Ordinance Power & Prior Sanction", "Art. 213: Needs President's prior instructions in 3 cases (Art. 213(1) proviso: Bill needing Pres. sanction / reservation / Art. 254(2)).", "Art. 123: Needs NO prior sanction of any higher authority; valid max 6 months + 6 weeks."],
+        ["Pardoning Power (Art. 161 vs 72)", "State-law offences only; NO Court-Martial power; CANNOT pardon death sentence (can suspend/remit/commute).", "Union & State laws + Court-Martial + full power to PARDON death sentences."]
+      ]
+    },
+    {
+      "title": "Governor's Discretion (Art. 163) — Constitutional vs Situational",
+      "headers": ["Category", "Specific Triggers & Legal Rule"],
+      "rows": [
+        ["Express Constitutional Discretion", "(1) Reserving Bills for President (Art. 200 — mandatory if derogatory to HC); (2) Recommending President's Rule (Art. 356); (3) Additional charge as UT Administrator (Art. 239(2)); (4) Sixth Schedule royalty/dispute determinations (Assam, Meghalaya, Tripura, Mizoram); (5) Special Art. 371A/C/F/H/J responsibilities."],
+        ["Situational Discretion", "(1) Appointing CM in a hung Assembly (no clear majority); (2) Dismissing CoM that refuses to resign after losing Assembly confidence; (3) Dissolving Assembly when CoM has lost majority (floor test mandatory per S.R. Bommai)."],
+        ["Non-Discretionary (CoM Binding)", "Summoning/proroguing House with active majority CoM (Nabam Rebia, 2016); Art. 161 clemency decisions (Maru Ram, 1980); Art. 192 MLA disqualification (ECI opinion binding)."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Constituent Assembly (dropped initial proposal for elected Governor in favour of President-appointed Governor on Nehru/Ambedkar consensus); Sarkaria Commission (1988) & Punchhi Commission (2010) on Governor guidelines.",
+    "landmark_cases": [
+      {"label": "S.R. Bommai (1994) & Nabam Rebia (2016)", "text": "Bommai made Art. 356 subject to judicial review and mandated floor test as sole test of majority; Nabam Rebia limited Art. 163 discretion, holding Governor cannot summon/advance House or interfere with Speaker without CoM advice when majority is intact."},
+      {"label": "State of Punjab v. Principal Secy to Governor (Nov 2023)", "text": "Held Governor cannot sit indefinitely on Bills under Art. 200 ('as soon as possible' requires prompt return with message) nor invalidate a sitting reconvened by Speaker during adjournment sine die."},
+      {"label": "State of Tamil Nadu (Apr 2025) & Special Reference No. 1 of 2025 (20 Nov 2025, 2025 INSC 1333)", "text": "While 2-judge TN ruling (2025 INSC 481) set fixed timelines & Art. 142 deemed assent, the 5-judge Constitution Bench advisory opinion (20 Nov 2025) rejected fixed timelines & deemed assent and affirmed Governor's Art. 200 discretion—yet held Art. 200 offers 3 options (no 4th pocket/simpliciter veto; withholding requires return under first proviso), on re-passage Governor cannot re-withhold (must assent OR reserve for President), and prolonged unexplained inaction faces limited mandamus despite Art. 361 immunity."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "2025 Art. 200 Timelines & Deemed Assent Trap", "text": "Do NOT cite rigid 1/3-month timelines or Art. 142 'deemed assent' as settled law: Special Reference No. 1 of 2025 (5-Judge Bench, 20 Nov 2025) rejected judicially fixed timelines & deemed assent, while still barring pocket vetoes and allowing limited mandamus against prolonged unexplained inaction."},
+      {"label": "Appoints SPSC & SEC, Cannot Remove Them", "text": "Governor appoints SPSC Chair/members (Art. 316) and State Election Commissioner (Art. 243K), yet CANNOT remove either—SPSC is removed by President (Art. 317) and SEC is removed like a High Court Judge!"},
+      {"label": "Reserved Bill Re-Passage Trap", "text": "After State Legislature re-passes a returned ordinary Bill under Art. 200 first proviso, Governor CANNOT withhold assent again (must either assent OR reserve for President per Special Reference No. 1 of 2025)—whereas President is NOT bound to assent to a reserved State Bill even after State Legislature re-passes it (Art. 201)!"},
+      {"label": "Constitutional Silence on Qualifications & Removal", "text": "Constitution does NOT mandate 'outsider' status, CM consultation, or fixed removal grounds/impeachment—those are Sarkaria conventions / B.P. Singhal judicial limits."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "Governor of a State (Art. 153–162)", "President of India (Art. 52–62)"],
+      "rows": [
+        ["Selection & Term", "Appointed by President; holds office during President's pleasure (5 yrs normal)", "Elected indirectly by Electoral College; fixed 5-yr term"],
+        ["Removal", "President's pleasure (no impeachment; B.P. Singhal fairness check)", "Parliamentary Impeachment ONLY (Art. 61: 2/3rd total membership of each House)"],
+        ["Express Discretion", "Art. 163 explicitly preserves constitutional discretion", "Art. 74 (42nd/44th Amends.): bound by CoM advice (situational discretion only)"],
+        ["Death Sentence & Court-Martial", "NO death-sentence pardon; ZERO Court-Martial power", "Full death-sentence pardon + Court-Martial power (Art. 72)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Lieutenant Governors / Administrators head Union Territories under Art. 239/239AA (Delhi LG has broader statutory/transaction powers than a State Governor).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Part VI; Governors Act, 1982; State Legislature & CM (#10); President (#1); ECI (#21)."
+  }
+}

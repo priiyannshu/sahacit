@@ -1,0 +1,78 @@
+{
+  "id": "central-vigilance-commission",
+  "order": 27,
+  "part": 2,
+  "name": "Central Vigilance Commission",
+  "acronym": "CVC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Central Vigilance Commission Act, 2003 (Act No. 45 of 2003, assented 11 Sep 2003); originally created as an executive body on 11 Feb 1964, given Ordinance statutory status in 1998 following Vineet Narain judgment (1997).",
+    "key_amendments": "Lokpal and Lokayuktas Act, 2013 (amended CVC Act adding Secs. 8A–8B on preliminary inquiry/directing agencies on Lokpal references & Directorate of Inquiry); CVC (Amendment) Act, 2021 (Act No. 46 of 2021, w.e.f. 14 Nov 2021 Ordinance): amended Sec. 25(d) enabling annual extensions (1+1+1) to ED Director beyond 2 years up to max 5 years total; PIDPI Resolution (2004) & Whistle Blowers Protection Act, 2014 (uncommenced).",
+    "nodal_ministry": "Independent Statutory Body (Administrative liaison: Ministry of Personnel, Public Grievances and Pensions — DoPT, GoI Allocation of Business Rules, 1961)",
+    "established_year": "1964 (11 Feb 1964 by MHA Executive Resolution; Statutory body since 1998 Ordinance / 2003 Act)",
+    "headquarters": "Satarkta Bhawan, INA, New Delhi",
+    "essential_summary": "Apex statutory vigilance institution free of control from any executive authority, monitoring all vigilance activity under the Central Government, exercising superintendence over CBI (in Prevention of Corruption Act offences) and ED, and tendering first/second-stage vigilance advice."
+  },
+  "composition": {
+    "chairperson": "Central Vigilance Commissioner (CVC) — Chairperson (Sec. 3(2)(a)).",
+    "members": "1 Central Vigilance Commissioner + NOT MORE THAN 2 Vigilance Commissioners (max 3 total; Sec. 3(2)(b)).",
+    "eligibility_rules": "Sec. 3(3): appointed from 2 categories — (a) All-India Service or Union Civil Service/post with knowledge/experience in vigilance, policy-making & administration incl. police administration; OR (b) Central Act corporation / Govt company officers with expertise in finance (incl. insurance/banking), law, vigilance & investigations. PROVISO: NOT MORE THAN TWO of the three (CVC + VCs) can come from the same single category!",
+    "internal_wings": "Secretariat headed by Secretary; Chief Technical Examiners' Organisation (CTEO — technical/engineering audit of public works); Commissioners for Departmental Inquiries (CDIs); Chief Vigilance Officers (CVOs) embedded across Central Ministries, PSUs, and PSBs (appointed with CVC concurrence)."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India by warrant under hand and seal (Sec. 4(1)).",
+    "selection_committee": "3-member Committee (Sec. 4(1)): (1) Prime Minister (Chair) + (2) Minister of Home Affairs + (3) Leader of Opposition in Lok Sabha (or leader of single largest opposition group in LS under Sec. 4(1) Explanation). Sec. 4(2): vacancy does not invalidate appointment.",
+    "selection_short": "PM + Union Home Minister + LoP (LS) / Largest Opp. Leader",
+    "tenure": "4 years from entering office (Sec. 5(1)) — NOT 5 or 6 years!",
+    "age_limit": "65 years (whichever earlier — Sec. 5(1))",
+    "reappointment_and_post_retirement": "CVC is INELIGIBLE for reappointment (Sec. 5(2)); a Vigilance Commissioner may be appointed CVC within a 4-year combined aggregate cap (Sec. 5(2) proviso). STRICT Sec. 5(6) post-retirement bar: ineligible for any diplomatic assignment, UT Administrator, Presidential warrant office, OR any office of profit under Central or State Government!",
+    "reappointment_short": "Barred (4-yr combined cap); barred from govt office of profit/diplomatic posts",
+    "resignation_to": "President of India in writing under own hand (Sec. 5(1) proviso).",
+    "removal_procedure": "Sec. 6: Removed by President ONLY on proved misbehaviour or incapacity AFTER Supreme Court inquiry on Presidential reference (Sec. 6(1)); President may suspend during SC inquiry (Sec. 6(2)). Direct removal without SC reference (Sec. 6(3)) for insolvency, moral turpitude conviction, paid outside employment, infirmity of mind/body, or conflict of financial interest.",
+    "removal_short": "President after SC inquiry (proved misbehaviour/incapacity, Sec. 6)",
+    "funding_and_salary": "Salary, allowances & service conditions: CVC = Chairman of UPSC; Vigilance Commissioners = Member of UPSC (Sec. 5(7)); cannot be varied to disadvantage post-appointment. Budget voted via Demand for Grants (NOT charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Superintendence Over CBI & ED (Sec. 8 & Sec. 25)", "text": "Exercises superintendence over DSPE/CBI ONLY in respect of Prevention of Corruption Act, 1988 offences (NOT general crimes!), and reviews progress of CBI PC Act investigations & pending prosecution sanctions. Heads 5-member Selection Panel under Sec. 25(a) for recommending ED Director (Additional Secretary+ rank, 2-yr initial term extendable 1+1+1 up to 5 yrs under 2021 Amend.)."},
+      {"label": "Vigilance Inquiries & Advisory Role (Secs. 8, 17)", "text": "Inquires or directs inquiries into PC Act complaints against All-India Services serving Union, Group A Central officers, and senior PSU/PSB executives (Scale V+ in PSBs, Board/E-8+ in CPSEs). Tenders 1st & 2nd stage vigilance advice; under Sec. 17(3) proviso, if Central Govt/authority disagrees with CVC advice, it MUST record reasons in writing and communicate them to CVC!"},
+      {"label": "Whistleblower (PIDPI) & Preventive Vigilance", "text": "Designated agency under Public Interest Disclosure and Protection of Informers (PIDPI) Resolution, 2004; monitors CVOs; promotes integrity pacts and preventive vigilance."}
+    ],
+    "power_nature": "Advisory & Supervisory Vigilance Watchdog (advice is NOT legally binding, yet departures require written reasons under Sec. 17(3) and Parliamentary disclosure in Annual Report).",
+    "special_powers": "Civil Court powers under CPC 1908 while conducting inquiries under Sec. 8(1)(c)/(d) (Sec. 11: summoning, oath, document discovery). Under Sec. 4C of DSPE Act, CVC chairs the panel recommending CBI officers of SP rank and above (and tenure extensions/curtailments). Sec. 8B empowers CVC to refer Lokpal-forwarded Group B/C/D findings.",
+    "jurisdiction_limits_and_exclusions": "CVC is NOT an investigating agency (has no police/arrest powers; probes via CVOs or CBI). Covers ONLY Central Executive/PSU/PSB/AIS-on-deputation officers—has ZERO jurisdiction over Union Ministers, MPs, Judiciary, or State Govt officials working under States. CBI superintendence is restricted strictly to Prevention of Corruption Act offences (Sec. 8(1)(a))—cannot interfere in CBI investigation of specific cases' merits!",
+    "reporting_chain": "Submits Annual Report to President → laid before each House of Parliament (Sec. 14), highlighting departments/bodies that rejected CVC advice.",
+    "appellate_pathway": "Departmental disciplinary orders passed after CVC advice challenged before CAT / High Courts (Art. 226) → Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "Santhanam Committee on Prevention of Corruption (1962–1964) → MHA Executive Resolution (11 Feb 1964); statutory status via CVC Ordinance (1998) & CVC Act (2003).",
+    "landmark_cases": [
+      {"label": "Vineet Narain v. Union of India (Dec 1997 — Jain Hawala)", "text": "Directed statutory status for CVC, vested CVC with superintendence over CBI's anti-corruption work, mandated 2-year minimum tenures for CBI & ED Directors, and struck down the 'Single Directive'."},
+      {"label": "Centre for PIL v. Union of India (2011 — P.J. Thomas Case)", "text": "Quashed CVC appointment holding institutional integrity requires unanimous/clean consideration of pending chargesheets and reasoned selection committee records."},
+      {"label": "Dr. Jaya Thakur v. Union of India (July 2023)", "text": "Upheld constitutional validity of CVC (Amendment) Act, 2021 (Sec. 25(d) 1+1+1 ED Director extensions up to 5 yrs max) prospectively, while striking down the individual post-2021 ED Director extensions as violating prior binding SC mandamus in Common Cause (2021)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "4-Year Tenure & Category Quota Trap", "text": "CVC/VCs have a 4-YEAR (NOT 5 or 6 yr!) tenure or 65 yrs age; and under Sec. 3(3) proviso, NOT MORE THAN TWO of the 3 members can come from the civil-service category (or corporate/banking category)."},
+      {"label": "Selection Panel Swap Trap (CVC vs CBI vs ED)", "text": "CVC Selection Panel = PM + Home Minister + LoP (NO CJI!); CBI Director Panel = PM + LoP + CJI; ED Director Panel (Sec. 25 CVC Act) = CVC (Chair) + VCs + Home Sec + DoPT Sec + Revenue Sec!"},
+      {"label": "CBI Superintendence Limit Trap", "text": "CVC supervises CBI ONLY for Prevention of Corruption Act, 1988 offences—NOT for murder, terrorism, economic fraud, or Supreme Court/HC-referred conventional crimes."},
+      {"label": "Non-CFI Budget & No Investigation Wing", "text": "CVC has NO independent police/arrest power (unlike CBI/ED) and its expenses are VOTED by Parliament (NOT charged on CFI, unlike UPSC/CAG/Lokpal)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Central Vigilance Commission (CVC)", "Central Bureau of Investigation (CBI)"],
+      "rows": [
+        ["Legal Anchor", "CVC Act, 2003 (est. 1964 Resolution)", "DSPE Act, 1946 (est. 1963 MHA Resolution)"],
+        ["Role", "Advisory & Supervisory Vigilance Watchdog (no police power)", "Premier Criminal & Anti-Corruption Investigating Agency"],
+        ["Selection Panel", "PM + Home Minister + LoP (LS) / Largest Opp. Leader", "Director: PM + LoP (LS) / Largest Opp. + CJI/nominee | SP+: CVC-headed panel (Sec. 4C)"],
+        ["Tenure", "4 yrs / 65 yrs (combined cap 4 yrs)", "Director: Min 2 yrs + annual 1+1+1 extensions up to max 5 yrs (2021 Act)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Vigilance Commissions (SVCs) / Anti-Corruption Bureaus (ACBs) established by State Governments under State executive/statutory frameworks.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "CVC Act, 2003 (2021 Amend.); Prevention of Corruption Act, 1988; DSPE Act, 1946; FEMA, 1999 & PMLA, 2002; PIDPI Resolution 2004; CBI (#28); ED (#29); Lokpal (#26)."
+  }
+}

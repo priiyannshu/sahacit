@@ -1,0 +1,107 @@
+{
+  "id": "caqm",
+  "order": 96,
+  "part": 5,
+  "name": "Commission for Air Quality Management in NCR & Adjoining Areas",
+  "acronym": "CAQM",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021 (Act No. 29 of 2021; assented 12 August 2021, deemed w.e.f. 13 April 2021; Sec. 3); superseded the Supreme Court-mandated Environment Pollution (Prevention and Control) Authority (EPCA, 1998).",
+    "key_amendments": "CAQM (Imposition, Collection and Utilization of Environmental Compensation for Stubble Burning) Rules, 2023 and Amendment Rules, 2024 (G.S.R. 690(E), 6 November 2024) doubled environmental compensation rates on farmers per incident (<2 acres: ₹5,000; 2 to <5 acres: ₹10,000; >5 acres: ₹30,000). Environment (Utilisation of Crop Residue by Thermal Power Plants) Rules, 2023 mandated biomass co-firing. Statutory Direction No. 98 (20 Feb 2026; amended 31 July 2026, uniformly effective 1 Oct 2026) enforced uniform 50 mg/Nm³ PM emission norms across 17 polluting industry categories (plus Red Category Medium/Large units, food/textile boilers & metal furnaces), alongside a stricter 48-action Revised GRAP Schedule (29 Sept 2026).",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "2021 (statutory Act w.e.f. 13 April 2021; preceded by Oct 2020 Ordinance)",
+    "headquarters": "New Delhi (Jawahar Vyapar Bhawan, Tolstoy Road)",
+    "essential_summary": "Apex statutory airshed regulator for Delhi-NCR and adjoining areas (Punjab, Haryana, Rajasthan, Uttar Pradesh), vested with overriding powers over State Governments, CPCB, and SPCBs to coordinate air quality management, enforce GRAP, and levy stubble-burning environmental compensation."
+  },
+  "composition": {
+    "chairperson": "1 full-time Chairperson — a person who is or has been a Secretary to the Government of India or Chief Secretary to a State Government (Sec. 3(2)(a)).",
+    "members": "22 core Members under Sec. 3(2)(a)–(k): (a) 1 full-time Chairperson; (b) 1 ex-officio MoEFCC representative (not below Joint Secretary); (c) 5 ex-officio State/UT Members (Chief Secretaries or Environment Secretaries of Delhi, Punjab, Haryana, Rajasthan & UP); (d) 1 full-time Member (serving/former JS to GoI); (e) 3 full-time independent technical Members (air pollution experts); (f) 1 ex-officio technical Member from CPCB; (g) 1 ex-officio technical Member nominated by ISRO; (h) 3 NGO Members experienced in combating air pollution; (i) 1 ex-officio NITI Aayog rep (not below JS/Adviser); (j) 1 full-time Member-Secretary (JS rank); (k) 3 stakeholder Members (agriculture, industry, transport/construction). Plus co-opted Associate Members under Sec. 3(3).",
+    "eligibility_rules": "Chairperson: serving/former Union Secretary or State Chief Secretary; Technical Members: specialized knowledge and experience in air pollution tracking, identification & research; Central/State ex-officio officials must hold at least Joint Secretary or State Chief/Environment Secretary rank.",
+    "internal_wings": "Three statutory Sub-Committees under Sec. 11: (1) Sub-Committee on Monitoring and Identification, (2) Sub-Committee on Safeguarding and Enforcement, and (3) Sub-Committee on Research and Development — plus GRAP Task Force and co-opted Associate Members (MoRTH, Power, MoHUA, Petroleum & NG, Agriculture & FW, Commerce & Industry)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC)",
+    "selection_committee": "5-member statutory Selection Committee under Sec. 4(1) recommends Chairperson and non-ex-officio Members: (1) Union Minister of Environment, Forest and Climate Change (Chair), (2) Union Minister of Commerce and Industry, (3) Union Minister of Road Transport and Highways, (4) Union Minister of Science and Technology, and (5) Cabinet Secretary.",
+    "selection_short": "Central Govt via 5-member Selection Committee (Env Minister Chair + 3 Ministers + Cabinet Secy)",
+    "tenure": "3 years OR until attaining 70 years of age, whichever is earlier (Sec. 6, for Chairperson and non-ex-officio Members).",
+    "age_limit": "70 years (statutory upper age cap under Sec. 6).",
+    "reappointment_and_post_retirement": "Eligible for re-appointment under Sec. 6 (within the 70-year age cap); no statutory post-retirement employment bar.",
+    "reappointment_short": "Eligible for re-appointment (3 yrs / 70 yrs cap)",
+    "resignation_to": "Central Government (in writing under Sec. 5(1), for Chairperson and non-ex-officio Members).",
+    "removal_procedure": "Under Sec. 5(2), Central Government may remove Chairperson or non-ex-officio Member (after reasonable opportunity of being heard) on 6 grounds: (i) adjudged insolvent, (ii) paid outside employment, (iii) declared unsound mind by competent court, (iv) abuse of position prejudicial to public interest, (v) prejudicial financial/other interest, or (vi) conviction & imprisonment for moral turpitude.",
+    "removal_short": "Central Govt on 6 statutory grounds (Sec. 5(2)) after hearing",
+    "funding_and_salary": "Grants by Central Government after Parliamentary appropriation; environmental compensation collected under Sec. 15 credited and utilized as prescribed."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Airshed Coordination & Binding Directives (Sec. 12)",
+        "text": "Coordinates air quality actions across NCR and adjoining areas (districts of Haryana, Punjab, Rajasthan & UP where pollution sources impact NCR air quality); lays down emission/discharge parameters and issues binding directions for closure, prohibition, or regulation of polluting industries and activities."
+      },
+      {
+        "label": "Graded Response Action Plan (GRAP)",
+        "text": "Operates and revises the dynamic Stage I–IV GRAP schedule (48-action framework revised 29 Sept 2026: Stage-I 25, Stage-II 8, Stage-III 10, Stage-IV 5) governing construction dust, DG sets, BS-III/BS-IV vehicular curbs, industrial fuels, and emergency smog controls across NCR."
+      },
+      {
+        "label": "Stubble Burning Environmental Compensation (Sec. 15)",
+        "text": "Imposes and collects graded Environmental Compensation (EC) on farmers for paddy residue burning under Rules 2023/2024 (doubled in Nov 2024 to ₹5,000 / ₹10,000 / ₹30,000 by landholding size) while shielding farmers from criminal prosecution."
+      },
+      {
+        "label": "R&D, Monitoring & Inter-State Enforcement",
+        "text": "Monitors air quality using CPCB/ISRO satellite & sensor data, inspects sites, empowers municipal/district enforcement officers, and submits annual reports laid before Parliament (Sec. 20)."
+      }
+    ],
+    "power_nature": "Statutory Regulatory & Binding Enforcement Authority (directions under the Act override State laws, State Govts, CPCB, and SPCBs in case of conflict under Sec. 12 & Sec. 23).",
+    "special_powers": "Under Sec. 14(1), non-compliance by non-farmer entities attracts imprisonment up to 5 years, fine up to ₹1 crore, or both (non-cognizable, triable by JMFC on CAQM complaint). Crucial Farmer Proviso (Sec. 14(1)): criminal penalties do NOT apply to any farmer for stubble burning or agricultural residue mismanagement—farmers face only civil Environmental Compensation under Sec. 15.",
+    "jurisdiction_limits_and_exclusions": "Territorially limited to the National Capital Region and 'adjoining areas' (parts of Haryana, Punjab, Rajasthan, and Uttar Pradesh affecting NCR air quality)—NOT a pan-India regulator like CPCB. Also excludes criminal imprisonment for farmers under Sec. 14.",
+    "reporting_chain": "Administrative ministry is MoEFCC; annual report laid before both Houses of Parliament.",
+    "appellate_pathway": "All orders, directions, or actions of CAQM are appealable ONLY to the National Green Tribunal (NGT) under Sec. 18 of the CAQM Act, 2021 (civil courts barred under Sec. 22; HC Art. 226 writ jurisdiction intact)."
+  },
+  "genesis": {
+    "founding_committee": "Replaced the 1998 Supreme Court-mandated EPCA (Environment Pollution (Prevention and Control) Authority) following SC hearings on Delhi-NCR winter smog and stubble burning.",
+    "landmark_cases": [
+      {
+        "label": "M.C. Mehta v. Union of India (1998–2020)",
+        "text": "SC constituted EPCA under EPA 1986 in 1998; in 2020–2021, Centre dissolved EPCA to establish CAQM as a permanent statutory airshed body."
+      },
+      {
+        "label": "Aditya Dubey v. Union of India (2020–2021)",
+        "text": "SC monitoring of winter air pollution and crop-residue burning accelerated the transition from temporary Oct 2020 / Apr 2021 Ordinances to the permanent CAQM Act, 2021."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Farmer Criminal Penalty vs EC Trap (Sec. 14 vs Sec. 15)",
+        "text": "Farmers CANNOT be imprisoned or fined ₹1 crore under Sec. 14 for stubble burning—the Sec. 14(1) proviso explicitly exempts farmers from criminal penalties! However, CAQM CAN levy civil Environmental Compensation on farmers under Sec. 15 (₹5,000 / ₹10,000 / ₹30,000 under 2024 Rules)."
+      },
+      {
+        "label": "Overriding Authority Over CPCB & States",
+        "text": "In NCR and adjoining areas, CAQM directions OVERRIDE orders of State Governments, SPCBs, and even CPCB on air quality matters (Sec. 12 & Sec. 23)."
+      },
+      {
+        "label": "Selection Committee Trap",
+        "text": "Chaired by Union Environment Minister (with Commerce, Road Transport, Science & Tech Ministers + Cabinet Secretary)—NOT chaired by Prime Minister, and includes NO CJI or Leader of Opposition!"
+      },
+      {
+        "label": "Jurisdiction Beyond NCR Borders",
+        "text": "Covers NCR PLUS 'adjoining areas' in Punjab, Haryana, Rajasthan, and UP (even though Punjab is not part of NCR!) whenever emissions impact NCR airshed."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "CAQM", "CPCB", "NGT"],
+      "rows": [
+        ["Legal Basis", "CAQM Act, 2021 (Act 29 of 2021)", "Water Act, 1974 (also administers Air Act & EPA)", "NGT Act, 2010 (Act 19 of 2010)"],
+        ["Territorial Scope", "NCR & adjoining areas (Delhi, HR, PB, RJ, UP)", "Pan-India pollution standards & SPCB coordination", "Pan-India civil environmental adjudication"],
+        ["Hierarchy", "Overrides CPCB & SPCBs in NCR airshed", "Subordinate to CAQM directives in NCR airshed", "Appellate Tribunal over CAQM (Sec. 18)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Pollution Control Boards (UPPCB, HSPCB, PPCB, RSPCB) and Delhi Pollution Control Committee (DPCC) coordinate with and execute CAQM directions.",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "CAQM Act 2021; Air Act 1981; EPA 1986; National Clean Air Programme (NCAP); GRAP; CPCB (#95); NGT (#88)."
+  }
+}

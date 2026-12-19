@@ -1,0 +1,93 @@
+{
+  "id": "comptroller-and-auditor-general",
+  "order": 23,
+  "part": 2,
+  "name": "Comptroller and Auditor General of India",
+  "acronym": "CAG",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part V, Chapter V — Articles 148–151 (plus Art. 279(1) net proceeds certification); Duties, Powers and Conditions of Service prescribed under CAG's (Duties, Powers and Conditions of Service) Act, 1971 (Act No. 56 of 1971); Companies Act, 2013 (Secs. 139(5)/(7) & 143(5)–(7)).",
+    "key_amendments": "CAG (DPC) Amendment Act, 1976 (Act No. 45 of 1976, w.e.f. 1 Mar 1976): amended Secs. 10–11 to relieve CAG of compiling & maintaining Union accounts (departmentalized to CGA), while retaining State account compilation (except where States separately relieve CAG); 1984 & 1987 DPC amendments adjusted administrative/audit provisions; Companies Act, 2013 replaced 1956 Act Sec. 619 with Secs. 139 & 143 for Govt company audits.",
+    "nodal_ministry": "Independent Constitutional Authority (Administrative liaison: Ministry of Finance, Dept. of Expenditure — GoI Allocation of Business Rules, 1961)",
+    "established_year": "1950 (Constitutional office on 26 Jan 1950; colonial lineage from 1858 Accountant General / 1860 Auditor General of India; GoI Act 1919 & 1935)",
+    "headquarters": "Deendayal Upadhyaya Marg (CAG Bhawan), New Delhi (with State Accountant General offices)",
+    "essential_summary": "Guardian of the public purse and head of the Indian Audit and Accounts Department, conducting post-facto compliance, financial, and performance audits of the Union, States, UTs with legislatures, and government-funded bodies, submitting reports to Parliament/State Legislatures via the President/Governors."
+  },
+  "composition": {
+    "chairperson": "Single-member Constitutional Office — Comptroller and Auditor General of India (NOT a multi-member commission; Art. 148(1)).",
+    "members": "Single officeholder; heads the Indian Audit and Accounts Department (IA&AD) staffed by Indian Audit and Accounts Service (IA&AS) officers. Under Art. 148(5), conditions of service of IA&AD personnel and administrative powers of CAG are prescribed by President AFTER consultation with CAG.",
+    "eligibility_rules": "Constitution is SILENT on qualifications (Art. 148 does not prescribe age, degree, or civil service background). Neither the Constitution nor the 1971 Act mandates IAS/IA&AS eligibility by statute (executive convention appoints senior civil servants). Takes oath before President under Third Schedule (Form IV).",
+    "internal_wings": "Indian Audit and Accounts Department (IA&AD); State Accountants General (A&E and Audit offices); Audit Board for Central PSUs (established 1969 on ARC recommendation); International Centre for Information Systems and Audit (iCISA); National Academy of Audit and Accounts (NAAA, Shimla)."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India by warrant under hand and seal (Art. 148(1)) — on advice of Union Council of Ministers (no statutory selection committee).",
+    "selection_committee": "Executive discretion (appointed by President on Union CoM advice; no statutory selection panel).",
+    "selection_short": "President on Union CoM advice (no statutory panel)",
+    "tenure": "6 years (Sec. 4, CAG DPC Act, 1971 — Constitution is silent on tenure!)",
+    "age_limit": "65 years (whichever earlier — Sec. 4, 1971 Act)",
+    "reappointment_and_post_retirement": "STRICT TOTAL BAR under Art. 148(4): ineligible for ANY further office either under the Government of India or under the Government of any State after ceasing to hold office! Also effectively no second term (6-yr statutory term + Art. 148(4) bar).",
+    "reappointment_short": "Strict total bar on further Union/State govt office (Art. 148(4))",
+    "resignation_to": "President of India in writing under own hand (Sec. 4 proviso, 1971 Act).",
+    "removal_procedure": "Removed by President ONLY in like manner and on the like grounds as a Judge of the Supreme Court (Art. 148(1) proviso) — i.e., address by BOTH Houses of Parliament in the same session by Special Majority (majority of total membership + 2/3rd present & voting) for proved misbehaviour or incapacity (Judges Inquiry Act procedure).",
+    "removal_short": "Like SC Judge (Parliamentary Special Majority in both Houses)",
+    "funding_and_salary": "Salary EQUAL to a Judge of the Supreme Court (Sec. 3, 1971 Act); salary & service conditions cannot be varied to disadvantage post-appointment (Art. 148(3)). Administrative expenses of CAG's office (including ALL salaries, allowances, pensions of IA&AD staff!) are CHARGED on Consolidated Fund of India (Art. 148(6) — non-votable)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Public Funds & Receipt/Stores Audit (DPC Act Secs. 13–18)", "text": "Audits ALL expenditure from Consolidated Fund of India, Consolidated Funds of States, and UTs with Legislatures; all transactions of Contingency Funds and Public Accounts; trading/manufacturing/profit-loss accounts; receipts of Union/States (Sec. 16); and stores/stock (Sec. 17)."},
+      {"label": "Grants, Substantially Financed Bodies & Entrusted Audit (Secs. 14, 15, 20)", "text": "Audits bodies/authorities 'substantially financed' (>=₹25 lakh AND >=75% of total expenditure under Sec. 14(1), or >=₹1 crore grant/loan with prior President/Governor/Administrator approval under Sec. 14(2)); scrutinizes procedures for grants/loans (Sec. 15); conducts entrusted audits (e.g., PRIs/ULBs under Art. 243J/243Z via Technical Guidance & Supervision or Sec. 20 request)."},
+      {"label": "Government Companies & Statutory Corporations (Sec. 19 & Companies Act)", "text": "Under Companies Act, 2013 Secs. 139(5)/(7) & 143(5)–(7), appoints statutory auditors of Govt companies, issues directions, conducts supplementary/test audits, and comments on audit reports; audits statutory corporations per parent Acts (Sec. 19)."},
+      {"label": "Constitutional Accounting & Tax Certification (Art. 150, 279)", "text": "Advises President on the form of Union and State accounts (Art. 150); ascertains and certifies 'net proceeds' of any tax/duty under Art. 279(1) (CAG's certificate is FINAL!). Compiles and maintains accounts of most States (relieved of Union accounts in 1976)."}
+    ],
+    "power_nature": "Constitutional Post-Facto Auditor — 'Friend, Philosopher and Guide' to PAC; audit findings are recommendatory/evaluative, NOT directly punitive or binding executive orders.",
+    "special_powers": "Under Sec. 18 of DPC Act, 1971, empowered to inspect ANY office of accounts under Union/State control, require production of any books, papers, or documents, and put written questions to persons in charge. Conducts Compliance, Financial, and Performance (Value-for-Money) audits.",
+    "jurisdiction_limits_and_exclusions": "In India, CAG is ONLY an 'Auditor-General' (NOT a 'Comptroller' in the UK sense)—has ZERO pre-audit or check-signing control over issue of money from the Consolidated Fund (money is drawn first, audited post-facto!). Does NOT compile Union Govt accounts since 1976 (done by CGA). Private companies (unless Sec. 14/20/PPP provisions apply) and certain statutory corporations audited solely by private chartered accountants (e.g., RBI, SBI, LIC) fall outside direct statutory audit.",
+    "reporting_chain": "Art. 151: Submits 3 Union audit reports (Appropriation Accounts, Finance Accounts, Public Undertakings) to President → laid before Parliament → examined by PAC / COPU. Submits State audit reports to Governor → laid before State Legislature → State PAC.",
+    "appellate_pathway": "CAG audit observations are NOT quasi-judicial orders; executive replies via Action Taken Notes (ATNs) before PAC. Constitutional interpretation disputes on CAG's Sec. 14/16/19 jurisdiction (e.g., telecom/DISCOM audits) go to High Courts / Supreme Court."
+  },
+  "extra_tables": [
+    {
+      "title": "CAG's Constitutional & Statutory Audit Matrix (DPC Act, 1971 & Constitution)",
+      "headers": ["Provision", "Target Entity / Scope", "Key Prelims Nuance"],
+      "rows": [
+        ["Art. 148(4) & (6)", "CAG Office & IA&AD", "Total post-retirement Union/State office bar; ALL office salaries/pensions charged on CFI."],
+        ["Art. 150 & 1976 Act", "Form of Accounts", "President prescribes form of Union & State accounts on CAG's advice; Union accounts compiled by CGA since 1976."],
+        ["Art. 279(1)", "Net Proceeds of Taxes", "CAG ascertains & certifies 'net proceeds' for Centre-State devolution; certificate is FINAL."],
+        ["DPC Act Sec. 14", "Substantially Financed Bodies", "Mandatory audit if grant/loan >=₹25 lakh AND >=75% of body's expenditure (or >=₹1 crore with President/Governor approval)."],
+        ["DPC Act Sec. 19 & Co. Act Sec. 139/143", "Statutory Corps & Govt Cos.", "CAG appoints Govt company auditors (Sec. 139(5)) & conducts supplementary/test audit (Sec. 143(6)–(7)); NOT all statutory corps (RBI/SBI/LIC excluded)."],
+        ["DPC Act Sec. 20", "Entrusted Audits (incl. PRIs/ULBs)", "President/Governor/Administrator may entrust audit of any body/local body to CAG in public interest after consultation."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Constituent Assembly of India (Dr. B.R. Ambedkar called CAG 'probably the most important officer in the Constitution of India'); 1976 Departmentalisation of Union Accounts separated Union accounting from CAG audit.",
+    "landmark_cases": [
+      {"label": "Arvind Gupta v. UoI (2013)", "text": "Upheld CAG's constitutional and statutory power under DPC Act Sec. 16 & Performance Audit regulations to audit revenue-sharing telecom spectrum allocations (2G) and PPPs involving public natural resources."},
+      {"label": "Association of Unified Telecom Service Providers v. UoI (2014)", "text": "Confirmed CAG can audit private telecom licensees' revenue accounts under Rule 5 of TRAI Rules / Sec. 16 DPC Act to verify accuracy of license fees/spectrum charges payable to the Consolidated Fund of India."},
+      {"label": "Subramanian Swamy / Centre for Public Interest Litigation (2012–2013)", "text": "Clarified CAG's audit reports are subject to Parliamentary scrutiny by PAC and cannot be treated as automatic criminal indictments or struck down by courts unless malafide."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Name Misnomer ('Comptroller' Trap)", "text": "Unlike the British CAG, India's CAG has ZERO Comptroller (ex-ante treasury release) power—money can be spent by Executive from CFI without CAG's prior approval; CAG conducts purely post-facto audit."},
+      {"label": "Union vs State Accounts Trap (1976)", "text": "CAG was relieved of compiling UNION Government accounts in 1976 (now handled by CGA), yet STILL compiles and maintains accounts for most STATES (and UTs with legislatures where not separated)."},
+      {"label": "Constitutional Silence vs 1971 Act Trap", "text": "The Constitution does NOT fix CAG's 6-year tenure, 65-year age cap, SC-Judge salary parity, or eligibility qualifications—tenure, age, and salary are fixed by the 1971 DPC Act, while qualifications remain unprescribed."},
+      {"label": "PSUs / Regulatory Bodies Audit Trap", "text": "CAG does NOT directly audit every statutory corporation—RBI (RBI Act Sec. 51), SBI (SBI Act), and LIC (LIC Act Sec. 25) are audited by external CA firms under their parent Acts (whereas FCI IS directly audited by CAG under Sec. 34(2) of Food Corporations Act, 1964, and Govt Companies via Secs. 139/143 Companies Act, 2013)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Comptroller & Auditor General (CAG)", "Controller General of Accounts (CGA)"],
+      "rows": [
+        ["Legal Status", "Constitutional (Art. 148–151) + 1971 DPC Act", "Executive (AoB Rules 1961, Dept of Expenditure, MoF)"],
+        ["Core Role", "External Post-Facto Auditor (Union & States) + State Accounts", "Internal Principal Accounting Adviser & Union Accounts Compiler"],
+        ["Reports To", "President / Governor → Parliament / State Legislature (PAC)", "Ministry of Finance (submits Union Appropriation/Finance Accounts)"],
+        ["Tenure & Independence", "6 yrs / 65 yrs; SC Judge removal; Art. 148(4) total post-ret. bar", "Career civil servant (ICAS); 60 yrs; CCS (CCA) Rules + Art. 311"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No separate 'State CAG' — CAG is a unified single federal authority auditing BOTH Union and State accounts, operating through State Accountants General (A&E / Audit) and reporting to State Governors (Art. 151(2)).",
+    "upsc_categories": ["Polity", "Economics"],
+    "linked_acts_and_missions": "Constitution Art. 148–151, 279; CAG (DPC) Act, 1971 (1976 Amend.); Companies Act, 2013 (Secs. 139, 143); PAC (#6); CGA (#24); Finance Commission (#16)."
+  }
+}

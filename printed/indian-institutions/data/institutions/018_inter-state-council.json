@@ -1,0 +1,78 @@
+{
+  "id": "inter-state-council",
+  "order": 18,
+  "part": 1,
+  "name": "Inter-State Council",
+  "acronym": "ISC",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part XI, Chapter II — Article 263 (enabling provision empowering President to establish Council); formally constituted as a permanent body by Presidential Order dated 28 May 1990.",
+    "key_amendments": "Presidential Order 1990 amended periodically (allowing Governors during President's Rule & Permanent Invitees); Standing Committee created in 1996; Inter-State Council Secretariat (ISCS) entrusted with Zonal Councils secretarial work since April 2011; full Council reconstituted in May 2022 and Standing Committee last reconstituted on 11 Nov 2024.",
+    "nodal_ministry": "Ministry of Home Affairs (supported by Inter-State Council Secretariat [ISCS], est. 1991)",
+    "established_year": "1990 (28 May — Presidential Order on Sarkaria Commission recommendation; first meeting 10 Oct 1990; 11th meeting held July 2016)",
+    "headquarters": "New Delhi (Inter-State Council Secretariat, Vigyan Bhawan Annexe)",
+    "essential_summary": "Apex constitutional forum for Centre–State and inter-State cooperative federalism, inquiring into inter-State disputes and coordinating national policy across Union and State executives."
+  },
+  "composition": {
+    "chairperson": "Prime Minister of India (ex-officio Chairman of the Inter-State Council; Standing Committee is chaired by the Union Home Minister!).",
+    "members": "Full Council (1990 Order / May 2022 reconstitution): (1) PM (Chair); (2) Chief Ministers of ALL States; (3) CMs of UTs with Legislative Assemblies (Delhi, Puducherry, J&K); (4) Administrators of UTs without Assemblies; (5) Governors of States under President's Rule; (6) 6 Union Cabinet Ministers nominated by PM; plus Permanent Invitees (10 Union Cabinet/MoS(IC) Ministers nominated in May 2022).",
+    "eligibility_rules": "Purely ex-officio federal-executive composition (elected Heads of Union & State Governments + nominated Union Ministers; no judicial/independent outside members).",
+    "internal_wings": "Standing Committee (est. 1996; reconstituted 11 Nov 2024 superseding May 2022: Union Home Minister [Chair] + 5 Union Ministers + 7 Chief Ministers = 13 total); Inter-State Council Secretariat (ISCS, est. 1991, headed by a Secretary to GoI under MHA—also serves the 5 statutory Zonal Councils since April 2011)."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India establishes/reconstitutes Council by Presidential Order under Art. 263 (PM nominates the 6 Union Cabinet Ministers & Permanent Invitees; Union Home Minister chairs Standing Committee).",
+    "selection_committee": "None (Ex-officio constitutional/political offices + PM nominations).",
+    "selection_short": "Presidential Order (ex-officio PM, all CMs, 6+ Union Ministers)",
+    "tenure": "Permanent constitutional institutional setup (established 1990), periodically reconstituted by Presidential/Govt notifications (full Council May 2022; Standing Committee Nov 2024); meets as convened (mandated 3 times/yr by 1990 Order, though meets infrequently in practice—11th meeting July 2016).",
+    "age_limit": "None (ex-officio political executives).",
+    "reappointment_and_post_retirement": "Ex-officio continuity with office held.",
+    "reappointment_short": "Ex-officio tenure; permanent body",
+    "resignation_to": "Not applicable (ex-officio membership ceases on demitting PM/CM/Ministerial office).",
+    "removal_procedure": "Not applicable; PM may alter nominated Union Cabinet Ministers / Permanent Invitees via reconstituted notification.",
+    "removal_short": "Ex-officio; PM alters Union nominees",
+    "funding_and_salary": "Administrative expenditure of ISCS funded via Ministry of Home Affairs budgetary grants (members draw no separate ISC salary)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Inquire & Advise on Inter-State Disputes (Art. 263(a))", "text": "Inquires into and advises upon disputes which may have arisen between States (complementary to, NOT a substitute for, Supreme Court Art. 131 jurisdiction)."},
+      {"label": "Investigate Common Subjects (Art. 263(b))", "text": "Investigates and discusses subjects in which some or all of the States, or the Union and one or more States, have a common interest."},
+      {"label": "Policy & Action Coordination (Art. 263(c))", "text": "Makes recommendations upon any such subject and in particular recommendations for the better coordination of policy and action with respect to it."},
+      {"label": "Standing Committee Processing & Zonal Link", "text": "Standing Committee ensures continuous consultation, processes Sarkaria/Punchhi Commission recommendations before full Council sessions, and monitors implementation via Action Taken Reports (ATRs)."}
+    ],
+    "power_nature": "Purely Advisory & Deliberative Constitutional Body (recommendations are NOT legally binding on Centre or States).",
+    "special_powers": "Art. 263 authorizes President to define the Council's duties, organization, and procedure; only constitutional body uniting ALL Chief Ministers, UT Administrators & Union Cabinet under PM exclusively for general Centre-State political/policy coordination.",
+    "jurisdiction_limits_and_exclusions": "Recommendations are strictly ADVISORY—cannot adjudicate legally binding verdicts (unlike Supreme Court under Art. 131 or Inter-State River Water Disputes Tribunals under Art. 262) and cannot bind taxes/rates (unlike GST Council under Art. 279A). Note: Art. 263 is an ENABLING article ('it shall be lawful for the President'), not self-executing—hence took 40 years (1950→1990) to establish.",
+    "reporting_chain": "Functions under MHA administrative umbrella; tracks implementation of Centre-State Commission recommendations.",
+    "appellate_pathway": "Advisory forum—no appeals lie; legal federal disputes go to Supreme Court under Art. 131."
+  },
+  "genesis": {
+    "founding_committee": "Sarkaria Commission on Centre-State Relations (1983–1988) strongly recommended a permanent Inter-State Council (initially called Inter-Governmental Council); implemented via Presidential Order on 28 May 1990; Punchhi Commission (2010) urged strengthening ISC and regular meetings.",
+    "landmark_cases": [
+      {"label": "Sarkaria (1988) & Punchhi (2010) Reforms", "text": "Sarkaria led to 1990 establishment; Punchhi recommended expanding ISC mandate to audit Centre-State Bills, Governor guidelines & Art. 355/356 consultations—followed by Standing Committee revitalization & 2016 (11th) ISC meeting after a 10-year gap (2006–2016)."},
+      {"label": "Art. 263 vs Art. 131 (State of Karnataka v. UoI / Federal Precedents)", "text": "ISC under Art. 263 exercises advisory conciliation on inter-State disputes, leaving binding legal adjudication of Centre-State/inter-State disputes exclusively to Supreme Court's original jurisdiction under Art. 131 (except Art. 262 water disputes)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "PM Chairs ISC vs Home Minister Chairs Standing Committee", "text": "The Prime Minister chairs the main Inter-State Council, whereas the Union HOME MINISTER chairs its 13-member Standing Committee (reconstituted Nov 2024: Home Minister + 5 Union Ministers + 7 CMs; May 2022 had 4 Union Ministers + 8 CMs)!"},
+      {"label": "Constitutional Body Created by 1990 Presidential Order", "text": "ISC is a CONSTITUTIONAL body (Art. 263)—even though it was established only in 1990 by a Presidential Order (NOT statutory like Zonal Councils under the States Reorganisation Act, 1956!)."},
+      {"label": "Purely Advisory (Not Binding like SC or GST Council)", "text": "ISC's Art. 263(a) dispute inquiry power is purely ADVISORY and non-binding—unlike Supreme Court's Art. 131 binding original jurisdiction or Art. 262 River Water Tribunals."},
+      {"label": "Single Secretariat Serving Both ISC & Zonal Councils", "text": "Since April 2011, the Inter-State Council Secretariat (under MHA) handles secretarial functions for BOTH the constitutional ISC and the 5 statutory Zonal Councils."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Inter-State Council (ISC)", "Zonal Councils (5 Regional)", "GST Council"],
+      "rows": [
+        ["Legal Origin", "Constitutional (Art. 263; 1990 Order)", "Statutory (States Reorg. Act, 1956)", "Constitutional (Art. 279A; 101st Amend.)"],
+        ["Chairperson", "Prime Minister (Standing Comm: Home Min.)", "Union Home Minister", "Union Finance Minister"],
+        ["Composition", "PM + ALL CMs + UTs + 6 Union Mins", "Home Min + Zone CMs + 2 Min/State + UT Reps", "Union FM + MoS Revenue + State Fin. Mins"],
+        ["Power Nature", "Advisory (federal policy & dispute conciliation)", "Advisory (regional economic/border issues)", "Recommendatory / Tax-rate consensus (1/3 Centre + 2/3 States vote)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No separate State-level body; all State CMs are ex-officio members of ISC alongside Union Ministers.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Part XI (Art. 263); 1990 Presidential Order; Sarkaria & Punchhi Commissions; Zonal Councils & NEC (#19); GST Council (#17); NITI Aayog (#20)."
+  }
+}

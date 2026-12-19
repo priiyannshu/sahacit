@@ -1,0 +1,102 @@
+{
+  "id": "state-legislature-and-cm",
+  "order": 10,
+  "part": 1,
+  "name": "State Legislature, Chief Minister & State Council of Ministers",
+  "acronym": "State Exec.",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part VI, Chapter II — Articles 163–164, 166–167 (CM & State Council of Ministers) & Chapter III — Articles 168–212 (State Legislatures: Governor + Legislative Assembly [Vidhan Sabha] + Legislative Council [Vidhan Parishad] in bicameral States).",
+    "key_amendments": "91st Amend. Act, 2003 (Art. 164(1A)–(1B): CoM capped at 15% of SLA strength with min 12 ministers; defectors barred from ministerial/remunerative posts); 94th Amend. Act, 2006 (Art. 164(1) proviso: Tribal Welfare Minister mandatory in Chhattisgarh, Jharkhand, MP & Odisha—replacing Bihar); 104th Amend. Act, 2019 (w.e.f. 25 Jan 2020: ended Art. 333 Anglo-Indian nomination in State Assemblies); 106th Amend. Act, 2023 (Art. 332A & Art. 239AA: 1/3rd women reservation in State Assemblies & NCT Delhi Assembly post-Census/Delimitation for 15 yrs).",
+    "nodal_ministry": "Independent State Legislatures & State Cabinets (Union-level legislative coordination: Ministry of Parliamentary Affairs / MHA for UT Assemblies)",
+    "established_year": "1950 (26 Jan; first general State Assembly elections 1951–52)",
+    "headquarters": "State Capitals (28 States + 3 UTs with Assemblies: Delhi, Puducherry, J&K)",
+    "essential_summary": "State-level Westminster parliamentary machinery: 22 unicameral and 6 bicameral States where the Chief Minister & CoM are collectively responsible solely to the Legislative Assembly (Vidhan Sabha)."
+  },
+  "composition": {
+    "chairperson": "Executive: Chief Minister (Head of Govt, appointed by Governor under Art. 164). Legislature: Speaker & Deputy Speaker (Legislative Assembly, Art. 178) | Chairman & Deputy Chairman (Legislative Council, Art. 182—both elected from among House members; unlike RS, Governor/Lt. Gov is NOT ex-officio Council Chair!).",
+    "members": "Legislative Assembly (SLA, Art. 170): Direct FPP election; 60 to 500 seats (with Art. 371 small-State exceptions). Legislative Council (SLC, Art. 171): Max 1/3rd of SLA strength, minimum 40; 5/6th indirectly elected (1/3 local bodies, 1/3 MLAs, 1/12 graduates of 3 yrs standing, 1/12 secondary+ teachers of 3 yrs standing) + 1/6th Governor-nominated (Literature, Science, Art, Co-operative Movement, Social Service).",
+    "eligibility_rules": "Citizen of India; min age 25 yrs (SLA) / 30 yrs (SLC); elector in any Assembly constituency of that State (Art. 173 & RPA 1951 Sec. 5). CM/Ministers: must become MLA or MLC within 6 consecutive months of appointment (Art. 164(4) — valid once per 5-yr term, S.R. Chaudhuri 2001). Disqualifications: Art. 191 (Office of Profit, etc.), RPA 1951 (2+ yrs conviction), 10th Schedule.",
+    "internal_wings": "State Cabinet & Cabinet Committees; Legislature Secretariats (Art. 187); House Committees (PAC, Estimates, Public Undertakings, Privileges, BAC); Whip system (convention + 10th Schedule)."
+  },
+  "lifecycle": {
+    "appointing_authority": "CM appointed by Governor (Art. 164(1)); other Ministers appointed by Governor ONLY on CM's advice; MLAs directly elected; MLCs via 5-stream electoral/nomination system; Speaker/Dy Speaker/Council Chair/Dy Chair elected by respective House.",
+    "selection_committee": "Universal Adult Suffrage (SLA); PR-STV by local authorities/MLAs/graduates/teachers + Governor nominations (SLC); Governor invites single largest majority leader as CM.",
+    "selection_short": "Direct Vote (SLA) / 5-Stream PR-STV+Nomination (SLC) / Majority Leader (CM)",
+    "tenure": "SLA & State CoM: 5 yrs (unless dissolved/no-confidence earlier; extendable 1 yr at a time during Art. 352) | SLC: Permanent House (no dissolution; member term 6 yrs, 1/3rd retire every 2 yrs).",
+    "age_limit": "No upper retirement age ceiling (Min: 25 yrs SLA / 30 yrs SLC & CM/Minister).",
+    "reappointment_and_post_retirement": "Unlimited re-election & reappointment; no constitutional post-retirement bar.",
+    "reappointment_short": "Unlimited re-election; no upper age cap",
+    "resignation_to": "CM & Ministers resign to Governor (CM resignation/death dissolves entire CoM). MLAs/MLCs resign to Speaker/Chairman (Art. 190(3)—must verify voluntariness). Speaker ↔ Dy Speaker; Council Chair ↔ Dy Chair.",
+    "removal_procedure": "CM/CoM: Individual Ministers hold office at Governor's pleasure (dismissed only on CM's advice) while CoM as a whole stays until losing SLA confidence (floor test). Presiding Officers (Speaker/Dy Speaker/Chair/Dy Chair): Resolution of respective House by EFFECTIVE MAJORITY (14 days' notice, Art. 179/183). MLAs/MLCs: Governor on binding ECI opinion (Art. 192) OR Speaker/Chair under 10th Schedule.",
+    "removal_short": "CoM: SLA No-Confidence | Presiding Officers: Effective Majority (14d notice)",
+    "funding_and_salary": "Salaries & allowances of Speaker, Dy Speaker, Council Chairman & Dy Chairman are CHARGED on Consolidated Fund of the State (Art. 202(3)(b)); MLA/MLC & Ministers' salaries are voted by State Legislature (Art. 164(5), 195)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "State Lawmaking & Concurrent Subjects", "text": "Legislates exclusively on List II (State) and concurrently on List III (Concurrent, subject to Art. 254 Union repugnancy); State Acts inconsistent with Union Concurrent laws can still prevail inside the State if reserved for and assented by President (Art. 254(2))."},
+      {"label": "State Budget & Consolidated Fund Control", "text": "Only Legislative Assembly (SLA) introduces Money Bills (Art. 198–199) and votes on Demands for Grants (SLC can only discuss budget and delay Money Bills up to 14 days)."},
+      {"label": "Executive Accountability & Chief Minister's Duty (Art. 167)", "text": "CoM is collectively responsible ONLY to SLA (Art. 164(2)). Under Art. 167, CM must communicate all CoM decisions to Governor, furnish administrative/legislative info requested, and submit individual Minister decisions for CoM consideration if Governor requires."},
+      {"label": "Presidential Election & Art. 368 Ratification", "text": "ONLY elected MLAs (NOT MLCs, and NOT nominated MLAs where applicable) vote in India's Presidential election (Art. 54) and in Rajya Sabha elections (Art. 80(4)). State ratification of federal Art. 368(2) Constitutional Amendments requires simple majority of EACH House of the State Legislature."}
+    ],
+    "power_nature": "Sovereign State-level Legislative & Parliamentary Executive Authority within Federal List II / List III bounds.",
+    "special_powers": "Under Art. 169, SLA alone can initiate creation or abolition of a State Legislative Council (SLC) by passing a resolution by special majority (majority of total membership + >=2/3rd present & voting); Parliament then implements it by simple majority (NOT an Art. 368 amendment!).",
+    "jurisdiction_limits_and_exclusions": "NO Joint Sitting mechanism exists in States (Art. 197): if SLA & SLC disagree on an Ordinary Bill, SLA prevails after max 4 months total delay (3 months first passage + 1 month second passage). Quorum = 10 members OR 1/10th of total House strength, WHICHEVER IS GREATER (Art. 189(3)—contrast Parliament's flat 1/10th!). Max gap between sessions = 6 months (Art. 174).",
+    "reporting_chain": "CoM accountable to SLA; receives State CAG, SPSC & State Finance Commission reports.",
+    "appellate_pathway": "State laws, Art. 164/174 floor-test disputes, and 10th Schedule Speaker orders challenged via Writ Petitions in High Court (Art. 226) or Supreme Court (Art. 32)."
+  },
+  "extra_tables": [
+    {
+      "title": "Vidhan Sabha (SLA) vs Vidhan Parishad (SLC) — Asymmetric Powers (Contrast Parliament!)",
+      "headers": ["Dimension", "Legislative Assembly (SLA / Lower House)", "Legislative Council (SLC / Upper House)"],
+      "rows": [
+        ["Deadlock on Ordinary Bill (Art. 197)", "Overrides SLC completely after second passage", "Can delay max 4 months total (3 mo + 1 mo); NO Joint Sitting in States!"],
+        ["Money Bill & Budget (Art. 198)", "Exclusive intro + votes Demands for Grants; Speaker's certificate final", "Max 14 days delay only; no grant vote"],
+        ["Presidential Election (Art. 54) & RS Poll", "Elected MLAs VOTE in Presidential & RS elections", "MLCs have ZERO vote in Presidential & RS elections!"],
+        ["Constitutional Amend. & CoM", "Ratifies Art. 368(2) bills; CoM responsible ONLY to SLA (Art. 164(2))", "Participates in Art. 368(2) ratification (if existing); cannot remove CoM"],
+        ["Existence & Dissolution", "Mandatory in all States; 5-yr term (dissolvable)", "Optional (Art. 169); Permanent House; 1/3rd retire every 2 yrs"]
+      ]
+    },
+    {
+      "title": "6 Bicameral States, CoM Size Caps & Art. 371 Assembly Exceptions",
+      "headers": ["Category", "Exact States / UTs & Constitutional Rule"],
+      "rows": [
+        ["6 Bicameral States (22 Unicameral)", "Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana & Uttar Pradesh (J&K Council abolished by J&K Reorganisation Act, 2019)."],
+        ["Art. 170 Minimum Strength Exceptions", "Standard floor 60 (max 500). Exceptions: Sikkim (min 30, Art. 371F), Arunachal Pradesh (min 30, Art. 371H), Goa (min 30, Art. 371I), Mizoram (min 40, Art. 371G), Nagaland (min 46, Art. 371A—presently 60). UTs: Delhi 70 (Art. 239AA), Puducherry 30 (+3 nominated), J&K 90 elected (114 total incl. 24 PoJK vacant + LG-nominated under 2019/2023 Acts)."],
+        ["CoM Size Caps (Art. 164(1A) vs UTs)", "States: Max 15% of SLA strength, MINIMUM 12 ministers incl. CM (91st Amend. 2003). UT Assemblies: Max 10% cap — NCT of Delhi (Art. 239AA: max 7 ministers incl. CM), J&K (Sec. 53, 2019 Act) & Puducherry (1963 Act)."],
+        ["Mandatory Tribal Welfare Minister (Art. 164(1))", "Chhattisgarh, Jharkhand, Madhya Pradesh & Odisha (94th Amend. 2006 substituted Chhattisgarh & Jharkhand in place of Bihar)."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Government of India Act, 1935 (Provincial Autonomy); Constitution Part VI (1950); 91st (2003), 94th (2006), 104th (2019) & 106th (2023) Constitutional Amendments.",
+    "landmark_cases": [
+      {"label": "Sita Soren v. UoI (4 Mar 2024, 7-Judge Bench)", "text": "Unanimously overruled P.V. Narasimha Rao (1998): MLAs/MLCs & MPs have NO legislative privilege immunity under Art. 194(2)/105(2) against bribery prosecution for votes or speeches."},
+      {"label": "S.R. Chaudhuri v. State of Punjab (2001)", "text": "Non-legislator appointed Minister under Art. 164(4) cannot be repeatedly reappointed for successive 6-month stints without getting elected within the initial 6 months."},
+      {"label": "Subhash Desai v. Principal Secy, Governor of Maharashtra (May 2023, 5-Judge Bench)", "text": "Clarified whip authority belongs to the political party (not legislature party alone), restricted Governor from ordering floor tests based solely on intra-party dissent, and affirmed Speaker cannot rely on party-split defence post-91st Amendment."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "NO Joint Sitting & 4-Month SLC Delay", "text": "Unlike Parliament (Art. 108 Joint Sitting), States have NO Joint Sitting! On an Ordinary Bill, the Legislative Council can only delay for 3 months (first pass) + 1 month (second pass) = 4 months max."},
+      {"label": "10 Members vs 1/10th Quorum Trap", "text": "State Legislature quorum is 10 members OR 1/10th of total strength, WHICHEVER IS GREATER (Art. 189(3))—whereas Parliament's quorum is flat 1/10th (Art. 100(3))."},
+      {"label": "'Co-operative Movement' & Council Chairman Trap", "text": "Governor nominates 1/6th of SLC across 5 fields including 'Co-operative Movement' (NOT present in Rajya Sabha Art. 80(3)!), and the SLC Chairman is ELECTED by the Council from among its members (Governor is NOT ex-officio Chairman)."},
+      {"label": "Art. 169 Not an Art. 368 Amendment & Min 12 Ministers", "text": "Creating/abolishing a Legislative Council under Art. 169 uses Parliament's simple majority (NOT Art. 368). Under Art. 164(1A), State CoM has BOTH a ceiling (15%) and a floor (min 12 ministers incl. CM), while Chhattisgarh/Jharkhand/MP/Odisha must have a Tribal Welfare Minister."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "State Legislative Council (Art. 171)", "Rajya Sabha (Art. 80)"],
+      "rows": [
+        ["Presiding Officer", "Chairman ELECTED by Council from its members", "Vice-President of India EX-OFFICIO Chairman (not a member)"],
+        ["Ordinary Bill Delay", "Max 4 months (3+1); NO Joint Sitting", "Max 6 months; Joint Sitting ALLOWED (Art. 108)"],
+        ["Nominated Members & Fields", "1/6th by Governor (5 fields: incl. Co-operative Movement)", "12 by President (4 fields: Art, Literature, Science, Social Service)"],
+        ["Abolition / Dissolution", "Abolishable by Parliament via SLA resolution (Art. 169)", "Permanent constitutional federal House; cannot be abolished"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Union Counterparts: Parliament (#5) & PM/Union CoM (#3); UTs with Assemblies (Delhi Art. 239AA, Puducherry, J&K) follow separate statutory/constitutional caps.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Part VI; RPA 1951; 10th Schedule; 91st, 94th, 104th & 106th Amendments; Governor (#9); Advocate General (#12)."
+  }
+}

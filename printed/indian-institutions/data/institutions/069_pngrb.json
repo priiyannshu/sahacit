@@ -1,0 +1,95 @@
+{
+  "id": "pngrb",
+  "order": 69,
+  "part": 4,
+  "name": "Petroleum and Natural Gas Regulatory Board",
+  "acronym": "PNGRB",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Petroleum and Natural Gas Regulatory Board Act, 2006 (Act No. 19 of 2006, assented 31 Mar 2006; Board established w.e.f. 1 Oct 2007; Sec. 3).",
+    "key_amendments": "PNGRB Act, 2006 remains the principal governing Act; Energy & Pipeline Regulatory Rules/Tariff Amendments (unified natural gas pipeline tariff regulations 2020–2023; City Gas Distribution authorization rounds); Jan Vishwas (Amendment of Provisions) Act, 2026 (Act No. 8 of 2026, Serial No. 61, w.e.f. 2 June 2026 via S.O. 2796(E)): omitted Sec. 44 (decriminalizing penalty for non-compliance with Board directions and shifting to civil adjudication); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026) governs APTEL (PNGRB's statutory appellate tribunal under Sec. 30) via the National Tribunals Commission (NTC).",
+    "nodal_ministry": "Ministry of Petroleum and Natural Gas (MoPNG)",
+    "established_year": "2007 (1 October; Act 2006)",
+    "headquarters": "New Delhi",
+    "essential_summary": "India's downstream statutory regulator governing refining, processing, storage, cross-country pipelines, distribution, marketing, and City Gas Distribution (CGD / CNG & PNG) networks—while excluding upstream crude oil and natural gas exploration/production."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 3(3)(a)); exercises general superintendence and presides over Board meetings with a casting vote (Secs. 6 & 8).",
+    "members": "5-member Board (Sec. 3(3)): 1 Chairperson + 1 Member (Legal) (Sec. 3(3)(b)) + 3 other full-time Members (Sec. 3(3)(c)).",
+    "eligibility_rules": "Sec. 4(1): Persons of eminence in petroleum and natural gas industry, management, finance, law, administration, or consumer affairs. Member (Legal) must be qualified to be a Judge of a High Court, OR have been a member of the Indian Legal Service (Grade I/equivalent for specified years) or experienced legal practitioner.",
+    "internal_wings": "Infrastructure/Pipeline Authorization, Commercial & Tariffs, Monitoring & Technical Standards, Legal, and Consumer Affairs divisions."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Petroleum & Natural Gas / ACC), on recommendation of the statutory Search Committee (Sec. 4(2))",
+    "selection_committee": "Statutory Search Committee under Sec. 4(2): (i) Member, Planning Commission in charge of energy sector (functionally NITI Aayog post-2015) — Chairperson; (ii) Secretary, MoPNG; (iii) Secretary, Dept. of Economic Affairs (Min of Finance); (iv) Secretary-in-charge of Commerce (Min of Commerce & Industry); and (v) Secretary, Dept. of Legal Affairs (Min of Law & Justice). Also prepares panel for Technical Member (Petroleum & Natural Gas) of APTEL.",
+    "selection_short": "5-member Search Committee (Planning Comm./NITI Member + 4 Secretaries, Sec. 4(2)) → CG",
+    "tenure": "5 years (Sec. 5(2))",
+    "age_limit": "65 years upper age ceiling (Sec. 5(2))",
+    "reappointment_and_post_retirement": "Chairperson and Members are strictly NOT eligible for reappointment (Sec. 5(2) proviso; Explanation clarifies appointment of an existing Member as Chairperson is not deemed reappointment). Post-retirement (Sec. 5(6)): ineligible for further employment under Central/State Governments and barred for 2 years from accepting any commercial employment (including company directorship, partnership, or independent advisory/consultancy practice).",
+    "reappointment_short": "NOT eligible for reappointment (Sec. 5(2)); 2-yr commercial-employment & govt-job bar (Sec. 5(6))",
+    "resignation_to": "Central Government (written notice; takes effect upon acceptance under Sec. 5(5))",
+    "removal_procedure": "Under Sec. 7, Central Govt may remove Chairperson/Member on 5 grounds: (a) adjudged insolvent; (b) convicted of moral turpitude offence; (c) physical/mental incapacity; (d) acquired prejudicial financial/other interest; or (e) abused position rendering continuance prejudicial to public interest. Removal on grounds (d) or (e) requires a formal inquiry by a designated person/authority and opportunity of being heard (Sec. 7 proviso).",
+    "removal_short": "Central Govt (Sec. 7); formal inquiry required for bias/abuse",
+    "funding_and_salary": "Petroleum and Natural Gas Regulatory Board Fund (Central Govt grants, authorization/registration fees; Sec. 39); accounts audited by CAG. Salaries/conditions fixed by Central Govt Rules (Sec. 5(4), cannot be varied to disadvantage)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Downstream Licensing & Pipeline / CGD Authorization (Secs. 11 & 16)",
+        "text": "Authorizes entities to lay, build, operate, or expand common-carrier/contract-carrier petroleum/gas pipelines and City Gas Distribution (CGD) networks (PNG/CNG), and enforces open non-discriminatory third-party access."
+      },
+      {
+        "label": "Transportation Tariffs & Market Fairness (Secs. 11 & 22)",
+        "text": "Determines pipeline transportation tariffs (including unified natural gas tariff zones), enforces technical/safety standards (T4S), monitors retail prices for transparency (without fixing retail MRP), and checks restrictive trade practices."
+      },
+      {
+        "label": "Dispute Settlement & Consumer Protection (Secs. 24–25)",
+        "text": "Adjudicates disputes among entities or on complaints (filed within 60 days under Sec. 25(2)) regarding access, tariffs, and supply obligations, and registers entities marketing notified petroleum products or operating LNG terminals."
+      }
+    ],
+    "power_nature": "Quasi-Judicial, Licensing & Pipeline-Tariff Regulatory Authority (binding authorizations, civil penalties up to ₹25 crore + ₹10 lakh/day under Sec. 28, and direction enforcement).",
+    "special_powers": "Civil Court powers under Sec. 13 (summoning, discovery, commissions); suo motu inquiry power; Sec. 28 civil penalties for contravention of directions/authorizations.",
+    "jurisdiction_limits_and_exclusions": "STRICTLY EXCLUDES upstream crude oil and natural gas exploration and production (regulated by Directorate General of Hydrocarbons — DGH under MoPNG). Per SC in PNGRB v. Indraprastha Gas Ltd. (2015), PNGRB CANNOT fix retail Maximum Retail Price (MRP) of CNG/PNG or network tariffs/compression charges for non-common-carrier CGD sales to consumers! Central Govt may issue policy directions under Sec. 42.",
+    "reporting_chain": "Submits Annual Report to Central Government (MoPNG), laid before Parliament (Sec. 41); accounts audited by CAG.",
+    "appellate_pathway": "Orders or decisions of PNGRB → Appellate Tribunal for Electricity (APTEL, designated as Appellate Tribunal under Sec. 30 PNGRB Act, assisted by Technical Member [Petroleum & Natural Gas]) within 30 days (Sec. 33; APTEL governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC) → Supreme Court of India within 90 days (Sec. 37)."
+  },
+  "genesis": {
+    "founding_committee": "Administered Price Mechanism (APM) dismantling reforms (1997–2002) and downstream market opening led to the PNGRB Act, 2006 to provide an independent downstream regulator separating policy (MoPNG) from regulation.",
+    "landmark_cases": [
+      {
+        "label": "PNGRB v. Indraprastha Gas Ltd. (IGL) (2015)",
+        "text": "SC affirmed Delhi HC ruling that PNGRB has NO statutory power to fix retail MRP of CNG/PNG or regulate network/compression charges of a CGD operator for end consumers; Sec. 61 regulation-making power cannot exceed substantive statutory limits."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Downstream vs Upstream (DGH) Trap",
+        "text": "PNGRB regulates ONLY downstream refining, pipelines, LNG terminals & CGD—upstream oil & gas exploration/production blocks (OALP/NELP) are overseen by the Directorate General of Hydrocarbons (DGH), NOT PNGRB!"
+      },
+      {
+        "label": "APTEL Appeal Trap (NOT Separate Gas Tribunal!)",
+        "text": "Appeals against PNGRB orders go to APTEL (the Electricity Appellate Tribunal under Sec. 30 PNGRB Act) within 30 days—there is no separate Petroleum Appellate Tribunal!"
+      },
+      {
+        "label": "Cannot Fix CNG/PNG Retail MRP (IGL 2015 Trap)",
+        "text": "PNGRB regulates pipeline transportation tariffs, NOT retail CNG/PNG pump prices (SC in PNGRB v. IGL 2015)—also note Member (Legal) is a mandatory statutory seat on the 5-member Board!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "PNGRB", "DGH (Directorate General of Hydrocarbons)", "CERC"],
+      "rows": [
+        ["Domain", "Downstream pipelines, storage, LNG, CGD", "Upstream oil & gas E&P, NELP/OALP blocks", "Inter-state electricity generation, transmission, power markets"],
+        ["Legal Status", "Statutory (PNGRB Act, 2006)", "Technical/Advisory arm under MoPNG (1993 Resolution)", "Statutory (Electricity Act, 2003)"],
+        ["Appellate Body", "APTEL (30 days, Sec. 33) → SC (90 days)", "N/A (Ministry/Contractual arbitration)", "APTEL (45 days, Sec. 111) → SC (60 days)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Petroleum, mineral oil resources & inter-state pipelines sit under Union List Entry 53).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "PNGRB Act 2006; Oilfields (Regulation & Development) Act 1948; Tribunals Reforms Act 2026; CERC (#68); APTEL; National Green Hydrogen / Gas-based Economy targets."
+  }
+}

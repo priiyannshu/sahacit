@@ -1,0 +1,78 @@
+{
+  "id": "delimitation-commission",
+  "order": 22,
+  "part": 2,
+  "name": "Delimitation Commission of India",
+  "acronym": "Delimitation",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Constitutional mandate under Art. 82 (Lok Sabha readjustment after each Census), Art. 170 (State Legislative Assemblies), Art. 327 (Parliamentary lawmaking), Art. 329(a) (bar on court interference), and Art. 330/332 (SC/ST reserved seats); constituted under Parliamentary statutes: Delimitation Commission Acts of 1952, 1962, 1972, and Delimitation Act, 2002 (Act No. 33 of 2002); J&K UT special delimitation under J&K Reorganisation Act, 2019 (Secs. 60–62) read with 2002 Act.",
+    "key_amendments": "42nd Amend. (1976): froze total State seat allocations at 1971 Census until first census after 2000; 84th Amend. (2001): extended freeze on inter-State seat totals until first census after 2026 while permitting intra-State boundary/SC-ST readjustment on 1991 Census; 87th Amend. (2003): shifted intra-State readjustment base from 1991 to 2001 Census without altering total State seats; 106th Amend. Act, 2023 (Art. 330A, 332A, 239AA, 334A): 1/3rd women's reservation effective only after first Census post-commencement and subsequent delimitation; J&K Reorganisation Act, 2019 (Secs. 60–62) + S.O. 1015(E) (6 Mar 2020) applied 2011 Census to J&K UT; June 2025 Gazette notification launched Population Census 2027 (ref. date 1 Mar 2027; 1 Oct 2026 in snow-bound areas), while post-2026 national Delimitation Commission awaits Census 2027 completion.",
+    "nodal_ministry": "Ministry of Law and Justice (Legislative Department — GoI Allocation of Business Rules, 1961)",
+    "established_year": "1952 (First Commission under 1952 Act; followed by 1963, 1973, 2002 Commissions, and 2020 J&K Commission)",
+    "headquarters": "New Delhi (ad-hoc, non-permanent body housed/serviced with Election Commission of India secretarial support)",
+    "essential_summary": "Temporary, high-powered statutory boundary-redrawing commission constituted periodically after a Census to fix territorial boundaries and SC/ST reserved seats for Lok Sabha and State Assembly constituencies so population-to-seat ratios remain uniform without altering total State seat quotas during the 1971-Census freeze."
+  },
+  "composition": {
+    "chairperson": "A sitting or retired Judge of the Supreme Court of India, appointed by the Central Government (Sec. 3(a), Delimitation Act, 2002).",
+    "members": "3 full voting Members (Sec. 3, Delimitation Act, 2002): (1) Chairperson (serving/retired SC Judge) + (2) Chief Election Commissioner OR an Election Commissioner nominated by the CEC (ex-officio) + (3) State Election Commissioner of the concerned State (ex-officio; Governor's nominee for Meghalaya, Mizoram & Nagaland under Sec. 3 Explanation). Assisted by 10 Associate Members per State (Sec. 5): 5 Lok Sabha MPs nominated by LS Speaker + 5 State MLAs nominated by Assembly Speaker.",
+    "eligibility_rules": "Chairperson must be or have been a Supreme Court Judge (Sec. 3(a)); voting members are ex-officio constitutional electoral heads. Associate Members (Sec. 5) participate in deliberations and receive draft proposals, but have NO right to vote or sign Commission decisions (Sec. 5(2)–(3)).",
+    "internal_wings": "Ad-hoc Commission without permanent field cadres; utilizes ECI secretariat, Census Commissioner/Registrar General data, and State Chief Electoral Officers for draft publication, public sittings, and GIS/administrative mapping."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government constitutes the Commission and appoints the Chairperson by notification in the Official Gazette (Sec. 3, 2002 Act); CEC nominates EC representative if not serving personally; LS/Assembly Speakers nominate Associate Members.",
+    "selection_committee": "No statutory multi-party selection committee; Executive appointment of SC Judge Chairperson plus ex-officio ECI/SEC members (Sec. 3).",
+    "selection_short": "Central Govt (SC Judge Chair) + ex-officio CEC/EC + State EC",
+    "tenure": "Temporary/Ad-hoc — lasts only until completion of the statutory delimitation mandate and publication of final orders (not a permanent body).",
+    "age_limit": "No statutory upper age cap in the Delimitation Act, 2002 (retired SC Judges routinely serve as Chairpersons).",
+    "reappointment_and_post_retirement": "No statutory bar on post-assignment office or re-nomination across separate Commissions; Commission itself dissolves upon completing its remit.",
+    "reappointment_short": "Ad-hoc tenure until completion; no post-assignment bar",
+    "resignation_to": "Central Government (or respective parent office for ex-officio CEC/SEC members).",
+    "removal_procedure": "Act does not specify an impeachment mechanism for this ad-hoc body; casual vacancies of Chairperson/members (Sec. 3) are filled by the Central Government and associate-member vacancies by the respective Speaker under Sec. 6 of the 2002 Act.",
+    "removal_short": "Ad-hoc statutory body; casual vacancies filled under Sec. 6",
+    "funding_and_salary": "Expenditure met from Union Government budgetary grants via Ministry of Law and Justice (NOT charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Territorial Constituency Redrawing (Secs. 8–9)", "text": "Divides each State into single-member Lok Sabha and Assembly constituencies ensuring roughly equal population within the State, geographical compactness, physical features, and administrative boundaries; every Assembly constituency must fall wholly within ONE Parliamentary constituency."},
+      {"label": "SC & ST Seat Allocation (Art. 330/332 & Sec. 9)", "text": "Determines number and location of seats reserved for Scheduled Castes (distributed across different parts of the State where SC population share is comparatively large) and Scheduled Tribes (concentrated in areas of highest ST population proportion)."},
+      {"label": "Public Hearings & Gazette Finalization (Secs. 9–10)", "text": "Publishes draft proposals in Gazette of India, State Gazettes, and newspapers; invites objections/suggestions; holds public sittings; issues Final Orders binding on all future elections until next delimitation."}
+    ],
+    "power_nature": "Sovereign-Delegated Legislative / Statutory Finality — final orders published in the Gazette of India acquire the 'force of law' under Sec. 10(2) of the 2002 Act.",
+    "special_powers": "Under Sec. 7(1) of the 2002 Act, Commission possesses powers of a Civil Court (CPC, 1908) for summoning witnesses, requiring discovery/production of documents, and requisitioning public records (plus Sec. 7(2) power to call for relevant information); decisions are taken by majority opinion among the 3 voting members (Sec. 7(4)).",
+    "jurisdiction_limits_and_exclusions": "Under the 84th/87th Amendments, national Commissions CANNOT alter total Lok Sabha seats allocated to each State (frozen at 1971 Census until first census after 2026). Does NOT delimit Panchayat/Municipal wards (handled by State Govts/SECs). In 2022–23, Assam delimitation was conducted directly by ECI (not a Delimitation Commission) under Sec. 8A of RPA, 1950 using 2001 Census.",
+    "reporting_chain": "Final Orders are published in the Gazette of India and State Official Gazettes and laid before the House of the People (Lok Sabha) and concerned State Legislative Assemblies (Sec. 10(3), 2002 Act — no Parliamentary amendment power over finalized orders).",
+    "appellate_pathway": "Ordinarily immune from judicial challenge under Art. 329(a) & Sec. 10(2); however, SC clarified in Kishorchandra Chhanganlal Rathod (2024) that Art. 226/32 writ review is NOT absolutely barred if an order is manifestly arbitrary, mala fide, or irreconcilable with constitutional values."
+  },
+  "genesis": {
+    "founding_committee": "Constituent Assembly (Art. 82, 170, 327, 329); 4 nationwide Commissions constituted in 1952 (1951 Census), 1963 (1961 Census), 1973 (1971 Census — Justice J.L. Kapur), and 2002 (2001 Census — Justice Kuldip Singh, 2002–2008); plus J&K UT Commission (2020–2022 — Justice Ranjana Prakash Desai).",
+    "landmark_cases": [
+      {"label": "Meghraj Kothari v. Delimitation Commission (1967, Constitution Bench)", "text": "Held that once published under Sec. 10, Delimitation Commission orders acquire the full force of law made under Art. 327 and cannot be called in question in any court under Art. 329(a), preventing unending election delays."},
+      {"label": "Kishorchandra Chhanganlal Rathod v. UoI (July 2024)", "text": "Nuanced Meghraj Kothari: held Art. 329(a) is NOT an absolute bar to High Court review under Art. 226 where a delimitation order is manifestly arbitrary, mala fide, or contrary to constitutional values (though declined to disturb the 2006 Gujarat order)."},
+      {"label": "Haji Abdul Gani Khan v. UoI (Feb 2023)", "text": "Upheld validity of the 2020–2022 J&K UT Delimitation Commission constituted under Sec. 3 of the 2002 Act read with Secs. 60–62 of the J&K Reorganisation Act, 2019 (increasing J&K Assembly seats from 83/107 to 90/114)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Permanent vs Ad-Hoc Body Trap", "text": "Delimitation Commission is NOT a permanent constitutional body like ECI; it is an ad-hoc statutory commission constituted separately by Parliament's enabling Act after censuses (only 4 national ones: 1952, 1963, 1973, 2002)."},
+      {"label": "Associate Members' Voting Trap", "text": "The 10 Associate Members per State (5 LS MPs + 5 MLAs under Sec. 5) have ZERO voting rights and CANNOT sign Commission decisions—only the 3 full members vote."},
+      {"label": "84th vs 87th Amendment & Census 2027 Trap", "text": "84th Amend. (2001) froze State seat totals at 1971 Census until post-2026 Census and allowed boundary redrawing on 1991 Census; 87th Amend. (2003) updated boundary redrawing to 2001 Census. While Census 2027 intent was notified in June 2025, 106th Amend. women's reservation requires Census completion followed by fresh Delimitation."},
+      {"label": "Court Bar Nuance & Assam RPA Sec. 8A Trap", "text": "Orders have force of law and cannot be amended even by Parliament once laid (Sec. 10(2)), yet after Rathod (2024) judicial review survives for manifest arbitrariness/mala fides. Also, Assam's 2023 delimitation was done by ECI under RPA 1950 Sec. 8A, NOT a Delimitation Commission."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Delimitation Commission of India", "Election Commission of India (ECI)"],
+      "rows": [
+        ["Nature & Tenure", "Ad-hoc Statutory Commission (reconstituted per Act)", "Permanent Constitutional Body (Art. 324)"],
+        ["Core Mandate", "Redraws LS & Assembly boundaries + SC/ST seat quotas", "Conducts polls, prepares electoral rolls, regulates parties"],
+        ["Composition", "SC Judge Chair + CEC/EC + State EC (plus 10 non-voting MP/MLAs)", "1 CEC + 2 ECs (6 yrs / 65 yrs)"],
+        ["Finality of Orders", "Orders acquire 'force of law' on Gazette publication (Sec. 10)", "Routine orders/symbols subject to Art. 226/32 review; polls via Election Petition"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No parallel State Delimitation Commission for Assembly seats (State EC only joins national Commission ex-officio under Sec. 3); Panchayat/Municipal ward delimitation is handled by State Governments / State Election Commissions under State laws.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Constitution Art. 82, 170, 327, 329(a); Delimitation Act, 2002; RPA 1950 (Sec. 8A); J&K Reorganisation Act, 2019; 84th, 87th & 106th Amendments; Census Act, 1948 (Census 2027); ECI (#21)."
+  }
+}

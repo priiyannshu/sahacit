@@ -1,0 +1,85 @@
+{
+  "id": "lokpal-and-lokayuktas",
+  "order": 26,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2a",
+  "verified_by": "verifier-2a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "The Lokpal and Lokayuktas Act, 2013 (Act No. 1 of 2014, assented 1 Jan 2014, w.e.f. 16 Jan 2014); amended by Lokpal and Lokayuktas (Amendment) Act, 2016 (Act No. 37 of 2016, retrospective w.e.f. 16 Jan 2014, substituting Sec. 44 asset declaration rules).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://lokpal.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Act No. 1 of 2014 and 2016 Amendment Act No. 37 of 2016 verified."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Personnel, Public Grievances and Pensions (DoPT — GoI Allocation of Business Rules, 1961); HQ Vasant Kunj Institutional Area, New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://lokpal.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "DoPT is administrative nodal ministry."
+    },
+    "composition_and_eligibility": {
+      "citation": "Lokpal and Lokayuktas Act, 2013 Sec. 3(2)–(4) (1 Chair + up to 8 Members; 50% Judicial Members; >=50% SC/ST/OBC/Minorities/Women; >=45 yrs min age; 25 yrs expertise for non-judicial) & Secs. 10–12 (Inquiry & Prosecution Wings).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://lokpal.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact Sec. 3(2) & 3(3) statutory wording."
+    },
+    "selection_and_appointment": {
+      "citation": "Lokpal and Lokayuktas Act, 2013 Sec. 4(1)–(3): President appoints on recommendation of 5-member Selection Committee (PM, LS Speaker, LoP LS, CJI/SC Judge nominee, Eminent Jurist); Search Committee (>=7 persons, >=50% reserved/women); Sec. 4(2) vacancy saving clause.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Unlike DSPE Act Sec. 4A (amended in 2014), Lokpal Sec. 4(1)(c) retains LoP without single-largest-party substitution."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Lokpal and Lokayuktas Act, 2013 Sec. 6 (5 years or 70 years age) & Sec. 8 (no reappointment; 5-yr combined cap; barred from diplomatic/UT/govt office; 5-yr ban on contesting President/VP/MP/MLA/local elections).",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 6 & Sec. 8 post-retirement restrictions."
+    },
+    "removal_and_salary": {
+      "citation": "Lokpal and Lokayuktas Act, 2013 Sec. 7 (Chair = CJI salary; Members = SC Judge salary), Sec. 13 (charged on CFI), & Sec. 37 (removal by President after SC inquiry triggered by >=100 MPs' petition; suspension during inquiry; direct removal under Sec. 37(4) for insolvency/infirmity/paid employment; Sec. 37(5) deemed misbehaviour for govt contracts).",
+      "sources": [
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Sec. 37(5) -> Sec. 37(4) for direct removal without SC inquiry (Sec. 37(5) defines contract interest as deemed misbehaviour)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Lokpal and Lokayuktas Act, 2013 Sec. 2(1)(o) (Armed Forces/Coast Guard exclusion), Sec. 14 (incl. PM safeguards & 5 domain exclusions), Sec. 20 (60d PI report, 90+90d PI, Sec. 20(5)–(6) 6m+6m investigation & report filing), Secs. 23, 25–30, 35, 46, 48, 53 (7-yr bar), & Sec. 63 (State Lokayuktas).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://lokpal.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added Sec. 2(1)(o) bare-act Armed Forces exclusion citation and updated Investigation & Trial row to Secs. 20(5)–(6), 35."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1st ARC (1966) & 2nd ARC (2007); Common Cause v. UoI (2017); In Re: Order dated 27/01/2025 passed by Lokpal of India (SC stay 20 Feb 2025 on sitting HC Judges jurisdiction).",
+      "sources": [
+        "https://indiankanoon.org/",
+        "https://www.scobserver.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Feb 2025 SC stay on Lokpal's Sec. 14(1)(f) High Court judge order noted accurately as stayed and pending larger-bench hearing."
+    }
+  },
+  "unresolved_flags": []
+}

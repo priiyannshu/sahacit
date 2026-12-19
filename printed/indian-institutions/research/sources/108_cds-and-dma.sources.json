@@ -1,0 +1,88 @@
+{
+  "id": "cds-and-dma",
+  "order": 108,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6a",
+  "verified_by": "verifier-6a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Union Cabinet/CCS approval 24 Dec 2019; GoI (Allocation of Business) Rules, 1961 amendment dated 30 Dec 2019 creating Department of Military Affairs (DMA); June 6, 2022 Service Rules amendments (Army Rules 1954, Navy Regs 1963, Air Force Regs 1964); Inter-Services Organisations (Command, Control and Discipline) Act, 2023 (Act No. 28 of 2023, assented 15 Aug 2023, w.e.f. 10 May 2024) & ISO Rules, 2025 (w.e.f. 27 May 2025).",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 24 Dec 2019 / 30 Dec 2019 creation, June 6, 2022 CDS eligibility amendment, Act 28 of 2023 commencement on 10 May 2024, and ISO Rules, 2025 commencement on 27 May 2025."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Defence — Department of Military Affairs (5th Department of MoD); South Block / HQ Integrated Defence Staff, New Delhi.",
+      "sources": [
+        "https://dmamod.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DMA is 5th Department of MoD headed by CDS as Secretary."
+    },
+    "composition_and_eligibility": {
+      "citation": "June 6, 2022 Service Rule amendments: serving or retired 4-star Chiefs or 3-star officers (Lt Gen, Vice Admiral, Air Marshal) <62 years on date of appointment; COSC (CDS Permanent Chair + 3 Service Chiefs); HQ IDS, ANC, SFC, AFSOD, Defence Cyber/Space Agencies.",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 3-star serving/retired eligibility and <62 age threshold at appointment."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government / Appointments Committee of the Cabinet (ACC) on MoD recommendation (no statutory selection committee).",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive selection by Central Govt / ACC."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "June 2022 Rules & Dec 2019 Charter: <62 yrs at appointment; extensions in public interest up to upper age limit of 65 years; barred from post-CDS govt office & 5-year bar on private employment without govt approval.",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified <62 entry, 65-year cap, and post-CDS employment restrictions."
+    },
+    "removal_and_salary": {
+      "citation": "4-star Service rank pay & allowances; Central Govt / Service regulations removal; DMA budget voted under Ministry of Defence.",
+      "sources": [
+        "https://www.mod.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed parity as 'first among equals' with Service Chiefs."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "GoI AoB Rules Second Schedule (DMA vs DoD split); Inter-Services Organisations Act, 2023 Secs. 1–11 (w.e.f. 10 May 2024) & ISO Rules, 2025 (w.e.f. 27 May 2025); AFT Act, 2007 & Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified CDS does NOT exercise military command over the 3 Service Chiefs; capital acquisitions and Defence Policy remain with DoD (Defence Secretary). ISO Act empowers ISO C-in-Cs under existing Army/Navy/Air Force Acts. Added Tribunals Reforms Act, 2026 (Act 17 of 2026) reference for AFT governance."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Kargil Review Committee (1999) -> GoM (2001) -> Naresh Chandra Task Force (2012) -> Shekatkar Committee (2016) -> CCS approval (24 Dec 2019); ISO Act, 2023.",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed committee lineage and statutory integration via ISO Act, 2023."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "advocate-general-of-state",
+  "order": 12,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1b",
+  "verified_by": "verifier-1b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part VI Ch. II Art. 165, Ch. III Art. 177, Art. 194(4) (unamended since 1950).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-165/",
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified direct constitutional foundation under Art. 165, 177, and 194(4)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 165; State Law/Judicial Department in each State Capital / High Court seat.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-165/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed State constitutional officer serving State Government."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 165(1) r/w Art. 217(2) (Citizen + 10 yrs judicial office in India OR 10 yrs HC advocate; no 'distinguished jurist' route); M.T. Khan v. Govt. of Andhra Pradesh (2004).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-165/",
+        "https://www.constitutionofindia.net/articles/article-217/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Art. 217(2) eligibility and M.T. Khan ruling that Additional Advocates General are executive appointees (Art. 162), not Art. 165 constitutional posts."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 165(1) read with Art. 163 (Governor appoints on aid and advice of State CoM).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-165/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed appointment by Governor on State Cabinet advice."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 165(3) (holds office during pleasure of Governor; no fixed tenure or 62-year retirement cap); G.D. Karkare v. T.L. Shevde (1952).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-165/",
+        "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified that Art. 217(1) 62-year age limit for HC Judges does NOT restrict Advocate General appointment/tenure."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 165(3) (Governor's pleasure; remuneration determined by Governor).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-165/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed pleasure removal and non-fixed remuneration determined by Governor."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 165(2), 177 (speak/participate in State Legislature & Committees without vote), 194(4); Contempt of Courts Act, 1971 Sec. 15(1)(b).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-165/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Art. 177 participation rights, Art. 194(4) privileges, and private practice freedom subject to State bar."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Government of India Act, 1935 Sec. 55; Constituent Assembly Art. 165; M.T. Khan v. Govt. of AP (2004); G.D. Karkare v. T.L. Shevde (AIR 1952 Nag 330).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-165/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified historical Art. 217(1) HC retirement age in G.D. Karkare (1952) as 60 years in 1952 (later raised to 62 years by 15th Amend. Act, 1963)."
+    }
+  },
+  "unresolved_flags": []
+}

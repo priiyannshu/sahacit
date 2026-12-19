@@ -1,0 +1,92 @@
+{
+  "id": "qci-and-npc",
+  "order": 84,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5c",
+  "verified_by": "verifier-5c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Societies Registration Act, 1860 (both QCI [est. 1997 PPP: GoI + ASSOCHAM/CII/FICCI] and NPC [est. 1958]); Feb 1996 Union Cabinet framework; GoI Office Orders of 20 June 2016 (DST -> DIPP) & 27 July 2016 (DIPP -> QCI) and 15 June 2017 formal NABL-QCI merger.",
+      "sources": [
+        "https://qcin.org",
+        "https://www.npcindia.gov.in",
+        "https://dpiit.gov.in",
+        "https://nabl-india.org"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected NABL transfer timeline from 'Feb 2016 Cabinet decision' to exact 20 June 2016 (DST -> DIPP) and 27 July 2016 (to QCI) transfer orders pursuant to the 1996 Cabinet framework, with formal society merger completed 15 June 2017."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry; HQ New Delhi (both).",
+      "sources": [
+        "https://dpiit.gov.in",
+        "https://qcin.org",
+        "https://www.npcindia.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DPIIT administrative control for both QCI and NPC."
+    },
+    "composition_and_eligibility": {
+      "citation": "QCI Memorandum of Association & Rules (38-member Governing Council; PM-nominated Chair; Secretary General; 5 Constituent Boards: NABCB, NABL, NABH, NABET, NBQP); NPC Rules (Commerce & Industry Minister = President; DPIIT Secy = Chair; DG = CEO; tripartite Governing Body).",
+      "sources": [
+        "https://qcin.org",
+        "https://www.npcindia.gov.in",
+        "https://www.pib.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Exact leadership split (PM nominates QCI Chair; Union Minister & DPIIT Secy lead NPC ex-officio) verified."
+    },
+    "selection_and_appointment": {
+      "citation": "QCI Chair nominated/appointed by Prime Minister on industry recommendations; NPC DG appointed by Central Govt (ACC/DPIIT).",
+      "sources": [
+        "https://qcin.org",
+        "https://www.pib.gov.in",
+        "https://www.npcindia.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Society Rules and Central deputation appointments."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "QCI Chairperson: 3-year term, eligible for extension/reappointment across multiple terms under QCI MoA & Rules; QCI Governing Council typically 3 years; NPC DG governed by Central deputation rules (60-yr retirement).",
+      "sources": [
+        "https://qcin.org",
+        "https://www.pib.gov.in",
+        "https://www.npcindia.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified QCI Chairperson 3-year tenure and multi-term reappointment precedent (e.g., 2014–2022) via PIB / QCI records."
+    },
+    "removal_and_salary": {
+      "citation": "Societies Registration Act, 1860 & respective Society Rules; QCI self-sustaining fee revenues + project grants; NPC DPIIT grants + consultancy revenues.",
+      "sources": [
+        "https://qcin.org",
+        "https://www.npcindia.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Non-statutory society governance."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "QCI accreditation boards (NABCB, NABL, NABH, NABET, NBQP) + ZED/Swachh Survekshan; NPC productivity consultancy & India's nodal body for Asian Productivity Organization (APO, Tokyo).",
+      "sources": [
+        "https://qcin.org",
+        "https://www.npcindia.gov.in",
+        "https://www.apo-tokyo.org"
+      ],
+      "status": "VERIFIED",
+      "notes": "Distinguished QCI accreditation vs BIS statutory standards (Min. of Consumer Affairs)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1996 Union Cabinet approval / 1997 PPP establishment (QCI); 1958 GoI society registration & 1961 APO founding membership (NPC); 2016–2017 NABL transfer (20 June & 27 July 2016) & merger (15 June 2017).",
+      "sources": [
+        "https://qcin.org",
+        "https://nabl-india.org",
+        "https://www.pib.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Aligned NABL transfer and formal society merger dates (20 June 2016 / 27 July 2016 / 15 June 2017)."
+    }
+  },
+  "unresolved_flags": []
+}

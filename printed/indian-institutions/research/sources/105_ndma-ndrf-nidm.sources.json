@@ -1,0 +1,94 @@
+{
+  "id": "ndma-ndrf-nidm",
+  "order": 105,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3c",
+  "verified_by": "verifier-3c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Disaster Management Act, 2005 (Act No. 53 of 2005, Secs. 3–11, 14, 25, 42–47) & Disaster Management (Amendment) Act, 2025 (Act No. 10 of 2025; assented 29 March 2025, w.e.f. 9 April 2025: Sec. 2 explanation, Sec. 5 staffing substitution, Sec. 8A NCMC, Sec. 8B HLC, Sec. 41A UDMA, NDMA/SDMA Plan transfer, National/State Disaster Databases, SDRF enabling provision).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Act No. 10 of 2025 assent (29 Mar 2025) and commencement (9 Apr 2025) verified."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Home Affairs (MHA — GoI Allocation of Business Rules); NDMA Bhawan (New Delhi), NDRF HQ (New Delhi, 16 battalions), NIDM (Rohini, New Delhi & Vijayawada).",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://ndma.gov.in/",
+        "https://ndrf.gov.in/",
+        "https://nidm.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Nodal ministry is MHA (NOT MoEFCC)."
+    },
+    "composition_and_eligibility": {
+      "citation": "DM Act, 2005 Sec. 3(2) (NDMA: PM ex-officio Chair + max 9 nominated members incl. Vice-Chair), Sec. 8 (NEC chaired by Union Home Secretary), Sec. 8A (NCMC chaired by Cabinet Secretary), Sec. 8B (HLC chaired by Home Minister), Sec. 42 (NIDM President: Home Minister), Secs. 44–45 (NDRF 16 CAPF battalions).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://ndma.gov.in/",
+        "https://nidm.gov.in/",
+        "https://ndrf.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "PM chairs NDMA; Home Minister chairs HLC & is President of NIDM; Home Secretary chairs NEC; Cabinet Secretary chairs NCMC."
+    },
+    "selection_and_appointment": {
+      "citation": "DM Act, 2005 Sec. 3(2)(b) (NDMA members nominated by Prime Minister); Secs. 42 & 44–45 (MHA/Central Govt appoints DG NDRF & NIDM Executive Director).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://ndma.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No multi-party selection panel; PM nominates NDMA members."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "DM (Removal of Difficulties) Order, 2006 (S.O. 1619(E), 27 Sep 2006): 5 years tenure from assumption of office; DM (Term of Office and Conditions of Service of Members of the National Authority...) Rules, 2006 (G.S.R. 598(E), 27 Sep 2006): no fixed statutory upper age cap for NDMA members.",
+      "sources": [
+        "https://ndma.gov.in/",
+        "https://indiankanoon.org/",
+        "https://mha.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Removed unsubstantiated '70 years upper age cap' claim—DM Act 2005, S.O. 1619(E) & G.S.R. 598(E) specify a 5-year tenure with no fixed upper age limit."
+    },
+    "removal_and_salary": {
+      "citation": "DM Rules, 2006 Rule 4 (disqualifications), Rule 5 (resignation in writing to Chairperson of NDMA, effective on acceptance) & Rule 5A (inserted by G.S.R. 544(E) dated 30 July 2014: Central Govt may remove any member at any time if expedient—no requirement to record reasons in writing); Secs. 46–47 (NDRF & NDMF funds); Cabinet Minister / MoS rank pay.",
+      "sources": [
+        "https://mha.gov.in/",
+        "https://indiankanoon.org/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Rule 5A to remove false 'after recording reasons in writing' requirement and clarified Rule 5 resignation goes to Chairperson of NDMA."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "DM Act, 2005 Sec. 6, Sec. 12, Sec. 41A (2025 UDMAs chaired by Municipal Commissioner, Collector Vice-Chair, excl. Delhi & Chandigarh), Sec. 2(d) Explanation (2025 exclusion of law-and-order from 'man-made causes'), Secs. 51–60 (penalties), Sec. 72 (overriding effect).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Pinned 2025 law-and-order exclusion precisely to Sec. 2(d) Explanation and verified Sec. 41A UDMA Chair/Vice-Chair & exclusions."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "J.C. Pant High Powered Committee (1999); 2001 Bhuj & 2004 Tsunami; Gaurav Kumar Bansal v. UoI (2017 & 2021 SC); DM (Amendment) Act, 2025 (Act 10 of 2025).",
+      "sources": [
+        "https://sci.gov.in/",
+        "https://indiankanoon.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Key SC jurisprudence and 2025 statutory overhaul verified."
+    }
+  },
+  "unresolved_flags": []
+}

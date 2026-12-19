@@ -1,0 +1,94 @@
+{
+  "id": "supreme-court-of-india",
+  "order": 7,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1a",
+  "verified_by": "verifier-1a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part V Ch. IV (Art. 124–147), Art. 32, 71, 348; 15th (1963), 42nd/43rd/44th (1976–78), 99th (2014, struck down 2015) Amends.; Supreme Court (Number of Judges) Act, 1956 (Act 55 of 1956) as amended in 2019 & by Act No. 14 of 2026 (replacing Ordinance No. 1 of 2026); Judges (Inquiry) Act, 1968 (Act 51 of 1968); SC Judges (Salaries & Conditions of Service) Act, 1958 (2018 Amend.); SC Rules, 2013.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-124/",
+        "https://www.legislative.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Independently verified Supreme Court (Number of Judges) Amendment Act, 2026 (Act No. 14 of 2026, replacing May 16, 2026 Ordinance No. 1 of 2026; assented Aug 11, 2026, deemed w.e.f. May 16, 2026) across legislative.gov.in, prsindia.org, and pib.gov.in raising puisne judges from 33 to 37 (total sanctioned strength 34 -> 38)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 130 (Seat at Delhi), Art. 146 (SC Officers & Registry); GoI Allocation of Business Rules, 1961 (Dept. of Justice, Ministry of Law & Justice for administrative interface).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-130/",
+        "https://www.constitutionofindia.net/articles/article-146/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Independent Constitutional Court seated at Tilak Marg, New Delhi; Department of Justice handles executive interface."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 124(1), 124(3), 126, 127, 128, 145(3); SC (Number of Judges) Act, 1956 Sec. 2 (as amended by Act 14 of 2026 -> 37 puisne judges + 1 CJI = 38); Third Judges Case (1998) 1+4 / 1+2 Collegium.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-124/",
+        "https://www.constitutionofindia.net/articles/article-127/",
+        "https://www.sci.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Art. 124(3) qualifications (5 yrs HC judge / 10 yrs HC advocate / distinguished jurist; no min age) and 38 sanctioned judges under 2026 Act."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 124(2); Second Judges Case (1993); Third Judges Case (1998); Fourth Judges Case / NJAC (2015); Memorandum of Procedure (MoP).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-124/",
+        "https://www.sci.gov.in/",
+        "https://www.scobserver.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "1+4 Collegium (CJI + 4 senior-most SC Judges) for SC appointments & HC transfers; 1+2 Collegium for HC appointments; >=2 adverse opinions block recommendation."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 124(2) (65-yr retirement age), 124(2A) (15th Amend. 1963), 124(7) (post-retirement pleading bar across India), 128.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-124/",
+        "https://www.constitutionofindia.net/articles/article-128/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No fixed year tenure; 65-year age cap; Art. 124(7) absolute bar on pleading/acting in any Indian court/authority post-retirement."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 112(3)(d), 124(2)(a), 124(4)–(5), 125; Judges (Inquiry) Act, 1968 Sec. 3 (100 LS / 50 RS, 3-member Inquiry Committee, special majority both Houses same session); HC & SC Judges (Salaries & Conditions of Service) Amendment Act, 2018 (Act 10 of 2018: CJI ₹2,80,000, SC Judge ₹2,50,000).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-124/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1968 Act thresholds (100 LS / 50 RS; 3-member panel: 1 SC judge + 1 HC CJ + 1 distinguished jurist) and 2018 salary figures."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 32, 71, 129, 131–145, 262, 348; Rupa Ashok Hurra v. Ashok Hurra (2002) Curative Petition.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-131/",
+        "https://www.constitutionofindia.net/articles/article-136/",
+        "https://www.constitutionofindia.net/articles/article-142/",
+        "https://www.constitutionofindia.net/articles/article-143/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Art. 131 federal exclusions (private parties, pre-1950 treaties, Art. 262 water disputes), Art. 136(2) Armed Forces exclusion, Art. 143(1)/(2) split, and Art. 145(3) 5-judge threshold."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Inaugurated 28 Jan 1950; Kesavananda Bharati (1973); Minerva Mills (1980); First/Second/Third/Fourth Judges Cases (1981, 1993, 1998, 2015); L. Chandra Kumar (1997); Rupa Ashok Hurra (2002); Shanti Bhushan / Asok Pande (2018); Lok Prahari (2021 & Jan 30, 2025).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.scobserver.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Refined Lok Prahari (Jan 30, 2025) summary to accurately state SC kept the 20% vacancy threshold in abeyance and allowed 2–5 ad-hoc HC judges (<=10% of sanctioned strength) mainly for criminal appeals."
+    }
+  },
+  "unresolved_flags": []
+}

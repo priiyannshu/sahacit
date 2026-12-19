@@ -1,0 +1,92 @@
+{
+  "id": "sat-and-tdsat",
+  "order": 122,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7a",
+  "verified_by": "verifier-7a",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "SEBI Act, 1992 Secs. 15K–15Z; TRAI Act, 1997 Secs. 14–20 (inserted 2000); Insurance Laws (Amendment) Act, 2015 (Sec. 110 Insurance Act); Finance Act, 2017 (PFRDA to SAT; Cyber Appellate Tribunal & AERAAT merged into TDSAT); Aadhaar (Amendment) Act, 2019 (Sec. 33C); IFSCA Act, 2019 (Sec. 13(4)); DPDP Act, 2023 (Sec. 29); Telecommunications Act, 2023 (Sec. 39); Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026, First Schedule Sl. Nos. 6 [SAT] & 9 [TDSAT]).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/",
+        "https://sat.gov.in/",
+        "https://tdsat.gov.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified SAT (Sl. No. 6) and TDSAT (Sl. No. 9) inclusion in First Schedule of Tribunals Reforms Act, 2026 and all statutory expansions."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961: MoF (DEA) for SAT (HQ Mumbai); MoC (DoT) for TDSAT (HQ New Delhi); NTC oversight under Tribunals Reforms Act, 2026.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://sat.gov.in/",
+        "https://tdsat.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Mumbai HQ (MoF/DEA) for SAT and New Delhi HQ (MoC/DoT) for TDSAT."
+    },
+    "composition_and_eligibility": {
+      "citation": "SEBI Act, 1992 Secs. 15L–15M (1 Presiding Officer: sitting/retired SC Judge, HC CJ, or HC Judge with >=7 yrs service + Judicial & Technical Members); TRAI Act, 1997 Secs. 14B–14C (1 Chairperson: sitting/retired SC Judge or HC CJ + not more than 2 Members).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.sebi.gov.in/",
+        "https://tdsat.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected SAT Presiding Officer qualification (SEBI Act Sec. 15M(1)) to include the third statutory limb omitted in draft: sitting or retired High Court Judge with >=7 years' service."
+    },
+    "selection_and_appointment": {
+      "citation": "Tribunals Reforms Act, 2026 (Act No. 17 of 2026), First Schedule & NTC Search-cum-Selection Committees recommending 1 primary + 1 waitlist candidate for Central Govt appointment within 3 months.",
+      "sources": [
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified NTC 1+1 shortlist and 3-month appointment rule consistent with 088_ngt.sources.json."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Tribunals Reforms Act, 2026 (Act 17 of 2026): 5-year tenure, 70-yr Presiding Officer/Chairperson cap, 67-yr Member cap, reappointment eligible subject to performance evaluation; SEBI Act Sec. 15N/15Q & TRAI Act Sec. 14G post-retirement rules.",
+      "sources": [
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 5-yr term, 70/67 age caps, and reappointment eligibility under 2026 Act."
+    },
+    "removal_and_salary": {
+      "citation": "SEBI Act, 1992 Sec. 15Q(2) & TRAI Act, 1997 Sec. 14G(2) (SC Judge / Supreme Court inquiry) read with Tribunals Reforms Act, 2026 Sec. 16 (NTC complaint/disciplinary inquiry & standardized service terms).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.sebi.gov.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified statutory removal safeguards and NTC Sec. 16 inquiry under 2026 Act."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "SEBI Act Secs. 15T (45d), 15Z (60d+60d SC); Insurance Act Sec. 110 (45d); PFRDA Act Secs. 36–37 (45d/60d); IFSCA Act Sec. 13(4); TRAI Act Secs. 14, 14A (30d), 18 (90d SC); AERA Act Secs. 18 (30d), 31 (90d SC); IT Act Secs. 57 (45d), 62 (60d+60d HC!); Aadhaar Act Secs. 33C (45d), 33E (45d SC); DPDP Act Sec. 29 (60d/90d SC); Telecom Act 2023 Sec. 39 (30d).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/",
+        "https://sat.gov.in/",
+        "https://tdsat.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected two appellate-pathway errors in draft: (1) under IT Act, 2000 Sec. 62, appeals from TDSAT lie to the HIGH COURT within 60 days (+60d condonable), NOT directly to the Supreme Court; (2) under AERA Act, 2008 Sec. 31, appeals from TDSAT to the Supreme Court have a 90-day limitation period (not 60 days)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "BSNL v. TRAI (2013); NSDL v. SEBI (2017); Madras Bar Association v. UoI (2025 INSC 1330).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified SC rulings barring legislative-regulation challenges before SAT/TDSAT."
+    }
+  },
+  "unresolved_flags": []
+}

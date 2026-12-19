@@ -1,0 +1,75 @@
+{
+  "id": "ncw",
+  "order": 35,
+  "part": 2,
+  "name": "National Commission for Women",
+  "acronym": "NCW",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "National Commission for Women Act, 1990 (Act No. 20 of 1990, Sec. 3–4, 10, 14); NCW (Salaries and Allowances and Conditions of Service of Chairperson and Members) Rules, 1992.",
+    "key_amendments": "NCW Act, 1990 itself remains largely unamended; 1992 Service Rules amended (incl. 2021) governing pay, 65-year age cap, and maximum 2-term cap. Chairperson became ex-officio deemed Member of NHRC under PHRA 1993 Sec. 3(3).",
+    "nodal_ministry": "Ministry of Women and Child Development (MWCD)",
+    "established_year": "1992 (31 Jan)",
+    "headquarters": "Plot No. 21, Jasola Institutional Area, New Delhi",
+    "essential_summary": "Apex statutory body reviewing constitutional and legal safeguards for women, recommending legislative reforms, inspecting custodial homes, and taking suo motu cognizance of women's rights violations."
+  },
+  "composition": {
+    "chairperson": "Chairperson committed to the cause of women, nominated by Central Government (Sec. 3(2)(a)).",
+    "members": "Chairperson + 5 Members + 1 Member-Secretary = 7 total (Sec. 3(2)).",
+    "eligibility_rules": "5 Members: persons of ability, integrity & standing with experience in law/legislation, trade unionism, management of industry, women's voluntary orgs, administration, economic development, health, education, or social welfare—AT LEAST 1 MUST BE FROM SC AND 1 FROM ST! Member-Secretary: expert in management/org structure/sociological movement OR Union/All-India civil service officer.",
+    "internal_wings": "Complaint & Investigation Cell, Legal Cell, Research & Studies Cell, NRI Cell (matrimonial disputes), and Parivarik Mahila Lok Adalat support."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (nominates Chairperson, 5 Members, and Member-Secretary under Sec. 3(2)—NOT President!).",
+    "selection_committee": "None prescribed in NCW Act, 1990 (nominated directly by Central Government / MWCD).",
+    "selection_short": "Central Government nomination (no statutory selection panel)",
+    "tenure": "Not exceeding 3 years as specified by Central Government (Sec. 4(1)).",
+    "age_limit": "65 years (prescribed under NCW Service Rules, 1992, not in bare Sec. 4 of Act).",
+    "reappointment_and_post_retirement": "Eligible for reappointment up to maximum 2 terms under service rules (excluding Member-Secretary); no statutory bar on post-retirement government jobs.",
+    "reappointment_short": "Max 2 terms (Service Rules; ≤65 yrs); no post-ret. govt job bar",
+    "resignation_to": "Central Government (writing under own hand, Sec. 4(2), excluding a civil-service Member-Secretary).",
+    "removal_procedure": "Removed by Central Government (Sec. 4(3), excluding a civil-service Member-Secretary) if undischarged insolvent, convicted of moral-turpitude offence, unsound mind, refuses/incapable to act, absent from 3 consecutive meetings without leave, or abuses position detrimentally to public interest (after reasonable opportunity of hearing on abuse).",
+    "removal_short": "Central Government on Sec. 4(3) grounds (no SC inquiry)",
+    "funding_and_salary": "Grants-in-aid from Central Government (MWCD) out of Parliament-voted appropriations (Sec. 11); audited by CAG (Sec. 12)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Safeguards & Legal Review (Sec. 10(1))", "text": "Investigates & examines constitutional/legal safeguards for women, recommends amendments to remove lacunae, and advises on socio-economic planning."},
+      {"label": "Complaints & Suo Motu Action", "text": "Looks into complaints and takes suo motu notice of deprivation of women's rights, non-implementation of protective laws, and non-compliance with welfare policies."},
+      {"label": "Custodial Inspection & Litigation", "text": "Inspects jails, remand homes, and women's institutions; funds litigation involving issues affecting a large body of women; conducts special studies."}
+    ],
+    "power_nature": "Advisory & Recommendatory ONLY (cannot pass binding orders, punish offenders, or award enforceable compensation).",
+    "special_powers": "Civil Court powers under Sec. 10(4) while investigating safeguard/complaint matters (summoning attendance across India, discovery/production of documents, receiving affidavits, requisitioning public records, issuing commissions). Chairperson sits on NHRC as a deemed ex-officio Member for Sec. 12(b)–(j).",
+    "jurisdiction_limits_and_exclusions": "Recommendatory only; cannot adjudicate matrimonial/criminal cases directly or issue arrest warrants. Does NOT constitute or control State Commissions for Women (created under separate State laws).",
+    "reporting_chain": "Annual & special reports submitted to Central Government (MWCD) → laid before both Houses of Parliament with Action-Taken Memorandum (Sec. 14); State-related parts sent to State Govt → State Legislature.",
+    "appellate_pathway": "Non-binding recommendations; judicial relief sought via Police/Magistrate/Family Courts or High Court (Art. 226) / SC."
+  },
+  "genesis": {
+    "founding_committee": "Committee on the Status of Women in India (CSWI — 'Towards Equality' Report, 1974) & National Perspective Plan for Women (1988) led to NCW Act, 1990.",
+    "landmark_cases": [
+      {"label": "Bhabani Prasad Jena v. Convenor Secretary, Orissa State Commission for Women (2010)", "text": "SC held State/National Women's Commissions have NO power to adjudicate private paternity/marital rights or compel DNA tests—they can only inquire and recommend."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Central Govt vs President Trap", "text": "Unlike NCSC/NCST/NCBC (appointed by/resign to President), NCW Chairperson & Members are nominated by, resign to, and removed by the CENTRAL GOVERNMENT (MWCD)!"},
+      {"label": "Mandatory SC/ST Quota Trap", "text": "Out of the 5 Members under Sec. 3(2)(b) NCW Act, AT LEAST 1 MUST be from SC and AT LEAST 1 from ST (plus Member-Secretary makes 7 total)."},
+      {"label": "State Commissions Origin Trap", "text": "NCW Act 1990 does NOT create State Commissions for Women (unlike CPCR Act 2005 for SCPCRs or PHRA 1993 for SHRCs)—State Women's Commissions exist under separate State statutes!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NCW (1990 Act)", "NCPCR (CPCR Act, 2005)"],
+      "rows": [
+        ["Composition", "Chair + 5 Members (≥1 SC, ≥1 ST) + Member-Secy", "Chair + 6 Members (≥2 Women)"],
+        ["Selection Panel", "None (Central Govt nomination)", "3-member panel led by WCD Minister (for Chair)"],
+        ["Tenure & Age Cap", "≤3 yrs / 65 yrs (Rules); max 2 terms", "3 yrs / 65 yrs (Chair) & 60 yrs (Members); max 2 terms"],
+        ["State Bodies", "Separate State Acts (NOT in NCW Act)", "SCPCRs created under same CPCR Act 2005"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Commissions for Women constituted independently under separate State Acts/notifications (NOT under NCW Act, 1990).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NCPCR (#36); NHRC (#31); Protection of Women from Domestic Violence Act 2005; POSH Act 2013; Dowry Prohibition Act 1961."
+  }
+}

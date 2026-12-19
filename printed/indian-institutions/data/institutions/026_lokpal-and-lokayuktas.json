@@ -1,0 +1,98 @@
+{
+  "id": "lokpal-and-lokayuktas",
+  "order": 26,
+  "part": 2,
+  "name": "Lokpal & State Lokayuktas Framework",
+  "acronym": "Lokpal",
+  "layout_mode": "dossier",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Lokpal and Lokayuktas Act, 2013 (Act No. 1 of 2014, assented 1 Jan 2014, w.e.f. 16 Jan 2014); amended Prevention of Corruption Act, 1988, DSPE Act, 1946 (Sec. 4A CBI Director panel), and CVC Act, 2003; Sec. 63 mandates every State to establish a Lokayukta.",
+    "key_amendments": "Lokpal and Lokayuktas (Amendment) Act, 2016 (Act No. 37 of 2016, retrospective w.e.f. 16 Jan 2014): substituted Sec. 44, removing the mandatory 30-day statutory deadline for public servants (and spouses/dependent children) to file and publicly disclose assets/liabilities, leaving form/manner/time to Central Govt rules; Search Committee Rules amended (2014/2018); 2025 SC stay on Lokpal's Sec. 14(1)(f) jurisdiction over sitting High Court Judges.",
+    "nodal_ministry": "Ministry of Personnel, Public Grievances and Pensions (Department of Personnel and Training — DoPT, GoI Allocation of Business Rules, 1961)",
+    "established_year": "2014 (Act commenced 16 Jan 2014; first Chairperson & Members appointed March 2019)",
+    "headquarters": "Vasant Kunj Institutional Area, New Delhi",
+    "essential_summary": "Apex statutory anti-corruption ombudsman for the Union investigating corruption offences under the Prevention of Corruption Act, 1988 against public functionaries from Group A–D officials and MPs up to the Prime Minister (with strict safeguards), alongside a statutory mandate for State Lokayuktas."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson (Sec. 3(2)(a)): is or has been Chief Justice of India, OR is or has been a Judge of the Supreme Court, OR an eminent person fulfilling Sec. 3(3)(b) criteria (25+ yrs expertise).",
+    "members": "Up to 8 Members (Sec. 3(2)(b)) — i.e., max 9 total (1 Chair + 8 Members): AT LEAST 50% (up to 4) must be Judicial Members, AND NOT LESS THAN 50% of total Members must be from SCs, STs, OBCs, Minorities, and Women (Sec. 3(2) proviso).",
+    "eligibility_rules": "Judicial Member (Sec. 3(3)(a)): is or has been SC Judge or Chief Justice of a High Court. Non-Judicial Member (Sec. 3(3)(b)): impeccable integrity, outstanding ability, >=25 yrs special knowledge/expertise in anti-corruption policy, public administration, vigilance, finance (incl. insurance/banking), law, or management. Sec. 3(4): min age 45 years; cannot be MP/MLA/MLC, convicted of moral turpitude, holding office of profit, or affiliated with any political party.",
+    "internal_wings": "Inquiry Wing headed by Director of Inquiry (Sec. 11 — for preliminary inquiry); Prosecution Wing headed by Director of Prosecution (Sec. 12 — for filing chargesheets in Special Courts); Secretary to Lokpal (Sec. 10) & administrative staff."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India by warrant under hand and seal on recommendation of Selection Committee (Sec. 4(1)).",
+    "selection_committee": "5-member Selection Committee (Sec. 4(1)): (1) PM (Chair) + (2) Lok Sabha Speaker + (3) Leader of Opposition in Lok Sabha + (4) Chief Justice of India (or SC Judge nominated by CJI) + (5) 1 Eminent Jurist nominated by President on recommendation of first four members. Assisted by Search Committee (Sec. 4(3): >=7 persons, >=50% SC/ST/OBC/Minorities/Women; Selection Committee may consider outside names). Sec. 4(2): vacancy/defect does NOT invalidate appointments.",
+    "selection_short": "PM + LS Speaker + LoP (LS) + CJI/SC Judge + Eminent Jurist",
+    "tenure": "5 years from entering office (Sec. 6)",
+    "age_limit": "70 years (whichever earlier — Sec. 6)",
+    "reappointment_and_post_retirement": "STRICT Sec. 8 bars: (1) Ineligible for reappointment as Chair/Member (Member can become Chair within 5-yr combined cap under Sec. 8(2)); (2) Barred from ANY diplomatic assignment, UT Administrator, or Presidential warrant office; (3) Barred from ANY further employment under Union or State Govt; (4) Barred for 5 YEARS from contesting elections to President, VP, Parliament, State Legislatures, Panchayats, or Municipalities!",
+    "reappointment_short": "Barred (5-yr combined cap); barred from govt jobs & 5-yr election bar",
+    "resignation_to": "President of India in writing under own hand (Sec. 6 proviso).",
+    "removal_procedure": "Sec. 37: Removed by President ONLY on ground of misbehaviour AFTER Supreme Court inquiry on reference by President based on a petition signed by AT LEAST 100 Members of Parliament (SC report binding). President may suspend during SC inquiry (Sec. 37(3)). Direct removal without SC inquiry (Sec. 37(4)) for insolvency, paid outside employment, or infirmity of mind/body (interest in govt contract is deemed misbehaviour under Sec. 37(5)).",
+    "removal_short": "President after SC inquiry on >=100 MPs' petition (Sec. 37)",
+    "funding_and_salary": "Chairperson salary/allowances = Chief Justice of India; Members = Judge of Supreme Court (Sec. 7). Administrative expenses, salaries, allowances & pensions of Lokpal and its staff are CHARGED on Consolidated Fund of India (Sec. 13)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Jurisdiction Over Public Functionaries (Sec. 14)", "text": "Inquires into Prevention of Corruption Act, 1988 offences by: PM (with safeguards), Union Ministers, MPs (except votes/speeches under Art. 105(2)), Group A, B, C & D Central officials, Chairpersons/officers of Central statutory bodies/PSUs/societies/trusts, and entities/NGOs receiving foreign contributions >₹10 lakh/year under FCRA."},
+      {"label": "Preliminary Inquiry & Investigation (Sec. 20)", "text": "Preliminary inquiry (Inquiry Wing or CBI) submits report in 60 days, completed within 90 days (+90 days extension = 180 days max); Investigation (CBI/agency) within 6 months (+6 months extensions). Prosecution Wing files chargesheet in Special Court (Sec. 35) after Lokpal itself grants sanction under Sec. 23 (no separate govt sanction needed!)."},
+      {"label": "Superintendence Over CBI & Asset Confiscation (Secs. 25, 29)", "text": "Exercises superintendence over CBI (incl. giving directions) in cases referred by Lokpal; CBI officers investigating Lokpal-referred cases cannot be transferred without Lokpal approval. Can provisionally attach/confiscate corruptly acquired assets (Secs. 29–30)."}
+    ],
+    "power_nature": "Quasi-Judicial Investigative & Sanctioning Ombudsman (grants prosecution sanction under Sec. 23 overriding Govt sanction, attaches assets, recommends disciplinary action, and files prosecutions in Special Courts).",
+    "special_powers": "Civil Court powers under CPC 1908 during preliminary inquiry/investigation (Sec. 27); search & seizure powers (Sec. 26); directs CBI in Lokpal-referred matters (Sec. 25); may dismiss false/frivolous complaints with fine up to ₹1 lakh + imprisonment up to 1 yr (Sec. 46). Jurisdiction covers acts inside AND outside India (Sec. 1(2)).",
+    "jurisdiction_limits_and_exclusions": "PM Safeguards (Sec. 14(1)(a) provisos): CANNOT inquire into allegations against PM relating to international relations, external/internal security, public order, atomic energy, or space; AND no PM inquiry unless FULL Bench considers and >=2/3rd of Members approve, held IN CAMERA, with no publication if dismissed. Cannot review Art. 105(2) Parliamentary speeches/votes. Armed forces (Army/Navy/Air Force/Coast Guard Acts) excluded from 'public servant' definition under Sec. 2(1)(o). Pending SC stay (Feb 2025) bars Lokpal's claim over sitting High Court Judges. Complaint bar: 7 years from offence date (Sec. 53).",
+    "reporting_chain": "Submits Annual Report to President → laid before each House of Parliament (Sec. 48).",
+    "appellate_pathway": "Prosecutions tried in Special Courts (Sec. 35, 1-yr target extendable up to 2 yrs) → High Court; Lokpal orders/jurisdiction rulings subject to High Court / Supreme Court writ review (Art. 226/32)."
+  },
+  "extra_tables": [
+    {
+      "title": "Lokpal Section 14 Safeguards & Statutory Timelines (Secs. 14, 20, 53)",
+      "headers": ["Provision / Stage", "Statutory Rule / Threshold", "Key Prelims Trap"],
+      "rows": [
+        ["PM Inquiry Threshold (Sec. 14(1)(a))", "Full Bench + >=2/3rd Members approval; IN CAMERA hearing", "5 domains EXCLUDED: intl. relations, ext./int. security, public order, atomic energy, space."],
+        ["Preliminary Inquiry (Sec. 20(1)–(4))", "Agency report within 60 days; total PI limit 90 + 90 = 180 days", "Lokpal hears public servant before ordering full investigation (unless special reasons)."],
+        ["Investigation & Trial (Secs. 20(5)–(6), 35)", "Investigation: 6 months (+6m extensions); Trial: 1 yr (max 2 yrs)", "Lokpal ITSELF grants prosecution sanction (Sec. 23)—CBI needs no separate govt sanction!"],
+        ["Limitation Period (Sec. 53)", "7 years from date offence is alleged to have been committed", "Older corruption acts >7 yrs cannot be inquired into by Lokpal."]
+      ]
+    },
+    {
+      "title": "Lokpal vs State Lokayuktas Framework (Sec. 63)",
+      "headers": ["Dimension", "Union Lokpal (2013 Act)", "State Lokayuktas (State Acts + Sec. 63)"],
+      "rows": [
+        ["Establishment", "Uniform Central Act (Act No. 1 of 2014)", "State-enacted Acts (Maharashtra first in 1971; Odisha passed Act 1970); Sec. 63 gave 1 yr from Jan 2014 to establish"],
+        ["Uniformity", "Fixed 1+8 composition, 5/70 tenure, PM/MP coverage", "HIGHLY VARIABLE across States (tenure 5–6 yrs, CM inclusion varies, Judicial/Non-Judicial mix varies)"],
+        ["Reporting", "President → Parliament (Sec. 48)", "Governor → State Legislature"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "1st Administrative Reforms Commission (1966, Morarji Desai) coined 'Lokpal & Lokayukta'; 2nd ARC (2007, 4th Report 'Ethics in Governance'); Parliamentary Standing Committee & Anna Hazare Jan Lokpal movement (2011) culminating in 2013 Act.",
+    "landmark_cases": [
+      {"label": "Common Cause v. Union of India (April 2017)", "text": "SC held that the Lokpal Act, 2013 is fully workable even in the absence of a formally recognized Leader of Opposition in Lok Sabha (Sec. 4(2) saves proceedings despite vacancy; unlike CBI's 2014 Act, Sec. 4(1)(c) was NOT amended to add single-largest-party leader)."},
+      {"label": "In Re: Order dated 27/01/2025 passed by Lokpal of India (Feb 2025)", "text": "SC took suo motu cognizance and STAYED (20 Feb 2025) a Lokpal order that had asserted Sec. 14(1)(f) jurisdiction over sitting High Court Judges, calling it 'very, very disturbing' and referring judicial-independence issues to a larger bench."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "PM Exclusion vs Conditional Inclusion Trap", "text": "PM is NOT wholly excluded from Lokpal! PM IS covered under Sec. 14(1)(a), EXCEPT in 5 domains (international relations, security, public order, atomic energy, space) and ONLY via >=2/3rd full-bench in-camera approval."},
+      {"label": "LoP Statutory Amendment Trap (Lokpal vs CBI)", "text": "While DSPE Act Sec. 4A (CBI) was amended in Nov 2014 to include 'leader of the single largest opposition party' when no formal LoP exists, Lokpal Act Sec. 4(1)(c) was NEVER similarly amended—Sec. 4(2) vacancy-saving clause operated instead."},
+      {"label": "Removal & Salary Trap", "text": "Lokpal Chairperson/Members are removed ONLY after SC inquiry triggered by >=100 MPs' petition (NOT Parliamentary impeachment!), and Lokpal expenses are CHARGED on CFI (Sec. 13)."},
+      {"label": "5-Year Election Bar & 7-Year Complaint Bar", "text": "Sec. 8 bars former Lokpal Chair/Members from contesting ANY election (President to Panchayat!) for 5 YEARS; Sec. 53 bars complaints >7 years after the alleged offence."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Lokpal (2013 Act)", "Central Vigilance Commission (CVC, 2003 Act)"],
+      "rows": [
+        ["Jurisdiction", "Political executive (PM, Ministers, MPs) + Group A–D + FCRA NGOs", "Central civil servants (Group A, AIS, PSU/Bank officers); NO Ministers/MPs"],
+        ["Composition & Tenure", "1 Chair + max 8 Members | 5 yrs / 70 yrs", "1 CVC + max 2 VCs | 4 yrs / 65 yrs"],
+        ["Selection Panel", "PM + LS Speaker + LoP + CJI/nominee + Eminent Jurist", "PM + Home Minister + LoP (or largest opp. party leader)"],
+        ["Prosecution Power", "Has own Inquiry & Prosecution Wings; grants sanction (Sec. 23)", "Advisory vigilance body; NO direct prosecution wing or sanctioning power"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Lokayuktas (required in every State under Sec. 63 of 2013 Act; Maharashtra was first to establish in 1971, though Odisha passed first Act in 1970).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Lokpal and Lokayuktas Act, 2013 (2016 Amend.); Prevention of Corruption Act, 1988 (2018 Amend.); DSPE Act, 1946; FCRA, 2010; CVC (#27); CBI (#28)."
+  }
+}

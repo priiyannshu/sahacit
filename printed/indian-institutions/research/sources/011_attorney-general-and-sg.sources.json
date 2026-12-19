@@ -1,0 +1,86 @@
+{
+  "id": "attorney-general-and-sg",
+  "order": 11,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1b",
+  "verified_by": "verifier-1b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part V Art. 76, 88, 105(4); Law Officers (Conditions of Service) Rules, 1987 (G.S.R. 1(E), framed under Art. 309 proviso r/w Art. 76); Law Officers (Conditions of Service) Amendment Rules, 2026 (G.S.R. 110(E), notified 5 Feb 2026, w.e.f. 1 Feb 2026).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-76/",
+        "https://www.constitutionofindia.net/articles/article-88/",
+        "https://legalaffairs.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact Gazette notification number G.S.R. 110(E) (5 Feb 2026, w.e.f. 1 Feb 2026) confirming Law Officers (Conditions of Service) Amendment Rules, 2026; verified constitutional status of AGI (Art. 76) vs non-constitutional SGI & ASGs."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Law and Justice, Department of Legal Affairs); Supreme Court / New Delhi.",
+      "sources": [
+        "https://legalaffairs.gov.in/",
+        "https://cabsec.gov.in/report_document/allocationbusinessrule/completeaobrules/english/1_Upload_4265.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Department of Legal Affairs nodal oversight and litigation circulars."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 76(1) r/w Art. 124(3) (SC Judge qualification for AGI); Law Officers (Conditions of Service) Rules, 1987 Rule 2 (definitions of AGI, SGI, ASG).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-76/",
+        "https://legalaffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified AGI Art. 76(1)/124(3) qualification vs 1987 Rules textual silence on explicit statutory practice years for SGI/ASG (appointed from senior advocates by convention)."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 76(1) (President appoints AGI on Union CoM advice); ACC approval for SGI & ASGs under 1987 Rules.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-76/",
+        "https://legalaffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed executive appointment without independent Selection Panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 76(4) (pleasure of President, no fixed tenure or upper age cap); Law Officers (Conditions of Service) Rules, 1987 Rule 3(1) (normal 3-year term, eligible for reappointment).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-76/",
+        "https://legalaffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Clarified constitutional silence on tenure/age limit vs Rule 3(1) 3-year administrative term subject to Presidential pleasure."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 76(4); Law Officers (Conditions of Service) Rules, 1987 Rules 4 & 7, as amended by Law Officers (Conditions of Service) Amendment Rules, 2026 (w.e.f. 1 Feb 2026).",
+      "sources": [
+        "https://legalaffairs.gov.in/",
+        "https://www.constitutionofindia.net/articles/article-76/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified pleasure removal and Feb 2026 revised monthly retainers: Rs 1,20,000 (AGI), Rs 96,000 (SGI), Rs 72,000 (ASG) plus appearance/brief fees."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 76(2)–(3), 88, 105(4); Law Officers (Conditions of Service) Rules, 1987 Rules 5 & 8(1)(a)–(d); Contempt of Courts Act, 1971 Sec. 15.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-88/",
+        "https://legalaffairs.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected Rule 8(1) summary to reflect exact sub-clauses (a)–(d): bars holding court briefs for private parties (Rule 8(1)(a) permits briefs only for GoI, States, Universities, local authorities, PSCs, Port Trusts, Govt hospitals, and Govt companies/PSUs), bars advising against GoI/PSUs (8(1)(b)), criminal defence without permission (8(1)(c)), and company/corporation office without permission (8(1)(d))."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Constituent Assembly Debates (Art. 76); Law Officers (Conditions of Service) Rules, 1987; Contempt of Courts Act, 1971 Sec. 15 jurisprudence.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-76/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Constituent Assembly choice to keep AGI outside Union Cabinet and non-whole-time."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,84 @@
+{
+  "id": "sidbi",
+  "order": 52,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4b",
+  "verified_by": "verifier-4b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Small Industries Development Bank of India Act, 1989 (Act No. 39 of 1989, enacted 25 Oct 1989, commenced 2 April 1990); SIDBI (Amendment) Act, 2000 (Act No. 7 of 2000, assented 27 Mar 2000)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.sidbi.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Act No. 39 of 1989, 2 April 1990 establishment, and SIDBI (Amendment) Act, 2000 (Act No. 7 of 2000) delinking from IDBI."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Finance (DFS); Headquarters: Lucknow, Uttar Pradesh",
+      "sources": [
+        "https://www.sidbi.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "HQ confirmed as Lucknow; administrative ministry is Ministry of Finance (DFS), not Ministry of MSME."
+    },
+    "composition_and_eligibility": {
+      "citation": "SIDBI Act, 1989 Sec. 6(1)(a)–(f) & Sec. 8",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified that Sec. 8 disqualifications apply specifically to shareholder-elected directors under Sec. 6(1)(f) (including unpaid share calls >6 months overdue and 5-year post-sentence bar on >=6 month moral-turpitude convictions). Sec. 6(1)(d) covers 3 directors nominated by Development Bank/PSBs/GIC/LIC/Central Govt-controlled institutions."
+    },
+    "selection_and_appointment": {
+      "citation": "SIDBI Act, 1989 Sec. 6(1)(a)–(b); FSIB Mandate",
+      "sources": [
+        "https://fsib.org.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "FSIB recommends CMD and DMDs to ACC for Central Govt appointment."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "SIDBI Act, 1989 Sec. 6(2), Sec. 6(6) & Sec. 6(7)(b)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Cited exact sub-sections: Sec. 6(2) (CMD/WTDs <=5 yrs, eligible for reappointment), Sec. 6(6) (clauses (c)–(e) nominated directors at nominating authority's pleasure), Sec. 6(7)(b) (clause (f) elected directors 3-yr term, max 6 continuous yrs)."
+    },
+    "removal_and_salary": {
+      "citation": "SIDBI Act, 1989 Secs. 6(3), 6(4), 6(5), 6(8), 8 & 9",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Cited exact sub-sections: Sec. 6(3) (3 months' written notice/salary termination or relinquishment), Sec. 6(4) (salary fixed by Central Govt), Sec. 6(5) proviso (Central Govt removal after show-cause), Sec. 6(8) (>=50% non-govt shareholder resolution for clause (f) directors), Sec. 9 (vacation on Sec. 8 disqualifications or 3 consecutive unexcused absences). Shareholding (GoI ~20.85%, SBI ~15.65%, LIC ~13.33%, NABARD ~9.36%) verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "SIDBI Act, 1989; RBI Basel III AIFI Master Directions (2023)",
+      "sources": [
+        "https://www.sidbi.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed AIFI status under RBI, MUDRA (2015), CGTMSE (2000), RXIL/TReDS, and MSME focus."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "SIDBI Act, 1989 & SIDBI (Amendment) Act, 2000 (Act No. 7 of 2000)",
+      "sources": [
+        "https://www.sidbi.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "IDBI subsidiary origin (1990) and March 2000 delinking verified."
+    }
+  },
+  "unresolved_flags": []
+}

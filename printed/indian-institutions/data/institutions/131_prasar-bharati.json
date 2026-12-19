@@ -1,0 +1,78 @@
+{
+  "id": "prasar-bharati",
+  "order": 131,
+  "part": 7,
+  "name": "Prasar Bharati",
+  "acronym": "Prasar Bharati",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Prasar Bharati (Broadcasting Corporation of India) Act, 1990 (Act No. 25 of 1990, Secs. 3, 4, 6, 7, 12; commenced 15 September 1997) — autonomous public service broadcasting corporation uniting Akashvani (AIR) and Doordarshan (DD).",
+    "key_amendments": "Finance Act, 2002 (Sec. 163, w.e.f. 1 Apr 2003) omitted Sec. 22 (tax exemption); Prasar Bharati Amendment Act, 2008 (Act 12 of 2008) changed Chairman tenure (6→3 yrs, part-time) and inserted Sec. 6(2A) for Executive Member (CEO, 5 yrs / 65 yrs); Prasar Bharati (Amendment) Act, 2011 (Act 6 of 2012) substituted Secs. 11/11A/11B resolving deemed deputation/absorption of AIR & DD staff. Digital rollout: Launched WAVES OTT platform (20 Nov 2024 at 55th IFFI Goa) & MyWAVES creator platform (23 Mar 2026). Pending/Unenacted: Draft Broadcasting Services (Regulation) Bill (2023/2024) remains UNENACTED (consultations concluded; draft withdrawn/under revision alongside draft Telecom TV/Radio Rules 2026).",
+    "nodal_ministry": "Ministry of Information and Broadcasting (MIB)",
+    "established_year": "1997 (Act passed 1990; commenced 15 Sep 1997; Corporation established 23 Nov 1997)",
+    "headquarters": "Prasar Bharati House, Copernicus Marg, New Delhi",
+    "essential_summary": "India's autonomous statutory public service broadcaster under MIB uniting Akashvani (All India Radio), Doordarshan, and the WAVES OTT ecosystem to inform, educate, and entertain while upholding constitutional values."
+  },
+  "composition": {
+    "chairperson": "Part-time Chairman appointed by the President of India on the recommendation of the statutory Selection Committee (Secs. 3(5) & 4).",
+    "members": "15-member Prasar Bharati Board (Sec. 3(5)): 1 Part-time Chairman + 1 Executive Member (CEO) + 1 Member (Finance) + 1 Member (Personnel) + 6 Part-time Members + 2 Ex-officio Members (DG Akashvani & DG Doordarshan) + 1 representative of Ministry of I&B (nominated by Central Govt) + 2 representatives elected by Corporation employees.",
+    "eligibility_rules": "Persons of eminence in public life, broadcasting, journalism, literature, culture, administration, finance, or personnel management; Whole-time members cannot hold conflicting private/commercial broadcasting interests.",
+    "internal_wings": "Akashvani (All India Radio — News Services Division, Vividh Bharati, External Services), Doordarshan (DD National, DD News, DD Sports, DD India, DD Bharati, regional Kendras, DD Free Dish), and WAVES OTT / MyWAVES digital division."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India (for Chairman, Executive Member, Finance/Personnel & 6 Part-time Members, Sec. 4); Central Govt (MIB rep); Employees (2 elected reps).",
+    "selection_committee": "Under Sec. 4(1): (1) Chairman of the Rajya Sabha (Vice-President of India) as Chair + (2) Chairman of the Press Council of India + (3) One Nominee of the President of India (NO PM, NO LoP, NO LS Speaker!).",
+    "selection_short": "RS Chairman (Chair) + PCI Chairman + President's nominee (Sec. 4)",
+    "tenure": "Asymmetric statutory terms (Sec. 6): Part-time Chairman: 3 yrs | Executive Member (CEO): 5 yrs | Member (Finance) & Member (Personnel): 6 yrs | 6 Part-time Members: 6 yrs (with 1/3rd retiring every 2 years, Sec. 6(3)) | 2 elected employee reps: 2 yrs (Sec. 6(4)).",
+    "age_limit": "Asymmetric upper age caps (Sec. 6): Chairman: 70 yrs | Executive Member (CEO): 65 yrs | Member (Finance) & Member (Personnel): 62 yrs (whichever earlier).",
+    "reappointment_and_post_retirement": "Section 6 of the 1990 Act is statutorily silent on explicit eligibility or bar for reappointment and imposes no post-retirement govt employment bar.",
+    "reappointment_short": "Statutorily silent in Sec. 6 (governed by executive terms)",
+    "resignation_to": "President of India (writing under own hand)",
+    "removal_procedure": "Under Sec. 7: President may remove Chairman or any member on the ground of misbehaviour ONLY after the Supreme Court, on a Presidential reference, conducts an inquiry and reports in favour of removal (President may suspend pending SC inquiry); also removable for insolvency, unsound mind, moral turpitude conviction, or conflict of interest.",
+    "removal_short": "President ONLY after Supreme Court inquiry on reference (Sec. 7)",
+    "funding_and_salary": "Grants-in-aid from Parliament via MIB (Sec. 17) plus own commercial revenues (DD Free Dish slot auctions, advertising, WAVES PPV/partnerships); Sec. 22 tax exemption omitted w.e.f. 1 Apr 2003."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Public Service Broadcasting (Sec. 12)", "text": "Organizes and conducts public TV and radio broadcasting (DD & Akashvani) to inform, educate, and entertain the public, ensuring balanced coverage of science, culture, sports, rural development, and regional diversity."},
+      {"label": "Constitutional & Unity Mandate", "text": "Upholds sovereignty, unity, and integrity of India, constitutional values, and citizens' right to be informed freely, truthfully, and objectively on matters of public interest."},
+      {"label": "Mandatory Sports Signal Sharing", "text": "Receives mandatory live feed from private rights-holders of sporting events of national importance under the Sports Broadcasting Signals (Mandatory Sharing with Prasar Bharati) Act, 2007."},
+      {"label": "Digital Public Streaming (WAVES OTT)", "text": "Operates WAVES OTT (Nov 2024) and MyWAVES (Mar 2026) integrating live DD/AIR streams, archival content, PM eVIDYA educational channels, and creator content."}
+    ],
+    "power_nature": "Autonomous Statutory Public Broadcaster (operational & editorial autonomy; subject to Central Govt directions only in sovereign/security/public order situations u/s 23).",
+    "special_powers": "Sole recipient of mandatory shared live feeds of national sporting events under the 2007 Sports Broadcasting Signals Act; operates India's free-to-air DTH platform (DD Free Dish).",
+    "jurisdiction_limits_and_exclusions": "Prasar Bharati is a PUBLIC BROADCASTER, NOT a sectoral regulator! It does NOT regulate private TV channels, cable operators, or private OTT platforms (handled by MIB/TRAI/IT Rules 2021). Section 22 income-tax exemption was repealed in 2002/2003.",
+    "reporting_chain": "Annual Report laid before both Houses of Parliament through MIB (Sec. 31); overseen by a 22-member Parliamentary Committee (15 LS + 7 RS elected by PR-STV, Sec. 13) alongside statutory provision for a Broadcasting Council (Sec. 14).",
+    "appellate_pathway": "Service/staff matters → CAT (for Govt employees on deemed deputation) / High Court writs; content/broadcast disputes → MIB / High Court."
+  },
+  "genesis": {
+    "founding_committee": "Chanda Committee (1966) first suggested autonomy for AIR/DD; Verghese Working Group (1977–78, 'Akash Bharati') drafted the autonomous public trust blueprint leading to the 1990 Act (notified 15 Sep 1997); Sam Pitroda Expert Committee (2014) recommended structural & digital reforms.",
+    "landmark_cases": [
+      {"label": "Secy., Ministry of I&B v. Cricket Association of Bengal (1995)", "text": "SC declared airwaves are public property that must be controlled by an independent, autonomous public authority representative of all sections—catalyzing the 1997 operationalization of Prasar Bharati."},
+      {"label": "Union of India v. Board of Control for Cricket in India (BCCI) (2017)", "text": "SC clarified Sec. 3 of the 2007 Sports Broadcasting Signals Act requires Prasar Bharati to carry mandatory shared signals only on its own terrestrial/DD Free Dish networks, not private cable operators."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Not a Regulator Trap", "text": "Prasar Bharati is India's public service BROADCASTER (DD & Akashvani)—it does NOT regulate private TV channels, FM stations, or private OTT platforms!"},
+      {"label": "Selection Panel & SC Removal Trap", "text": "Board is picked by RS Chairman + PCI Chairman + President's nominee (Sec. 4)—NOT by PM/LoP/CJI—and removal for misbehaviour requires a Supreme Court inquiry on Presidential reference (Sec. 7)!"},
+      {"label": "Asymmetric Tenures & Age Caps Trap", "text": "Do NOT blend Board terms: Chairman = 3 yrs / 70 yrs; CEO (Executive Member) = 5 yrs / 65 yrs; Finance & Personnel Members = 6 yrs / 62 yrs; 6 Part-time Members = 6 yrs (1/3rd retire every 2 yrs)!"},
+      {"label": "Draft Broadcasting Bill Status Trap", "text": "The Draft Broadcasting Services (Regulation) Bill (2023/2024) has NOT been enacted—do not treat its proposed content-regulation councils as active law."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Prasar Bharati", "TRAI (#067)", "Press Council of India (#129)"],
+      "rows": [
+        ["Nature", "Public service broadcaster (operator)", "Telecom & broadcasting carriage/tariff regulator", "Print media ethics watchdog"],
+        ["Enabling Act", "Prasar Bharati Act, 1990 (w.e.f. 1997)", "TRAI Act, 1997", "Press Council Act, 1978"],
+        ["Selection Panel", "RS Chair + PCI Chair + President's nominee", "Central Govt (ACC/Search Committee)", "RS Chair + LS Speaker + 1 PCI member"],
+        ["Removal", "President after SC inquiry (Sec. 7)", "Central Govt (after inquiry on specified grounds)", "Statutory cessation u/s 6(2)/(3)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (broadcasting & wireless sit in Union List Entry 31; regional Doordarshan Kendras & Akashvani stations operate as Prasar Bharati units).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Sports Broadcasting Signals (Mandatory Sharing) Act, 2007; Cable TV Networks Act, 1995; Draft Broadcasting Services Bill (unenacted); PCI (#129); CBFC (#130)."
+  }
+}

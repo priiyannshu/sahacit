@@ -1,0 +1,96 @@
+{
+  "id": "ssc-and-capacity-building-commission",
+  "order": 43,
+  "part": 2,
+  "name": "Staff Selection Commission & Capacity Building Commission",
+  "acronym": "SSC / CBC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Both are non-constitutional, non-statutory Executive Bodies under DoPT. SSC: Constituted by Dept of Personnel & Administrative Reforms Resolution dated 4 Nov 1975 (as Subordinate Services Commission; renamed SSC on 26 Sep 1977; revised constitution/functions w.e.f. 1 June 1999). CBC: Constituted via DoPT Gazette Resolution dated 1 April 2021 under Mission Karmayogi (NPCSCB, approved by Union Cabinet on 2 Sep 2020).",
+    "key_amendments": "SSC: DoPT Resolution No. 39018/1/98-Estt.(B) dated 21 May 1999 (w.e.f. 1 June 1999) revised constitution/functions and expanded remit to all Group 'B' (Non-Gazetted) & Group 'C' (Non-Technical) posts across Union Ministries/attached/subordinate offices. CBC (2021–2026): Constituted via DoPT Gazette Notification F. No. T-16017/09/2020-iGOT (1 April 2021); works alongside Karmayogi Bharat (separate Section 8 SPV) operating iGOT-Karmayogi and Annual Capacity Building Plans (ACBPs) across Ministries, Departments & Organisations (MDOs).",
+    "nodal_ministry": "Ministry of Personnel, Public Grievances and Pensions (Department of Personnel and Training — DoPT)",
+    "established_year": "SSC: 1975 (4 Nov 1975; renamed 1977) | CBC: 2021 (1 April 2021)",
+    "headquarters": "New Delhi (SSC: Block-12, CGO Complex, Lodhi Road + 9 Regional/Sub-Regional Offices | CBC: Jawahar Vyapar Bhawan, Janpath)",
+    "essential_summary": "Twin non-constitutional executive civil-service institutions under DoPT: SSC recruits Group B (Non-Gazetted) and Group C (Non-Technical) Union staff, while CBC drives competency-based training standards and institutional reform under Mission Karmayogi."
+  },
+  "composition": {
+    "chairperson": "SSC: Chairman (Additional Secretary / Secretary to GoI rank). CBC: Chairperson (full-time/part-time expert leader appointed by Central Govt / ACC).",
+    "members": "SSC: 1 Chairman + 2 Members + 1 Secretary-cum-Controller of Examinations (attached office of DoPT). CBC: 3-member Commission (1 Chairperson + 2 Members — Member (HR) & Member (Administration)) supported by a Secretariat headed by Secretary, CBC.",
+    "eligibility_rules": "SSC: Senior civil servants (IAS/Central Services) appointed on central deputation/re-employment under DoPT rules. CBC: Domain leaders drawn from public sector, private sector, academia & civil society with expertise in HR, public administration & capacity building.",
+    "internal_wings": "SSC: HQ Examination/Policy wings + 9 Regional/Sub-Regional Offices (NR, CR, ER, WR, SR, KKR, NER, MPR, NWR). CBC: Secretariat + 3 functional pillars (MDO Annual Capacity Building Plans, Training Institution Standards/Accreditation, FRAC Competency Framework), working alongside PM's Public Human Resources Council (PMHRC) & Karmayogi Bharat SPV (iGOT-Karmayogi)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (DoPT with Appointments Committee of the Cabinet [ACC] approval)",
+    "selection_committee": "Executive / ACC appointment under DoPT rules (Search-cum-Selection / Central Staffing Scheme mechanisms; no constitutional/statutory panel).",
+    "selection_short": "Central Govt (DoPT) / ACC executive appointment",
+    "tenure": "SSC: Governed by Central deputation / contractual DoPT tenure rules (typically 3–5 years). CBC: 3 years from assuming charge (or until further orders, whichever earlier).",
+    "age_limit": "SSC: Standard tenure up to 5 years or 62 years of age (enhanced to 65 years for Chairman under DoPT/ACC re-employment terms). CBC: Governed by DoPT/ACC notification terms under Clause 2.2 of the 1 April 2021 Resolution (typically 3 years / up to 65 years for contractual/expert engagements).",
+    "reappointment_and_post_retirement": "No constitutional or statutory bar; extensions/reappointments governed by ACC & DoPT executive orders.",
+    "reappointment_short": "DoPT / ACC executive rules (no statutory bar)",
+    "resignation_to": "Central Government (Department of Personnel and Training)",
+    "removal_procedure": "Executive pleasure / Central Government (DoPT/ACC) service and contractual rules (no Art. 317 SC inquiry protection unlike UPSC/SPSC!).",
+    "removal_short": "Central Govt / DoPT executive service rules",
+    "funding_and_salary": "Both funded via Parliamentary budgetary grants under DoPT (NOT charged on Consolidated Fund of India, unlike UPSC Art. 322). Salaries follow Central Govt deputation/prescribed executive pay scales."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "SSC — Merit Recruitment (Group B Non-Gazetted & Group C)",
+        "text": "Conducts open competitive examinations (CGL, CHSL, MTS, GD Constable, JE, Stenographer, CPO) to recruit Group 'B' (Non-Gazetted) and Group 'C' (Non-Technical) posts across Union Ministries, Departments, and attached/subordinate offices."
+      },
+      {
+        "label": "CBC — Mission Karmayogi Governance & Standards",
+        "text": "Harmonizes training standards across Central Training Institutions (CTIs), assists MDOs in preparing Annual Capacity Building Plans (ACBPs), oversees Framework of Roles, Activities and Competencies (FRAC), exercises functional supervision over all Central training institutions, and prepares the Annual State of Civil Services Report."
+      }
+    ],
+    "power_nature": "Executive Recruitment Agency (SSC) & Executive Training Standards / Advisory-Supervisory Body (CBC).",
+    "special_powers": "SSC conducts nationwide computer-based recruitment & debars malpractice candidates; CBC exercises functional supervision over Central Civil Service training institutions and audits capacity-building metrics for PMHRC.",
+    "jurisdiction_limits_and_exclusions": "SSC does NOT recruit Group 'A' or Group 'B' Gazetted posts (handled by UPSC), nor Railway/Banking/Defence/PSU posts (handled by RRBs, IBPS, etc.); SSC recommendations are advisory/selection-based (appointments issued by user Ministries). CBC is an executive capacity-building commission—it does NOT conduct civil service recruitment or control disciplinary transfers/promotions (DoPT/UPSC domain).",
+    "reporting_chain": "SSC reports administratively to DoPT. CBC submits the Annual State of Civil Services Report to the Prime Minister's Public Human Resources Council (PMHRC) and coordinates via DoPT / Cabinet Secretariat Coordination Unit.",
+    "appellate_pathway": "SSC service/recruitment disputes go to Central Administrative Tribunal (CAT, under Art. 323A / AT Act 1985) -> High Court (Art. 226) -> Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "SSC: Estimates Committee of Parliament (47th Report, 1967–68) recommended a Subordinate Services Commission -> constituted 4 Nov 1975. CBC: Union Cabinet approval of Mission Karmayogi (NPCSCB, 2 Sep 2020) created the 4-pillar architecture (PMHRC, CBC, Karmayogi Bharat SPV, Coordination Unit).",
+    "landmark_cases": [
+      {
+        "label": "L. Chandra Kumar v. Union of India (1997, 7-Judge)",
+        "text": "Established that Central Administrative Tribunal (CAT) orders on SSC/Central recruitment disputes remain subject to High Court judicial review under Arts. 226/227."
+      },
+      {
+        "label": "Mission Karmayogi Institutional Rollout (2020–2026)",
+        "text": "CBC transitioned civil-service training from rule-based to role-based competency (FRAC) across Central Ministries, onboarding millions of officials onto iGOT-Karmayogi."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "UPSC vs SSC Constitutional Status Trap",
+        "text": "UPSC is a CONSTITUTIONAL body (Art. 315–323) with CFI-charged expenses and Art. 317 SC-inquiry removal protection; SSC is an EXECUTIVE attached office of DoPT (1975 Resolution) with voted budget and ZERO Art. 317/322 protection!"
+      },
+      {
+        "label": "Group B Gazetted vs Non-Gazetted Trap",
+        "text": "SSC recruits Group 'B' NON-GAZETTED and Group 'C' Non-Technical posts—UPSC handles Group 'A' and Group 'B' GAZETTED civil services!"
+      },
+      {
+        "label": "CBC vs Karmayogi Bharat SPV Trap",
+        "text": "Capacity Building Commission (CBC) is the 3-member DoPT executive oversight/standards commission; Karmayogi Bharat is a separate Section 8 not-for-profit SPV company that owns and operates the iGOT-Karmayogi digital platform!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Staff Selection Commission (SSC)", "Union Public Service Commission (UPSC)"],
+      "rows": [
+        ["Legal Status", "Executive attached office of DoPT (1975 Resolution)", "Constitutional independent body (Part XIV, Arts. 315–323)"],
+        ["Recruitment Remit", "Group B (Non-Gazetted) & Group C (Non-Technical)", "All India Services, Group A & Group B (Gazetted)"],
+        ["Expenses & Removal", "Voted DoPT budget; executive service rules", "Charged on CFI (Art. 322); Art. 317 SC-inquiry removal"],
+        ["Constitutional Report", "Administrative reporting to DoPT only", "Annual report to President -> laid before Parliament (Art. 323)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Staff Selection Commissions / Subordinate Services Selection Boards (e.g., UPSSSC, BSSC, DSSSB) and State Administrative Training Institutes (ATIs) partnering with CBC.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Mission Karmayogi (NPCSCB, 2020); iGOT-Karmayogi / Karmayogi Bharat SPV; UPSC (#25); CAT (#123); DoPT."
+  }
+}

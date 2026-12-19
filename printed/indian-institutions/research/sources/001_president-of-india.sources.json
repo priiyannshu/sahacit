@@ -1,0 +1,97 @@
+{
+  "id": "president-of-india",
+  "order": 1,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1a",
+  "verified_by": "verifier-1a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution of India Part V Ch. I (Art. 52–62, 71–75, 77–78), Ch. II–IV (Art. 79, 85–87, 108, 111, 123, 143), Art. 201, 267, 280, 352–361, 368; 11th (1961), 24th (1971), 42nd (1976), 44th (1978), 70th (1992, w.e.f. 1 Jun 1995), and 84th (2001) Constitutional Amendments; Presidential & Vice-Presidential Elections Act, 1952; President's Emoluments and Pension Act, 1951; President (Discharge of Functions) Act, 1969.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-52/",
+        "https://www.constitutionofindia.net/articles/article-74/",
+        "https://www.constitutionofindia.net/articles/article-352/",
+        "https://www.legislative.gov.in/constitution-of-india/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Constitutional Articles and major amendments (42nd, 44th, 70th) plus 1951, 1952, and 1969 statutes."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Constitution Art. 52–53; GoI (Allocation of Business) Rules, 1961 (President's Secretariat); Rashtrapati Bhavan, New Delhi.",
+      "sources": [
+        "https://www.presidentofindia.gov.in/",
+        "https://cabsec.gov.in/rules-of-business/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Independent Constitutional Head of State served by President's Secretariat at Rashtrapati Bhavan, New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 58, 59(1), 65, 79; Presidential and Vice-Presidential Elections Act, 1952 Sec. 5B–5C (1997 Amendment); President (Discharge of Functions) Act, 1969.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-58/",
+        "https://www.constitutionofindia.net/articles/article-65/",
+        "https://www.indiacode.nic.in/",
+        "https://www.eci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "35+ years, LS eligibility, Office of Profit exemptions (Art. 58(2)), 50 proposers + 50 seconders + ₹15,000 security deposit (1/6th forfeiture rule); CJI succession under 1969 Act."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 54 (incl. 70th Amend. Explanation for NCT Delhi & Puducherry), Art. 55, Art. 60 (Oath before CJI), Art. 71(4) (11th Amend. 1961).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-54/",
+        "https://www.constitutionofindia.net/articles/article-55/",
+        "https://www.constitutionofindia.net/articles/article-60/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Elected MPs + State MLAs + Delhi/Puducherry MLAs via secret ballot PR-STV; 12 nominated RS MPs, MLCs, and J&K UT MLAs (absent Art. 54 amendment) excluded."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution Art. 56(1) (5-yr term, holding over until successor), Art. 57 (re-election eligibility), Art. 58(1)(b) (min age 35), Art. 62(2) (6-month casual vacancy election & full 5-yr term).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-56/",
+        "https://www.constitutionofindia.net/articles/article-57/",
+        "https://www.constitutionofindia.net/articles/article-62/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed full 5-year term for casual vacancy successor and unlimited re-election eligibility under Art. 57."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 56(1)(a), 56(2), 59(4), 61 (Impeachment), 112(3)(a); President's Emoluments and Pension Act, 1951 (Act 30 of 1951, Sec. 1A, Sec. 2(1), as amended 2018).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-61/",
+        "https://www.indiacode.nic.in/",
+        "https://sansad.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "₹5,00,000/month emoluments and 50% life pension; charged on CFI; Art. 61 impeachment requires 1/4th notice (14 days) and 2/3rd total membership of each House (with nominated MPs participating)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 71(1), 72, 74, 77, 78, 111, 123, 143, 200, 201, 352, 356, 360, 361, 368; Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 Sec. 472 (mercy petitions).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-71/",
+        "https://www.constitutionofindia.net/articles/article-72/",
+        "https://www.constitutionofindia.net/articles/article-111/",
+        "https://www.constitutionofindia.net/articles/article-123/",
+        "https://www.constitutionofindia.net/articles/article-356/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified BNSS 2023 Sec. 472 (30-day / 60-day mercy petition timelines and Sec. 472(7) finality) and Art. 352/356/360 approval/duration distinctions."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Constituent Assembly Union Constitution Committee (1947–49); Shamsher Singh (1974); S.R. Bommai (1994); Rameshwar Prasad (2006); Kehar Singh (1989); Shatrughan Chauhan (2014); Krishna Kumar Singh (2017); Special Reference No. 1 of 2025 (2025 INSC 1333, 20 Nov 2025).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.scobserver.in/",
+        "https://www.presidentofindia.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Refined Nov 20, 2025 5-Judge Constitution Bench advisory opinion (Special Reference No. 1 of 2025, 2025 INSC 1333) description from 'setting aside' to 'disapproving' the April 2025 Division Bench timelines/deemed assent while noting narrow mandamus for prolonged unexplained inaction."
+    }
+  },
+  "unresolved_flags": []
+}

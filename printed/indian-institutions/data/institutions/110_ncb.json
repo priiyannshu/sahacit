@@ -1,0 +1,75 @@
+{
+  "id": "ncb",
+  "order": 110,
+  "part": 6,
+  "name": "Narcotics Control Bureau",
+  "acronym": "NCB",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Constituted by the Central Government on 17 March 1986 via Notification S.O. 96(E) exercising statutory powers under Section 4(3) of the Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985 (Act No. 61 of 1985); also enforces PITNDPS Act, 1988.",
+    "key_amendments": "Transferred from Ministry of Finance (Dept of Revenue) to Ministry of Home Affairs (MHA) on 18 February 2003 via AoB Rules amendment; NDPS (Amendment) Act, 2014 (rationalized essential narcotic drugs & sentencing); NDPS (Amendment) Act, 2021 (Act No. 48 of 2021, retrospective w.e.f. 1 May 2014, rectified drafting error in Sec. 27A cross-referencing Sec. 2(viiib) illicit traffic financing); NCORD mechanism (est. Nov 2016; restructured into 4-tier on 29 July 2019); MANAS 24x7 helpline '1933' (2024).",
+    "nodal_ministry": "Ministry of Home Affairs (MHA — Internal Security-II Division) [CRITICAL SPLIT: NDPS Act policy & Central Bureau of Narcotics remain under Dept of Revenue, Ministry of Finance!]",
+    "established_year": "1986 (17 March 1986 via S.O. 96(E); transferred to MHA on 18 Feb 2003)",
+    "headquarters": "New Delhi (R.K. Puram / Headquarters with Zonal & Regional Units across India)",
+    "essential_summary": "Apex central drug law enforcement and intelligence agency under MHA coordinating inter-agency counter-narcotics operations, enforcing the NDPS Act, 1985 and PITNDPS Act, 1988, and serving as India's nodal point for UNODC and international drug conventions."
+  },
+  "composition": {
+    "chairperson": "Director General (DG) of NCB (senior IPS / IRS officer appointed by Central Government).",
+    "members": "Single-headed federal enforcement agency staffed by officers on deputation from IPS, IRS (Customs & Indirect Taxes), CAPFs, and direct NCB intelligence cadres, organized into Regional Deputy Directors General and Zonal Directors.",
+    "eligibility_rules": "Senior IPS/IRS/CAPF officers deputed under Central Government recruitment rules framed under the NDPS Act, 1985.",
+    "internal_wings": "Operations, Intelligence, Financial Investigation & Asset Forfeiture, International Cooperation, Training, Zonal & Sub-Zonal Units, NCORD Secretariat, and MANAS (Madak Padarth Nishedh Asuchna Kendra — 1933 portal/helpline)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet — ACC).",
+    "selection_committee": "No separate statutory selection panel (ACC / MHA administrative selection).",
+    "selection_short": "Central Govt / ACC (no statutory panel)",
+    "tenure": "Central deputation / AIS / IRS service rules (no fixed statutory tenure in NDPS Act).",
+    "age_limit": "Standard AIS / Central Civil Service superannuation (60 years).",
+    "reappointment_and_post_retirement": "No statutory reappointment or post-retirement employment bar.",
+    "reappointment_short": "Service/deputation rules; no post-ret. bar",
+    "resignation_to": "Central Government (Ministry of Home Affairs).",
+    "removal_procedure": "Central Government / All India Services or Central Civil Services (CCA) disciplinary rules.",
+    "removal_short": "Central Govt / AIS-CCS disciplinary rules",
+    "funding_and_salary": "AIS / Central Civil Service pay scales; budget is VOTED by Parliament under Ministry of Home Affairs (NOT charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "National Coordination & Enforcement (NDPS Sec. 4)", "text": "Coordinates anti-narcotics actions across State Police, Customs, BSF/SSB/Assam Rifles, DRI, and Coast Guard; conducts direct enforcement raids, seizures, and financial probes against interstate and international drug syndicates."},
+      {"label": "NCORD, MANAS & International Conventions", "text": "Operates the 4-tier Narco-Coordination Centre (NCORD: Apex, Executive, State, District), manages the 24x7 MANAS ('1933') tip-off portal, and implements India's treaty obligations under the 1961, 1971 & 1988 UN Drug Conventions and UNODC/INTERPOL cooperation."},
+      {"label": "Preventive Detention & Asset Forfeiture", "text": "Enforces the Prevention of Illicit Traffic in Narcotic Drugs and Psychotropic Substances (PITNDPS) Act, 1988 for preventive detention of habitual kingpins and traces/freezes narco-proceeds under Chapter VA of NDPS Act."}
+    ],
+    "power_nature": "Statutory Intelligence, Coordination & Criminal Enforcement Agency (exercises search, seizure, arrest, and prosecution powers under NDPS Act, 1985 & BNSS; NOT an adjudicatory court).",
+    "special_powers": "Empowered across India under NDPS Act, 1985 (Secs. 41–43, 53, 67) to search, seize, arrest, freeze/forfeit illicit narco-assets (Chapter VA), and prosecute financing/harbouring (Sec. 27A); coordinates joint maritime/border interdiction with Navy, Coast Guard, and CAPFs.",
+    "jurisdiction_limits_and_exclusions": "NCB does NOT supervise LICIT cultivation of opium poppy or issue licit manufacturing/import-export permits for precursor/psychotropic substances—that regulatory function belongs strictly to the Central Bureau of Narcotics (CBN) under the Department of Revenue (Ministry of Finance)! Also, NCB is under MHA, NOT Ministry of Social Justice (which handles demand reduction/de-addiction schemes).",
+    "reporting_chain": "Reports to Ministry of Home Affairs (MHA) administratively; coordinates with Dept of Revenue (MoF) on NDPS policy and submits treaty returns to UN International Narcotics Control Board (INCB).",
+    "appellate_pathway": "NDPS prosecutions tried in designated Special NDPS Courts (Sec. 36) → High Court → Supreme Court; Chapter VA property forfeiture orders appealable to the Appellate Tribunal (SAFEMA/NDPS, governance reformed under Tribunals Reforms Act, 2026 [Act 17 of 2026]) → High Court."
+  },
+  "genesis": {
+    "founding_committee": "Enactment of NDPS Act, 1985 (replacing Opium Acts 1857/1878 & Dangerous Drugs Act 1930) → constituted 17 Mar 1986 under MoF → Group of Ministers (GoM) on National Security recommended shifting enforcement to MHA (executed 18 Feb 2003).",
+    "landmark_cases": [
+      {"label": "Tofan Singh v. State of Tamil Nadu (SC, 29 Oct 2020)", "text": "2:1 majority held officers empowered under Sec. 53 of NDPS Act (including NCB officers) are 'police officers' for Sec. 25 Evidence Act (now BSA Sec. 23), so confessional statements recorded under Sec. 67 NDPS Act are INADMISSIBLE as substantive evidence in trials!"}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "MHA vs. Finance Ministry / CBN Split Trap (Classic!)", "text": "NCB was created under MoF in 1986, YET since 18 Feb 2003 it sits under the MINISTRY OF HOME AFFAIRS (MHA)! Meanwhile, overall NDPS Act administration/policy and the Central Bureau of Narcotics (CBN — licensing licit opium cultivation & precursors) STILL sit under Dept of Revenue, Ministry of Finance!"},
+      {"label": "Sec. 67 Confession Trap (Tofan Singh 2020)", "text": "NCB officers ARE treated as 'police officers' under Evidence/BSA rules—confessions made to NCB officers under Sec. 67 NDPS Act are NOT admissible as substantive proof at trial (Tofan Singh v. State of TN, 2020)."},
+      {"label": "Constitutional / Executive Status Trap", "text": "NCB is NOT merely an executive body—it is a STATUTORY authority constituted under Sec. 4(3) of the NDPS Act, 1985 (S.O. 96(E))."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Narcotics Control Bureau (NCB)", "Central Bureau of Narcotics (CBN)"],
+      "rows": [
+        ["Nodal Ministry", "Ministry of Home Affairs (MHA, since Feb 2003)", "Ministry of Finance (Dept of Revenue)"],
+        ["Headquarters", "New Delhi", "Gwalior (Madhya Pradesh)"],
+        ["Core Mandate", "Illicit drug trafficking intelligence, raids, seizures, NCORD, PITNDPS", "Supervising LICIT opium poppy cultivation, precursor & import/export licensing"],
+        ["Legal Basis", "Constituted u/s 4(3) NDPS Act, 1985 (S.O. 96(E), 1986)", "Subordinate office of Dept of Revenue under Opium/NDPS framework"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Police Anti-Narcotics Task Forces (ANTFs) and State/District NCORD committees.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NDPS Act 1985 (2014 & 2021 Amends.); PITNDPS Act 1988; NCORD; MANAS (1933); Nasha Mukt Bharat Abhiyaan (MoSJE); NIA (#109); ED (#29); DRI / CBN."
+  }
+}

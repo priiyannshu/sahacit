@@ -1,0 +1,91 @@
+{
+  "id": "aerb",
+  "order": 106,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3c",
+  "verified_by": "overseer-resolution",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Currently in force: 15 Nov 1983 Presidential Notification under Sec. 27 (safety powers under Secs. 16–17) of Atomic Energy Act, 1962 (Act 33 of 1962), plus EPA 1986 rules. Enacted upgrade pending commencement: Chapter IV (Secs. 17–22) of SHANTI Act, 2025 (Act No. 39 of 2025, assented 20 Dec 2025, gazetted 21 Dec 2025, repealing 1962 Act & CLND Act 2010 upon Sec. 1(2) commencement); Draft SHANTI Rules & Regulations, 2026 released Aug 2026 (consultation closed 4 Sep 2026).",
+      "sources": [
+        "https://prsindia.org/",
+        "https://aerb.gov.in/",
+        "https://dae.gov.in/",
+        "https://egazette.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified through 26 Nov 2026 across egazette.gov.in, dae.gov.in, aerb.gov.in, and pib.gov.in that neither a Sec. 1(2) commencement notification for SHANTI Act, 2025 nor final SHANTI Rules, 2026 have been gazetted yet. Updated JSON to explicitly foreground the currently in-force Atomic Energy Act, 1962 / 1983 Presidential Order framework alongside the enacted SHANTI Act 2025 & Draft Rules 2026 with a pending Gazette notification caveat."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Independent statutory regulator under SHANTI Act 2025 (historically constituted under AEC oversight & linked to DAE under PM); HQ Mumbai (Niyamak Bhavan, Anushaktinagar).",
+      "sources": [
+        "https://aerb.gov.in/",
+        "https://dae.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "HQ Mumbai and historical AEC reporting vs DAE linkage verified."
+    },
+    "composition_and_eligibility": {
+      "citation": "SHANTI Act, 2025 Sec. 17(2)–(3): 1 Chairperson + 1 Whole-time Member (both persons of eminence in nuclear energy) + up to 7 Part-time Members with nuclear/radiation/health/environment/engineering expertise.",
+      "sources": [
+        "https://prsindia.org/",
+        "https://sansad.in/",
+        "https://aerb.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Statutory composition under Sec. 17(2)–(3) verified."
+    },
+    "selection_and_appointment": {
+      "citation": "SHANTI Act, 2025 Sec. 17(2) & Sec. 17(4): Central Govt appoints on recommendations of a Search-cum-Selection Committee constituted by the Atomic Energy Commission (AEC).",
+      "sources": [
+        "https://prsindia.org/",
+        "https://sansad.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "AEC-constituted Search-cum-Selection Committee verified (and flagged in SC PILs for independence concerns)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Currently in force: ACC / Central civil service tenure & extension norms under 1983 Order. SHANTI Act, 2025 Sec. 18 & Draft SHANTI Rules, 2026 (Rule 117, pending final notification): 3-year tenure extendable up to 3 more years (6 yrs total); 70 yrs (Chairperson & Part-time Members) and 65 yrs (Whole-time Member), subject to Govt extension with recorded reasons; mandatory retirement/resignation from prior Govt/company office.",
+      "sources": [
+        "https://prsindia.org/",
+        "https://dae.gov.in/",
+        "https://aerb.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified currently in-force ACC-governed 1983 Order terms and verified Draft Rule 117 text (70/65 age caps, 3+3 yrs); explicitly labeled Draft SHANTI Rules, 2026 as pending final Gazette notification as of 26 Nov 2026."
+    },
+    "removal_and_salary": {
+      "citation": "SHANTI Act, 2025 Sec. 18 (salaries/allowances) & Sec. 19 (resignation to Central Govt; removal by Central Govt for insolvency, moral turpitude, incapacity, conflict/abuse of interest after opportunity of hearing).",
+      "sources": [
+        "https://prsindia.org/",
+        "https://sansad.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 19 removal grounds & hearing requirement verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "SHANTI Act, 2025 Chapter IV & Secs. 47, 49, 52: civilian nuclear & radiological licensing/inspections (defence/strategic excluded); review before Atomic Energy Redressal Advisory Council (AERAC, Sec. 47) and appeals under Sec. 49 to APTEL (with Technical Members - Atomic Energy), further appeal to Supreme Court under Sec. 52.",
+      "sources": [
+        "https://sansad.in/",
+        "https://prsindia.org/",
+        "https://aerb.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added intermediate Atomic Energy Redressal Advisory Council (AERAC, Sec. 47) review stage ahead of APTEL (Sec. 49) -> Supreme Court (Sec. 52)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1983 Presidential Order; CAG 2012 & IAEA IRRS audits; lapsed NSRA Bills (2011, 2013); G. Sundarrajan v. UoI (2013 SC); SHANTI Act, 2025 (Act 39 of 2025) & E.A.S. Sarma & Ors. v. UoI (SC PIL, 2026) challenging Sec. 17(4).",
+      "sources": [
+        "https://sci.gov.in/",
+        "https://indiankanoon.org/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Named 2026 SC PIL (E.A.S. Sarma & Ors. v. UoI) challenging Sec. 17(4) AEC-constituted Search-cum-Selection Committee."
+    }
+  },
+  "unresolved_flags": []
+}

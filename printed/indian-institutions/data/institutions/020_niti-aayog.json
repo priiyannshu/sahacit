@@ -1,0 +1,76 @@
+{
+  "id": "niti-aayog",
+  "order": 20,
+  "part": 1,
+  "name": "NITI Aayog",
+  "acronym": "NITI Aayog",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Union Cabinet Secretariat Resolution dated 1 January 2015 (National Institution for Transforming India) — non-constitutional, non-statutory executive policy think tank.",
+    "key_amendments": "Replaced the 65-year-old Planning Commission (est. 15 March 1950); Sept 2015: merged PEO & IEO into attached Development Monitoring and Evaluation Office (DMEO); 2016: Atal Innovation Mission (AIM) launched; 2022–2026: State Support Mission (SSM) establishing State Institutions for Transformation (SITs), Aspirational Blocks Programme (2023), and Viksit Bharat @2047 vision coordination.",
+    "nodal_ministry": "Autonomous Executive Think Tank directly under the Prime Minister (Cabinet Secretariat Allocation of Business Rules)",
+    "established_year": "2015 (1 January)",
+    "headquarters": "Sansad Marg (Yojana Bhavan / NITI Bhavan), New Delhi",
+    "essential_summary": "India's premier non-statutory executive policy think tank anchoring cooperative and competitive federalism through the Governing Council, outcome indices, Aspirational Districts/Blocks, AIM, and DMEO—holding ZERO grant-disbursing powers over States."
+  },
+  "composition": {
+    "chairperson": "Prime Minister of India (ex-officio Chairperson).",
+    "members": "Governing Council: PM + Chief Ministers of all States + CMs of UTs with Legislatures (Delhi, Puducherry, J&K) + Lt. Governors / Administrators of remaining UTs (LGs of A&N Islands & Ladakh; Administrators of Chandigarh, DNHDD & Lakshadweep). Executive/Full-time structure: Vice-Chairperson (Cabinet Minister rank), Full-time Members (Minister of State rank), Part-time Members (max 2 from leading universities/research bodies, rotational), Ex-officio Members (max 4 Union Council of Ministers nominated by PM), Special Invitees (domain experts nominated by PM), and Chief Executive Officer (CEO — Secretary to Govt of India rank).",
+    "eligibility_rules": "No statutory/constitutional qualifications; domain experts, economists, scientists, and administrators appointed at discretion of Prime Minister.",
+    "internal_wings": "Regional Councils (convened by PM for specific multi-state contingencies); Team India Hub (State interface) & Knowledge and Innovation Hub (think-tank research); Attached Office: Development Monitoring and Evaluation Office (DMEO); Flagship Mission: Atal Innovation Mission (AIM); Autonomous Institute: National Institute of Labour Economics Research and Development (NILERD)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Prime Minister appoints Vice-Chairperson, Full-time Members, Part-time Members, Ex-officio Union Ministers, Special Invitees, and CEO.",
+    "selection_committee": "None (direct appointment by Prime Minister / ACC)",
+    "selection_short": "Prime Minister (direct executive appointment)",
+    "tenure": "CEO appointed for a fixed tenure (specified in appointment order); Vice-Chairperson & Full-time Members serve at Prime Minister's pleasure / co-terminus with Government; Part-time Members serve on rotational basis.",
+    "age_limit": "No statutory age cap in Cabinet Resolution (CEO follows Central Govt service/extension rules)",
+    "reappointment_and_post_retirement": "No statutory bar on reappointment or extension.",
+    "reappointment_short": "Eligible for reappointment / extension (no statutory bar)",
+    "resignation_to": "Prime Minister",
+    "removal_procedure": "Executive pleasure of the Prime Minister (no statutory or constitutional removal protection).",
+    "removal_short": "Executive pleasure of Prime Minister",
+    "funding_and_salary": "Budgeted under Union Demand for Grants (Ministry of Planning); Vice-Chairperson holds Cabinet Minister rank/pay, Full-time Members hold MoS rank/pay, and CEO holds Secretary to GoI rank/pay."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Cooperative & Competitive Federalism", "text": "Builds shared national development vision with States via the Governing Council and Regional Councils; drives competitive benchmarking through SDG India Index, Export Preparedness Index, Multidimensional Poverty Index (MPI), and Aspirational Districts & Blocks Programmes."},
+      {"label": "State Support Mission (SSM) & Strategy", "text": "Assists States/UTs in creating State Institutions for Transformation (SITs), long-term Viksit Bharat @2047 roadmaps, and evidence-based policy reforms (e.g., Asset Monetisation, Green Hydrogen, Battery Storage, Gig Economy)."},
+      {"label": "Monitoring & Evaluation (DMEO)", "text": "Attached office DMEO evaluates Central Sector and Centrally Sponsored Schemes via output-outcome frameworks and third-party performance audits."},
+      {"label": "Innovation Ecosystem (AIM)", "text": "Atal Innovation Mission fosters entrepreneurship via Atal Tinkering Labs (schools), Atal Incubation Centres, and Atal Community Innovation Centres."}
+    ],
+    "power_nature": "Strictly Advisory / Strategic Policy Think Tank (non-binding recommendations; NO financial allocation or plan-grant authority).",
+    "special_powers": "PM may constitute Regional Councils chaired by PM (or nominee) to resolve specific inter-state/regional issues; convenes Chief Secretaries' National Conferences & Governing Council summits.",
+    "jurisdiction_limits_and_exclusions": "CANNOT allocate Union funds, approve State Annual Plans, or sanction Five-Year Plan grants (all fiscal devolution rests with Finance Commission [Art. 280] and Union Ministry of Finance!). Has NO statutory regulatory or coercive enforcement powers over Ministries or States.",
+    "reporting_chain": "Reports directly to the Prime Minister and Governing Council; publishes indices, working papers, and evaluation reports publicly.",
+    "appellate_pathway": "Non-adjudicatory executive think tank; no statutory appeal mechanism."
+  },
+  "genesis": {
+    "founding_committee": "Replaced Planning Commission (est. 15 March 1950 on Advisory Planning Board 1946 recommendation); announced by PM on 15 Aug 2014 and constituted via Cabinet Secretariat Resolution on 1 Jan 2015.",
+    "landmark_cases": [
+      {"label": "Executive Resolution Body (No Direct SC Constitutional Precedent)", "text": "Created purely under executive power (Art. 73); fiscal transfer reform shifted plan-grant powers back to Ministry of Finance and Finance Commission, addressing decades-old federalism critiques of the erstwhile Planning Commission."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Financial Allocation Trap (NITI vs Planning Commission)", "text": "Unlike the erstwhile Planning Commission, NITI Aayog CANNOT allocate funds to States or Ministries — it is purely a think tank; financial allocation rests solely with Ministry of Finance & Finance Commission!"},
+      {"label": "Vice-Chair vs CEO Rank Trap", "text": "Vice-Chairperson holds CABINET MINISTER rank (Full-time Members = Minister of State), whereas CEO holds SECRETARY to GoI rank! Both are appointed by the PM."},
+      {"label": "Governing Council vs Regional Council Trap", "text": "Governing Council includes ALL State CMs + UT CMs/Lt. Governors (replacing National Development Council), whereas Regional Councils are issue-specific/multi-state bodies convened as needed."},
+      {"label": "Legal Status Trap", "text": "NITI Aayog is NEITHER constitutional NOR statutory — it was created by an executive Cabinet Resolution (1 Jan 2015), just like the old Planning Commission."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NITI Aayog (2015–present)", "Erstwhile Planning Commission (1950–2014)"],
+      "rows": [
+        ["Approach & Role", "Bottom-up cooperative federalism; advisory think tank ONLY", "Top-down Five-Year Plans; allocated plan funds to Ministries/States"],
+        ["State Participation", "Full-fledged Governing Council (all CMs + UT LGs/CMs)", "States participated only externally via National Development Council (NDC)"],
+        ["Max Ex-officio Ministers", "Max 4 Union Ministers nominated by PM + rotational part-time experts", "Included several Cabinet Ministers; full-time Deputy Chair & Members"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Planning Boards / State Institutions for Transformation (SITs) supported under NITI's State Support Mission (2022–).",
+    "upsc_categories": ["Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "Cabinet Resolution 1 Jan 2015; Atal Innovation Mission (AIM); DMEO; NILERD; Aspirational Districts/Blocks; Finance Commission (#16); Inter-State Council (#18)."
+  }
+}

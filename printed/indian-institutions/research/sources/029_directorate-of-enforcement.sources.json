@@ -1,0 +1,89 @@
+{
+  "id": "directorate-of-enforcement",
+  "order": 29,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2b",
+  "verified_by": "verifier-2b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "FEMA 1999 (Act 42 of 1999, Sec. 36–37, w.e.f. 1 Jun 2000); PMLA 2002 (Act 15 of 2003, Sec. 48–49, w.e.f. 1 Jul 2005); FEOA 2018 (Act 17 of 2018, Sec. 3–4); CVC Act 2003 (Act 45 of 2003, Sec. 25) as amended by CVC (Amendment) Act, 2021.",
+      "sources": [
+        "https://enforcementdirectorate.gov.in/history-ed",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 1 May 1956 Enforcement Unit origin, 1957 renaming, 1960 transfer to Dept of Revenue, FEMA/PMLA/FEOA statutory bases, and 2021 CVC Act tenure amendment."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Finance, Department of Revenue); HQ: Pravartan Bhawan, Dr. A.P.J. Abdul Kalam Road, New Delhi.",
+      "sources": [
+        "https://enforcementdirectorate.gov.in/",
+        "https://dor.gov.in/",
+        "https://cabsec.gov.in/rules-of-business/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Department of Revenue (MoF) administrative control and Pravartan Bhawan headquarters."
+    },
+    "composition_and_eligibility": {
+      "citation": "CVC Act 2003 Sec. 25(c) (not below rank of Additional Secretary to GoI); PMLA 2002 Sec. 48–49 & Sec. 54; FEMA 1999 Sec. 36.",
+      "sources": [
+        "https://enforcementdirectorate.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Additional Secretary rank threshold for Director under CVC Act Sec. 25(c) and multi-disciplinary IRS/IPS/IAS deputation cadre plus 5 regional offices."
+    },
+    "selection_and_appointment": {
+      "citation": "CVC Act 2003 Sec. 25(a)–(b): CVC (Chair), Vigilance Commissioners, Home Secretary, DoPT Secretary, Revenue Secretary (MoF).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://cvc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed exact 5-category statutory Selection Committee composition under Sec. 25(a) CVC Act."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "CVC Act 2003 Sec. 25(d) & (e) as amended by CVC (Amendment) Act, 2021; Fundamental Rules FR 56(d) (2021 Amendment).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 2-year initial fixed tenure with 1-year extensions up to maximum 5 years total in public interest on Selection Committee recommendation with written reasons."
+    },
+    "removal_and_salary": {
+      "citation": "CVC Act 2003 Sec. 25(e) (prior consent of Selection Committee for transfer); Central Civil Services pay matrix & Dept of Revenue budgetary grant.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://dor.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed transfer protection under Sec. 25(e) CVC Act and Dept of Revenue funding."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "PMLA 2002 Sec. 5, 8, 17, 19, 24, 42, 45, 50; FEMA 1999 Sec. 35, 37; FEOA 2018 Sec. 4, 17; COFEPOSA 1974; Finance Act 2016 Tribunal merger (ATFP/SAFEMA).",
+      "sources": [
+        "https://enforcementdirectorate.gov.in/",
+        "https://atfp.gov.in/",
+        "https://dor.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed civil vs criminal split (FEMA vs PMLA), FEOA ₹100 cr threshold & direct 30/90-day HC appeal (no intermediate tribunal), and PMLA/FEMA appeals via Appellate Tribunal (SAFEMA)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Vijay Madanlal Choudhary v. UoI (2022) & Karti P. Chidambaram Review (bench reconstituted Aug 2026); Common Cause v. UoI (2021); Dr. Jaya Thakur v. UoI (2023); Pankaj Bansal v. UoI (2023); Arvind Kejriwal v. DoE (2024).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.scobserver.in/",
+        "https://enforcementdirectorate.gov.in/history-ed"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 2022–2026 SC jurisprudence including Aug 2026 reconstitution of the Vijay Madanlal review bench and Jaya Thakur (2023) holding on 2021 amendments; removed volatile incumbent CJI personal name from JSON per protocol."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,77 @@
+{
+  "id": "fci",
+  "order": 74,
+  "part": 4,
+  "name": "Food Corporation of India",
+  "acronym": "FCI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Food Corporations Act, 1964 (Act No. 37 of 1964, assented 10 Dec 1964; FCI established 14 Jan 1965 with first district office at Thanjavur and initial HQ at Chennai, later shifted to New Delhi). Operates alongside Central & State Warehousing Corporations (1962 Act).",
+    "key_amendments": "Food Corporations (Amendment) Act, 1972 (Act 67 of 1972) introduced CAG oversight; Food Corporations (Amendment) Act, 1982 (Act 53 of 1982) updated Sec. 12A transferred-employee discipline & Sec. 44 rule-laying; Food Corporations (Amendment) Act, 2000 (Act No. 12 of 2000, w.e.f. 2 June 2000) substituted Sec. 34 to mandate direct annual audit by CAG under Sec. 34(2); Jan Vishwas (Amendment of Provisions) Act, 2023 (Act 18 of 2023) omitted Sec. 41 (criminal penalty for unauthorized use of FCI's name).",
+    "nodal_ministry": "Ministry of Consumer Affairs, Food and Public Distribution (Department of Food and Public Distribution — DFPD)",
+    "established_year": "1965 (14 January 1965)",
+    "headquarters": "Barakhamba Lane (Khadya Sadan), New Delhi (originally Chennai in 1965; 5 Zonal Offices & Regional/Divisional Offices)",
+    "essential_summary": "India's premier statutory foodgrain procurement, storage, movement, and distribution agency under DFPD—executing Minimum Support Price (MSP) procurement, maintaining Central Pool buffer stocks, and supplying ~81.35 crore NFSA/PMGKAY beneficiaries."
+  },
+  "composition": {
+    "chairperson": "Chairman (Sec. 7(1)(a)) — appointed by Central Government; in practice often serves as Chairman & Managing Director (CMD) or separate Chairman alongside Managing Director.",
+    "members": "Board of Directors (Sec. 7(1)): 1 Chairman + 3 Central Government Officials representing Ministries of Food, Finance, and Co-operation + Managing Director of Central Warehousing Corporation (ex-officio) + 1 Managing Director + 6 other directors (all except ex-officio CWC MD appointed by Central Govt).",
+    "eligibility_rules": "Sec. 8 disqualifies undischarged insolvents, persons of unsound mind, moral-turpitude convicts, dismissed government/PSU employees, and salaried officials of FCI/State Food Corporations (except Chairman or MD). Sec. 10 governs Board meetings & quorum.",
+    "internal_wings": "Executive Committee (Sec. 14: Chairman + MD + 3 other directors incl. >=1 non-official); 5 Zonal Offices (North, South, East, West, North-East); Regional & Divisional Offices; Institute of Food Security (IFS, Gurugram); Depot Online System & Anna Darpan digital supply-chain stack."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (ACC / Dept of Food & Public Distribution) under Sec. 7(1) of Food Corporations Act, 1964.",
+    "selection_committee": "Executive selection via PESB / Central Staffing Scheme & Appointments Committee of the Cabinet (ACC) for Chairman/MD; Central Government nomination for official/non-official directors (no separate statutory selection panel in 1964 Act).",
+    "selection_short": "Central Govt / ACC (PESB/CSS norms; no statutory panel)",
+    "tenure": "Governed by Rule 3, Food Corporations Rules, 1965 (Sec. 7(4)): Managing Director holds office for 3 years (or 2 years / up to age 60, whichever earlier, if a Govt officer is appointed on deputation); Board of Management members (Sec. 16) serve 2 years; non-official directors serve during Central Govt pleasure.",
+    "age_limit": "No fixed upper age cap in the 1964 Act (Central Govt civil-service / PESB board-level superannuation norms—typically 60 yrs—apply).",
+    "reappointment_and_post_retirement": "Directors are eligible for reappointment under the 1965 Rules; no specific statutory post-retirement cooling-off bar in the 1964 Act (CCS/PSU conduct rules apply).",
+    "reappointment_short": "Eligible for reappointment under 1965 Rules; Govt pleasure for non-officials",
+    "resignation_to": "Central Government in writing; vacancy takes effect ONLY upon acceptance by Central Government (Sec. 9(3)).",
+    "removal_procedure": "Managing Director (Sec. 9(1)): Central Government may remove after consulting the Corporation and giving a reasonable opportunity to show cause. Other Directors (Sec. 9(2)): Board may remove any director incurring Sec. 8 disqualification or absent without leave for >3 consecutive meetings. Non-official directors serve at Central Govt pleasure.",
+    "removal_short": "Central Govt after consulting Board & show-cause (MD, Sec. 9(1)); Board on disqualification/absence",
+    "funding_and_salary": "Capital provided by Central Government (Sec. 5); financed via Food Subsidy reimbursements from Union Budget, Ways & Means advances, cash credit consortium loans, and NSSF loans (though off-budget NSSF borrowings were largely subsumed into Union Budget from FY 2021–22). DIRECTLY AUDITED ANNUALLY BY CAG under Sec. 34(2) (as substituted in 2000), with audit expenses payable by FCI to CAG."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "MSP Procurement & Price Support (Sec. 13)", "text": "Procures wheat, paddy/rice (and coarse grains via State agencies) at Minimum Support Price (MSP) announced on CACP (#62) recommendations—operating both Centralized Procurement and Decentralized Procurement (DCP) models with States."},
+      {"label": "Buffer Stocking & Food Security (NFSA / PMGKAY)", "text": "Maintains Central Pool operational and strategic buffer stocks against quarterly stocking norms, and delivers foodgrains to State Governments for distribution under NFSA 2013 & PMGKAY (free grain scheme extended for 5 yrs from 1 Jan 2024 covering ~81.35 crore beneficiaries)."},
+      {"label": "Open Market Sale Scheme (Domestic — OMSS(D)) & Price Stabilization", "text": "Releases surplus wheat/rice through e-auctions under OMSS(D) to moderate retail inflation and stabilize market availability, plus undertakes strategic exports/imports on Central Govt directions."},
+      {"label": "Modernization, Silos & Supply-Chain Digitization", "text": "Upgrades conventional CAP (Cover and Plinth) storage into modern steel silos via PPP/DBFOO, deploys Anna Darpan / Depot Online System, and supplies fortified rice under PM POSHAN & ICDS."}
+    ],
+    "power_nature": "Statutory Trading & Operational Food-Security Corporation (commercial & welfare body corporate acting on Central Govt policy directives under Sec. 6(2)).",
+    "special_powers": "Statutory monopoly/primary mandate over Central Pool foodgrain logistics and interstate movement; power to set up Boards of Management (Sec. 16) and acquire/manage storage infrastructure; acts as Central Govt's operational agent for MSP/NFSA.",
+    "jurisdiction_limits_and_exclusions": "Does NOT recommend or fix Minimum Support Prices (CACP recommends; CCEA/Cabinet approves MSPs); does NOT set food safety/adulteration standards (FSSAI, MoHFW); does NOT run retail Fair Price Shops (State Govts administer PDS FPSs under NFSA); does NOT regulate negotiable warehouse receipts (WDRA).",
+    "reporting_chain": "Submits Annual Report (Sec. 35) and CAG-audited accounts (Sec. 34) to Central Government (DFPD), which lays both before both Houses of Parliament.",
+    "appellate_pathway": "No specialized statutory tribunal; contractual/commercial/arbitration disputes go to Civil Courts / High Courts, and service/labour disputes go to Industrial Tribunals / CAT / High Courts."
+  },
+  "genesis": {
+    "founding_committee": "Established under Food Corporations Act, 1964 (operational 14 Jan 1965) amidst 1960s food shortages to guarantee remunerative prices to farmers and equitable PDS distribution; later reviewed by High-Level Committee chaired by Shanta Kumar (2015).",
+    "landmark_cases": [
+      {"label": "Shanta Kumar High-Level Committee Report (Jan 2015)", "text": "Recommended shifting FCI procurement focus from surplus states (Punjab/Haryana/AP/MP—where States handle DCP) toward eastern states (UP, Bihar, WB, Assam) to curb distress sales, outsourcing storage to CWC/SWCs/private silos, and digitizing end-to-end PDS."},
+      {"label": "Direct CAG Audit Shift (2000 Amendment, Sec. 34(2))", "text": "Amended 1964 Act to make CAG the direct annual statutory auditor of FCI (unlike RBI, SBI, or LIC which are audited by private CA firms)—a major UPSC audit distinction."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "CAG Direct Audit Trap (Sec. 34(2))", "text": "Consistent with CAG (#23): FCI IS directly audited annually by the CAG under Sec. 34(2) of Food Corporations Act, 1964 (substituted by 2000 Amendment)—unlike RBI, SBI, or LIC!"},
+      {"label": "FCI vs CACP MSP Trap", "text": "FCI does NOT recommend or fix MSPs—CACP (#62, Ministry of Agriculture) recommends MSPs and Cabinet Committee on Economic Affairs (CCEA) approves them; FCI (Dept of Food & Public Distribution) only PROCURES at MSP."},
+      {"label": "First Headquarters & Ministry Trap", "text": "FCI was first headquartered in CHENNAI (1965, first district office Thanjavur) before shifting to New Delhi; it sits under Ministry of Consumer Affairs, Food & Public Distribution—NOT Ministry of Agriculture!"},
+      {"label": "FCI vs WDRA vs CWC Trap", "text": "FCI procures and stores Central Pool foodgrains; Central Warehousing Corporation (CWC, 1962 Act) is a CPSE providing public warehousing (CWC MD sits ex-officio on FCI Board!); WDRA (#75, 2007 Act) is the statutory REGULATOR of warehouses & eNWRs."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "FCI (#74)", "WDRA (#75)", "CACP (#62)"],
+      "rows": [
+        ["Legal Status", "Statutory (Food Corporations Act, 1964)", "Statutory (WDRA Act, 2007)", "Executive (attached office, est. 1965)"],
+        ["Nodal Ministry", "MoCAF&PD (Dept of Food & PD)", "MoCAF&PD (Dept of Food & PD)", "Agriculture & Farmers Welfare"],
+        ["Core Function", "MSP procurement, Central Pool buffer & NFSA supply", "Regulates registered warehouses & eNWRs", "Recommends MSPs for 22 mandated crops + FRP"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Act empowers Central Govt to establish State Food Corporations (Sec. 17); in practice, States operate State Civil Supplies Corporations & Decentralized Procurement (DCP) agencies plus Fair Price Shops.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Food Corporations Act 1964 (2000 & Jan Vishwas 2023 Amends.); NFSA 2013; PMGKAY; OMSS(D); Shanta Kumar Committee (2015); CAG (#23); CACP (#62); WDRA (#75)."
+  }
+}

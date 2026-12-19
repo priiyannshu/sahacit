@@ -1,0 +1,82 @@
+{
+  "id": "cza",
+  "order": 91,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3a",
+  "verified_by": "verifier-3a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Wild Life (Protection) Act, 1972, Chapter IVA (Secs. 38A–38J), inserted by Wild Life (Protection) Amendment Act, 1991 (Act 44 of 1991, w.e.f. 2 Oct 1991); CZA constituted Feb 1992; Recognition of Zoo Rules, 2009; Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, w.e.f. 1 April 2023).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://cza.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Act 18 of 2022 rationalized Schedules (updating Sec. 38I cross-reference to Schedule I)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38A; MoEFCC Allocation of Business; CZA HQ New Delhi.",
+      "sources": [
+        "https://cza.nic.in/",
+        "https://moef.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "HQ in New Delhi under MoEFCC."
+    },
+    "composition_and_eligibility": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38A(2)(a)–(c) (a Chairperson + not exceeding 10 members + a Member-Secretary).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://indiankanoon.org/doc/129893648/"
+      ],
+      "status": "VERIFIED",
+      "notes": "CRITICAL: Sec. 38A(2)(a) is statutorily silent on Chair rank ('a chairperson' appointed by Central Govt); Union Env Minister chairs by Govt appointment/convention, 100% consistent with 092_wccb.json."
+    },
+    "selection_and_appointment": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38A(2).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706"
+      ],
+      "status": "VERIFIED",
+      "notes": "Direct Central Govt appointment without an independent statutory Selection Panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38B(1) (not exceeding 3 years for Chair & members other than Member-Secretary).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706"
+      ],
+      "status": "VERIFIED",
+      "notes": "No statutory age cap or reappointment bar in WPA 1972."
+    },
+    "removal_and_salary": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38B(1)–(4) & Sec. 38E (Central Zoo Authority Fund).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://cza.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "6 removal grounds under Sec. 38B(2)(a)–(f); hearing required under (f); funded via Central Zoo Authority Fund (Sec. 38E)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Wild Life (Protection) Act, 1972, Secs. 38C, 38F–38J (incl. Sec. 38H(7)–(8) 30-day appeal to Central Govt); Recognition of Zoo Rules, 2009; NGT Act 2010 Schedule I (WPA excluded).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://cza.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Sec. 38H recognition, Sec. 38I Schedule I transfer bar (2022 Amendment omitted 'and II') + conservation breeding centre exemption, and Sec. 38J anti-teasing rule. Added explicit Sec. 38H(7)–(8) statutory citation & 30-day limitation for Central Govt appeal."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "National Wildlife Action Plan (1983); Navin M. Raheja v. UoI [(2001) 9 SCC 762]; In Re: T.N. Godavarman (Corbett Safari Ruling, March 2024).",
+      "sources": [
+        "https://sci.gov.in",
+        "https://cza.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Navin M. Raheja (Nandankanan/Hyderabad zoo tragedy) and 2024 Corbett safari CZA oversight direction."
+    }
+  },
+  "unresolved_flags": []
+}

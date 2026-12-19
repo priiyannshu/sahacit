@@ -1,0 +1,76 @@
+{
+  "id": "awbi",
+  "order": 103,
+  "part": 5,
+  "name": "Animal Welfare Board of India",
+  "acronym": "AWBI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Prevention of Cruelty to Animals Act, 1960 (Act No. 59 of 1960), Chapter II (Sections 4–10); established in 1962 under Sec. 4 as India's statutory advisory body on animal welfare.",
+    "key_amendments": "PCA (Amendment) Act, 1982 (Act No. 26 of 1982) reconstituted Sec. 5(1) to 28 members (inserting clauses (ba)–(bc)) and strengthened performing animals & experimentation oversight. Administrative jurisdiction shifted from MoEFCC to Ministry of Fisheries, Animal Husbandry & Dairying in 2019; HQ shifted from Chennai to Ballabhgarh (Faridabad) in Feb–Mar 2018. Animal Birth Control Rules, 2023 replaced the 2001 ABC (Dogs) Rules.",
+    "nodal_ministry": "Ministry of Fisheries, Animal Husbandry and Dairying (Department of Animal Husbandry and Dairying) — shifted from MoEFCC in 2019",
+    "established_year": "1962 (under 1960 Act)",
+    "headquarters": "Ballabhgarh, Faridabad, Haryana (NIAW Campus; shifted from Chennai in 2018)",
+    "essential_summary": "Statutory advisory and animal-welfare promotion body under the Dept. of Animal Husbandry & Dairying that advises Central/State Governments on PCA Act enforcement, recognizes Animal Welfare Organisations (AWOs), and regulates performing animals."
+  },
+  "composition": {
+    "chairperson": "1 Chairman + 1 Vice-Chairman nominated by the Central Government from among the members of the Board (Sec. 5(3) — NOT an ex-officio Minister or PM).",
+    "members": "Exact 28-member statutory composition under Sec. 5(1)(a)–(i): (a) Inspector-General of Forests (ex-officio, 1); (b) Animal Husbandry Commissioner (ex-officio, 1); (ba) 2 Central Govt reps for Home Affairs & Education; (bb) 1 rep of Indian Board for Wild Life (NBWL); (bc) 3 well-known humanitarians actively in animal welfare (Central Govt-nominated); (c) 1 elected rep of veterinary practitioners' association; (d) 2 Central Govt-nominated reps of modern & indigenous medicine; (e) 2 elected reps of two Municipal Corporations; (f) 3 reps chosen by three animal welfare organisations; (g) 3 reps chosen by three SPCAs; (h) 3 Central Govt nominees; and (i) 6 MPs — 4 elected by Lok Sabha + 2 elected by Rajya Sabha.",
+    "eligibility_rules": "Blends ex-officio forest/animal-husbandry/wildlife bureaucrats, 6 MPs (4 LS + 2 RS), veterinary/medical experts, municipal/SPCA/AWO representatives, and Central Govt-nominated humanitarians.",
+    "internal_wings": "Executive Committee (Sec. 10 regulation-making & day-to-day oversight), Performing Animals Registration Cell, AWO Recognition & Grants Wing, Secretariat headed by Secretary appointed by Central Govt (Sec. 7)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (appointments/nominations) + Elections by Lok Sabha, Rajya Sabha, Municipal Corporations & Veterinary Association (Sec. 5(1))",
+    "selection_committee": "Statutory constituency nomination & election under Sec. 5(1)(a)–(i); Central Govt nominates Chairman & Vice-Chairman from among Board members (Sec. 5(3)).",
+    "selection_short": "Statutory multi-constituency nominations & elections (Sec. 5); Govt picks Chair",
+    "tenure": "3 years from date of reconstitution of the Board (Sec. 6(1)); MPs cease to be members upon ceasing to be MPs (Sec. 6(2)).",
+    "age_limit": "No statutory upper age limit prescribed in PCA Act Sec. 6 (MPs/officials subject to service/parliamentary tenure).",
+    "reappointment_and_post_retirement": "Eligible for re-election or re-nomination on reconstitution; no statutory post-retirement bar.",
+    "reappointment_short": "Re-nomination/re-election allowed (3-yr cycles)",
+    "resignation_to": "Central Government (in writing)",
+    "removal_procedure": "Under Sec. 6(2)(d) (as substituted by 1982 Amendment), Central Government may at any time remove any member for reasons to be recorded in writing after giving reasonable opportunity to show cause (vacancy treated as casual vacancy; membership also ceases upon ceasing to hold qualifying office/body under Sec. 6(2)(a)–(b)).",
+    "removal_short": "Central Govt removal after show-cause notice & recorded reasons (Sec. 6(2)(d))",
+    "funding_and_salary": "Grants-in-aid from Dept. of Animal Husbandry & Dairying, plus fees, donations, and bequests under Sec. 8 (Board Fund); non-official members receive prescribed allowances."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Statutory Policy & Law Advice (Sec. 9)", "text": "Keeps animal cruelty laws under constant study and advises Central/State Governments on amendments, rules (e.g., ABC Rules 2023, Livestock Market Rules), and humane slaughter/transport designs."},
+      {"label": "Recognition & Grants to AWOs / SPCAs", "text": "Recognizes Animal Welfare Organisations (AWOs) and Societies for Prevention of Cruelty to Animals (SPCAs), and disburses financial assistance for shelters, rescue homes, veterinary care & rescue vans."},
+      {"label": "Performing Animals Registration (Chapter V)", "text": "Registers performing animals used in films, circuses, and events under Performing Animals (Registration) Rules, 2001 (issuing NOCs/Pre-Shoot permissions)."},
+      {"label": "Humane Education & Local Cooperation", "text": "Encourages State/local formation of pinjrapoles, rescue homes & humane education campaigns."}
+    ],
+    "power_nature": "Statutory Advisory, Grant-Disbursing & Performing-Animal Registration Body (no direct criminal trial/adjudication power).",
+    "special_powers": "Can frame regulations with Central Govt approval (Sec. 10), inspect/advise local authorities & SPCAs, and grant/cancel performing animal registrations under Chapter V.",
+    "jurisdiction_limits_and_exclusions": "Covers domesticated/captive & performing animals under PCA Act 1960—does NOT regulate wild animal hunting/trade or Protected Areas (NBWL/WCCB under WPA 1972) or approve animal experimentation protocols directly (that is CPCSEA/CCSEA under Chapter IV, Sec. 15 of PCA Act!).",
+    "reporting_chain": "Reports to Ministry of Fisheries, Animal Husbandry and Dairying (Dept. of Animal Husbandry & Dairying).",
+    "appellate_pathway": "Criminal cruelty prosecutions tried before Magistrates under PCA Act Secs. 11 & 29–35; administrative refusals subject to Central Govt review / High Court Art. 226 writ."
+  },
+  "genesis": {
+    "founding_committee": "Pioneered by Rukmini Devi Arundale (who introduced a Private Member's Bill in Rajya Sabha in 1954 leading to the PCA Act, 1960 and became AWBI's founding Chairperson in 1962).",
+    "landmark_cases": [
+      {"label": "AWBI v. A. Nagaraja & Ors. (SC, 2014)", "text": "Supreme Court banned Jallikattu and bullock-cart races under PCA Act Secs. 3 & 11, expanding Art. 21/51A(g) jurisprudence to recognize animal dignity and five freedoms."},
+      {"label": "AWBI v. Union of India (5-Judge Constitution Bench, 2023)", "text": "SC upheld Tamil Nadu, Maharashtra, and Karnataka State amendments to PCA Act (Concurrent List Entry 17) permitting Jallikattu, Kambala & bullock-cart races with strict statutory cruelty safeguards."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Ministry & HQ Double-Shift Trap (Classic!)", "text": "AWBI is NO LONGER under MoEFCC (shifted in 2019 to Ministry of Fisheries, Animal Husbandry & Dairying) and NO LONGER in Chennai (shifted in 2018 to Ballabhgarh, Faridabad, Haryana)!"},
+      {"label": "6 MPs Composition Trap", "text": "AWBI has 28 members including 6 MPs (4 Lok Sabha + 2 Rajya Sabha)—unlike statutory wildlife bodies like WCCB or CZA."},
+      {"label": "AWBI vs CCSEA vs NBWL Trap", "text": "AWBI advises on PCA Act cruelty & performing animals; CCSEA (Sec. 15 PCA Act) regulates animal experiments in labs; NBWL/WCCB (WPA 1972) govern wild animals."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "AWBI", "CCSEA (PCA Sec. 15)", "NBWL (WPA Sec. 5A)"],
+      "rows": [
+        ["Nodal Ministry", "Fisheries, Animal Husbandry & Dairying", "Fisheries, Animal Husbandry & Dairying", "MoEFCC"],
+        ["Enabling Section", "PCA Act 1960 Secs. 4–5 (28 members)", "PCA Act 1960 Sec. 15 (Animal Experiments)", "WPA 1972 Sec. 5A (47 members)"],
+        ["Chair & Role", "Govt-nominated Chair; animal welfare & performing animals", "Govt-appointed Chair; breeding & lab experiments", "PM (ex-officio); wild fauna & Protected Areas"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Animal Welfare Boards (SAWBs) and District SPCAs (mandated via Prevention of Cruelty to Animals (Establishment and Regulation of Societies for Prevention of Cruelty to Animals) Rules, 2001).",
+    "upsc_categories": ["Environment and Ecology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "PCA Act 1960 (Concurrent List Entry 17); Animal Birth Control Rules 2023; Performing Animals (Registration) Rules 2001; NBWL (#89); WCCB (#92); CZA (#91)."
+  }
+}

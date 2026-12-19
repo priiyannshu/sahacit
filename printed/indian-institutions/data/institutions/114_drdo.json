@@ -1,0 +1,95 @@
+{
+  "id": "drdo",
+  "order": 114,
+  "part": 6,
+  "name": "Defence Research and Development Organisation",
+  "acronym": "DRDO",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Extra-constitutional, non-statutory executive R&D organization formed in 1958 by amalgamating the Technical Development Establishments (Army) and Directorate of Technical Development & Production (Air) with the Defence Science Organisation (1948); placed under the Department of Defence Research and Development (DDR&D, created 1980) in the Ministry of Defence under GoI (Allocation of Business) Rules, 1961 (Art. 77(3)). Exempted under Sec. 24 & Second Schedule of the RTI Act, 2005 (save corruption/human rights allegations).",
+    "key_amendments": "1958 (DRDO created with 10 labs); 1980 (separate Dept. of Defence R&D created under MoD); 1983–2008 (IGMDP missile programme); 2015–2023 (clusterization into 7 Technology Clusters & opening DRDO patents/test facilities to Indian industry); 2023–2024 (Prof. K. VijayRaghavan Committee submitted DRDO reform report recommending core-R&D refocus, consolidation into ~10 national labs, and an apex PM-chaired Defence Technology Council [DTC]); 2024–2026 (DRDO internal Overseeing Committee phased ~60% of structural/industry-outreach reforms while earmarking defence R&D budget for startups/academia; DTC & lab-consolidation decisions remain under phased implementation).",
+    "nodal_ministry": "Ministry of Defence (Department of Defence Research and Development — DDR&D)",
+    "established_year": "1958 (DDR&D created 1980)",
+    "headquarters": "New Delhi (DRDO Bhawan, Rajaji Marg)",
+    "essential_summary": "India's premier defence R&D agency under the Ministry of Defence, designing missiles, radars, combat aircraft, naval systems, and strategic technologies across ~41–52 laboratories—undergoing phased post-2024 VijayRaghavan Committee reforms to pivot from production to deep-tech R&D and industry collaboration."
+  },
+  "composition": {
+    "chairperson": "Secretary, Department of Defence Research and Development (DDR&D) concurrently serves as Chairman, DRDO (also historically Scientific Adviser to Raksha Mantri, though SA to RM was separated as a distinct post in 2015).",
+    "members": "7 Directors General (DGs) heading Technology Clusters (Aero Systems, Armament & Combat Engineering, Electronics & Communication, Life Sciences, Micro Electronic Devices/Computational Systems, Missiles & Strategic Systems, Naval Systems & Materials) plus DG (Production Coordination & Services Interaction), DG (Human Resource), DG (Technology Management), and Lab Directors across ~41–52 labs/establishments.",
+    "eligibility_rules": "Chairman DRDO & senior scientists are governed by Defence Research & Development Service (DRDS) rules and Appointments Committee of the Cabinet (ACC) approvals; no statutory selection Act.",
+    "internal_wings": "7 Technology Clusters covering ~41 main laboratories (up to 52 establishments including field stations/centres), 5 DRDO Young Scientist Laboratories (DYSLs), Centres of Excellence (DIA-CoEs) in IITs/universities, and Technology Development Fund (TDF) for MSMEs/startups."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government / Appointments Committee of the Cabinet (ACC) headed by the Prime Minister (on Defence Ministry proposal).",
+    "selection_committee": "ACC / Search-cum-Selection mechanism under MoD & DoPT executive rules (no statutory selection committee).",
+    "selection_short": "Executive appointment by ACC / MoD (no statutory panel)",
+    "tenure": "Fixed contractual/deputation tenure specified in ACC appointment order (typically 2–3 years, extendable at Government discretion).",
+    "age_limit": "DRDS superannuation age (60 years), extendable by ACC up to 62+ years or specific contract term in public interest.",
+    "reappointment_and_post_retirement": "ACC extensions permitted; post-retirement private/commercial employment governed by CCS (Pension) Rules cooling-off restrictions (1 year without prior Govt permission).",
+    "reappointment_short": "Extendable by ACC; CCS cooling-off rules apply",
+    "resignation_to": "Central Government (Ministry of Defence / ACC).",
+    "removal_procedure": "Executive order of Central Government / ACC (service rules / pleasure doctrine).",
+    "removal_short": "Executive pleasure of Central Govt / ACC",
+    "funding_and_salary": "Voted by Parliament via Ministry of Defence (DDR&D) Demands for Grants (Consolidated Fund of India — NOT charged); 25% of defence R&D budget opened to private industry, startups, and academia."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Indigenous Weapon & Strategic Systems R&D",
+        "text": "Designs and develops strategic/tactical missiles (Agni, Prithvi, BrahMos JV, Akash), LCA Tejas technologies, AEW&C radars, torpedoes, electronic warfare, and hypersonic/directed-energy systems for the Armed Forces."
+      },
+      {
+        "label": "Transfer of Technology (ToT) & Industry Ecosystem",
+        "text": "Transfers mature designs to Defence PSUs (HAL, BEL, BDL, MDL) and private Indian Development-cum-Production Partners (DcPPs), offers free/low-cost patent licensing, and funds startups via Technology Development Fund (TDF)."
+      },
+      {
+        "label": "Testing, Certification & Dual-Use Spin-Offs",
+        "text": "Operates national test ranges (ITR Chandipur, Aeronautical Test Range) increasingly opened to private defence firms, plus life-science/high-altitude/CBRN protective gear."
+      }
+    ],
+    "power_nature": "Executive R&D, Prototype Development & Technology-Transfer Agency (no statutory licensing or regulatory enforcement power).",
+    "special_powers": "Exempted from routine RTI disclosure under Sec. 24 & Second Schedule of the RTI Act, 2005 (EXCEPT information on allegations of corruption or human rights violations); empowers TDF grants and ToT licensing.",
+    "jurisdiction_limits_and_exclusions": "Does NOT command Armed Forces operations (CDS/DMA #108), does NOT manufacture commercial weapon batches (DPSUs & private industry do), and does NOT procure weapons independently (MoD Defence Acquisition Council / Services decide induction).",
+    "reporting_chain": "Chairman DRDO (Secy DDR&D) reports to the Union Defence Minister (Raksha Mantri); MoD lays Annual Report & Demands for Grants before Parliament.",
+    "appellate_pathway": "Administrative/service disputes of DRDS personnel lie before CAT (#123); procurement/patent/contract disputes follow Arbitration Act or Art. 226 / Art. 32 Writ jurisdiction."
+  },
+  "genesis": {
+    "founding_committee": "Created in 1958 by uniting Technical Development Establishments with the 1948 Defence Science Organisation (established on Dr. D.S. Kothari's architecture); K. VijayRaghavan Committee (2023–2024) urged refocusing on core high-risk R&D and creating a PM-chaired Defence Technology Council.",
+    "landmark_cases": [
+      {
+        "label": "RTI Second Schedule Jurisprudence (Sec. 24 Proviso)",
+        "text": "High Courts and CIC (#30) have consistently enforced the statutory proviso that DRDO's Second Schedule exemption under RTI Sec. 24 does NOT shield records relating to corruption or human rights allegations."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "MoD vs PM Direct Charge Trap",
+        "text": "Unlike DAE (#113) and DoS/ISRO (#112) which sit DIRECTLY under the Prime Minister, DRDO sits under the MINISTRY OF DEFENCE (Department of Defence R&D)."
+      },
+      {
+        "label": "VijayRaghavan Committee Reform Trap (2024–2026)",
+        "text": "The K. VijayRaghavan Committee proposed a PM-chaired Defence Technology Council (DTC), separating productization/production from DRDO, and consolidating labs into ~10 national labs—note that these are reform recommendations under phased Govt evaluation/implementation, NOT enacted statutory mandates."
+      },
+      {
+        "label": "RTI Sec. 24 Partial-Exemption Trap",
+        "text": "DRDO is in the RTI Second Schedule (Sec. 24), so it is exempt from routine RTI requests—YET MUST disclose information on allegations of corruption and human rights violations."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "DRDO (#114)", "ISRO / DoS (#112)", "CSIR (#116)"],
+      "rows": [
+        ["Legal Status", "Executive Dept. (DDR&D) & R&D org", "Executive Dept. (DoS) & R&D org", "Registered Society (1860 Act) under DSIR"],
+        ["Nodal Control", "Ministry of Defence", "Directly under Prime Minister", "Min. of Science & Tech (DSIR); PM = President"],
+        ["Core Mandate", "Military/defence R&D & prototyping", "Civilian space R&D, launch & exploration", "Civilian industrial, chemical, bio & aero R&D"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Defence R&D is exclusively Union List Entry 1–2).",
+    "upsc_categories": ["Science and Technology", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "RTI Act 2005 Sec. 24 (Second Schedule); Atmanirbhar Bharat / iDEX & TDF; K. VijayRaghavan Committee Report (2024); CDS & DMA (#108); ISRO (#112); ANRF (#115)."
+  }
+}

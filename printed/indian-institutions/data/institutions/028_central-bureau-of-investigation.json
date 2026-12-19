@@ -1,0 +1,79 @@
+{
+  "id": "central-bureau-of-investigation",
+  "order": 28,
+  "part": 2,
+  "name": "Central Bureau of Investigation",
+  "acronym": "CBI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Derives statutory investigative & police powers from the Delhi Special Police Establishment (DSPE) Act, 1946 (Act No. 25 of 1946, Secs. 2–6); established as 'CBI' via Ministry of Home Affairs Resolution No. 4/31/61-T dated 1 April 1963 (absorbing the 1941 Special Police Establishment).",
+    "key_amendments": "CVC Act, 2003 (inserted Secs. 4A–4C, 6A into DSPE Act); Lokpal Act, 2013 (overhauled Sec. 4A to create PM+LoP+CJI panel for CBI Director & added Directorate of Prosecution); DSPE (Amendment) Act, 2014 (Act No. 28 of 2014, assented 29 Nov 2014: included leader of single largest opposition party when no formal LoP exists + vacancy saving clause); Subramanian Swamy (2014) struck down Sec. 6A; PC (Amendment) Act, 2018 inserted Sec. 17A prior approval shield; DSPE (Amendment) Act, 2021 (Act No. 45 of 2021): amended Sec. 4B(1) enabling 1+1+1 annual extensions beyond 2-yr term up to max 5 yrs total.",
+    "nodal_ministry": "Ministry of Personnel, Public Grievances and Pensions (Department of Personnel and Training — DoPT, GoI Allocation of Business Rules, 1961 — NOT Ministry of Home Affairs!)",
+    "established_year": "1963 (1 April 1963 via MHA Resolution; predecessor SPE set up 1941, statutory DSPE Act 1946)",
+    "headquarters": "CBI Headquarters, CGO Complex, Lodhi Road, New Delhi (plus CBI Academy, Ghaziabad)",
+    "essential_summary": "India's premier central investigating agency for anti-corruption, economic offences, and special/conventional crimes, deriving police powers from the DSPE Act, 1946, subject to State consent under Section 6 (unless ordered by HC/SC), and serving as India's National Central Bureau for INTERPOL."
+  },
+  "composition": {
+    "chairperson": "Director of CBI (Inspector-General of Police rank / senior IPS officer appointed under Sec. 4A, DSPE Act).",
+    "members": "Single-headed investigating agency staffed by IPS officers on deputation, direct CBI cadre officers, Special Directors, Additional/Joint Directors, DIGs, SPs, and legal/forensic experts.",
+    "eligibility_rules": "Director (Sec. 4A): IPS officer from a panel prepared on seniority, integrity & experience in investigation of anti-corruption cases. SP and above (Sec. 4C): selected by CVC-chaired committee (CVC + VCs + Home Sec + DoPT Sec) in consultation with CBI Director.",
+    "internal_wings": "Anti-Corruption Division (AC), Economic Offences Division (EO), Special Crimes Division (SC), Policy & Coordination Division (includes INTERPOL National Central Bureau — India), Administration Division, Directorate of Prosecution (headed by Director of Prosecution under Sec. 4BA, appointed by Central Govt on CVC's recommendation for min 2 yrs under CBI Director's supervision), and Central Forensic Science Laboratory (CFSL)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet) based on recommendation of Sec. 4A Selection Committee.",
+    "selection_committee": "3-member High-Powered Committee (Sec. 4A, DSPE Act, 1946): (1) Prime Minister (Chair) + (2) Leader of Opposition in Lok Sabha (or leader of single largest opposition party under 2014 Amend.) + (3) Chief Justice of India (or SC Judge nominated by CJI). Note: Officers of SP rank & above are chosen separately by a CVC-headed committee (Sec. 4C)!",
+    "selection_short": "Director: PM + LoP (LS) / Largest Opp. + CJI/SC Judge (Sec. 4A)",
+    "tenure": "Minimum 2 years fixed tenure regardless of superannuation date (Sec. 4B(1)); under 2021 Amendment Act (Act 45 of 2021), extendable by 1 year at a time in public interest on Sec. 4A Committee recommendation up to a MAXIMUM TOTAL OF 5 YEARS (2+1+1+1).",
+    "age_limit": "No separate statutory upper age cap in DSPE Act (2-year minimum overrides normal 60-yr IPS superannuation; subject to 5-yr total cap under 2021 Act).",
+    "reappointment_and_post_retirement": "Extension beyond 2 yrs capped at 5 yrs total (Sec. 4B(1) provisos). Director cannot be transferred without prior consent of the Sec. 4A Selection Committee (Sec. 4B(2)). No blanket statutory bar on post-retirement civil/constitutional posts.",
+    "reappointment_short": "2 yrs min + max three 1-yr extensions (5 yrs cap); transfer needs panel consent",
+    "resignation_to": "Central Government (DoPT / Appointments Committee of the Cabinet).",
+    "removal_procedure": "Director enjoys Sec. 4B(2) transfer/curtailment shield requiring prior consent of Sec. 4A Selection Committee; subject to All India Services / CCS disciplinary rules and Central Govt control.",
+    "removal_short": "Sec. 4B(2) panel-consent shield; AIS disciplinary rules",
+    "funding_and_salary": "IPS / Central Civil Service pay scales; budget is VOTED by Parliament under Ministry of Personnel, Public Grievances and Pensions (DoPT) — NOT charged on CFI."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Anti-Corruption & Economic/Special Crimes (DSPE Act Secs. 2–3)", "text": "Investigates Central Govt / PSU / PSB corruption offences notified under Sec. 3 (Prevention of Corruption Act, 1988), major bank frauds/scams (Economic Offences), and interstate/sensitive violent crimes referred by States or ordered by Constitutional Courts."},
+      {"label": "Superintendence Split (Sec. 4, DSPE Act)", "text": "Dual superintendence: Central Vigilance Commission (CVC) exercises superintendence over Prevention of Corruption Act, 1988 investigations; Central Government (DoPT) exercises superintendence over all OTHER offences (economic/special crimes). Lokpal directs CBI in Lokpal-referred cases (Sec. 25, Lokpal Act)."},
+      {"label": "INTERPOL National Central Bureau (NCB-India)", "text": "Functions as India's official nodal agency for INTERPOL (Red/Blue/Yellow Notices, cross-border MLA/extradition coordination) and coordinates with State Police and NIA/ED."}
+    ],
+    "power_nature": "Statutory Police & Investigative Agency (exercises BNSS/CrPC police powers of arrest, search, seizure, and chargesheet filing in notified Union Territories & consented States; NOT an adjudicatory body).",
+    "special_powers": "Under Sec. 2(2) of DSPE Act, possesses all powers, duties, privileges & liabilities of police officers in Union Territories (for notified Sec. 3 offences) and in States when extended under Sec. 5 with State consent under Sec. 6. Serves as designated NCB for INTERPOL.",
+    "jurisdiction_limits_and_exclusions": "Federal Consent Limit (Sec. 6, DSPE Act): Police is State List (Entry 2, List II); CBI CANNOT investigate inside any State without State Govt consent (General Consent vs Case-Specific Consent after withdrawal)—EXCEPT: (1) High Court (Art. 226) or Supreme Court (Art. 32) orders; (2) Union Territories & Railway areas (subject to Sec. 5); (3) Cases registered prior to consent withdrawal or with case-specific consent (note: Central Govt/PSU cases and Lokpal-referred probes inside a non-consenting State still engage Sec. 6 consent limits unless covered by an HC/SC order or UT/Railway jurisdiction). Also, PC Act Sec. 17A (2018) requires prior govt approval before inquiry/investigation into official recommendations/decisions of public servants (except red-handed traps).",
+    "reporting_chain": "Administratively reports to DoPT (Ministry of Personnel, Public Grievances and Pensions); reports PC Act progress to CVC (Sec. 8) and Lokpal-referred probes to Lokpal (Sec. 25, Lokpal Act).",
+    "appellate_pathway": "CBI chargesheets tried in Special CBI / Sessions Courts → High Court → Supreme Court; CBI FIRs/sanctions challenged via High Court (Art. 226 / BNSS Sec. 528) or Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "Special Police Establishment (1941, WWII War & Supply Dept. corruption) → DSPE Act, 1946 → Santhanam Committee (1962–64) → MHA Resolution (1 April 1963) creating CBI (later shifted to DoPT).",
+    "landmark_cases": [
+      {"label": "Vineet Narain v. Union of India (Dec 1997)", "text": "Insulated CBI via 2-year minimum Director tenure, CVC superintendence over PC Act probes, and struck down the executive 'Single Directive'."},
+      {"label": "State of West Bengal v. Committee for Protection of Democratic Rights (CPDR, 2010, 5-Judge)", "text": "Held Supreme Court (Art. 32) and High Courts (Art. 226) CAN direct CBI to investigate an offence in any State WITHOUT State Government consent under Sec. 6, as judicial review overrides statutory limits to protect Art. 21 rights."},
+      {"label": "Subramanian Swamy v. Director, CBI (2014) & CBI v. R.R. Kishore (2023)", "text": "Constitution Bench struck down Sec. 6A of DSPE Act (requiring prior Central Govt approval for probing Joint Secretary+ officers under PC Act) as violating Art. 14; in 2023 R.R. Kishore, SC clarified Sec. 6A is void RETROSPECTIVELY from 12 Sep 2003!"},
+      {"label": "Dr. Jaya Thakur v. Union of India (July 2023)", "text": "Upheld constitutional validity of DSPE (Amendment) Act, 2021 allowing annual 1-year CBI/ED Director extensions up to max 5 years total."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Non-Statutory Myth vs DSPE Act Trap", "text": "Though the name 'CBI' came from a 1963 MHA Executive Resolution (not a separate 'CBI Act'), CBI is NOT purely non-statutory—its entire police/investigative powers flow directly from the Delhi Special Police Establishment Act, 1946!"},
+      {"label": "MHA vs DoPT Nodal Ministry Trap", "text": "CBI was created by a 1963 MHA Resolution, yet today its nodal ministry is DoPT (Ministry of Personnel, Public Grievances and Pensions), NOT the Ministry of Home Affairs (unlike NIA)!"},
+      {"label": "Sec. 4A vs Sec. 4C Committee Trap", "text": "CBI Director is chosen by PM + LoP (LS) + CJI/nominee (Sec. 4A), whereas SP and above officers inside CBI are chosen by a CVC-chaired committee (Sec. 4C)."},
+      {"label": "General Consent Withdrawal Exception Trap", "text": "Even when a State withdraws 'general consent' under Sec. 6, CBI can STILL investigate in that State if: (a) ordered by High Court / Supreme Court (CPDR 2010), (b) State gives case-specific consent, or (c) cases already registered prior to withdrawal."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Central Bureau of Investigation (CBI)", "National Investigation Agency (NIA)"],
+      "rows": [
+        ["Parent Statute", "DSPE Act, 1946 (1963 MHA Resolution)", "NIA Act, 2008 (post-26/11 Mumbai attacks)"],
+        ["Nodal Ministry", "DoPT (Ministry of Personnel, PG & Pensions)", "Ministry of Home Affairs (MHA)"],
+        ["State Consent", "MANDATORY under Sec. 6 (unless HC/SC orders)", "NOT required! Pan-India concurrent terror jurisdiction (Schedule offences)"],
+        ["Core Domain", "Corruption (PC Act), Economic Offences, Special Crimes, INTERPOL", "Terrorism, UAPA, WMD, Fake Currency, Human/Arms Trafficking"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Police CIDs, Economic Offences Wings (EOWs), and State Anti-Corruption Bureaus (ACBs) / Vigilance Directorates.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "DSPE Act, 1946 (2014 & 2021 Amends.); Prevention of Corruption Act, 1988 (Sec. 17A); CVC Act, 2003; Lokpal Act, 2013; BNS/BNSS 2023; INTERPOL; CVC (#27); ED (#29); NIA (#109)."
+  }
+}

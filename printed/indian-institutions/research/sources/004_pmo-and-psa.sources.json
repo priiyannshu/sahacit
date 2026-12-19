@@ -1,0 +1,90 @@
+{
+  "id": "pmo-and-psa",
+  "order": 4,
+  "part": 1,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-1a",
+  "verified_by": "verifier-1a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Art. 77(3) — GoI (Allocation of Business) Rules, 1961 (PMO listed as Department; O/o PSA placed under Cabinet Secretariat via Aug 2018 amendment); Cabinet Resolution (Nov 1999) establishing O/o PSA; Cabinet Approval (Feb 2020) for ETG; Anusandhan National Research Foundation (ANRF) Act, 2023 (Act No. 25 of 2023, Secs. 5 & 7).",
+      "sources": [
+        "https://www.pmindia.gov.in/",
+        "https://www.psa.gov.in/",
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://anrf.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected ANRF Act, 2023 citation from Secs. 5–6 to Secs. 5 & 7 (Sec. 6 governs Governing Board meetings; Sec. 7 constitutes Executive Council)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961: PMO directly under Prime Minister (South Block / Seva Teerth, New Delhi); O/o PSA under Cabinet Secretariat since Aug 2018 (Vigyan Bhawan Annexe, New Delhi).",
+      "sources": [
+        "https://www.pmindia.gov.in/",
+        "https://www.psa.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified O/o PSA administrative placement under Cabinet Secretariat (not DST or PMO)."
+    },
+    "composition_and_eligibility": {
+      "citation": "PMO headed by PM & Principal Secretary to PM; O/o PSA headed by Principal Scientific Adviser; PM-STIAC (21-member council: PSA + 8 core members + 12 ex-officio S&T/line Secretaries as special invitees); ETG (PSA + AEC, Space, DRDO Chairs & MeitY/DoT/DST Secretaries).",
+      "sources": [
+        "https://www.pmindia.gov.in/",
+        "https://www.psa.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified PM-STIAC 21-member total composition (PSA + 8 eminent members + 12 ex-officio Secretaries as special invitees, rather than 21 eminent members plus secretaries)."
+    },
+    "selection_and_appointment": {
+      "citation": "Executive appointment by Prime Minister / Appointments Committee of the Cabinet (ACC) under ToB Rules, 1961.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.pmindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No statutory selection committee; executive appointment by PM / ACC."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Executive order / fixed or co-terminus tenure with Prime Minister; extendable at Central Government discretion.",
+      "sources": [
+        "https://www.pmindia.gov.in/",
+        "https://www.psa.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No statutory tenure or upper age cap."
+    },
+    "removal_and_salary": {
+      "citation": "Executive pleasure of Prime Minister / ACC; establishment expenses voted in Parliament via Demands for Grants (CFI).",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.pmindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Votable Parliamentary grant (not charged on CFI); removable by PM/ACC executive order."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "AoB & ToB Rules, 1961; ANRF Act, 2023 Sec. 5 (PSA = Member-Secretary Governing Board, PM = President) & Sec. 7(2)(a) (PSA = Chairperson Executive Council); PRAGATI, ETG, I-STEM & Manthan platforms; Art. 32/226 Writ review.",
+      "sources": [
+        "https://www.psa.gov.in/",
+        "https://anrf.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected ANRF Executive Council statutory section from Sec. 6 to Sec. 7(2)(a) (Sec. 6 covers Governing Board meetings)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "PM's Secretariat (1947) renamed PMO (1977); O/o PSA created Nov 1999 & integrated into Cabinet Secretariat (Aug 2018); Shamsher Singh (1974) AoB Rules doctrine; CPIL v. UoI (2020, PM CARES Trust distinction).",
+      "sources": [
+        "https://www.pmindia.gov.in/",
+        "https://www.psa.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Historical renaming of PMS to PMO in 1977 confirmed; exact day/month (Mar vs Jun 1977) avoided in favor of verified year 1977."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,107 @@
+{
+  "id": "pmo-and-psa",
+  "order": 4,
+  "part": 1,
+  "name": "Prime Minister's Office & Principal Scientific Adviser",
+  "acronym": "PMO / PSA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "PMO: Extra-constitutional, non-statutory staff agency accorded formal 'Department' status under GoI (Allocation of Business) Rules, 1961 (framed under Art. 77(3)). O/o PSA: Executive Resolution (Nov 1999) & Aug 2018 AoB Rules amendment placing O/o PSA under Cabinet Secretariat; ex-officio statutory roles of PSA under Anusandhan National Research Foundation (ANRF) Act, 2023 (Act No. 25 of 2023, Secs. 5 & 7).",
+    "key_amendments": "1977 (PM's Secretariat renamed Prime Minister's Office under PM Morarji Desai); Aug 2018 (O/o PSA shifted under Cabinet Secretariat & PM-STIAC constituted replacing SAC-PM & SAC-C); Feb 2020 (Cabinet approved Empowered Technology Group — ETG); 2023 (ANRF Act, 2023 designated PSA as ex-officio Member-Secretary of Governing Board & Chairperson of Executive Council).",
+    "nodal_ministry": "PMO: Independent Department directly under Prime Minister (AoB Rules, 1961) | O/o PSA: Administratively under Cabinet Secretariat (since Aug 2018)",
+    "established_year": "PMO: 1947 (as Prime Minister's Secretariat; renamed PMO in 1977) | O/o PSA: November 1999",
+    "headquarters": "PMO: South Block / Seva Teerth Complex, New Delhi | O/o PSA: Vigyan Bhawan Annexe, Maulana Azad Road, New Delhi",
+    "essential_summary": "Twin apex executive-support organs advising the Prime Minister: the PMO provides direct secretarial, policy, and monitoring support to the PM as head of government, while the Office of the Principal Scientific Adviser (PSA) steers national science, technology, and innovation missions across ministries."
+  },
+  "composition": {
+    "chairperson": "PMO: Politically headed by Prime Minister; administratively headed by Principal Secretary to the PM. | O/o PSA: Headed by the Principal Scientific Adviser to GoI (ex-officio Chairperson of PM-STIAC, ETG & ANRF Executive Council).",
+    "members": "PMO: Principal Secretary to PM, Additional Principal Secretary / Advisors, Additional/Joint Secretaries, Private Secretaries, and PRAGATI/public-grievance cells (civil service + domain appointees). | O/o PSA: PSA + Scientific Secretaries & domain specialists supporting PM-STIAC (21-member council: PSA + 8 eminent S&T/industry members + 12 ex-officio S&T/line Ministry Secretaries as special invitees) and ETG (PSA + AEC Chair, Space Chair, DRDO Chair, MeitY, DoT & DST Secretaries).",
+    "eligibility_rules": "PMO & PSA officials are executive appointments made by the Prime Minister / Appointments Committee of the Cabinet (ACC); no statutory age or exam-mandated eligibility bar (typically senior IAS/IFS/IPS officers or eminent scientists/technologists).",
+    "internal_wings": "PMO: Policy Divisions (Economic, Security, Infra, Social), Anti-Corruption/Grievance Unit, PRAGATI (Pro-Active Governance and Timely Implementation) Cell, PM National Relief Fund (PMNRF) / PM CARES coordination. | O/o PSA: PM-STIAC Secretariat, Empowered Technology Group (ETG), Manthan R&D Collaboration Platform, I-STEM Portal, and ANRF Executive Council coordination."
+  },
+  "lifecycle": {
+    "appointing_authority": "Principal Secretary to PM and Principal Scientific Adviser are appointed by the Central Government / Appointments Committee of the Cabinet (ACC) headed by the Prime Minister.",
+    "selection_committee": "Executive selection by Prime Minister / ACC (no statutory Selection Committee).",
+    "selection_short": "Executive appointment by PM / ACC (no statutory panel)",
+    "tenure": "Co-terminus with Prime Minister's tenure or fixed contractual/deputation term specified in appointment order (holds office at Government pleasure).",
+    "age_limit": "No statutory upper age cap (civil servants typically serve within service/extension rules; domain appointees/PSA appointed on fixed/extendable terms).",
+    "reappointment_and_post_retirement": "Reappointment/extension permitted at Government discretion; no statutory cooling-off or post-retirement bar.",
+    "reappointment_short": "Co-terminus / fixed contract; extendable by Govt",
+    "resignation_to": "Prime Minister / Cabinet Secretariat (Competent Authority).",
+    "removal_procedure": "Executive order of the Prime Minister / ACC (pleasure doctrine; no impeachment or inquiry threshold).",
+    "removal_short": "Executive pleasure of PM / ACC",
+    "funding_and_salary": "PMO & O/o PSA establishments are voted by Parliament through Cabinet / Cabinet Secretariat Demands for Grants (Consolidated Fund of India — votable, NOT charged)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "PMO — Secretarial, Policy & Crisis Coordination",
+        "text": "Assists the PM in discharging overall executive responsibilities (Art. 74/78); processes files requiring PM's approval, coordinates Ministries directly under PM (DoPT, Atomic Energy, Space, Public Grievances), and handles PM's parliamentary & public grievance responses."
+      },
+      {
+        "label": "PMO — PRAGATI & High-Level Monitoring",
+        "text": "Operates PRAGATI (launched 2015), a multi-purpose ICT platform chaired by PM uniting PMO, Union Secretaries, and State Chief Secretaries for real-time monitoring of flagship projects, infrastructure clearances, and public grievances."
+      },
+      {
+        "label": "O/o PSA — Strategic S&T Advice & PM-STIAC Missions",
+        "text": "Provides objective S&T&I advice to PM & Cabinet; drives 9+ PM-STIAC national missions (National Quantum Mission, One Health, AI, Natural Language Translation, Deep Ocean Exploration, Electric Mobility, Waste-to-Wealth, Biodiversity, Agni/City S&T Clusters)."
+      },
+      {
+        "label": "O/o PSA — Technology Procurement (ETG) & ANRF Governance",
+        "text": "Chairs Empowered Technology Group (ETG, 2020) to align public tech procurement & indigenous R&D; serves under ANRF Act, 2023 as ex-officio Member-Secretary of Governing Board (PM as President) & Chairperson of Executive Council; operates I-STEM & Manthan platforms."
+      }
+    ],
+    "power_nature": "Staff, Advisory & Executive-Coordination Organs (decisions carry executive force only when issued by competent Ministry/Cabinet/PM under AoB & ToB Rules).",
+    "special_powers": "PMO exercises unmatched de facto coordinating authority across Ministries via PM's primacy; PSA chairs cross-ministry Empowered Technology Group (ETG) & ANRF Executive Council (statutory power under ANRF Act, 2023 Sec. 7(2)(a)).",
+    "jurisdiction_limits_and_exclusions": "PMO is a staff agency—cannot formally bypass Statutory Ministries' legal notifications or Cabinet approval where required under ToB Rules, 1961. O/o PSA has NO direct regulatory/licensing power (unlike AERB or DBT regulators) and advises across S&T Ministries rather than replacing DST/DAE/DoS/DRDO.",
+    "reporting_chain": "PMO reports directly to the Prime Minister; O/o PSA reports to Prime Minister & Cabinet (administratively routed through Cabinet Secretariat).",
+    "appellate_pathway": "Executive acts/orders issued through PMO or Cabinet Secretariat are subject to Writ jurisdiction under Art. 226 (High Courts) / Art. 32 (Supreme Court)."
+  },
+  "genesis": {
+    "founding_committee": "PMO evolved from Prime Minister's Secretariat (1947; renamed PMO in 1977 to curtail 'super-cabinet' perception); O/o PSA created in Nov 1999 (replacing Cabinet's Science Advisory Committee) and integrated with Cabinet Secretariat + PM-STIAC in Aug 2018.",
+    "landmark_cases": [
+      {
+        "label": "Shamsher Singh v. State of Punjab (1974) — AoB Rules Principle",
+        "text": "Affirmed that allocation of executive business under Art. 77(3) / Art. 166(3) vests operational authority in assigned Ministers and Departments—staff agencies like PMO act as aides to the PM within ToB Rules."
+      },
+      {
+        "label": "PM CARES Fund Litigation (CPIL v. UoI, 2020, SC)",
+        "text": "Distinguished statutory/public-budget funds from public charitable trusts administered ex-officio by PM/Ministers, clarifying PMO staff-office support does not automatically convert a trust into a statutory authority."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "AoB Rules Department Status Trap",
+        "text": "PMO is extra-constitutional and non-statutory, YET it enjoys formal status as a 'Department' of the Government of India under the Allocation of Business Rules, 1961 (not merely an informal office)."
+      },
+      {
+        "label": "O/o PSA Placement Trap (Cabinet Secretariat vs DST)",
+        "text": "Since August 2018, the Office of the PSA sits under the CABINET SECRETARIAT—NOT under the Ministry of Science & Technology (DST) and NOT as a wing inside PMO."
+      },
+      {
+        "label": "PM-STIAC vs ANRF Governance Split",
+        "text": "PM-STIAC (2018, executive) is chaired by the PSA; under the statutory ANRF Act, 2023, the PRIME MINISTER is ex-officio President of the Governing Board, S&T and Education Ministers are Vice-Presidents, and the PSA is Member-Secretary of the Board & Chairperson of the Executive Council."
+      },
+      {
+        "label": "PMO vs Cabinet Secretariat Trap",
+        "text": "Cabinet Secretariat serves the entire Cabinet/CoM and administers AoB/ToB Rules; PMO serves the Prime Minister individually."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "PMO (Staff Agency to PM)", "O/o PSA (Apex S&T Advisory)"],
+      "rows": [
+        ["Origin & Nodal Anchor", "1947 (PMS) -> 1977 (PMO); Department directly under PM (AoB Rules 1961).", "Nov 1999 Executive Resolution; placed under Cabinet Secretariat in Aug 2018."],
+        ["Administrative Head", "Principal Secretary to the Prime Minister.", "Principal Scientific Adviser to the Government of India."],
+        ["Core Platforms & Bodies", "PRAGATI, PM's direct portfolios (DoPT/DAE/DoS), policy monitoring.", "PM-STIAC (21 members), ETG (2020), I-STEM, Manthan, ANRF Executive Council (Act 25 of 2023)."]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Chief Minister's Office (CMO) in States mirrors PMO; several States operate State S&T Councils / State Science Advisers.",
+    "upsc_categories": ["Polity", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "AoB Rules 1961 (Art. 77(3)); ANRF Act, 2023 (Act 25 of 2023); PM-STIAC Missions; ETG; I-STEM; Manthan; PM/CoM & CabSec (#3); ANRF (#115)."
+  }
+}

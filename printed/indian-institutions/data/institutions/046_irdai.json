@@ -1,0 +1,103 @@
+{
+  "id": "irdai",
+  "order": 46,
+  "part": 3,
+  "name": "Insurance Regulatory and Development Authority of India",
+  "acronym": "IRDAI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Insurance Regulatory and Development Authority Act, 1999 (Act 41 of 1999, assented 29 Dec 1999; Authority incorporated April 2000; renamed IRDAI in 2014). Regulates insurance business under the Insurance Act, 1938.",
+    "key_amendments": "Insurance Laws (Amendment) Act, 2015 (raised FDI 26%→49%, routed IRDAI appeals to SAT under Sec. 110 Insurance Act); Insurance (Amendment) Act, 2021 (FDI 49%→74%); Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 (Act 40 of 2025; assented 20 Dec 2025, w.e.f. 5 Feb 2026, except Sec. 25 kept in abeyance) — raised FDI to 100% (automatic route; requiring at least one of Chairperson, MD, or CEO to be a resident Indian citizen), unified IRDA Act Sec. 5(1) age cap for BOTH Chair & Whole-Time Members at 65 yrs (raising WTMs from 62→65), added 'information technology' to Sec. 4 qualifications, cut foreign reinsurer NOF ₹5,000 cr→₹1,000 cr, raised share-transfer approval threshold 1%→5%, established Policyholders' Education & Protection Fund, and enabled Govt-notified specialized/composite insurance classes.",
+    "nodal_ministry": "Ministry of Finance (Department of Financial Services — DFS)",
+    "established_year": "1999 (Incorporated 2000)",
+    "headquarters": "Hyderabad, Telangana (shifted from New Delhi in 2001)",
+    "essential_summary": "India's statutory insurance regulator protecting policyholder interests and regulating life, general, and health insurers, reinsurers, and insurance intermediaries."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (Sec. 4(a)).",
+    "members": "10-member Authority (Sec. 4): 1 Chairperson + not more than 5 Whole-Time Members (Sec. 4(b)) + not more than 4 Part-Time Members (Sec. 4(c)), all appointed by the Central Government.",
+    "eligibility_rules": "Persons of ability, integrity and standing with knowledge or experience in life insurance, general insurance, actuarial science, finance, economics, law, accountancy, administration, information technology (added by Act 40 of 2025), or any other discipline useful to the Authority; among whole-time members, at least 1 each must have knowledge/experience in life insurance, general insurance, and actuarial science (Sec. 4 proviso).",
+    "internal_wings": "Insurance Advisory Committee (Sec. 25, up to 25 members); Life Insurance Council & General Insurance Council (Sec. 64C, Insurance Act 1938); Bima Bharosa grievance portal & Council for Insurance Ombudsmen."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (ACC), on recommendation of FSRASC",
+    "selection_committee": "Financial Sector Regulatory Appointment Search Committee (FSRASC) headed by the Cabinet Secretary (includes DFS Secretary & domain experts) → ACC approval.",
+    "selection_short": "FSRASC (Cab. Sec.) → Central Govt (ACC)",
+    "tenure": "Chairperson & Whole-Time Members: 5 years (Sec. 5(1), as substituted by Act 40 of 2025); Part-Time Members: term not exceeding 5 years (Sec. 5(2)).",
+    "age_limit": "65 years for BOTH Chairperson and Whole-Time Members (unified by Sabka Bima Sabki Raksha Act, 2025 [Act 40 of 2025], which raised Whole-Time Members' ceiling from 62 yrs to 65 yrs).",
+    "reappointment_and_post_retirement": "Chairperson and Whole-Time Members ARE eligible for reappointment within the 65-year age cap (Sec. 5(1)). Post-retirement (Sec. 8): Chairperson & WTMs are barred for 2 years from ceasing to hold office from accepting ANY employment under Central/State Govt OR any appointment in any company in the insurance sector, except with previous approval of Central Government.",
+    "reappointment_short": "Eligible (up to 65); 2-yr bar on Govt/insurance-sector jobs (Sec. 8)",
+    "resignation_to": "Central Government (written notice of not less than 3 months under Sec. 5(3))",
+    "removal_procedure": "Under Sec. 6, Central Govt may remove Chairperson or any member if they: (a) are, or at any time have been, adjudged insolvent; (b) become physically or mentally incapable; (c) are convicted of an offence involving moral turpitude; (d) acquire prejudicial financial/other interest; or (e) abuse their position detrimental to public interest (reasonable opportunity of being heard mandatory for (d) & (e)). Sec. 18 empowers Govt policy directions; Sec. 19 allows supersession up to 6 months.",
+    "removal_short": "Central Govt on Sec. 6 enumerated grounds (hearing for conflict/abuse)",
+    "funding_and_salary": "IRDAI Fund (Sec. 16: Central Govt grants, fees, charges, and sums received). Salaries and allowances of Chairperson and WTMs cannot be varied to their disadvantage after appointment (Sec. 7(2))."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Registration & Supervision of Insurers (Sec. 14)",
+        "text": "Grants, renews, modifies, suspends, or cancels registration of life, general, health insurers, reinsurers, and insurance intermediaries; enforces solvency margins, rural/social sector obligations, and 100% FDI governance norms (Act 40 of 2025)."
+      },
+      {
+        "label": "Policyholder Protection & Education",
+        "text": "Safeguards policyholder interests regarding nomination, assignment, insurable interest, claim settlement, and surrender value; administers the Policyholders' Education and Protection Fund (established under Act 40 of 2025) and Insurance Ombudsman framework."
+      },
+      {
+        "label": "Market Development & Reinsurance Reform",
+        "text": "Regulates investment of insurer funds, promotes reinsurance capacity (₹1,000 cr foreign reinsurer branch NOF under Act 40 of 2025), and facilitates Bima Sugam / 'Insurance for All by 2047' initiatives."
+      }
+    ],
+    "power_nature": "Statutory Regulatory, Licensing & Quasi-Judicial Authority (binding regulations, monetary penalties, Administrator appointment under Sec. 52A Insurance Act, and business/portfolio transfer directions).",
+    "special_powers": "Can appoint an Administrator over a mismanaged insurer and direct transfer of policy portfolios to another insurer to protect policyholders (Secs. 52A–52H, Insurance Act 1938); inspection, audit, and enforcement powers.",
+    "jurisdiction_limits_and_exclusions": "Does NOT regulate: Pension funds/NPS/UPS/APY (PFRDA); Mutual Funds & Securities markets (SEBI); Insurance/reinsurance units inside GIFT City IFSC (transferred to IFSCA under Sec. 13 IFSCA Act 2019); Bank deposit insurance (DICGC under RBI).",
+    "reporting_chain": "Submits Annual Report to Central Government (laid before both Houses of Parliament under Sec. 20(2)–(3)); accounts audited by CAG (Sec. 17).",
+    "appellate_pathway": "Aggrieved by IRDAI order under Insurance Act Sec. 110 (inserted 2015) → Securities Appellate Tribunal (SAT) within 45 days (SAT governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC: 5-yr term, 70/67 age caps) → Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "Malhotra Committee (Committee on Reforms in Insurance Sector, chaired by former RBI Governor R.N. Malhotra, 1993–1994) recommended opening insurance to private participation and establishing an independent statutory regulator.",
+    "landmark_cases": [
+      {
+        "label": "Sahara India Life Insurance Co. Ltd. v. IRDAI (SAT 2018 / SC & SAT 2023)",
+        "text": "SC vacated SAT's interim stay on IRDAI's June 2023 order transferring ~2 lakh Sahara Life policies to SBI Life, underscoring that policyholder protection overrides promoter disputes when insurers face governance stress."
+      },
+      {
+        "label": "Insurance Act Sec. 110 / SAT Appellate Jurisprudence",
+        "text": "Confirmed SAT's role as specialized statutory appellate forum scrutinizing IRDAI licensing, penalty, and portfolio-transfer orders for proportionality and natural justice."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Hyderabad Headquarters Trap",
+        "text": "Unlike RBI and SEBI (Mumbai) or PFRDA/IBBI/NFRA (Delhi/NCR), IRDAI is headquartered in **Hyderabad** (shifted from New Delhi in 2001)."
+      },
+      {
+        "label": "2025 Amendment Age Parity & 100% FDI Trap",
+        "text": "Previously IRDAI Whole-Time Members were capped at 62 yrs; **Sabka Bima Sabki Raksha Act, 2025 (Act 40 of 2025, w.e.f. 5 Feb 2026)** raised WTMs to **65 yrs** (matching Chair) and raised insurance FDI from 74% to **100%**."
+      },
+      {
+        "label": "SAT Appellate Body Trap",
+        "text": "Appeals against IRDAI orders go to the **Securities Appellate Tribunal (SAT)** under Sec. 110 Insurance Act, 1938—there is NO separate Insurance Appellate Tribunal."
+      },
+      {
+        "label": "Statutory 2-Year Cooling-Off Trap",
+        "text": "Sec. 8 bars IRDAI Chair & WTMs for **2 years** from accepting BOTH Central/State Govt jobs AND private insurance-sector jobs without Central Govt approval."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "IRDAI", "PFRDA", "SEBI"],
+      "rows": [
+        ["Enabling Act & HQ", "IRDA Act, 1999 (HQ: Hyderabad; DFS)", "PFRDA Act, 2013 (HQ: New Delhi; DFS)", "SEBI Act, 1992 (HQ: Mumbai; DEA)"],
+        ["Board Size", "10 members (1 Chair + ≤5 WTM + ≤4 PTM)", "7 members (1 Chair + 3 WTM + 3 PTM)", "9 members (1 Chair + 2 Fin/MCA + 1 RBI + 5 CG)"],
+        ["Age Cap (Chair / WTM)", "65 yrs / 65 yrs (unified by Act 40 of 2025)", "65 yrs / 62 yrs (WTMs still capped at 62)", "65 yrs / 65 yrs (SEBI Rules 1992)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Insurance is Union List Entry 47); IRDAI operates Regional Offices and coordinates with State-level Insurance Ombudsmen.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "IRDA Act 1999; Insurance Act 1938; Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act 2025 (Act 40 of 2025); Tribunals Reforms Act 2026; PFRDA (#47); IFSCA (#48); FSDC (#50); SAT (#122)."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "ncb",
+  "order": 110,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6a",
+  "verified_by": "verifier-6a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985 (Act No. 61 of 1985, Sec. 4(3)); Notification S.O. 96(E) dated 17 March 1986; PITNDPS Act, 1988; NDPS (Amendment) Act, 2014 & NDPS (Amendment) Act, 2021 (Act No. 48 of 2021, retrospective w.e.f. 1 May 2014 correcting Sec. 27A cross-reference to Sec. 2(viiib)).",
+      "sources": [
+        "https://narcoticsindia.nic.in/",
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified S.O. 96(E) date (17 Mar 1986), Sec. 4(3) NDPS statutory basis, and Act 48 of 2021 Sec. 27A rectification."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Home Affairs (MHA — transferred from Dept of Revenue, Ministry of Finance on 18 February 2003 via GoI Allocation of Business Rules amendment); HQ New Delhi.",
+      "sources": [
+        "https://narcoticsindia.nic.in/",
+        "https://dor.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified critical split: NCB sits under MHA (since 18 Feb 2003), while NDPS policy & Central Bureau of Narcotics (CBN, HQ Gwalior) remain under Dept of Revenue, MoF."
+    },
+    "composition_and_eligibility": {
+      "citation": "Director General (IPS/IRS) + Regional DDGs, Zonal Directors, and officers deputed from IPS, IRS (Customs/Indirect Taxes), CAPFs & NCB cadre.",
+      "sources": [
+        "https://narcoticsindia.nic.in/",
+        "https://www.mha.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DG-led structure, NCORD secretariat, and MANAS (1933) portal."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government / Appointments Committee of the Cabinet (ACC); no separate statutory selection panel.",
+      "sources": [
+        "https://narcoticsindia.nic.in/",
+        "https://www.mha.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive ACC selection."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Central deputation / AIS / Central Civil Service rules (60-yr superannuation); no statutory term cap in NDPS Act.",
+      "sources": [
+        "https://narcoticsindia.nic.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified absence of fixed statutory tenure in NDPS Act."
+    },
+    "removal_and_salary": {
+      "citation": "AIS / CCS disciplinary rules; budget voted by Parliament under Ministry of Home Affairs.",
+      "sources": [
+        "https://www.mha.gov.in/",
+        "https://narcoticsindia.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MHA budget vote."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NDPS Act, 1985 Secs. 4, 27A, 36 (Special Courts), 41–43, 53, 67, Chapter VA; PITNDPS Act, 1988; 4-tier NCORD (est. Nov 2016, 4-tier 29 July 2019) & MANAS (1933); CBN licit opium boundary; Tribunals Reforms Act, 2026 (Act 17 of 2026) for Appellate Tribunal (SAFEMA/NDPS).",
+      "sources": [
+        "https://narcoticsindia.nic.in/",
+        "https://ncbmanas.gov.in/",
+        "https://cbn.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified exclusion of licit opium cultivation & precursor licensing (vested in CBN/DoR), Special NDPS Court / SAFEMA appellate tracks, exact 29 July 2019 4-tier NCORD date, and added Act 17 of 2026 reference for Appellate Tribunal (SAFEMA/NDPS)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "GoM on National Security (2003 transfer to MHA); Tofan Singh v. State of Tamil Nadu (SC, 2020) holding Sec. 53 NDPS officers are 'police officers' and Sec. 67 confessions are inadmissible.",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/",
+        "https://narcoticsindia.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Tofan Singh (2020) holding on Sec. 67 confessional statements."
+    }
+  },
+  "unresolved_flags": []
+}

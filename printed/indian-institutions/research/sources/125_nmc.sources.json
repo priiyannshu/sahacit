@@ -1,0 +1,87 @@
+{
+  "id": "nmc",
+  "order": 125,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7a",
+  "verified_by": "verifier-7a",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "National Medical Commission Act, 2019 (Act No. 30 of 2019, assented 8 Aug 2019, w.e.f. 25 Sept 2020, repealing IMC Act 1956); GMER/PGMER 2023; WFME 10-yr recognition (Sept 2023); NExT deferral beyond 2025–2026; Faculty Qualifications / MSR Senior Resident age limits (45 yrs broad specialties / 50 yrs non-clinical).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.nmc.org.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Act 30 of 2019 commencement, NExT deferral, and 45/50 Senior Resident age limits on nmc.org.in."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Health and Family Welfare — MoHFW); HQ Dwarka, New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.nmc.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoHFW nodal ministry and Dwarka, New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "NMC Act, 2019, Sec. 4(1)–(4) (33 members: 1 Chair + 10 ex-officio + 22 part-time [3 experts + 10 State/UT MAC + 9 SMC MAC]), Sec. 11 (Medical Advisory Council), Secs. 16–17 (4 Autonomous Boards: UGMEB, PGMEB, MARB, EMRB; 5 members each).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.nmc.org.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact 1+10+22 = 33 Commission composition and 4 Autonomous Boards (5 members each)."
+    },
+    "selection_and_appointment": {
+      "citation": "NMC Act, 2019, Sec. 5(1) (7-member Search Committee chaired by Cabinet Secretary + 3 medical/health experts + 1 NMC part-time member + 1 management/law/economics/S&T expert + MoHFW Secretary Convenor) & Sec. 18.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.nmc.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 5 Search Committee composition."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NMC Act, 2019, Sec. 6(1) (4-yr max term; 70-yr upper age ceiling; NO extension/reappointment), Sec. 4(4) (2-yr rotational State/SMC terms), Sec. 6(7) (2-yr private medical institution cooling-off bar), Sec. 19.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.nmc.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 4-yr / 70-yr cap, zero-reappointment rule, and 2-yr private-institution cooling-off bar."
+    },
+    "removal_and_salary": {
+      "citation": "NMC Act, 2019, Sec. 6(2)–(4) (3-month resignation notice), Sec. 7(1)–(2) (6 removal grounds; hearing for conflict/abuse), Secs. 41 & 43 (NMC Fund & CAG audit), Sec. 45 (Central Govt policy directions).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.nmc.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 7(1)(a)–(f) removal grounds and CAG audit."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NMC Act, 2019, Sec. 10 (50% private seat fee guidelines), Secs. 14–15 (NEET & NExT), Sec. 28(5)–(6) (MARB -> NMC 15d -> Central Govt 30d), Sec. 30(3)–(4) (SMC -> EMRB -> NMC 60d), Secs. 22/24/25, Sec. 32 (Community Health Providers); NCISM/NCH Acts 2020 (Ayush excluded).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.nmc.org.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected appellate_pathway conflation: distinguished Sec. 28(5)–(6) college-permission appeals (MARB -> NMC 15d -> Central Govt 30d) from Sec. 30(3)–(4) medical-ethics appeals (SMC -> EMRB -> NMC 60d, not Central Govt u/s 30(4))."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Parliamentary Standing Committee on Health 92nd Report (2016); Arvind Panagariya Committee (2016); Modern Dental College v. State of MP (2016); CMC Vellore Assoc. v. UoI (2020).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 2016 committee genesis and NEET constitutional jurisprudence."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,85 @@
+{
+  "id": "cacp",
+  "order": 62,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4c",
+  "verified_by": "verifier-4c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "GoI Resolution No. 6-2/65-C(E) dated 8 January 1965 (Agricultural Prices Commission); renamed CACP via Resolution No. 14028/1/85-Econ. Admn. dated 18 March 1985; Sugarcane (Control) Order, 1966 under Essential Commodities Act, 1955 (2009 FRP amendment); Union Budget 2018–19 1.5x A2+FL policy.",
+      "sources": [
+        "https://cacp.dacnet.nic.in/",
+        "https://da.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected APC founding date from '1 January 1965' to exact '8 January 1965' (Resolution No. 6-2/65-C(E)) and added exact CACP renaming date '18 March 1985' (Resolution No. 14028/1/85-Econ. Admn.). Confirmed attached-office status under DA&FW and statutory FRP under Sugarcane (Control) Order 1966."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department of Agriculture & Farmers Welfare (Ministry of Agriculture and Farmers Welfare); Krishi Bhawan, New Delhi.",
+      "sources": [
+        "https://cacp.dacnet.nic.in/",
+        "https://da.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed attached office status under DA&FW in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "CACP composition: 1 Chairman + 1 Member Secretary + 1 Official Member + 2 Non-Official Members (farmer community representatives); Member Secretary recruitment guidelines (Level 14, IES/ISS or Ph.D. Agri Economics/Statistics, max age 56).",
+      "sources": [
+        "https://cacp.dacnet.nic.in/",
+        "https://da.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed exact 5-position Commission composition (1+1+1+2)."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government (Department of Agriculture & Farmers Welfare / ACC approval for Chairman and senior deputation posts).",
+      "sources": [
+        "https://da.gov.in/",
+        "https://cacp.dacnet.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No separate statutory selection panel; executive appointment by Central Govt."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "GoI Resolutions No. 6-2/65-C(E) (8 Jan 1965) & No. 14028/1/85-Econ. Admn. (18 Mar 1985) — silent on fixed statutory tenure/age limits; individual ACC/Ministry appointment orders govern (Non-Official Members typically 3 yrs; Member Secretary deputation up to 5 yrs, max age 56).",
+      "sources": [
+        "https://da.gov.in/",
+        "https://cacp.dacnet.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Resolved flag by verifying against DA&FW/CACP records that the 1965 and 1985 founding Resolutions establish composition and Terms of Reference without codifying fixed statutory tenure or upper age caps for Chairman, Official Member, or Non-Official Members; individual executive appointment orders govern (Non-Official Members typically serve 3 years; Member Secretary deputation capped at 56 years / up to 5 years)."
+    },
+    "removal_and_salary": {
+      "citation": "Central Government executive service/deputation rules; MoA&FW budgetary grant voted by Parliament.",
+      "sources": [
+        "https://da.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive attached office governed by Central Govt terms."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "CACP 5 Price Policy Reports; 22 mandated MSP crops (14 Kharif + 6 Rabi + 2 commercial: copra & raw jute) + Sugarcane FRP; A2, A2+FL, C2 cost concepts; Cabinet Committee on Economic Affairs (CCEA) approval.",
+      "sources": [
+        "https://cacp.dacnet.nic.in/",
+        "https://www.pib.gov.in/",
+        "https://da.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact 14+6+2=22 MSP crop split + sugarcane FRP, CCEA final decision authority, A2/A2+FL/C2 concepts, and non-procurement boundary (FCI/NAFED/CCI/JCI procure)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Foodgrain Prices Committee (L.K. Jha Committee, 1964) leading to APC via Resolution No. 6-2/65-C(E) (8 Jan 1965).",
+      "sources": [
+        "https://cacp.dacnet.nic.in/",
+        "https://da.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated APC date to 8 Jan 1965 and CACP renaming date to 18 Mar 1985; confirmed L.K. Jha Committee 1964 origin."
+    }
+  },
+  "unresolved_flags": []
+}

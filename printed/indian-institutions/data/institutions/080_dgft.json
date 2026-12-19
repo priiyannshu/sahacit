@@ -1,0 +1,76 @@
+{
+  "id": "dgft",
+  "order": 80,
+  "part": 4,
+  "name": "Directorate General of Foreign Trade",
+  "acronym": "DGFT",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory / Executive",
+    "basis": "Attached office of Department of Commerce (MoCI); Director General of Foreign Trade is a statutory office appointed by the Central Government under Section 6 of the Foreign Trade (Development and Regulation) Act, 1992 (Act No. 22 of 1992), administering Foreign Trade Policy (FTP) notified under Section 5.",
+    "key_amendments": "FTDR (Amendment) Act, 2010 (Act 25 of 2010: extended Act to services & technology, inserted Section 9A for safeguard Quantitative Restrictions, and strengthened SCOMET/WMD dual-use export controls); Foreign Trade Policy 2023 (w.e.f. 1 April 2023: open-ended/dynamic policy with no fixed 5-year sunset date, Districts as Export Hubs, digitalized IEC/authorisations & Amnesty Scheme).",
+    "nodal_ministry": "Ministry of Commerce and Industry (Department of Commerce)",
+    "established_year": "1991–1992 (rechristened from Office of Chief Controller of Imports & Exports; statutory anchor under FTDR Act, 1992)",
+    "headquarters": "New Delhi (Vanijya Bhawan; 24 Regional Authorities across India)",
+    "essential_summary": "India's trade facilitation and export-import licensing arm under the Department of Commerce, formulating and administering the Foreign Trade Policy, issuing Importer-Exporter Codes (IEC), and regulating SCOMET dual-use exports."
+  },
+  "composition": {
+    "chairperson": "Director General of Foreign Trade (DGFT), a senior Central Civil Service / IAS officer (Additional Secretary / Special Secretary rank) appointed by the Central Government under Section 6(1), FTDR Act, 1992.",
+    "members": "Single-head attached directorate supported by Additional DGFTs, Joint DGFTs, Deputy DGFTs, and Assistant DGFTs heading Zonal and Regional Authorities (RAs), designated as Adjudicating Authorities under Section 13.",
+    "eligibility_rules": "Senior civil servants drawn from Central Staffing Scheme / Indian Trade Service (ITS) and IAS cadres; no statutory fixed external qualification or non-official board membership.",
+    "internal_wings": "Policy & Tariff Divisions, SCOMET / Export Control Cell, RoDTEP & Export Promotion Wings, Adjudication & Appellate Divisions, Trade Connect ePlatform / IT Cell, and Zonal/Regional Licensing Authorities."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet / Department of Commerce under Sec. 6, FTDR Act, 1992)",
+    "selection_committee": "Central Staffing Scheme / Civil Services Board executive empanelment (no independent statutory selection panel)",
+    "selection_short": "Central Govt / ACC civil service posting (Sec. 6)",
+    "tenure": "Central civil service deputation / cadre posting tenure (no fixed statutory tenure under Sec. 6)",
+    "age_limit": "Standard Central Govt retirement age (60 yrs)",
+    "reappointment_and_post_retirement": "Governed by Central Civil Services / AIS rules; no special statutory post-retirement bar.",
+    "reappointment_short": "Standard civil service / CCS rules",
+    "resignation_to": "Central Government (Department of Commerce / DoPT)",
+    "removal_procedure": "Transfer, repatriation, or disciplinary action by Central Government under Central Civil Services / AIS rules.",
+    "removal_short": "Central Govt executive transfer / service rules",
+    "funding_and_salary": "Charged/voted budgetary grant under Department of Commerce (Ministry of Commerce and Industry)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Foreign Trade Policy (FTP 2023)", "text": "Formulates, notifies & administers the Foreign Trade Policy (Sec. 5) and Handbook of Procedures; FTP 2023 shifted from 5-year cycles to a continuously updated framework."},
+      {"label": "IEC & Export-Import Licensing", "text": "Issues mandatory Importer-Exporter Code (IEC, Sec. 7), Advance Authorisations, DFIA, EPCG authorisations, and Restricted item import/export licences."},
+      {"label": "SCOMET Dual-Use Export Controls", "text": "Regulates export, transit & brokering of Special Chemicals, Organisms, Materials, Equipment and Technologies (SCOMET) aligned with WMD Act 2005 and multilateral export regimes."},
+      {"label": "Export Promotion & Adjudication", "text": "Operates RoDTEP policy framework, Status Holder recognition, Districts as Export Hubs, and adjudicates FTP violations/penalties (Sec. 11 & Sec. 13)."}
+    ],
+    "power_nature": "Statutory Regulatory, Licensing & Quasi-Judicial Adjudicatory Authority (within delegated FTDR Act powers).",
+    "special_powers": "Under Sec. 6(2)–(3), Central Govt can delegate FTDR powers to DGFT EXCEPT powers under Sec. 3 (import/export regulation orders), Sec. 5 (FTP notification), Sec. 15 (appeals against DGFT's own orders), Sec. 16 (revision), and Sec. 19 (rule-making). Adjudicating Authorities may impose fiscal penalties up to 5x value of goods (Sec. 11) and suspend/cancel IEC (Sec. 8).",
+    "jurisdiction_limits_and_exclusions": "Does NOT levy or collect Customs duties (CBIC, MoF), does NOT conduct Anti-Dumping or Countervailing Duty investigations (DGTR #85), and does NOT regulate FEMA foreign exchange inflows (RBI/ED).",
+    "reporting_chain": "Reports to Department of Commerce, Ministry of Commerce and Industry.",
+    "appellate_pathway": "Sec. 15, FTDR Act 1992 (45 days + 30 days condonation; pre-deposit mandatory unless waived for undue hardship): order by subordinate Adjudicating Authority → appeal to DGFT (or designated superior officer); order passed by DGFT → appeal to Central Government (Revision under Sec. 16); writ jurisdiction before High Court."
+  },
+  "genesis": {
+    "founding_committee": "Evolved from the colonial-era Chief Controller of Imports and Exports (CCI&E); restructured in 1991–1992 alongside post-1991 trade liberalization and enacted via the FTDR Act, 1992 (replacing the Imports and Exports [Control] Act, 1947).",
+    "landmark_cases": [
+      {"label": "Union of India v. Agricas LLP (2020)", "text": "Supreme Court upheld Central Government notifications under Sec. 3 of FTDR Act imposing import restrictions on pulses/peas, affirming wide executive discretion in regulating foreign trade."},
+      {"label": "DGFT v. Kanak Exports (2015)", "text": "Supreme Court clarified that export incentives under Foreign Trade Policy are policy concessions subject to statutory withdrawal or modification unless accrued vested rights are established."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Non-Delegable FTDR Powers Trap", "text": "Under Sec. 6(3) FTDR Act 1992, the Central Government CANNOT delegate powers under Secs. 3, 5, 15, 16, and 19 to DGFT—Central Govt itself notifies the FTP (Sec. 5) and hears appeals against DGFT's own orders (Sec. 15)!"},
+      {"label": "DGFT vs CBIC vs DGTR Trap", "text": "DGFT administers licensing/IEC/SCOMET/FTP under Dept of Commerce; CBIC (MoF) collects customs duties at ports; DGTR (#85) conducts anti-dumping/CVD/safeguard investigations (and MoF imposes duties)."},
+      {"label": "FTP 2023 Sunset Date Trap", "text": "Unlike earlier 5-year policies (2015–2020), Foreign Trade Policy 2023 has NO fixed end date—it is open-ended and dynamically updated."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "DGFT (#80)", "DGTR (#85)"],
+      "rows": [
+        ["Ministry & Status", "Dept of Commerce (MoCI) — Attached Office (Sec. 6 FTDR Act)", "Dept of Commerce (MoCI) — Executive / Designated Authority"],
+        ["Core Mandate", "FTP, IEC, SCOMET dual-use controls, Advance Auth / EPCG", "Anti-dumping, Countervailing & Safeguard duty investigations"],
+        ["Appellate Pathway", "Sec. 15 FTDR Act → DGFT / Central Govt (45 days)", "Sec. 9C Customs Tariff Act → CESTAT → SC (Sec. 130E Customs Act)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No State DGFTs (foreign trade is Union List Entry 41); States coordinate via State Export Promotion Committees under Districts as Export Hubs.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "FTDR Act 1992 (2010 Amend.); Customs Act 1962; WMD Act 2005; FTP 2023; RoDTEP; SCOMET; DGTR (#85); CBIC (#60)."
+  }
+}

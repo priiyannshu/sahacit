@@ -1,0 +1,98 @@
+{
+  "id": "national-akademis-and-ignca",
+  "order": 133,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7b",
+  "verified_by": "verifier-7b",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Societies Registration Act, 1860 (SNA est. 1952 / inaugurated 28 Jan 1953; Sahitya Akademi 12 Mar 1954; Lalit Kala Akademi 5 Aug 1954, reg. 1957); IGNCA Deed of Declaration (registered Autonomous Trust, 24 March 1987); reviewed by Haksar Committee (1988–90).",
+      "sources": [
+        "https://www.culture.gov.in/",
+        "https://sahitya-akademi.gov.in/",
+        "https://sangeetnatak.gov.in/",
+        "https://lalitkala.gov.in/",
+        "https://ignca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified non-statutory autonomous society (3 Akademis) vs autonomous Trust (IGNCA) legal forms."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Culture (NOT Ministry of Education); All 3 Akademis at Rabindra Bhavan, Ferozeshah Road, New Delhi; IGNCA at Janpath Building, Janpath, New Delhi.",
+      "sources": [
+        "https://www.culture.gov.in/",
+        "https://sahitya-akademi.gov.in/",
+        "https://ignca.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Culture oversight and Rabindra Bhavan vs Janpath HQ distinction."
+    },
+    "composition_and_eligibility": {
+      "citation": "Three Akademis: General Councils + Executive Boards + Finance Committees per respective MoAs/Constitutions; IGNCA: Board of Trustees (incl. Secretary & FA Culture) + Executive Committee + Member Secretary (Deed of Declaration 1987).",
+      "sources": [
+        "https://sahitya-akademi.gov.in/",
+        "https://sangeetnatak.gov.in/",
+        "https://lalitkala.gov.in/",
+        "https://ignca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed governance organs across all four institutions."
+    },
+    "selection_and_appointment": {
+      "citation": "Sahitya Akademi President ELECTED by General Council (from max 3-name Executive Board panel); SNA & LKA Chairmen APPOINTED by President of India; IGNCA Trustees/President governed by Trust Deed.",
+      "sources": [
+        "https://sahitya-akademi.gov.in/",
+        "https://sangeetnatak.gov.in/",
+        "https://lalitkala.gov.in/",
+        "https://ignca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed critical selection asymmetry: Sahitya Akademi elected President vs SNA/LKA Presidential appointments."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "SNA Chairman & General Council: 5 yrs; Sahitya Akademi General Council/President: 5 yrs; LKA Chairman: 3 yrs (ordinarily 1 term; 2nd non-consecutive term of exceptional merit, max 6 yrs total; 'not exceeding 3 yrs' applies to Govt management takeover); IGNCA Trust Deed terms; no Parliamentary statutory age cap.",
+      "sources": [
+        "https://sahitya-akademi.gov.in/",
+        "https://sangeetnatak.gov.in/",
+        "https://lalitkala.gov.in/",
+        "https://ignca.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verifier-7B corrected LKA Chairman term from 'not exceeding 3 yrs' (which belongs to the Govt takeover/supersession clause) to '3 yrs (ordinarily 1 term; 2nd non-consecutive term max 6 yrs total)' per LKA Constitution."
+    },
+    "removal_and_salary": {
+      "citation": "Governed by respective Society MoAs / IGNCA Trust Deed & Central Govt grant-in-aid rules; fully funded via Ministry of Culture grants (GoI Financial Advisers).",
+      "sources": [
+        "https://www.culture.gov.in/",
+        "https://sahitya-akademi.gov.in/",
+        "https://ignca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Culture funding and Society/Trust governance rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Sahitya Akademi (24 languages: 22 Eighth Schedule + English + Rajasthani); SNA (music, dance, drama, UNESCO ICH); LKA (visual arts, Triennale); IGNCA (7 divisions + National Mission for Manuscripts); zero statutory regulatory power.",
+      "sources": [
+        "https://sahitya-akademi.gov.in/",
+        "https://sangeetnatak.gov.in/",
+        "https://lalitkala.gov.in/",
+        "https://ignca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 24-language Sahitya scope, 7 IGNCA divisions + NMM, and absence of regulatory powers."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1952–54 Ministry of Education cultural resolutions (later Ministry of Culture); Bhabha (1964), Khosla (1972), and P.N. Haksar (1988–90) Committees; Art. 12 State-instrumentality jurisprudence.",
+      "sources": [
+        "https://www.culture.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Haksar Committee review and post-independence cultural institutional origins."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ncdc-and-cooperation",
+  "order": 63,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4c",
+  "verified_by": "verifier-4c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "National Cooperative Development Corporation Act, 1962 (Act 26 of 1962, came into force 14 March 1963); NCDC (Amendment) Act, 2002; GoI Allocation of Business Rules Amendment (July 2021); Multi-State Cooperative Societies (Amendment) Act, 2023; Central Sector Scheme 'Grant-in-aid to NCDC' (₹2,000 cr outlay FY 2025–26 to FY 2028–29 enabling ₹20,000 cr lending).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ncdc.in/",
+        "https://cooperation.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified NCDC Act 1962, 2002 direct-lending/scope expansion amendment, July 2021 shift to Ministry of Cooperation, MSCS Amendment Act 2023 linkage, and ₹2,000 cr (₹500 cr/yr) 2025–29 grant-in-aid scheme."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Cooperation (formed July 2021); NCDC Act, 1962 Sec. 3(2); Siri Institutional Area, Hauz Khas, New Delhi (+ 18 Regional Offices).",
+      "sources": [
+        "https://cooperation.gov.in/",
+        "https://www.ncdc.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed transfer from Agriculture to Ministry of Cooperation in July 2021 and New Delhi headquarters."
+    },
+    "composition_and_eligibility": {
+      "citation": "NCDC Act, 1962 Sec. 3(4) (General Council — 51 members; President & Vice-President nominated by Central Govt), Sec. 8 (Managing Director), Sec. 10(1) (Board of Management — 12 members, chaired ex-officio by Vice-President of General Council).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ncdc.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 51-member General Council (Union Cooperation Minister as President; Secretary Cooperation as Vice-President) and 12-member Board of Management chaired ex-officio by Vice-President (Secretary Cooperation)."
+    },
+    "selection_and_appointment": {
+      "citation": "NCDC Act, 1962 Secs. 3(4), 8 & 10(1) (Central Government nominations & appointment of Managing Director in consultation with Corporation / ACC).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ncdc.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed statutory stakeholder nominations and MD appointment under Sec. 8."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NCDC Act, 1962 & NCDC Rules (3-year term for nominated non-official members, coterminous for ex-officio members; Central Civil Services 60-year superannuation for MD).",
+      "sources": [
+        "https://www.ncdc.in/",
+        "https://cooperation.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Standard statutory/rule terms verified."
+    },
+    "removal_and_salary": {
+      "citation": "NCDC Act, 1962 Secs. 12, 12A, 13–17 (Central Govt grants under Sec. 12, borrowing/bonds under Sec. 12A, National Cooperative Development Fund under Sec. 13, returns/reports under Sec. 14, CAG audit under Sec. 17).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.ncdc.in/",
+        "https://cooperation.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified statutory fund, Central Govt grants, bond-issuance power, and CAG audit/parliamentary reporting."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NCDC Act, 1962 Secs. 9, 12 & 12A; Banking Regulation (Amendment) Act, 2020 (RBI cooperative bank control); MSCS (Amendment) Act, 2023 (Cooperative Election Authority & Ombudsman).",
+      "sources": [
+        "https://www.ncdc.in/",
+        "https://cooperation.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected statutory citation in mandate.special_powers from Sec. 12 to Sec. 12A for borrowing/guaranteed bonds (clarifying that Sec. 12 governs Central Government grants-in-aid). Verified non-regulatory development-finance mandate and clear boundary vs RBI/NABARD (banking supervision), CRCS (registration), and Cooperative Election Authority."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Gorwala Committee (All India Rural Credit Survey, 1954); 1956 Act split into NCDC (1962) & CWC (1962); Union of India v. Rajendra N. Shah (2021) on Part IXB & Multi-State Cooperatives.",
+      "sources": [
+        "https://www.ncdc.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 1954–1962 lineage and Rajendra N. Shah (2021) SC ruling clarifying Union competence over Multi-State Cooperative Societies."
+    }
+  },
+  "unresolved_flags": []
+}

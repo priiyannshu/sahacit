@@ -1,0 +1,92 @@
+{
+  "id": "bsi-zsi-fsi",
+  "order": 104,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3c",
+  "verified_by": "verifier-3c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Non-statutory Subordinate Scientific Offices under MoEFCC (BSI est. 13 Feb 1890, reorg. 29 Mar 1954; ZSI est. 1 July 1916; FSI est. 1 June 1981 replacing PISFR 1965); Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, Chapter VB CITES Scientific Authorities); ISFR 2023 (18th edition, released 21 Dec 2024).",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://bsi.gov.in/",
+        "https://zsi.gov.in/",
+        "https://fsi.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Crucial trap: all three are subordinate offices under MoEFCC, NOT statutory bodies and NOT autonomous societies."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Environment, Forest and Climate Change (MoEFCC); BSI HQ Kolkata (11 Regional Centres); ZSI HQ Kolkata (16 Regional Centres); FSI HQ Dehradun (4 Zonal Offices: Shimla, Kolkata, Nagpur, Bengaluru).",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://bsi.gov.in/",
+        "https://zsi.gov.in/",
+        "https://fsi.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "HQ split verified: BSI & ZSI in Kolkata; FSI in Dehradun (distinct from Survey of India under DST)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Executive heads: Director (BSI), Director (ZSI), Director General (FSI, IFoS cadre); staffed by Central scientific cadres and IFoS officers.",
+      "sources": [
+        "https://bsi.gov.in/",
+        "https://zsi.gov.in/",
+        "https://fsi.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No multi-member statutory board."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government (MoEFCC / ACC / UPSC) scientific & All India Service (IFoS) deputation rules.",
+      "sources": [
+        "https://moef.gov.in/",
+        "https://fsi.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Standard executive/UPSC recruitment & IFoS deputation."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Central Civil Service / IFoS deputation tenure rules (typically 3–5 yrs for DG FSI deputation; 60 yrs retirement age).",
+      "sources": [
+        "https://moef.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No fixed statutory tenure or post-retirement bar."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Services (CCA) / AIS disciplinary & repatriation rules; funded by voted MoEFCC Central Sector budgetary grants.",
+      "sources": [
+        "https://moef.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "100% MoEFCC budget funded."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "BSI ('Flora of India', 'Red Data Book of Indian Plants', Central National Herbarium, CITES Scientific Authority); ZSI ('Fauna of India', 'Red Data Book on Indian Animals', National Zoological Collection, CITES Scientific Authority); FSI (biennial ISFR since 1987, ISFR 2023: 25.17% total forest & tree cover = 8,27,357 sq km, Forest Fire Alerts).",
+      "sources": [
+        "https://bsi.gov.in/",
+        "https://zsi.gov.in/",
+        "https://fsi.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Non-regulatory, non-adjudicatory scientific offices; FSI Forest Cover (>=1 ha, >=10% canopy density) includes plantations/orchards irrespective of legal forest status."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "BSI (Sir George King, 1890; 1954 reorganization); ZSI (Dr. Nelson Annandale, 1916 from Indian Museum); FSI (National Commission on Agriculture 1976 recommendation -> 1981 conversion of 1965 UNDP/FAO PISFR); ISFR 2023 release (21 Dec 2024).",
+      "sources": [
+        "https://bsi.gov.in/",
+        "https://zsi.gov.in/",
+        "https://fsi.nic.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Historical founding milestones verified."
+    }
+  },
+  "unresolved_flags": []
+}

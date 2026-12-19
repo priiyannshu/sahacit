@@ -1,0 +1,74 @@
+{
+  "id": "apeda-and-mpeda",
+  "order": 81,
+  "part": 4,
+  "name": "APEDA & MPEDA",
+  "acronym": "APEDA / MPEDA",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "APEDA: Agricultural and Processed Food Products Export Development Authority Act, 1985 (Act No. 2 of 1986, assented 8 Jan 1986). MPEDA: Marine Products Export Development Authority Act, 1972 (Act No. 13 of 1972, assented 20 Apr 1972).",
+    "key_amendments": "MPEDA Act, 1972 was amended by the Jan Vishwas (Amendment of Provisions) Act, 2023 (Act 18 of 2023, Dept of Commerce Schedule) to decriminalize minor technical/procedural defaults into civil penalties. APEDA Act, 1985 was amended under the Jan Vishwas (Amendment of Provisions) Act, 2026 (Act 8 of 2026, assented 7 Apr 2026, Sl. No. 50 of Schedule; brought into force w.e.f. 23 June 2026 via Gazette notification under Sec. 1(2)) replacing imprisonment under Sec. 19(3) with civil penalties and shifting minor return-filing lapses to a warning-and-penalty adjudication framework.",
+    "nodal_ministry": "Ministry of Commerce and Industry (Department of Commerce)",
+    "established_year": "MPEDA: 1972 | APEDA: 1986 (replaced Processed Foods Export Promotion Council)",
+    "headquarters": "APEDA: New Delhi | MPEDA: Kochi (Kerala)",
+    "essential_summary": "Twin statutory export development authorities under the Department of Commerce: APEDA (HQ New Delhi) promotes scheduled agricultural/processed foods and administers NPOP organic standards, while MPEDA (HQ Kochi) regulates and promotes marine/seafood exports."
+  },
+  "composition": {
+    "chairperson": "APEDA: Chairman appointed by Central Govt (Sec. 4(4)(a)). MPEDA: Chairman appointed by Central Govt (Sec. 4(3)(a)). Both are typically senior IAS officers on Central deputation.",
+    "members": "APEDA (Sec. 4(4), 38 total): Chairman + Agricultural Marketing Adviser (ex-officio) + 1 Planning Commission/NITI rep + 3 MPs (2 LS, 1 RS) + 8 Central Ministry reps + 5 rotating State/UT reps + 7 institutional reps (ICAR, NHB, NAFED, CFTRI, IIP, Spices EPC, Cashewnut EPC) + 12 industry/specialist reps. MPEDA (Sec. 4(3), up to 30 total): Chairman + Director (ex-officio) + 3 MPs (2 LS, 1 RS) + 5 Central Ministry reps (Agri, Finance, Foreign Trade, Industry, Shipping & Transport) + up to 20 members from coastal States/UTs, vessel/plant owners, dealers & labour.",
+    "eligibility_rules": "Multi-stakeholder statutory representation mixing MPs (2 LS + 1 RS in each), Union Ministries, State/UT nominees, research councils, and exporters/industry stakeholders.",
+    "internal_wings": "APEDA: Organic (NPOP) Division, Traceability Systems (HortiNet/MeatNet/PeanutNet), GI/Market Dev & 16+ Regional Offices. MPEDA: Quality Control Labs, NETFISH (fishermen extension), NaCSA (aquaculture societies), RGCA (Rajiv Gandhi Centre for Aquaculture) & coastal Regional Divisions."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Department of Commerce / ACC for Chairman)",
+    "selection_committee": "Central deputation / executive nomination (no independent statutory selection panel)",
+    "selection_short": "Central Govt / ACC appointment & nominations",
+    "tenure": "Non-official/nominated members: APEDA = 2 years from Gazette notification (APEDA Rules, 1986, Rule 3); MPEDA = not exceeding 3 years (MPEDA Rules, 1972, Rule 4; eligible for re-appointment). Chairmen serve standard Central deputation terms.",
+    "age_limit": "Standard Central Govt service retirement (60 yrs for civil servant Chairs); statute silent for non-official members",
+    "reappointment_and_post_retirement": "Members eligible for re-appointment under statutory Rules; no statutory post-retirement bar.",
+    "reappointment_short": "Eligible for re-appointment under Rules",
+    "resignation_to": "Central Government (Department of Commerce)",
+    "removal_procedure": "Central Government may remove members on statutory grounds under Rules (unsound mind, undischarged insolvent, moral turpitude conviction, or absence from 3 consecutive meetings without leave); Chairs subject to Central deputation repatriation.",
+    "removal_short": "Central Govt under statutory Rules / deputation",
+    "funding_and_salary": "Parliamentary grants/Central Sector allocations under Dept of Commerce plus exporter registration/service fees (earlier export cesses on agricultural/marine products were phased out)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "APEDA — Scheduled Agri & Processed Food Exports", "text": "Registers exporters (RCMC), sets quality/packaging standards, provides financial assistance, and tracks export of Scheduled Products (fruits, vegetables, meat, poultry, dairy, confectionery, cereals/basmati, floriculture, alcoholic beverages)."},
+      {"label": "APEDA — NPOP Organic & GI Promotion", "text": "Serves as Secretariat for the National Programme for Organic Production (NPOP), accrediting organic certification bodies for exports, and promotes agricultural Geographical Indication (GI) products."},
+      {"label": "MPEDA — Marine Export & Coastal Value Chain", "text": "Registers fishing vessels, processing plants, storage premises & seafood exporters; sets hygiene/HACCP/antibiotic standards; promotes sustainable aquaculture and ornamental/deep-sea fisheries."}
+    ],
+    "power_nature": "Statutory Export Promotion, Registration, Standards Certification & Trade Facilitation Authorities.",
+    "special_powers": "Power to mandate Registration-Cum-Membership Certificate (RCMC) for exporters of scheduled products/marine products, conduct inspections of processing/storage premises, and enforce export quality/organic accreditation norms.",
+    "jurisdiction_limits_and_exclusions": "APEDA covers ONLY Scheduled Products under its Act (does NOT cover marine products [MPEDA], tea/coffee/rubber/spices/tobacco [Commodity Boards #82], or domestic food safety retail licensing [FSSAI #72]). MPEDA covers marine/aquaculture exports, NOT domestic fishery administration (MoFAHD).",
+    "reporting_chain": "Both submit annual reports and audited accounts to the Central Government (Department of Commerce), laid before Parliament.",
+    "appellate_pathway": "Administrative review/appeals against registration/accreditation decisions to Central Government (Dept of Commerce) under respective Acts; High Court writ jurisdiction (Art. 226)."
+  },
+  "genesis": {
+    "founding_committee": "MPEDA replaced the Marine Products Export Promotion Council (1961) via the 1972 Act; APEDA replaced the Processed Foods Export Promotion Council (1963) via the 1985 Act to provide statutory backing and R&D/infrastructure funding.",
+    "landmark_cases": [
+      {"label": "Agricultural Export Policy (2018) & GI Push", "text": "APEDA designated as key implementing agency for Agri Export Clusters, Farmer Connect Portal, and international promotion of Indian GI food products (e.g., Basmati, Alphonso, Millets)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Ministry Trap (Commerce vs Agriculture/Fisheries)", "text": "BOTH APEDA and MPEDA sit under the Department of Commerce (Ministry of Commerce & Industry)—NOT Ministry of Agriculture or Ministry of Fisheries, Animal Husbandry & Dairying!"},
+      {"label": "HQ Swap Trap", "text": "APEDA HQ is in NEW DELHI; MPEDA HQ is in KOCHI, Kerala (do NOT swap Kochi with Mumbai/Chennai!)."},
+      {"label": "NPOP vs PGS-India Organic Trap", "text": "APEDA (MoCI) operates NPOP (third-party organic certification primarily for EXPORTS), whereas Ministry of Agriculture operates PGS-India (Participatory Guarantee System for domestic organic farmers)!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "APEDA", "MPEDA"],
+      "rows": [
+        ["Parent Act & HQ", "APEDA Act, 1985 (Act 2 of 1986) | HQ: New Delhi", "MPEDA Act, 1972 (Act 13 of 1972) | HQ: Kochi (Kerala)"],
+        ["Nodal Ministry & MPs", "Dept of Commerce (MoCI) | 3 MPs (2 LS + 1 RS)", "Dept of Commerce (MoCI) | 3 MPs (2 LS + 1 RS)"],
+        ["Unique Mandates", "Scheduled agri/processed foods + NPOP Organic + Agri GIs", "Seafood/marine exports, vessels/plants + NETFISH/NaCSA/RGCA"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Agricultural Marketing Boards / State Fisheries Departments partner on export clusters; no State APEDAs/MPEDAs.",
+    "upsc_categories": ["Economics", "Environment and Ecology", "Current Affairs"],
+    "linked_acts_and_missions": "APEDA Act 1985; MPEDA Act 1972; Jan Vishwas Acts 2023 & 2026; NPOP; GI Act 1999; FSSAI (#72); Commodity Boards (#82)."
+  }
+}

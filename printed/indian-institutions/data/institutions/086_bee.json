@@ -1,0 +1,99 @@
+{
+  "id": "bee",
+  "order": 86,
+  "part": 4,
+  "name": "Bureau of Energy Efficiency",
+  "acronym": "BEE",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Energy Conservation Act, 2001 (Act No. 52 of 2001, assented 29 Sept 2001; Bureau established 1 March 2002; Sec. 3).",
+    "key_amendments": "Energy Conservation (Amendment) Act, 2010 (fixed 5-yr / 60-yr DG tenure, introduced PAT Energy Savings Certificates, designated APTEL for appeals); Finance Act, 2017 (harmonized APTEL governance); Energy Conservation (Amendment) Act, 2022 (Act No. 19 of 2022, assented 19 Dec 2022, w.e.f. 1 Jan 2023): expanded Governing Council from 20–26 to 31–37 members (Sec. 4), empowered Central Govt to specify a Carbon Credit Trading Scheme (Sec. 14(w) & Sec. 14AA Carbon Credit Certificates, operationalized via CCTS notified 28 June 2023 [S.O. 2825(E)]), mandated minimum non-fossil energy/feedstock consumption for Designated Consumers (Sec. 14(x)), renamed ECBC as Energy Conservation and Sustainable Building Code (ECSBC, extending to large residential buildings), and brought vehicles & vessels under efficiency norms. Tribunals Reforms Act, 2026 (Act 17 of 2026, w.e.f. 25 Aug 2026) governs APTEL via NTC.",
+    "nodal_ministry": "Ministry of Power",
+    "established_year": "2002 (1 March; Act 2001)",
+    "headquarters": "New Delhi",
+    "essential_summary": "India's statutory nodal agency promoting energy efficiency and decarbonization—administering the PAT scheme, Standards & Labelling (Star Ratings), Energy Conservation and Sustainable Building Code (ECSBC), and serving as the Administrator of India's Carbon Credit Trading Scheme (CCTS)."
+  },
+  "composition": {
+    "chairperson": "Governing Council (Sec. 4): Ex-officio Chairperson is the Union Minister-in-charge of the Ministry/Department dealing with Power (Sec. 4(2)(a)). Executive head is the Director-General (DG) of BEE appointed by Central Govt (Sec. 9(1)).",
+    "members": "Governing Council (Sec. 4(1), as amended by 2022 Act): Not less than 31 and not exceeding 37 members appointed by the Central Government (expanded from 20–26 in 2022), comprising ex-officio Union Minister of Power (Chair), Minister of State for Power (Vice-Chair if any), Secretaries of Power/MNRE/MoEFCC/Housing/Transport/Industry, CEA/CERC Chairs, State representatives, and technical/consumer/industry experts.",
+    "eligibility_rules": "Director-General (Sec. 9(2)): Appointed from amongst persons having knowledge and experience in energy conservation/power/engineering/administration as prescribed by Central Govt Rules. Governing Council members represent statutory ex-officio posts and prescribed sectoral/state/expert quotas.",
+    "internal_wings": "Governing Council (apex policy superintendence, Sec. 4); Management Committee; Secretariat led by Director-General (Sec. 9); divisions for Standards & Labelling (S&L), PAT / Industrial Efficiency, Indian Carbon Market (CCTS), Building Efficiency (ECSBC), and State Designated Agencies (SDAs) coordination."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Power / ACC for Director-General under Sec. 9; Ministry of Power notifications for Governing Council under Sec. 4)",
+    "selection_committee": "Energy Conservation Act, 2001 does NOT prescribe a separate statutory Selection Committee; Director-General is appointed by Central Govt (ACC / Search-cum-Selection Rules under Sec. 56).",
+    "selection_short": "Central Govt (ACC / executive selection rules; no statutory selection panel)",
+    "tenure": "Director-General: 5 years (Sec. 9(3), as amended in 2010); Governing Council nominated/non-official members: prescribed term under Sec. 4(3)",
+    "age_limit": "Director-General: 60 years upper age ceiling (Sec. 9(3))",
+    "reappointment_and_post_retirement": "Energy Conservation Act Sec. 9(3) does not contain an explicit statutory bar on reappointment of the DG (governed by Central Govt service/deputation rules within the 60-year ceiling); no separate post-retirement cooling-off bar in Sec. 9.",
+    "reappointment_short": "DG reappointment not barred in Act (subject to 60-yr cap & service rules)",
+    "resignation_to": "Central Government (Ministry of Power)",
+    "removal_procedure": "Under Sec. 9 / Central Govt Rules, Central Govt may terminate or remove the Director-General or nominated Governing Council members on grounds of disqualification (insolvency, moral turpitude, incapacity, conflict of interest, or failure to perform duties) following prescribed notice/service rules (no SC Judge inquiry requirement).",
+    "removal_short": "Central Govt / service rules (Sec. 9; no judicial inquiry shield)",
+    "funding_and_salary": "Central Energy Conservation Fund (Sec. 16: Central Govt grants, fees & loans); accounts audited by CAG (Sec. 25). Salaries/allowances of DG & staff prescribed by Central Govt Rules (Sec. 9(4))."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Perform, Achieve and Trade (PAT) & Non-Fossil Mandates (Sec. 14(x))",
+        "text": "Administers PAT—mandatory Specific Energy Consumption (SEC) reduction targets for energy-intensive industries (Designated Consumers), issuing tradable Energy Saving Certificates (ESCerts). 2022 Amendment added Sec. 14(x) enabling mandatory minimum non-fossil energy/feedstock shares."
+      },
+      {
+        "label": "Carbon Credit Trading Scheme (CCTS) Administrator (Secs. 14(w) & 14AA)",
+        "text": "Notified on 28 June 2023 (S.O. 2825(E)): BEE serves as the Administrator of the Indian Carbon Market (issuing methodology/MRV & Carbon Credit Certificates—1 CCC = 1 tCO2e), alongside National Steering Committee oversight, CERC (market trading regulator), and Grid-India (registry)."
+      },
+      {
+        "label": "Standards & Labelling (Star Ratings) & ECSBC",
+        "text": "Sets mandatory & voluntary Minimum Energy Performance Standards (MEPS) and 1-to-5 Star energy labels for appliances (ACs, refrigerators, fans, LEDs, tyres, etc.), and frames the Energy Conservation and Sustainable Building Code (ECSBC) for commercial & large residential buildings."
+      },
+      {
+        "label": "Accreditation & Capacity Building (Sec. 13)",
+        "text": "Certifies Energy Managers and Accredited Energy Auditors, coordinates State Designated Agencies (SDAs), and promotes energy efficiency financing."
+      }
+    ],
+    "power_nature": "Statutory Technical-Regulatory, Standard-Setting & Market-Administering Agency (notifies standards/codes via Central Govt under Sec. 14; enforces compliance via State Designated Agencies & SERC Adjudicating Officers under Sec. 27).",
+    "special_powers": "Recommends mandatory efficiency standards, building codes, non-fossil consumption obligations, and Carbon Credit Certificate norms for Central Govt notification under Sec. 14; conducts energy audits & verification; non-compliance attracts civil penalties under Sec. 26 (adjudicated by SERC Adjudicating Officer under Sec. 27).",
+    "jurisdiction_limits_and_exclusions": "Does NOT set electricity tariffs or regulate power-exchange trading rules (CERC / SERCs do so—even under CCTS, CERC regulates market trading while BEE administers the scheme!). Does NOT regulate nuclear power safety (AERB) or upstream renewable project tenders (MNRE/SECI).",
+    "reporting_chain": "Submits Annual Report to Central Government (Ministry of Power), laid before Parliament (Sec. 23); accounts audited by CAG (Sec. 25).",
+    "appellate_pathway": "Orders of Adjudicating Officer (SERC) or Central/State Government under Energy Conservation Act → Appellate Tribunal for Electricity (APTEL, designated as Appellate Tribunal under Sec. 30) within 45 days (Sec. 31; APTEL governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] & NTC) → Supreme Court of India within 60 days (Sec. 45, +60 days condonable)."
+  },
+  "genesis": {
+    "founding_committee": "Parliamentary deliberation on energy-intensity reduction and National Action Plan on Climate Change (NMEEE — National Mission for Enhanced Energy Efficiency) anchored in the Energy Conservation Act, 2001.",
+    "landmark_cases": [
+      {
+        "label": "2022–2023 Carbon Market Statutory Evolution",
+        "text": "Energy Conservation (Amendment) Act, 2022 (Act 19 of 2022, w.e.f. 1 Jan 2023) & Carbon Credit Trading Scheme (28 June 2023) transformed BEE from an appliance/PAT efficiency agency into the statutory Administrator of India's compliance Carbon Market."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Ministry of Power vs MoEFCC & MNRE Trap",
+        "text": "Despite administering the Carbon Credit Trading Scheme (climate!), BEE sits under the MINISTRY OF POWER—NOT MoEFCC and NOT MNRE!"
+      },
+      {
+        "label": "Governing Council 31–37 & CCTS Role Split Trap",
+        "text": "The 2022 Amendment expanded BEE's Governing Council from 20–26 to 31–37 members (chaired by Union Minister of Power). Under the 2023 Carbon Credit Trading Scheme, BEE = Administrator, CERC = Trading Regulator, Grid-India = Registry!"
+      },
+      {
+        "label": "2022 Amendment Scope Trap (ECSBC + Vehicles/Vessels)",
+        "text": "The 2022 Act renamed ECBC to ECSBC (Energy Conservation and SUSTAINABLE Building Code, covering large residential buildings too) AND brought vehicles and vessels under energy efficiency standards—with appeals going to APTEL (45 days, Sec. 31) → Supreme Court (60 days, Sec. 45)!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "BEE", "CERC", "BIS (#73)"],
+      "rows": [
+        ["Nodal Ministry", "Ministry of Power", "Ministry of Power", "Ministry of Consumer Affairs, Food & PD"],
+        ["Enabling Act", "Energy Conservation Act, 2001 (2022 Amend.)", "Electricity Act, 2003", "Bureau of Indian Standards Act, 2016"],
+        ["CCTS / Efficiency Role", "PAT, Star Labels, ECSBC & CCTS Administrator", "Inter-state power tariffs & CCTS Trading Regulator", "National quality/product standards (ISI/Hallmark)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Designated Agencies (SDAs, Sec. 15(d)) notified by State Governments; State Energy Conservation Funds (Sec. 16A); SERC Adjudicating Officers (Sec. 27).",
+    "upsc_categories": ["Environment and Ecology", "Economics", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "Energy Conservation Act 2001 (2022 Amend.); Carbon Credit Trading Scheme 2023; Electricity Act 2003; Tribunals Reforms Act 2026; CERC (#68); NMEEE / PAT / Panchamrit Net Zero 2070."
+  }
+}

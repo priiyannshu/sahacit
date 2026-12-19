@@ -1,0 +1,100 @@
+{
+  "id": "csir",
+  "order": 116,
+  "part": 6,
+  "name": "Council of Scientific and Industrial Research",
+  "acronym": "CSIR",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Society",
+    "basis": "Autonomous non-statutory Society registered on 26 September 1942 under the Societies Registration Act, 1860 (Act XXI of 1860), governed by its Memorandum of Association & Rules and Regulations; administratively attached to the Department of Scientific and Industrial Research (DSIR, created Jan 1985) in the Ministry of Science and Technology.",
+    "key_amendments": "1940 (Board of Scientific & Industrial Research set up); 26 Sep 1942 (CSIR registered as autonomous Society); 1958 (Shanti Swarup Bhatnagar Prize instituted); 1985 (DSIR created under Min. of S&T as CSIR's parent department); 2007 (Academy of Scientific and Innovative Research [AcSIR] launched, later made Institution of National Importance via AcSIR Act, 2011); 2023–2026 (One Week One Lab / One Week One Theme outreach; Rashtriya Vigyan Puraskar [Vigyan Yuva-SSB] secretariat coordinated through CSIR/S&T ecosystem; Aroma/Floriculture/Purple Revolution missions).",
+    "nodal_ministry": "Ministry of Science and Technology (Department of Scientific and Industrial Research — DSIR)",
+    "established_year": "1942 (26 September)",
+    "headquarters": "New Delhi (Anusandhan Bhawan, 2 Rafi Marg)",
+    "essential_summary": "India's largest civilian industrial R&D organization—a registered Society (1942) with the Prime Minister as President and Union S&T Minister as Vice-President—operating 37 national laboratories across aerospace, chemicals, genomics, materials, food, and oceanography."
+  },
+  "composition": {
+    "chairperson": "CSIR Society: Prime Minister is ex-officio President; Union Minister of Science & Technology is ex-officio Vice-President. | Governing Body (GB): Director-General (DG), CSIR is ex-officio Chairperson (and concurrently Secretary, DSIR).",
+    "members": "CSIR Society includes PM, S&T Minister, Finance Minister, Industry/Commerce Minister, heads of S&T departments, scientists & industrialists. | Governing Body (executes affairs & funds): DG CSIR (Chair), Member-Finance (Secretary, Expenditure / Financial Advisor), eminent scientists/technologists (incl. PSA/IIT representatives), industrialists, and Directors of CSIR labs by rotation.",
+    "eligibility_rules": "Governed by CSIR Rules & Regulations and ACC executive norms; DG CSIR is an eminent scientist/technologist appointed by Central Government/ACC (typically 2–3 yr tenure).",
+    "internal_wings": "37 National Laboratories/Institutes (including NCL Pune, IICT Hyderabad, CCMB Hyderabad, IGIB Delhi, NAL Bengaluru, NIO Goa, CDRI Lucknow, CFTRI Mysuru, CLRI Chennai, NPL Delhi, NEERI Nagpur) + 39/40 outreach centres & innovation complexes; linked to AcSIR (statutory INI)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government / Appointments Committee of the Cabinet (ACC) headed by the Prime Minister (for DG CSIR / Secy DSIR); CSIR Governing Body appoints Lab Directors with President's approval.",
+    "selection_committee": "Search-cum-Selection Committee approved by ACC / PM as President of CSIR Society (no statutory Act panel).",
+    "selection_short": "ACC / PM (President of CSIR Society)",
+    "tenure": "DG CSIR / Secy DSIR holds a fixed 2–3 year term (or until superannuation/further orders) extendable by ACC; Governing Body nominated members typically serve 3-year terms.",
+    "age_limit": "Superannuation at 60 years for CSIR scientists (extendable by ACC for DG CSIR up to 62+ years or contract term).",
+    "reappointment_and_post_retirement": "ACC extensions permitted; post-retirement norms follow Central Govt / CSIR Society Conduct Rules.",
+    "reappointment_short": "Extendable by ACC; no statutory bar",
+    "resignation_to": "Prime Minister (President of CSIR Society) / Central Government.",
+    "removal_procedure": "Executive order of Central Government / ACC (or CSIR Society Rules).",
+    "removal_short": "Executive order of Central Govt / ACC",
+    "funding_and_salary": "Parliamentary grant-in-aid via DSIR Demands for Grants (Consolidated Fund of India — votable, NOT charged) supplemented by external contract R&D, IP royalties, and testing fees; audited by CAG."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Civilian Industrial & Applied R&D (37 National Labs)",
+        "text": "Conducts multidisciplinary research across aerospace (SARAS/HANSA), chemicals, pharmaceuticals (generic/green chemistry), genomics (IndiGen), leather, food processing, glass/ceramics, mining, and oceanography."
+      },
+      {
+        "label": "National Metrology & Environmental Standards",
+        "text": "CSIR-NPL (New Delhi) serves as India's National Metrology Institute (custodian of Indian Standard Time & primary physical standards); CSIR-NEERI (Nagpur) supports environmental engineering audits."
+      },
+      {
+        "label": "Intellectual Property, TKDL & Societal Missions",
+        "text": "Maintains the Traditional Knowledge Digital Library (TKDL) preventing biopiracy patents globally, and drives Aroma Mission (lavender/Purple Revolution) and rural tech dissemination."
+      },
+      {
+        "label": "Scientific Talent & Rashtriya Vigyan Puraskar",
+        "text": "Conducts CSIR-UGC NET fellowships (for JRF/LS), feeds doctoral research via AcSIR, and administers Vigyan Yuva-Shanti Swarup Bhatnagar awards (for scientists up to age 45)."
+      }
+    ],
+    "power_nature": "Autonomous R&D Society & National Standards/Metrology Custodian (non-regulatory, non-statutory grant/research institution).",
+    "special_powers": "CSIR-NPL holds statutory responsibility under Legal Metrology norms as custodian of national primary measurement standards & IST; TKDL acts as prior-art evidence before international patent offices.",
+    "jurisdiction_limits_and_exclusions": "Civilian S&T only—does NOT conduct military weapons R&D (DRDO #114), agricultural crop/livestock research (ICAR #117), or medical clinical-trials regulation (ICMR #117 / CDSCO); does NOT itself grant degrees (AcSIR, an independent statutory INI under AcSIR Act 2011, awards degrees).",
+    "reporting_chain": "Governing Body & DG CSIR report to CSIR Society (PM as President) & DSIR; DSIR lays Annual Report & CAG-audited accounts before Parliament.",
+    "appellate_pathway": "Service/staff disputes fall under CAT (#123) (CSIR is a notified Art. 12 'State' instrumentality); administrative/IP disputes go to High Courts (Art. 226) / Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "Founded on 26 Sept 1942 on the initiative of Sir Arcot Ramasamy Mudaliar and Dr. Shanti Swarup Bhatnagar (first Director) following the 1940 Board of Scientific & Industrial Research.",
+    "landmark_cases": [
+      {
+        "label": "Pradeep Kumar Biswas v. Indian Institute of Chemical Biology (7-Judge SC, 2002)",
+        "text": "Landmark 7-judge Constitution Bench overruled Sabhajit Tewary (1975) and held CSIR IS 'State' under Article 12 of the Constitution because the Central Government exercises deep and pervasive financial, functional, and administrative control."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "PM President vs DSIR Department Trap",
+        "text": "Although the PRIME MINISTER is ex-officio President of the CSIR Society, CSIR sits under the Ministry of Science & Technology (specifically DSIR—NOT DST, and NOT directly under PMO!)."
+      },
+      {
+        "label": "Society vs Statutory Body Trap (and Art. 12!)",
+        "text": "CSIR is a Registered Society (1860 Act), NOT a statutory body—yet a 7-judge SC bench in Pradeep Kumar Biswas (2002) held CSIR IS 'State' under Article 12."
+      },
+      {
+        "label": "CSIR vs ICAR/ICMR Presidency Trap",
+        "text": "The PRIME MINISTER chairs CSIR Society; by contrast, the UNION AGRICULTURE MINISTER chairs ICAR and the UNION HEALTH MINISTER chairs ICMR (#117)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "CSIR (#116)", "ICAR (#117)", "ICMR (#117)"],
+      "rows": [
+        ["Legal Status", "Registered Society (1942)", "Registered Society (1929)", "Registered Society (1911/1949)"],
+        ["Nodal Dept.", "DSIR (Min. of Science & Tech)", "DARE (Min. of Agriculture)", "DHR (Min. of Health & Family Welfare)"],
+        ["President", "Prime Minister", "Union Agriculture Minister", "Union Health Minister"],
+        ["Network", "37 national laboratories", "113 institutes + 731 KVKs", "27+ national institutes/centres"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (CSIR operates pan-India regional labs; States run separate State S&T Councils).",
+    "upsc_categories": ["Science and Technology", "Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "Societies Registration Act, 1860; AcSIR Act, 2011; TKDL; Aroma/Purple Revolution; ANRF (#115); ICAR & ICMR (#117); DRDO (#114); CAT (#123)."
+  }
+}

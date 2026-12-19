@@ -1,0 +1,74 @@
+{
+  "id": "controller-general-of-accounts",
+  "order": 24,
+  "part": 2,
+  "name": "Controller General of Accounts",
+  "acronym": "CGA",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Non-constitutional, non-statutory Executive office under Government of India (Allocation of Business) Rules, 1961 (Dept. of Expenditure, Ministry of Finance); created in 1976 following separation of Union accounts from audit via Departmentalisation of Union Accounts (Transfer of Personnel) Act, 1976 (Act No. 59 of 1976) & CAG (DPC) Amendment Act, 1976.",
+    "key_amendments": "1976 Departmentalisation Reform (w.e.f. 1 Mar 1976): transferred Union accounting compilation from CAG to Central Civil Ministries under CGA; 2008–2024 PFMS rollout (CPSMS → PFMS) as national real-time Treasury/DBT tracking platform; 2012–2023 accrual/e-Lekha & SNA-SPARSH (Just-in-Time CSS fund release) integration.",
+    "nodal_ministry": "Ministry of Finance (Department of Expenditure — GoI Allocation of Business Rules, 1961)",
+    "established_year": "1976 (following Presidential Ordinance & 1976 Departmentalisation of Accounts)",
+    "headquarters": "Mahalekha Niyantrak Bhawan, INA, New Delhi",
+    "essential_summary": "Principal Accounting Adviser to the Government of India inside the Ministry of Finance, responsible for compiling monthly/annual Union civil accounts, cash/exchequer management, administering the Indian Civil Accounts Service (ICAS), and running the Public Financial Management System (PFMS)."
+  },
+  "composition": {
+    "chairperson": "Controller General of Accounts (CGA) — Secretary-rank head of the Central Civil Accounts organization within Dept. of Expenditure.",
+    "members": "Single executive head supported by Additional/Joint CGAs and Chief Controllers of Accounts (CCAs) / Controllers of Accounts embedded across Central Ministries.",
+    "eligibility_rules": "Career civil servant — conventionally the senior-most officer of the Indian Civil Accounts Service (ICAS, Group 'A' Central Civil Service recruited via UPSC CSE).",
+    "internal_wings": "Central Pension Accounting Office (CPAO); Institute of Government Accounts and Finance (INGAF); PFMS Directorate; Pay and Accounts Offices (PAOs) across Central Ministries; Government Accounting Standards Advisory Board (GASAB — constituted by CAG with CGA/RBI/ICAI participation)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet / Ministry of Finance).",
+    "selection_committee": "Executive cadre/ACC appointment (no statutory selection committee).",
+    "selection_short": "Appointments Committee of the Cabinet (ICAS cadre)",
+    "tenure": "Governed by Central Civil Service superannuation rules (NOT fixed statutory tenure).",
+    "age_limit": "60 years (standard Central Government civil servant retirement age under FR 56).",
+    "reappointment_and_post_retirement": "No constitutional or statutory post-retirement bar (subject to standard AIS/CCS cooling-off rules).",
+    "reappointment_short": "Standard civil service rules (60 yrs); no statutory post-ret. bar",
+    "resignation_to": "Central Government (Ministry of Finance / DoPT).",
+    "removal_procedure": "Subject to Central Civil Services (Classification, Control and Appeal) Rules & Art. 311 civil service safeguards; transferable by Executive.",
+    "removal_short": "Executive transfer / CCS (CCA) Rules + Art. 311",
+    "funding_and_salary": "Secretary-level Central Civil Service pay scale; office expenses are VOTED by Parliament under Ministry of Finance grants (NOT charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Union Accounts Compilation & Appropriation Accounts", "text": "Prepares and consolidates monthly accounts of the Union Government (released via e-Lekha) and annual Appropriation Accounts & Finance Accounts (Civil) submitted to Parliament via Finance Minister after CAG audit."},
+      {"label": "Art. 150 Coordination & Accounting Rules", "text": "Formulates general principles of government accounting and administers Central Government Account (Receipts and Payments) Rules and Treasury Rules (note: under Art. 150, President prescribes the form of Union/State accounts on the advice of the CAG—CGA coordinates execution for Union)."},
+      {"label": "PFMS, DBT & Exchequer Control", "text": "Administers Public Financial Management System (PFMS) tracking real-time fund flows, Direct Benefit Transfers (DBT), Single Nodal Agency (SNA) / SNA-SPARSH releases, and monitors Union cash balances with RBI."}
+    ],
+    "power_nature": "Executive / Internal Financial Management & Accounting Authority (NOT an independent external auditor).",
+    "special_powers": "Exercises internal audit oversight across Central Civil Ministries via Principal Accounts Offices; certifies monthly fiscal deficit/revenue numbers of Union Government; administers Central Pension Accounting Office (CPAO) for civil pensioners.",
+    "jurisdiction_limits_and_exclusions": "Covers ONLY Central Civil Ministries—does NOT compile accounts of State Governments (handled by CAG/State AGs), nor Railways, Defence, or Posts (which retain separate departmental accounting heads). Has ZERO external audit power over Parliament-voted funds (that belongs exclusively to CAG).",
+    "reporting_chain": "Reports to Secretary (Expenditure) / Union Finance Minister; annual Union Finance & Appropriation Accounts are audited by CAG before tabling in Parliament under Art. 151.",
+    "appellate_pathway": "Internal administrative/service matters routed through MoF / CAT (Central Administrative Tribunal); NOT an adjudicatory regulator."
+  },
+  "genesis": {
+    "founding_committee": "1976 Departmentalisation of Union Accounts reform (relieving CAG under Sec. 10 of 1971 DPC Act via 1976 Ordinance/Act No. 59 of 1976).",
+    "landmark_cases": [
+      {"label": "Executive Origin (No Landmark Constitutional Ruling)", "text": "CGA operates entirely as an Executive arm under Art. 77(3) Allocation of Business Rules; constitutional separation of accounting from external audit rests on the 1976 amendment to the CAG (DPC) Act, 1971."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Constitutional / Statutory Status Trap", "text": "CGA is NEITHER a Constitutional body (unlike CAG under Art. 148) NOR a statutory body—it is an Executive office created under Allocation of Business Rules inside Dept. of Expenditure, MoF."},
+      {"label": "Article 150 Advice Trap", "text": "Under Art. 150, the President prescribes the form of Union and State accounts on the advice of the CAG (NOT the CGA!), though CGA administers Union accounting rules in practice."},
+      {"label": "Railways, Defence & States Exclusion Trap", "text": "CGA compiles Union CIVIL Ministry accounts only—it does NOT compile State accounts (handled by CAG) or Defence/Railways/Postal accounts."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Controller General of Accounts (CGA)", "Comptroller & Auditor General (CAG)"],
+      "rows": [
+        ["Status", "Executive (MoF, Dept. of Expenditure)", "Constitutional (Art. 148–151)"],
+        ["Primary Job", "Compiles Union Civil Accounts & runs PFMS", "External Audit of Union + States & compiles most State accounts"],
+        ["Independence", "Reports to Finance Ministry; Voted budget", "Independent; SC-Judge removal; expenses Charged on CFI"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No direct State counterpart where CAG still compiles State accounts; States maintain Treasuries & Directorates of Accounts under State Finance Departments.",
+    "upsc_categories": ["Polity", "Economics"],
+    "linked_acts_and_missions": "GoI Allocation of Business Rules, 1961; Departmentalisation of Union Accounts Act, 1976; CAG (DPC) Act, 1971; Art. 150; PFMS / DBT / SNA-SPARSH; CAG (#23)."
+  }
+}

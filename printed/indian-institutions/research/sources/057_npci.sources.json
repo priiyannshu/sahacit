@@ -1,0 +1,87 @@
+{
+  "id": "npci",
+  "order": 57,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4b",
+  "verified_by": "verifier-4b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Companies Act, 2013 Sec. 8 (originally Sec. 25, Companies Act, 1956, incorporated Dec 2008); Payment and Settlement Systems Act, 2007 Sec. 3 (via Finance Act, 2017 Secs. 152–153, commenced 9 May 2025) & Sec. 4; Payments Regulatory Board Regulations, 2025",
+      "sources": [
+        "https://www.npci.org.in/",
+        "https://www.rbi.org.in/",
+        "https://egazette.gov.in/",
+        "https://financialservices.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Consistent with 044_rbi.json: Sec. 8 non-profit promoted by RBI & IBA under PSS Act 2007, regulated by RBI & PRB (commenced 9 May 2025)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Regulated by RBI & PRB under PSS Act, 2007 (DFS); Headquarters: Mumbai",
+      "sources": [
+        "https://www.npci.org.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "HQ Mumbai; NOT an RBI subsidiary or ministry wing."
+    },
+    "composition_and_eligibility": {
+      "citation": "NPCI Corporate Governance & Board Structure; Subsidiaries (NBBL, NIPL, NBSL, NTSL)",
+      "sources": [
+        "https://www.npci.org.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Board includes Non-Executive Independent Chair, MD & CEO, EDs, 1 RBI Nominee Director, Promoter/Shareholder Bank nominees, and Independent Directors. All 4 wholly-owned subsidiaries (NBBL, NIPL, NBSL, NTSL) verified."
+    },
+    "selection_and_appointment": {
+      "citation": "Companies Act, 2013; RBI Oversight over NPCI Board Appointments",
+      "sources": [
+        "https://www.npci.org.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Board/shareholder appointments with RBI approval for Non-Executive Chairman and MD & CEO, plus RBI nominee director."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Companies Act, 2013 (incl. Sec. 149(10)–(11) Independent Directors) & NPCI Articles of Association",
+      "sources": [
+        "https://www.npci.org.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Governed by Companies Act 2013 and RBI fit-and-proper oversight."
+    },
+    "removal_and_salary": {
+      "citation": "Companies Act, 2013 Sec. 8 (non-profit dividend bar); PSS Act, 2007 regulatory powers",
+      "sources": [
+        "https://www.npci.org.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Section 8 non-profit status (no dividend distribution); 10 initial promoter banks -> 56 banks (2016) -> PSOs/fintechs (2020), PSBs >=51% mandate verified."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "PSS Act, 2007 Sec. 4; RBI SWIPS Classification (June 2020); NPCI 30% TPAP UPI Volume Cap (extended to 31 Dec 2026); RB-IOS 2021",
+      "sources": [
+        "https://www.npci.org.in/",
+        "https://www.rbi.org.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "UPI, RuPay, NACH, IMPS, AePS, FASTag, NFS, CTS verified; RTGS/NEFT excluded (run by RBI); 30% TPAP cap extension to 31 Dec 2026 verified; RB-IOS 2021 -> ED-in-Charge CEPD matches 044_rbi.json."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "RBI Payment Systems Vision 2005–2008; PSS Act, 2007; IBA + RBI Promotion (Dec 2008)",
+      "sources": [
+        "https://www.rbi.org.in/",
+        "https://www.npci.org.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "RBI Vision 2005–2008 and Dec 2008 IBA+RBI incorporation verified."
+    }
+  },
+  "unresolved_flags": []
+}

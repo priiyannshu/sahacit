@@ -1,0 +1,86 @@
+{
+  "id": "npci",
+  "order": 57,
+  "part": 3,
+  "name": "National Payments Corporation of India",
+  "acronym": "NPCI",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory-Linked",
+    "basis": "Incorporated in December 2008 as a 'Not for Profit' company under Section 8 of the Companies Act, 2013 (originally Section 25 of the Companies Act, 1956), promoted jointly by RBI and Indian Banks' Association (IBA) under the Payment and Settlement Systems (PSS) Act, 2007 (Sec. 4 authorization).",
+    "key_amendments": "Designated by RBI as a System-Wide Important Payment System (SWIPS) in June 2020. Broad-based shareholding from 10 core promoter banks to 56 banks (2016) and further in 2020 to Payment Service Operators (PSOs), Payments Banks, Small Finance Banks, and fintechs. Regulated since 9 May 2025 by RBI & the newly commenced Payments Regulatory Board (PRB, via Finance Act 2017 Secs. 152–153 amending Sec. 3 PSS Act, 2007 & PRB Regulations, 2025, replacing BPSS). 30% UPI TPAP transaction-volume cap deadline extended to 31 December 2026.",
+    "nodal_ministry": "Ministry of Finance (DFS) [Regulated & supervised by RBI & Payments Regulatory Board (PRB); NOT a govt ministry wing or RBI subsidiary]",
+    "established_year": "2008 (Incorporated December 2008)",
+    "headquarters": "Mumbai, Maharashtra",
+    "essential_summary": "India's non-profit umbrella organization for retail payment and settlement systems—operating UPI, RuPay, IMPS, NACH, AePS, FASTag, and Bharat Connect—owned by a multi-bank/PSO consortium (with >=51% PSB stake) and regulated by RBI and the Payments Regulatory Board (PRB)."
+  },
+  "composition": {
+    "chairperson": "Non-Executive Chairman & Independent Director — appointed by the Board with prior approval of the Reserve Bank of India (RBI).",
+    "members": "Corporate Board of Directors: 1 Non-Executive Independent Chairperson + Managing Director & CEO + Executive Directors + 1 RBI Nominee Director (usually Chief General Manager, DPSS) + Promoter/Shareholder Bank Nominee Directors (PSBs, private & foreign banks) + Independent Directors (including Committee of Independent Directors).",
+    "eligibility_rules": "Governed by Companies Act, 2013 (Sec. 8 / Independent Director rules) and RBI PSS Act fit-and-proper oversight; Board retains strong independent director presence to prevent single-bank or commercial dominance.",
+    "internal_wings": "Wholly-owned Subsidiaries: (1) NPCI Bharat BillPay Ltd. (NBBL — operates Bharat Bill Payment System / Bharat Connect); (2) NPCI International Payments Ltd. (NIPL, est. Apr 2020 — globalizes UPI & RuPay); (3) NPCI BHIM Services Ltd. (NBSL, est. Aug 2024 — operates BHIM app); (4) NPCI Tech Solutions Ltd. (NTSL — AI, blockchain & DPI R&D)."
+  },
+  "lifecycle": {
+    "appointing_authority": "NPCI Board of Directors / Shareholders (with RBI regulatory approval required for Non-Executive Chairman and MD & CEO, plus 1 RBI-nominated Director on Board).",
+    "selection_committee": "Board Nomination & Remuneration Committee / Shareholder appointment subject to RBI approval (NOT FSIB or UPSC).",
+    "selection_short": "NPCI Board / Shareholders (with RBI approval for Chair & MD/CEO)",
+    "tenure": "Governed by Companies Act, 2013 & NPCI Articles of Association (typically 3–5 year terms for MD & CEO and Independent Directors).",
+    "age_limit": "Governed by Companies Act, 2013 and RBI corporate governance / fit-and-proper norms (no fixed statutory age cap in PSS Act).",
+    "reappointment_and_post_retirement": "Eligible for reappointment subject to Companies Act, 2013 limits (max 2 consecutive 5-yr terms for Independent Directors under Sec. 149(10)–(11)) and RBI approval.",
+    "reappointment_short": "Eligible per Companies Act 2013 & RBI approval",
+    "resignation_to": "NPCI Board of Directors (notified to Registrar of Companies & RBI).",
+    "removal_procedure": "Governed by Companies Act, 2013 (shareholder resolution / Board governance) and RBI supervisory powers under PSS Act, 2007 (RBI/PRB can issue directions or revoke/suspend payment-system authorization).",
+    "removal_short": "Companies Act 2013 governance; RBI/PRB PSS Act regulatory powers",
+    "funding_and_salary": "Section 8 NOT-FOR-PROFIT company: cannot distribute dividends to shareholders; surpluses are reinvested into Digital Public Infrastructure (DPI). Funded via nominal switching/clearing transaction fees and GoI/RBI digital-payments incentive allocations (zero-MDR UPI support)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "UPI & Real-Time Retail Switches (UPI, IMPS, UPI 123PAY, UPI Lite)", "text": "Operates Unified Payments Interface (UPI — real-time interoperable account-to-account & merchant payments, UPI Lite, UPI 123PAY for feature phones, UPI AutoPay, Credit Line on UPI) and Immediate Payment Service (IMPS, 24x7 instant interbank transfer)."},
+      {"label": "Card, Highway, Biometric & Clearing Infrastructure", "text": "Operates RuPay (domestic card network), National Automated Clearing House (NACH — bulk DBT/salary/ECS), Aadhaar Enabled Payment System (AePS — biometric micro-ATM inclusion), National Electronic Toll Collection (NETC FASTag), National Financial Switch (NFS — ATM network), and Cheque Truncation System (CTS)."},
+      {"label": "Bill Payments & Global DPI Expansion (NBBL & NIPL)", "text": "Operates Bharat Bill Payment System / Bharat Connect via NBBL, BHIM app via NBSL (2024), and cross-border UPI/RuPay acceptance & fast-payment linkages (Singapore PayNow, UAE, France, Sri Lanka, Mauritius, Nepal, etc.) via NIPL."}
+    ],
+    "power_nature": "RBI-authorized Section 8 Retail Payment System Operator & System-Wide Important Payment System (SWIPS) — sets technical/operational scheme rules for member banks & TPAPs under PSS Act, 2007 authorization.",
+    "special_powers": "Enforces UPI ecosystem compliance (including the 30% TPAP volume-share cap extended to 31 Dec 2026 to curb duopoly concentration); sets API, cybersecurity, and settlement rules for participating banks and TPAPs.",
+    "jurisdiction_limits_and_exclusions": "NPCI operates RETAIL payment systems ONLY—it does NOT operate RTGS or NEFT (both owned and operated directly by RBI!), does NOT operate sovereign G-Sec/forex clearing (handled by CCIL), and is NOT a statutory regulator (regulation & supervision belong to RBI and the Payments Regulatory Board under PSS Act, 2007).",
+    "reporting_chain": "Reports to its Board and shareholders (annual filings under Companies Act, 2013) and submits regulatory/SWIPS oversight reports to RBI & Payments Regulatory Board (PRB).",
+    "appellate_pathway": "Consumer UPI/digital payment disputes escalate via bank/TPAP → RBI Integrated Ombudsman Scheme (RB-IOS 2021) → ED-in-Charge, CEPD (RBI); regulatory orders by RBI/PRB under PSS Act are subject to Central Govt/High Court writ review."
+  },
+  "extra_tables": [
+    {
+      "title": "India's Payment Ecosystem Split: RBI vs PRB vs NPCI vs CCIL (High-Yield Prelims Matrix)",
+      "headers": ["Body", "Status & Legal Anchor", "Core Systems / Role"],
+      "rows": [
+        ["RBI & PRB (#44)", "Statutory Regulator (PSS Act, 2007; PRB w.e.f. 9 May 2025)", "Regulates/authorizes ALL payment systems; RBI directly runs RTGS & NEFT"],
+        ["NPCI (#57)", "Sec. 8 Non-Profit Company (2008, RBI+IBA); SWIPS", "Operates RETAIL rails: UPI, RuPay, IMPS, NACH, AePS, FASTag, NFS, CTS, BBPS"],
+        ["CCIL", "Clearing Corporation of India Ltd. (2001)", "Wholesale clearing/settlement for G-Secs, money market & forex (USD-INR)"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "RBI 'Payment Systems in India: Vision 2005–2008' document (envisioning RBI stepping back from retail operations) + Payment and Settlement Systems Act, 2007; jointly promoted by RBI and Indian Banks' Association (IBA) with 10 core promoter banks in Dec 2008.",
+    "landmark_cases": [
+      {"label": "Payments Regulatory Board (May 2025) & 30% UPI Cap", "text": "Commencement of the 6-member PRB on 9 May 2025 (with 3 RBI + 3 GoI members, replacing BPSS) strengthened multi-stakeholder oversight over NPCI, alongside NPCI's extended 31 Dec 2026 deadline for the 30% TPAP UPI volume cap."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "RBI Subsidiary & Statutory Body Trap", "text": "NPCI is NEITHER a statutory body NOR a wholly-owned subsidiary of RBI (unlike DICGC)! It is a Section 8 NOT-FOR-PROFIT company promoted by RBI + IBA under PSS Act, 2007, owned by a broad consortium of banks and PSOs (PSBs >=51%)."},
+      {"label": "RTGS / NEFT vs UPI / IMPS Trap", "text": "NPCI runs UPI, IMPS, RuPay, NACH, AePS, FASTag, NFS & CTS—NPCI does NOT run RTGS or NEFT (both are owned and operated directly by RBI!)."},
+      {"label": "PRB Commencement & Regulator Trap", "text": "NPCI does NOT regulate India's payment systems—it is an RBI-authorized operator (SWIPS) regulated by RBI and the Payments Regulatory Board (PRB, commenced 9 May 2025 under Sec. 3 PSS Act, 2007)."},
+      {"label": "30% UPI Cap Scope Trap", "text": "The 30% UPI market-share volume cap (deadline extended to 31 Dec 2026) applies to Third-Party Application Providers (TPAPs like PhonePe/Google Pay) and bars onboarding NEW users above 30%—bank-owned apps are exempt!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NPCI (#57)", "DICGC (#56)", "PRB (under RBI #44)"],
+      "rows": [
+        ["Legal Status", "Sec. 8 Non-Profit Company (2008, IBA+RBI)", "Statutory 100% RBI Subsidiary (1961 Act)", "Statutory Regulatory Board (Sec. 3 PSS Act, May 2025)"],
+        ["Ownership / Control", "Consortium of banks & PSOs (PSBs >=51%)", "100% RBI-owned", "3 RBI (Governor Chair) + 3 Central Govt nominees"],
+        ["Core Mandate", "Operates UPI, RuPay, IMPS, NACH, AePS, FASTag", "Insures bank deposits up to ₹5 lakh", "Regulates & supervises all payment systems incl. NPCI"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (operates pan-India interoperable payment switches integrated with State Treasuries via NACH/PFMS/e-Kuber).",
+    "upsc_categories": ["Economics", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "Payment and Settlement Systems Act 2007 (Secs. 3, 4); Companies Act 2013 (Sec. 8); Payments Regulatory Board Regulations 2025; Digital India / JAM Trinity / DPI; RBI (#44); UIDAI (#119)."
+  }
+}

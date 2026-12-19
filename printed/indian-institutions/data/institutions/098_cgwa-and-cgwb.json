@@ -1,0 +1,99 @@
+{
+  "id": "cgwa-and-cgwb",
+  "order": 98,
+  "part": 5,
+  "name": "Central Ground Water Authority & Board",
+  "acronym": "CGWA / CGWB",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory / Executive",
+    "basis": "CGWA is Statutory — constituted under Sec. 3(3) of the Environment (Protection) Act, 1986 via Notification S.O. 38(E) dated 14 January 1997 (made permanent in Nov 2000) pursuant to SC order in M.C. Mehta v. UoI (10 Dec 1996). CGWB is Executive — subordinate scientific office established in 1970 by upgrading the Exploratory Tubewells Organisation (1954), with GSI's Groundwater Wing merged in 1972.",
+    "key_amendments": "MoJS notified pan-India Guidelines to regulate and control groundwater extraction (S.O. 3289(E), 24 Sept 2020) introducing mandatory NOCs and minimum ₹1 lakh Environmental Compensation; amended via S.O. 1509(E) (29 March 2023) clarifying domestic exemptions (up to 5 KLD for projects, residential societies) and requiring water audits & NOCs for private bulk water tankers. Jan Vishwas Act, 2023 replaced EPA Sec. 15 criminal terms with Adjudicating Officer civil penalties.",
+    "nodal_ministry": "Ministry of Jal Shakti (Department of Water Resources, River Development & Ganga Rejuvenation)",
+    "established_year": "CGWB: 1970 | CGWA: 1997 (14 January)",
+    "headquarters": "CGWA: Jamnagar House, New Delhi | CGWB: Bhujal Bhawan, Faridabad (Haryana) + 18 Regional Offices",
+    "essential_summary": "Twin groundwater pillars under the Ministry of Jal Shakti: CGWB serves as the national scientific/aquifer-mapping agency (NAQUIM), while CGWA exercises statutory EPA 1986 regulatory powers to issue groundwater extraction NOCs and penalize illegal abstraction."
+  },
+  "composition": {
+    "chairperson": "Chairman, CGWB serves ex-officio as Chairman, CGWA (assisted by CGWB's 4 functional Members).",
+    "members": "CGWB comprises Chairman + 4 functional Members heading wings: (1) SAM (Survey, Assessment & Monitoring), (2) SML (Sustainable Management & Liaison), (3) ED&MM (Exploratory Drilling & Materials Management), and (4) TT&WQ (Training, Technology Transfer & Water Quality). CGWA includes Chairman + 4 CGWB Members + JS-level reps from MoJS & MoEFCC + CWC Chief Engineer + ONGC rep + special invitees (NIH Roorkee, NGRI Hyderabad).",
+    "eligibility_rules": "CGWB/CGWA technical leadership comprises senior hydrogeologists, geophysicists, and engineers from Central Ground Water Service / Central civil cadres alongside ex-officio ministerial representatives.",
+    "internal_wings": "CGWB operates 18 Regional Offices, 17 State Unit Offices, 11 Engineering Divisions, and Rajiv Gandhi National Ground Water Training & Research Institute (Raipur); runs National Aquifer Mapping and Management Programme (NAQUIM)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Jal Shakti / ACC for senior Board posts)",
+    "selection_committee": "Executive / Departmental & UPSC/ACC civil-service selection (no independent statutory Selection Panel).",
+    "selection_short": "Central Govt / ACC civil-service cadre appointment",
+    "tenure": "Governed by Central Civil Service rules (no fixed statutory term in S.O. 38(E) after permanent reconstitution).",
+    "age_limit": "60 years (standard Central Govt superannuation).",
+    "reappointment_and_post_retirement": "Standard Central Civil Service rules; no statutory post-retirement bar.",
+    "reappointment_short": "Standard civil-service superannuation (60 yrs)",
+    "resignation_to": "Central Government (Ministry of Jal Shakti)",
+    "removal_procedure": "Central Government disciplinary / service rules (or modification of Sec. 3(3) EPA notification for CGWA).",
+    "removal_short": "Central Govt civil-service / notification rules",
+    "funding_and_salary": "Budgetary grants under Ministry of Jal Shakti (DoWR, RD & GR); Environmental Compensation recovered by CGWA supports groundwater conservation/remediation."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "CGWA Regulatory & NOC Regime",
+        "text": "Regulates and controls groundwater development and extraction across States/UTs without own State groundwater authorities; issues No Objection Certificates (NOCs) to industries, infrastructure, mining & bulk tanker suppliers, and levies Environmental Compensation for illegal extraction."
+      },
+      {
+        "label": "Statutory Exemptions (2020 & 2023 Guidelines)",
+        "text": "EXEMPTS individual domestic users (rural/urban), agricultural/farmer irrigation, rural drinking water schemes, Armed Forces/CAPF domestic use, Micro & Small Enterprises (<10 cum/day), and projects drawing ≤5 cum/day exclusively for drinking/domestic use."
+      },
+      {
+        "label": "CGWB Scientific Mapping & Assessment",
+        "text": "Conducts national hydrogeological surveys, Dynamic Ground Water Resources Assessment (categorizing blocks as Safe, Semi-Critical, Critical, or Over-Exploited), NAQUIM aquifer mapping, and artificial recharge demonstrations."
+      }
+    ],
+    "power_nature": "CGWA: Statutory Binding Regulator (Sec. 5 EPA directions & penalties); CGWB: Executive Scientific & Advisory Technical Agency.",
+    "special_powers": "CGWA can seal illegal borewells, notify Over-Exploited/Critical areas for strict prohibition, mandate piezometers/digital flow meters, and impose Environmental Compensation (minimum ₹1 lakh, scaling by volume/duration) alongside EPA Sec. 15 Adjudicating Officer penalties.",
+    "jurisdiction_limits_and_exclusions": "Does NOT issue NOCs where States/UTs have enacted their own State Ground Water Authorities/Legislation (CGWA covers remaining States/UTs); does NOT regulate agriculture/farmer irrigation extraction or surface-water dams/rivers (CWC domain).",
+    "reporting_chain": "Both CGWB and CGWA function under Department of Water Resources, River Development & Ganga Rejuvenation, Ministry of Jal Shakti.",
+    "appellate_pathway": "CGWA directions under Sec. 5 of EPA 1986 are appealable to the National Green Tribunal (NGT) under Sec. 16(g) of the NGT Act, 2010."
+  },
+  "genesis": {
+    "founding_committee": "CGWB evolved from the Exploratory Tubewells Organisation (1954) -> CGWB (1970) -> merged with GSI Groundwater Wing (1972); CGWA was created on SC direction in 1997.",
+    "landmark_cases": [
+      {
+        "label": "M.C. Mehta v. Union of India (10 Dec 1996, (1997) 11 SCC 312)",
+        "text": "SC held groundwater depletion threatens right to life under Art. 21 and directed the Centre to constitute CGWA under Sec. 3(3) of EPA 1986 to regulate groundwater extraction nationwide."
+      },
+      {
+        "label": "Shailesh Singh / NGT Groundwater Orders (2019–2020)",
+        "text": "NGT struck down lax exemptions and forced strict pan-India NOC rules, water-meter monitoring, and Environmental Compensation under the Sept 2020 Guidelines."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Jal Shakti vs MoEFCC Nodal Ministry Trap (Top Trap!)",
+        "text": "Even though CGWA was constituted under MoEFCC's Environment (Protection) Act, 1986, both CGWA and CGWB sit under the MINISTRY OF JAL SHAKTI (NOT MoEFCC)!"
+      },
+      {
+        "label": "Statutory vs Executive Twin Trap",
+        "text": "CGWA (1997) is a STATUTORY authority under Sec. 3(3) EPA 1986 with penal/NOC powers, whereas CGWB (1970) is an EXECUTIVE scientific/subordinate office—though CGWB's Chairman ex-officio chairs CGWA."
+      },
+      {
+        "label": "Farmer / Agriculture Exemption Trap",
+        "text": "Agriculture/farmers and individual domestic consumers are EXPRESSLY EXEMPT from CGWA NOC requirements (mandatory NOCs apply to industrial, mining, infrastructure & commercial bulk water users)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "CGWA", "CGWB", "CWC"],
+      "rows": [
+        ["Legal Status", "Statutory (EPA 1986 Sec. 3(3), 1997)", "Executive subordinate office (1970)", "Executive attached office (1945)"],
+        ["Nodal Ministry", "Ministry of Jal Shakti", "Ministry of Jal Shakti", "Ministry of Jal Shakti"],
+        ["Domain & Role", "Groundwater NOCs, bans & EC penalties", "Aquifer mapping (NAQUIM) & GW assessment", "Surface water, dams, floods & river planning"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Ground Water Authorities / State Ground Water Departments (States with enacted GW laws grant NOCs directly; CGWA regulates remaining States/UTs).",
+    "upsc_categories": ["Environment and Ecology", "Geography", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "EPA 1986; Jan Vishwas Act 2023; Atal Bhujal Yojana; Jal Jeevan Mission; NAQUIM; CWC (#99); NGT (#88)."
+  }
+}

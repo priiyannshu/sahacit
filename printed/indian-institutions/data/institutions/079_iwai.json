@@ -1,0 +1,74 @@
+{
+  "id": "iwai",
+  "order": 79,
+  "part": 4,
+  "name": "Inland Waterways Authority of India",
+  "acronym": "IWAI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Inland Waterways Authority of India Act, 1985 (Act No. 82 of 1985, assented 30 Dec 1985; commenced & Authority constituted on 27 Oct 1986) for development, maintenance, and regulation of National Waterways for shipping and navigation.",
+    "key_amendments": "IWAI (Amendment) Act, 2001 empowered IWAI to enter into joint ventures and borrow via bonds. National Waterways Act, 2016 (Act No. 17 of 2016, w.e.f. 12 Apr 2016) consolidated 5 earlier river Acts and declared 111 National Waterways (5 existing + 106 new). Inland Vessels Act, 2021 replaced the 1917 Act with a unified pan-India vessel registration & safety regime. Jan Vishwas (Amendment of Provisions) Act, 2026 (Act 8 of 2026, commenced 30 June 2026 for MoPSW): amended IWAI Act, 1985 (Schedule Sl. No. 49) by inserting Sec. 34(2)(ha) for civil-penalty inquiry/adjudication rules, and amended Inland Vessels Act, 2021 (Schedule Sl. No. 75) Sec. 63 ('offence or a contravention') & Chapter XVI heading to align civil-contravention enforcement.",
+    "nodal_ministry": "Ministry of Ports, Shipping and Waterways (MoPSW)",
+    "established_year": "1986 (27 October 1986)",
+    "headquarters": "Sector-1, Noida, Uttar Pradesh (NOT New Delhi! With Regional Offices at Patna, Kolkata, Guwahati, Kochi, etc.)",
+    "essential_summary": "India's statutory apex authority under MoPSW regulating and developing 111 National Waterways for commercial shipping and navigation—executing the World Bank-assisted Jal Marg Vikas Project on NW-1 (Ganga) and green vessel initiatives under Harit Nauka."
+  },
+  "composition": {
+    "chairperson": "Chairman (Sec. 3(3)(a)) — full-time head appointed by Central Government.",
+    "members": "Sec. 3(3): 1 Chairman + 1 Vice-Chairman + NOT MORE THAN 3 full-time Members + NOT MORE THAN 3 part-time Members (all appointed by Central Government).",
+    "eligibility_rules": "Appointed by Central Government from civil servants and specialists in inland water transport, hydrography, marine/civil engineering, finance, and navigation under IWAI Rules, 1986.",
+    "internal_wings": "Technical/Hydrographic Survey & Dredging Wing; Traffic & Logistics Wing; National Inland Navigation Institute (NINI, Patna); Regional Offices (Patna, Kolkata, Guwahati, Kochi, Vijayawada, Bhubaneswar) & Sub-Offices."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Ports, Shipping and Waterways) under Sec. 3(3).",
+    "selection_committee": "Search-cum-Selection / Central Staffing Scheme & ACC approval for Chairman, Vice-Chairman, and Full-Time Members (no separate statutory selection panel in 1985 Act).",
+    "selection_short": "Central Govt / ACC (Search-cum-Selection / CSS)",
+    "tenure": "Ordinarily 3 years, extendable up to 5 years as determined by Central Govt (Rule 3, IWAI Rules, 1986).",
+    "age_limit": "No rigid numerical upper age cap in the 1985 Act; governed by Central Govt service/superannuation rules (60 yrs standard central employee retirement; 60–65 yrs for specialized contractual roles).",
+    "reappointment_and_post_retirement": "Eligible for extension/reappointment up to 5 years under Rule 3, IWAI Rules 1986; no special statutory post-retirement bar in the 1985 Act.",
+    "reappointment_short": "Extendable up to 5 yrs (Rule 3, IWAI Rules 1986)",
+    "resignation_to": "Written letter addressed to Chairman, taking effect upon acceptance by Central Government (Rule 4, IWAI Rules, 1986).",
+    "removal_procedure": "Central Government may remove any member (Sec. 6) if they refuse to act, become incapable of acting, abuse office detrimentally to public interest, or are otherwise unsuitable—ONLY after giving a reasonable opportunity to submit an explanation (and may suspend pending inquiry).",
+    "removal_short": "Central Govt (Sec. 6: statutory grounds + opportunity of explanation)",
+    "funding_and_salary": "IWAI Fund (Sec. 18 — Central Govt grants/loans, waterway user fees, bond proceeds); accounts audited by CAG (Sec. 23 & Rule 28(3), IWAI Rules 1986) and annual report + audit report laid before Parliament (Sec. 24)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "National Waterways Fairway & Terminal Development (Sec. 14 / 6)", "text": "Carries out hydrographic surveys, river conservancy, capital/maintenance dredging, Night Navigation aids, River Information System (RIS), and builds Multimodal Terminals (Varanasi, Sahibganj, Haldia) & navigational locks."},
+      {"label": "Jal Marg Vikas Project (JMVP — NW-1)", "text": "Implements the World Bank-assisted capacity augmentation of National Waterway-1 (Ganga-Bhagirathi-Hooghly: Prayagraj to Haldia, 1,620 km) for 1,500–2,000 DWT vessels, alongside Arth Ganga & Indo-Bangladesh Protocol Route connectivity."},
+      {"label": "Harit Nauka & Inland Vessels Act, 2021 Alignment", "text": "Drives green transition of inland vessels (electric/hybrid/hydrogen/LNG under Harit Nauka guidelines aligned with Maritime India Vision 2030) and digital registration/safety standards."}
+    ],
+    "power_nature": "Statutory Waterway Development, Conservancy & Navigation Regulator (subject to Central Govt policy directions, Sec. 26).",
+    "special_powers": "Empowered to regulate or prohibit dumping/encroachments/obstructions in National Waterway beds, fix conservancy/terminal user fees, enter joint ventures (2001 Amend.), and operate pilotage/meteorological aids.",
+    "jurisdiction_limits_and_exclusions": "Regulates ONLY declared National Waterways (currently 111 under 2016 Act) for SHIPPING AND NAVIGATION—does NOT control irrigation, dam operation, or interstate river water-sharing disputes (that is CWC #99 / River Boards / Tribunals under Ministry of Jal Shakti); does NOT regulate Major Sea Ports (Major Port Authorities under MoPSW) or merchant deep-sea shipping (DG Shipping).",
+    "reporting_chain": "Submits Annual Report and CAG-audited accounts to Central Government (MoPSW), laid before both Houses of Parliament (Sec. 24).",
+    "appellate_pathway": "Administrative/contractual disputes go to Arbitration / Civil Courts / High Courts; Central Govt exercises supervisory control under Sec. 26."
+  },
+  "genesis": {
+    "founding_committee": "Recommended by the National Transport Policy Committee (B.D. Pande Committee, 1980) to establish a dedicated central statutory body for inland water transport.",
+    "landmark_cases": [
+      {"label": "National Waterways Act, 2016 Consolidation", "text": "Repealed 5 separate river-specific Acts (NW-1 to NW-5) and consolidated 111 waterways under Union List Entry 24 ('Shipping and navigation on inland waterways declared by Parliament to be national waterways')."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Noida Headquarters Trap", "text": "Unlike NHAI (New Delhi), IWAI is headquartered in NOIDA, Uttar Pradesh (Sector-1)—a frequent factual Prelims trap!"},
+      {"label": "111 National Waterways & Constitutional Entry Trap", "text": "National Waterways are declared by Parliament under UNION List Entry 24 (111 NWs under the 2016 Act)—NOT State List! Yet IWAI regulates ONLY navigation/conservancy, while water supply/irrigation stays with States & Ministry of Jal Shakti (CWC #99)."},
+      {"label": "Nodal Ministry Trap", "text": "IWAI sits under Ministry of PORTS, SHIPPING AND WATERWAYS (MoPSW)—NOT Ministry of Jal Shakti and NOT MoRTH!"}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "IWAI (#79)", "CWC (#99)", "NHAI (#78)"],
+      "rows": [
+        ["Legal Status", "Statutory (IWAI Act, 1985)", "Executive Technical Org. (1945)", "Statutory (NHAI Act, 1988)"],
+        ["Nodal Ministry", "Ports, Shipping & Waterways", "Jal Shakti (DoWR, RD & GR)", "Road Transport & Highways"],
+        ["HQ & Focus", "Noida (UP); 111 NWs navigation", "New Delhi; flood forecasting, dams & water resources", "New Delhi; entrusted National Highways"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Inland Water Transport Directorates / Maritime Boards manage non-NW state waterways and ferry ghats; vessel registration unified under Inland Vessels Act, 2021.",
+    "upsc_categories": ["Geography", "Economics", "Polity", "Environment and Ecology", "Current Affairs"],
+    "linked_acts_and_missions": "IWAI Act 1985; National Waterways Act 2016 (111 NWs); Inland Vessels Act 2021; Jal Marg Vikas Project (NW-1); Harit Nauka; Arth Ganga; Sagarmala; NHAI (#78); CWC (#99)."
+  }
+}

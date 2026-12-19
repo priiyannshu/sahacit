@@ -1,0 +1,90 @@
+{
+  "id": "sebi",
+  "order": 45,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4a",
+  "verified_by": "verifier-4a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Securities and Exchange Board of India Act, 1992 (Act 15 of 1992; non-statutory est. 12 Apr 1988, statutory Ordinance 30 Jan 1992, Act 4 Apr 1992); SCRA, 1956; Depositories Act, 1996; Companies Act, 2013 Sec. 24; Securities Laws (Amendment) Acts 1995, 1999 & 2014; SEBI (Amendment) Act, 2002; Finance Act, 2018; Tribunals Reforms Act, 2026 (Act 17 of 2026); Securities Markets Code Bill, 2025 (Standing Committee on Finance Report, 23 July 2026, pending).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.sebi.gov.in/",
+        "https://prsindia.org/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Securities Markets Code Bill, 2025 remains pending after Parliamentary Standing Committee on Finance Report presented 23 July 2026 (removed unverified report ordinal); SAT governance updated per Tribunals Reforms Act, 2026 (Act 17 of 2026)."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Finance — Department of Economic Affairs, Capital Markets Division); SEBI Act, 1992 Sec. 3(3)–(4) (Head Office Mumbai; Regional Offices New Delhi, Kolkata, Chennai, Ahmedabad).",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://www.sebi.gov.in/",
+        "https://cabsec.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "DEA Capital Markets Division (not DFS) is nodal department; SEBI Rules 1992 are notified by MoF (DEA)."
+    },
+    "composition_and_eligibility": {
+      "citation": "SEBI Act, 1992 Sec. 4(1)(a)–(d), Sec. 4(3) & Sec. 4(5) (as amended by SEBI (Amendment) Act, 2002).",
+      "sources": [
+        "https://www.sebi.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "9-member Board: 1 Chairman + 2 officials from Ministry/Ministries dealing with Finance and administration of the Companies Act (Finance & MCA) + 1 RBI official + 5 CG-appointed members (at least 3 whole-time); tightened bare-Act Sec. 4(1)(b) wording."
+    },
+    "selection_and_appointment": {
+      "citation": "SEBI Act, 1992 Sec. 4(1) & Sec. 4(4); DFS/DEA Financial Sector Regulatory Appointment Search Committee (FSRASC) framework → ACC.",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://www.sebi.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "FSRASC headed by Cabinet Secretary recommends Chairman and WTMs for ACC approval."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "SEBI Act, 1992 Sec. 5(1)–(2); SEBI (Terms and Conditions of Service of Chairman and Members) Rules, 1992, Rule 3(2) & Rule 3(4).",
+      "sources": [
+        "https://www.sebi.gov.in/",
+        "https://dea.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Tenure (up to 5 yrs), 65-yr upper age ceiling, reappointment eligibility, and 1-year post-retirement govt-sanction bar sit in the 1992 Rules rather than bare Act text; 3 months' resignation/termination notice sits in Sec. 5(2)."
+    },
+    "removal_and_salary": {
+      "citation": "SEBI Act, 1992 Sec. 6(a)–(d) & proviso, Sec. 14 (SEBI General Fund), Sec. 15JA (penalties to Consolidated Fund of India), Sec. 16 & Sec. 17.",
+      "sources": [
+        "https://www.sebi.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 6 mandates removal on 4 grounds (hearing required for abuse of position); penalties go to CFI under Sec. 15JA."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "SEBI Act, 1992 Sec. 11, Sec. 11(3), Sec. 11(4), Sec. 11B & Explanation, Sec. 11C, Sec. 15T, Sec. 15Z, Sec. 18 & Sec. 28A; IFSCA Act, 2019 Sec. 13; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.sebi.gov.in/",
+        "https://sat.gov.in/",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "45-day appeal to SAT (Sec. 15T) and 60-day SC appeal on question of law (Sec. 15Z); GIFT City IFSC capital markets excluded under Sec. 13 IFSCA Act 2019."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "1988 MoF Resolution & Narasimham Committee (1991); Sahara India Real Estate Corpn. Ltd. v. SEBI (2012); NSDL v. SEBI (2017); SEBI v. Rakhi Trading Pvt. Ltd. (2018).",
+      "sources": [
+        "https://www.sebi.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "NSDL v. SEBI (2017) distinguishes quasi-judicial orders (appealable to SAT) from Sec. 11(1) administrative circulars (not appealable to SAT)."
+    }
+  },
+  "unresolved_flags": []
+}

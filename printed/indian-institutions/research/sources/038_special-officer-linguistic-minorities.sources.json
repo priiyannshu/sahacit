@@ -1,0 +1,83 @@
+{
+  "id": "special-officer-linguistic-minorities",
+  "order": 38,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2c",
+  "verified_by": "verifier-2c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution of India Part XVII, Chapter IV — Article 350B, inserted by Constitution (Seventh Amendment) Act, 1956 (office established July 1957).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-350b-special-officer-for-linguistic-minorities/",
+        "https://legislative.gov.in/constitution-of-india/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Minority Affairs (GoI Allocation of Business Rules, 1961); HQ shifted back to New Delhi effective 1 June 2015 from Prayagraj (Allahabad), where it operated for decades after its July 1957 creation + 3 Regional Offices at Belagavi, Chennai, Kolkata.",
+      "sources": [
+        "https://www.minorityaffairs.gov.in/",
+        "https://nclm.nic.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified HQ history: active HQ is New Delhi (shifted back effective 1 June 2015 from Allahabad/Prayagraj); 3 Regional Offices at Belagavi, Chennai, and Kolkata confirmed."
+    },
+    "composition_and_eligibility": {
+      "citation": "Article 350B(1): Single Special Officer (designated Commissioner for Linguistic Minorities); Constitution prescribes NO qualifications.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-350b-special-officer-for-linguistic-minorities/",
+        "https://nclm.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "selection_and_appointment": {
+      "citation": "Article 350B(1): Appointed by the President of India (no constitutional/statutory selection committee).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-350b-special-officer-for-linguistic-minorities/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Constitution (Art. 350B) is silent on tenure, upper age limit, reappointment, and post-retirement bars (governed by Central Govt executive terms).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-350b-special-officer-for-linguistic-minorities/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "Constitution (Art. 350B) is silent on salary, allowances, and removal procedure (funded under Ministry of Minority Affairs budget; not charged on CFI).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-350b-special-officer-for-linguistic-minorities/",
+        "https://www.minorityaffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Article 350B(2): Investigates constitutional (Arts. 29, 30, 347, 350, 350A) and nationally agreed safeguards for linguistic minorities; submits reports to President -> laid before each House of Parliament and sent to concerned State Govts; NO civil court or binding powers.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-350b-special-officer-for-linguistic-minorities/",
+        "https://nclm.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "States Reorganisation Commission (1953–55) recommendations -> 7th Constitutional Amendment Act, 1956; D.A.V. College v. State of Punjab (1971); T.M.A. Pai Foundation v. State of Karnataka (2002).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.constitutionofindia.net/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

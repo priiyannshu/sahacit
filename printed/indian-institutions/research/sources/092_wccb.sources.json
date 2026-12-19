@@ -1,0 +1,92 @@
+{
+  "id": "wildlife-crime-control-bureau",
+  "order": 92,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "batch-pilot",
+  "verified_by": "batch-0-fix-verifier",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Wild Life (Protection) Act, 1972, Chapter IVC (Secs. 38Y & 38Z), inserted by Wild Life (Protection) Amendment Act, 2006 (Act 39 of 2006); WCCB constituted 6 June 2007 (operational 2008); amended by Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, Secs. 20–21, w.e.f. 1 April 2023).",
+      "sources": [
+        "https://ntca.gov.in/wp-content/uploads/2025/08/The-Wild-Life-Protection-Amendment-Act-2022_compressed.pdf",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2022/The%20Wild%20Life%20(Protection)%20Amendment%20Act,%202022.pdf",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1923681",
+        "https://indiacode.ecourtsindia.com/wild-life-protection-act-1972/section/38Y/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact Gazette constitution date (6 June 2007; operational 2008) in anchor.basis and established_year, and separated Act 18 of 2022 (w.e.f. 1 April 2023) Secs. 20–21 changes to Chapter IVC/Sec. 38Y (renaming Chapter IVC & bureau title, updating 'Central Excise' to 'Central Goods and Services Tax' in Sec. 38Y(e), with Sec. 38Z untouched) from the separate Chapter VB CITES (Secs. 49D–49R & Schedule IV) and invasive alien species (Secs. 2(16A) & 62A) insertions."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38Y; MoEFCC WCCB Organizational Structure (HQ New Delhi; 5 Regional Offices, 3 Sub-Regional Offices, 5 Border Units: Moreh, Nathula, Motihari, Gorakhpur, Ramanathapuram).",
+      "sources": [
+        "https://moef.gov.in/storage/tender/Vacancy-Circular-PP-WCCB-28-02-2024.pdf",
+        "https://wccb.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Replaced erroneous 'Indo-Bangladesh' reference in composition.internal_wings with the 5 actual Border Units: Moreh (Indo-Myanmar), Nathula (Indo-China), Motihari & Gorakhpur (Indo-Nepal), and Ramanathapuram (Indo-Sri Lanka maritime)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38Y(a)–(f) (as amended by Act 18 of 2022); twin comparison Secs. 5A (NBWL), 38A(2) (CZA), 38L (NTCA).",
+      "sources": [
+        "https://indiacode.ecourtsindia.com/wild-life-protection-act-1972/section/38Y/",
+        "https://ntca.gov.in/wp-content/uploads/2025/08/The-Wild-Life-Protection-Amendment-Act-2022_compressed.pdf",
+        "https://indiankanoon.org/doc/183970319/",
+        "https://indiankanoon.org/doc/129893648/",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2282868&v=6&reg=48&lang=2"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated composition.members to enumerate Sec. 38Y(a)–(f) accurately, including DIG of Forests (Joint Director) under Sec. 38Y(d) and Additional Commissioner (Customs and Central Goods and Services Tax) (Joint Director) under Sec. 38Y(e), clearly distinguishing subordinate deputation posts under Sec. 38Y(f). Updated traps.common_traps and traps.twin_comparison to note CZA Sec. 38A(2) statutory silence ('a chairperson' appointed by Central Govt; Union Environment Minister chairs by appointment/convention, unlike statutory mandates in NBWL Sec. 5A and NTCA Sec. 38L)."
+    },
+    "selection_and_appointment": {
+      "citation": "Wild Life (Protection) Act, 1972, Secs. 3, 4 & 38Y; MoEFCC Deputation Recruitment Circulars.",
+      "sources": [
+        "https://indiacode.ecourtsindia.com/wild-life-protection-act-1972/section/38Y/",
+        "https://moef.gov.in/storage/tender/Vacancy-Circular-PP-WCCB-28-02-2024.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed: constituted by Central Government order in Official Gazette; officers drawn on deputation from Forest (IFoS), Police (IPS), and Customs & CGST cadres with no independent statutory selection panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38Y (statutory silence); Central Government Deputation & CCS Retirement Rules.",
+      "sources": [
+        "https://indiacode.ecourtsindia.com/wild-life-protection-act-1972/section/38Y/",
+        "https://moef.gov.in/storage/tender/Vacancy-Circular-PP-WCCB-28-02-2024.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed: Sec. 38Y prescribes no fixed statutory tenure, age cap, or post-retirement bar; governed by standard Central deputation tenure (typically 3–5 years) and 60-year Central service retirement."
+    },
+    "removal_and_salary": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38Y (no special statutory removal protection); Central Civil Services / Deputation Rules; MoEFCC Central Sector Budget.",
+      "sources": [
+        "https://indiacode.ecourtsindia.com/wild-life-protection-act-1972/section/38Y/",
+        "https://moef.gov.in/storage/tender/Vacancy-Circular-PP-WCCB-28-02-2024.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed: repatriation/removal governed by Central Government civil service deputation rules; funded via budgetary grant under MoEFCC."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38Z(1)–(2), Sec. 5(1), Sec. 50(1)&(8), Sec. 55.",
+      "sources": [
+        "https://indiankanoon.org/doc/1781078/",
+        "https://indiankanoon.org/doc/35052992/",
+        "https://indiankanoon.org/doc/42776376/",
+        "https://tribal.nic.in/downloads/FRA/Concerned%20Laws%20and%20Policies/Wildlife%20Protection%20Act,%201972.pdf"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added Sec. 5(1) to mandate.special_powers alongside Sec. 50(1), Sec. 50(8), and Sec. 55 per Sec. 38Z(2)(i), distinguished Sec. 50(8) investigative/evidentiary powers (search warrants, witness attendance on oath, discovery/production, evidence recording for Asst. Director/ACF+) from Sec. 50(1) entry/search/seizure/arrest, removed duplicate 'Operation Kurma', and fixed 'Operation Soft Gold' spelling in mandate.core_functions."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Tiger Task Force Report ('Joining the Dots', Sunita Narain Committee, 2005); PIB Releases PRID=1553561 (2018 UNEP Award) & PRID=1483576 (CITES Commendation for Operation Save Kurma).",
+      "sources": [
+        "https://archivepmo.nic.in/drmanmohansingh/press-details.php?nodeid=279",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1553561",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1483576"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected genesis.landmark_cases to distinguish the 2018 UNEP Asia Environmental Enforcement Award (Innovation—Wildlife Crime Database Management System facilitating Operations Save Kurma, Thunderbird & Wildnet), the 2020 UNEP Innovation Award (5th edition—Operation WILDNET-II), and the CITES Secretary-General's Certificate of Commendation (69th Standing Committee—Operation Save Kurma)."
+    }
+  },
+  "unresolved_flags": []
+}

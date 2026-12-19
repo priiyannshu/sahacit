@@ -1,0 +1,92 @@
+{
+  "id": "ugc-and-aicte",
+  "order": 127,
+  "part": 7,
+  "name": "University Grants Commission & AICTE",
+  "acronym": "UGC / AICTE",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "University Grants Commission (UGC) Act, 1956 (Act No. 3 of 1956, Secs. 3, 4, 5, 6, 12, 22–24) and All India Council for Technical Education (AICTE) Act, 1987 (Act No. 52 of 1987, Secs. 3, 4, 10, 12, 14, 21), enacted pursuant to Entry 66 of List I (Union List) — coordination and determination of standards in higher/technical education.",
+    "key_amendments": "UGC (Amendment) Act, 1985 (Act 70 of 1985) restructured Secs. 5–6 (tenure, 65-yr age cap, 2-term ceiling). Key 2023–2026 UGC Regulations: FHEI Campus Regulations, 2023; Institutions Deemed to be Universities Regulations, 2023; Recognition & Grant of Equivalence to Foreign Qualifications Regulations, 2025; Minimum Standards of Instruction (UG/PG) Regulations, 2025; UGC (Promotion of Equity in Higher Education Institutions) Regulations, 2026 (notified 13 Jan 2026; stayed by Supreme Court on 29 Jan 2026 under Art. 142, leaving 2012 Equity Regulations operative). Pending Bill: Viksit Bharat Shiksha Adhishthan Bill, 2025 (superseding draft HECI concepts; Cabinet approved 12 Dec 2025, introduced in Lok Sabha 15 Dec 2025, referred to 31-member Joint Parliamentary Committee 16 Dec 2025 — still unenacted in 2026; proposes subsuming UGC, AICTE & NCTE).",
+    "nodal_ministry": "Ministry of Education (Department of Higher Education)",
+    "established_year": "UGC: 1953 (inaugurated 28 Dec; statutory 1956) | AICTE: 1945 (advisory; statutory 1987, w.e.f. 28 Mar 1988)",
+    "headquarters": "New Delhi (UGC: Bahadur Shah Zafar Marg; AICTE: Nelson Mandela Marg, Vasant Kunj)",
+    "essential_summary": "Twin statutory apex regulators under Ministry of Education governing higher education standards, degree conferment, and university grants (UGC) and planned technical/management education standards (AICTE)."
+  },
+  "composition": {
+    "chairperson": "UGC: Whole-time Chairman appointed by Central Govt; MUST NOT be an officer of Central or any State Govt (Sec. 5(2)). AICTE: Chairman appointed by Central Govt (Sec. 3(4)(a)).",
+    "members": "UGC (Sec. 5(1) & 5(3)): 12-member Commission — 1 Chairman + 1 Vice-Chairman + 10 other members appointed by Central Govt: 2 Central Govt officers (Sec. 5(3)(a)); not less than 4 University teachers (Sec. 5(3)(b)); remaining (Sec. 5(3)(c)) chosen from agriculture/commerce/forestry/industry, learned professions (engineering, legal, medical), or VCs/educationists of repute (at least half of remainder non-govt officers). AICTE (Sec. 3(4)): 51-member Council — Chairman + Vice-Chairman + ex-officio Education Secretary, Educational Adviser (General), Chairs of 4 Regional Committees & All India Boards of Studies + reps of Finance & S&T Ministries, rotated Central Ministries, 2 MPs (1 LS + 1 RS), and rotated States/UTs (supported by a Central Govt-appointed Member-Secretary).",
+    "eligibility_rules": "UGC Chairman & non-official members must meet Sec. 5 academic/professional/non-official criteria; UGC Chairman cannot be a serving Central/State Govt officer. AICTE mixes ex-officio Union/Board officials with Central, Parliamentary, State/UT, and professional nominees.",
+    "internal_wings": "UGC: Regional Offices, Inter-University Centres (e.g., NAAC, INFLIBNET), Distance Education Bureau (DEB), Standing Committee on Foreign Higher Educational Institutions (FHEIs). AICTE: Executive Committee (Sec. 12), All India Boards of Studies (Vocational, Technical, UG, PG & Research, Management), and 4 Regional Committees (Sec. 14)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Education)",
+    "selection_committee": "Neither the UGC Act 1956 nor the AICTE Act 1987 mandates a statutory PM/LoP/CJI Selection Panel; appointments are made by Central Government via executive Search-cum-Selection Committees constituted under service/recruitment rules.",
+    "selection_short": "Central Govt via Search-cum-Selection Committee (executive rules)",
+    "tenure": "UGC (Sec. 6): Chairman 5 yrs | Vice-Chairman 3 yrs | Other members 3 yrs (casual vacancy u/s 6(4) gets a fresh full 3-yr term). AICTE (Sec. 4): Non-ex-officio members 3 yrs (5 yrs on initial constitution; casual vacancy serves remainder of term).",
+    "age_limit": "UGC (Sec. 6): 65 years for Chairman and Vice-Chairman (whichever earlier). AICTE Act 1987 is statutorily silent on upper age cap (governed by Central Govt service/recruitment rules).",
+    "reappointment_and_post_retirement": "UGC (Sec. 6(1) second proviso): Eligible for reappointment ONLY up to a maximum of TWO terms in any capacity (Chairman, Vice-Chairman, or member, excluding Sec. 5(3)(a) Central Govt officer members). Neither Act imposes a blanket statutory bar on post-retirement govt employment.",
+    "reappointment_short": "UGC: Max 2 terms (Sec. 6(1)); AICTE: Service/recruitment rules",
+    "resignation_to": "Central Government (Ministry of Education)",
+    "removal_procedure": "UGC: Central Govt removal/premature retirement & disqualifications (unsound mind, insolvency, conflict of interest, consecutive absences) under UGC (Disqualification, Retirement and Conditions of Service of Members) Rules, 1992 (framed u/s 25), plus automatic vacation on losing representative office. AICTE: Central Govt removal on insolvency/unsound mind/moral turpitude/abuse; Central Govt can also supersede the Council u/s 21.",
+    "removal_short": "Central Govt under statutory rules (UGC 1992 Rules; AICTE Sec. 21 supersession)",
+    "funding_and_salary": "Grants-in-aid voted by Parliament through Ministry of Education; UGC allocates block/development grants to eligible Sec. 2(f)/12B universities and colleges (AICTE provides technical scheme grants/approvals without UGC-scale university block funding)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Standards & Coordination (UGC Sec. 12)", "text": "Determines and maintains standards of teaching, examination, and research across universities; frames regulations on faculty qualifications, UG/PG instruction, Deemed Universities, and FHEI campuses in India."},
+      {"label": "Degree & Title Monopoly (UGC Secs. 3, 22–24)", "text": "Advises Central Govt on granting Deemed-to-be-University status (Sec. 3); enforces exclusive degree-conferring power (Sec. 22) and prohibits unauthorized use of 'University' (Sec. 23) with Sec. 24 penalties."},
+      {"label": "Funding & Grants Disbursal (UGC)", "text": "Allocates and disburses Central grants to Central Universities, State Universities, and colleges recognized under Secs. 2(f) and 12B (a power proposed to move to MoE under the pending 2025 Adhishthan Bill)."},
+      {"label": "Technical Education Norms (AICTE Sec. 10)", "text": "Plans and coordinates technical education (engineering, management, architecture, pharmacy, town planning), sets norms/curriculum standards, and grants approval for starting new technical institutions/programs."}
+    ],
+    "power_nature": "Statutory Regulatory, Standard-Setting, Grant-Disbursing (UGC) & Mandatory Approval (AICTE for technical institutions).",
+    "special_powers": "UGC Sec. 12 regulations carry binding statutory force nationwide under Entry 66 List I; UGC Sec. 24 empowers penal/recognition sanctions against unauthorized degree-awarding bodies; AICTE enforces mandatory inspection and approval norms over non-university technical institutions.",
+    "jurisdiction_limits_and_exclusions": "Medical education (NMC) and Legal education (BCI) sit OUTSIDE UGC/AICTE core professional regulation (and are excluded from the pending Viksit Bharat Shiksha Adhishthan Bill, 2025). AICTE CANNOT require prior approval from statutory Universities themselves to launch technical courses (Bharathidasan University v. AICTE, 2001). UGC Equity Regulations 2026 are currently stayed by SC (2012 Regulations apply).",
+    "reporting_chain": "Submit annual reports & audited accounts to Central Government (Ministry of Education), laid before both Houses of Parliament.",
+    "appellate_pathway": "Statutory administrative appeals to Central Govt (MoE) or internal review committees → Writ Jurisdiction of High Courts (Art. 226) / Supreme Court (Art. 32/136)."
+  },
+  "extra_tables": [
+    {
+      "title": "Higher Education Regulators: Current Statutory Twins vs. Pending 2025 Bill",
+      "headers": ["Dimension", "UGC (1956 Act)", "AICTE (1987 Act)", "Viksit Bharat Shiksha Adhishthan Bill, 2025 (Pending JPC)"],
+      "rows": [
+        ["Status", "Enacted Statutory Body (12 members)", "Enacted Statutory Body (51-member Council)", "Introduced 15 Dec 2025; referred to JPC 16 Dec 2025 (NOT enacted)"],
+        ["Core Scope", "General higher education standards, degrees & university grants", "Planned technical/management education & non-university approvals", "Umbrella regulator subsuming UGC, AICTE & NCTE via 3 Councils (Regulation, Accreditation, Standards)"],
+        ["Grant Disbursal", "UGC disburses Sec. 2(f)/12B university/college grants", "Scheme/project support only; no university block grants", "Separates regulation from funding (grants shifted to Ministry of Education)"],
+        ["Exclusions", "Professional Medical (NMC) & Legal (BCI) core domains", "Statutory Universities (Bharathidasan ruling), NMC, BCI", "Explicitly excludes Medical and Legal education"]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "UGC: Radhakrishnan University Education Commission (1948–49) recommended a statutory UGC modeled on the UK UGC (set up 1953, enacted 1956). AICTE: Sargent Plan / Central Advisory Board of Education (1944–45) led to advisory AICTE in Nov 1945 (given statutory status in 1987 via NEP 1986).",
+    "landmark_cases": [
+      {"label": "Prof. Yashpal v. State of Chhattisgarh (2005)", "text": "SC held Entry 66 List I gives Union/UGC paramountcy over higher education standards; struck down State notifications creating 100+ private universities without infrastructure or UGC norms."},
+      {"label": "Bharathidasan University v. AICTE (2001)", "text": "SC ruled that Universities established by statute do NOT need prior AICTE approval to start technical courses/departments (AICTE approval applies to affiliated/non-university technical institutions)."},
+      {"label": "Annamalai University v. Secy. to Govt (2009)", "text": "SC affirmed UGC Regulations framed under Sec. 26 read with Entry 66 List I prevail over conflicting State/Open University statutes (no relaxation of degree entry standards)."},
+      {"label": "Praneeth K. v. UGC (2020)", "text": "SC held UGC Sec. 12 guidelines on final-year examinations carry statutory force; States may adjust schedules under disaster law but cannot promote students without exams."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Pending Bill vs. Enacted Law Trap", "text": "The Viksit Bharat Shiksha Adhishthan Bill, 2025 (HECI successor) was introduced in Lok Sabha on 15 Dec 2025 and referred to a Joint Parliamentary Committee on 16 Dec 2025—UGC, AICTE, and NCTE have NOT yet been dissolved!"},
+      {"label": "UGC Chairman Non-Officer & 2-Term Cap", "text": "UGC Chairman CANNOT be a serving Central/State Govt officer (Sec. 5(2)), and Sec. 6(1) caps any non-official member/Chairman/Vice-Chairman at TWO terms total (not unlimited reappointment!)."},
+      {"label": "Universities vs. Technical Institutions (AICTE)", "text": "Per Bharathidasan University (2001), statutory universities do NOT require prior AICTE approval to run technical programs; AICTE approval binds standalone/affiliated technical institutions."},
+      {"label": "UGC Equity Regulations 2026 Stay", "text": "Although notified on 13 Jan 2026, the UGC (Promotion of Equity in HEIs) Regulations, 2026 were stayed by the Supreme Court on 29 Jan 2026—the 2012 Equity Regulations continue to apply pending adjudication."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "UGC", "AICTE", "NMC (#125) / BCI (#124)"],
+      "rows": [
+        ["Enabling Act", "UGC Act, 1956 (Act 3 of 1956)", "AICTE Act, 1987 (Act 52 of 1987)", "NMC Act, 2019 / Advocates Act, 1961"],
+        ["Nodal Ministry", "Ministry of Education", "Ministry of Education", "Health (NMC) / Law & Justice (BCI)"],
+        ["Grant-Disbursal", "Yes (core Sec. 2(f)/12B grants)", "No university block grants", "No"],
+        ["2025 Adhishthan Bill", "Proposed to be subsumed", "Proposed to be subsumed", "Explicitly excluded from Bill"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Higher Education Councils (SHECs, constituted under RUSA/NEP 2020) and State Technical Education Boards/Directorates; State Universities established under Entry 32 List II remain subject to Entry 66 List I standards.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NEP 2020; Viksit Bharat Shiksha Adhishthan Bill, 2025; NAAC; NIRF; RUSA / PM-USHA; NMC (#125); BCI (#124); NCERT (#128)."
+  }
+}

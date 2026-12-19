@@ -1,0 +1,90 @@
+{
+  "id": "ifsca",
+  "order": 48,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4a",
+  "verified_by": "verifier-4a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "International Financial Services Centres Authority Act, 2019 (Act 50 of 2019, assented 19 Dec 2019; est. 27 Apr 2020); Sec. 13, Sec. 14(2) & First Schedule (14 Acts); Finance Acts 2024–2026 (IFSC tax/leasing/fund alignments); Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf",
+        "https://ifsca.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected First Schedule count from '15+' to exact 14 Acts (7 RBI, 3 SEBI, 3 IRDAI, 1 PFRDA, amendable under Sec. 14(2)); Sec. 13(1) overrides First Schedule domestic Acts inside IFSCs."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Finance — Department of Economic Affairs); IFSCA Act, 2019 Sec. 4(3) (Headquarters GIFT City, Gandhinagar, Gujarat).",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://ifsca.gov.in/",
+        "https://cabsec.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "DEA (MoF) nodal department; HQ at GIFT City, Gandhinagar."
+    },
+    "composition_and_eligibility": {
+      "citation": "IFSCA Act, 2019 Sec. 5(1)(a)–(d) & Sec. 5(2).",
+      "sources": [
+        "https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf",
+        "https://ifsca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "9-member Authority: Chair + 4 nominees (1 each from RBI, SEBI, IRDAI, PFRDA) + 2 MoF officials + 2 CG appointees via Selection Committee."
+    },
+    "selection_and_appointment": {
+      "citation": "IFSCA Act, 2019 Sec. 5(1)(d) & Sec. 6; IFSCA (Salary, Allowances and other Terms and Conditions of Service of Chairperson and Members) Rules, 2020, Rule 3.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://dea.gov.in/",
+        "https://ifsca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Search-cum-Selection Committee headed by Cabinet Secretary recommends Chairperson & Sec. 5(1)(d) members; 4 sectoral regulators & MoF nominate their ex-officio seats."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "IFSCA Act, 2019 Sec. 6(1) & Sec. 6(3)(a); IFSCA (Salary, Allowances and other Terms and Conditions of Service of Chairperson and Members) Rules, 2020.",
+      "sources": [
+        "https://dea.gov.in/",
+        "https://ifsca.gov.in/",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected statutory source: 3-yr term, reappointment eligibility, and 65 (Chair) / 62 (WTM) age ceilings sit directly in Sec. 6(1) of IFSCA Act, 2019 (NOT delegated to Rules 2020), and resignation by ≥3 months' written notice sits in Sec. 6(3)(a)."
+    },
+    "removal_and_salary": {
+      "citation": "IFSCA Act, 2019 Sec. 6, Sec. 7(a)–(e) & proviso, Sec. 15 (IFSCA Fund), Sec. 16 (CAG audit) & Sec. 18.",
+      "sources": [
+        "https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 7 enumerated removal grounds with mandatory hearing for conflict/abuse."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "IFSCA Act, 2019 Sec. 12, Sec. 13(1)–(5), Sec. 17, Sec. 20, Sec. 22 & First Schedule; SEBI Act Sec. 15T / Insurance Act Sec. 110 / PFRDA Act Sec. 36 (SAT appeals); Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://ifsca.gov.in/",
+        "https://sat.gov.in/",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2019/The%20International%20Financial%20Services%20Centres%20Authority%20Act,%202019.pdf",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "No standalone IFSC tribunal; Sec. 13(4)–(5) routes appeals through First Schedule statutes (primarily SAT) with foreign-currency penalties. Domestic markets outside IFSCs excluded."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Percy Mistry Committee (2007); Raghuram Rajan Committee (2008); Union Budget 2019–20; Sec. 13(4) SAT appellate & FEMA non-resident IFSC framework.",
+      "sources": [
+        "https://ifsca.gov.in/",
+        "https://dea.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Consistent with 044_rbi.json and 044_rbi.sources.json twin comparison."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,86 @@
+{
+  "id": "nia",
+  "order": 109,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6a",
+  "verified_by": "verifier-6a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "National Investigation Agency Act, 2008 (Act No. 34 of 2008, enacted 31 Dec 2008); NIA (Amendment) Act, 2019 (Act No. 16 of 2019, w.e.f. 2 Aug 2019); BNS 2023 & BNSS 2023 (w.e.f. 1 July 2024 mapping IPC/CrPC references, incl. Ch. XXXI appeals subject to NIA Act Sec. 21).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.mha.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified NIA Act 2008, Act 16 of 2019 effective 2 Aug 2019, and 1 July 2024 BNS/BNSS mapping. Corrected overgeneralized 'Sec. 419 appeals' (which is acquittal-only CrPC 378) to BNSS Ch. XXXI appeals subject to Sec. 21 NIA Act."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Home Affairs (MHA, CTCR Division); NIA Headquarters, CGO Complex, Lodhi Road, New Delhi.",
+      "sources": [
+        "https://www.mha.gov.in/",
+        "https://nia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MHA nodal ministry (distinct from CBI under DoPT)."
+    },
+    "composition_and_eligibility": {
+      "citation": "NIA Act, 2008 Sec. 3 (constitution), Sec. 4(2) (DG administration, DGP rank), Sec. 15 (Special Public Prosecutors), Sec. 25 (rules).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DG-led federal investigative agency staffed by deputed IPS/State/CAPF officers."
+    },
+    "selection_and_appointment": {
+      "citation": "NIA Act, 2008 Sec. 4(2) — appointed by Central Government (ACC); no PM+LoP+CJI statutory panel.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.mha.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified absence of DSPE Sec. 4A-style statutory selection committee."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Governed by Central deputation / All India Services rules (no fixed 2-year statutory minimum or 5-year extension clause in NIA Act).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified NIA Act imposes no separate statutory tenure or post-retirement bar."
+    },
+    "removal_and_salary": {
+      "citation": "AIS / Central service pay scales and disciplinary rules; MHA voted budget (not charged on CFI).",
+      "sources": [
+        "https://www.mha.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed voted MHA grant and standard AIS disciplinary rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NIA Act, 2008 Secs. 1(2)(d), 3(2), 6(3) (15-day decision), 6(5) (suo motu Central Govt takeover without State consent), 6(6), 7, 8, 9, 10, 11, 21(1)–(5) (2-judge HC bench, 30 days / second proviso 90-day ceiling under SC scrutiny), 22, and Schedule (as amended 2019).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://indiankanoon.org/",
+        "https://prsindia.org/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Schedule additions (2019), Sec. 6 suo motu power, and exact text of Sec. 21(5) (30 days, sufficient cause, second proviso barring appeals after 90 days; clarified HC split under Art. 21 is pending SC adjudication)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "2nd ARC & post-26/11 (2008) legislation; State of AP v. Mohd. Hussain (SC, 2014); Naser Bin Abu Bakr Yafai v. State of Maharashtra (SC, 2021).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified SC rulings on Sec. 21 Division Bench appeal ceiling and Sec. 6(5) Special Court jurisdiction; twin table aligned with 028_central-bureau-of-investigation.json."
+    }
+  },
+  "unresolved_flags": []
+}

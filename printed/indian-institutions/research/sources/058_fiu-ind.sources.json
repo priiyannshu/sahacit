@@ -1,0 +1,87 @@
+{
+  "id": "fiu-ind",
+  "order": 58,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4c",
+  "verified_by": "verifier-4c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "GoI Office Memorandum dated 18 November 2004 (Dept of Revenue, MoF); Prevention of Money Laundering Act, 2002 (Act 15 of 2003, Secs. 2(1)(sa)(vi), 12, 12A, 12AA & 13); PMLA (Maintenance of Records) Rules, 2005; MoF Notification S.O. 1072(E) dated 7 March 2023 (VDA Service Providers); Tribunals Reforms Act, 2026 (Act 17 of 2026, First Schedule Sl. No. 2).",
+      "sources": [
+        "https://fiuindia.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 18 Nov 2004 O.M. creation, PMLA Secs. 12–13 statutory framework, May 2007 Egmont Group admission, and 7 Mar 2023 VDA SP notification S.O. 1072(E) (covering 5 VDA activities and referencing Sec. 2(47A) IT Act 1961). Added Tribunals Reforms Act, 2026 (Act 17 of 2026, effective 25 Aug 2026) governance of the SAFEMA/PMLA Appellate Tribunal under First Schedule Sl. No. 2."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Ministry of Finance, Department of Revenue); Office Memorandum dated 18 Nov 2004; HQ: Jeevan Bharati Building, Connaught Place, New Delhi.",
+      "sources": [
+        "https://fiuindia.gov.in/",
+        "https://dor.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "FIU-IND functions under Dept of Revenue (MoF) and reports directly to the Economic Intelligence Council (EIC) headed by Union Finance Minister."
+    },
+    "composition_and_eligibility": {
+      "citation": "GoI Office Memorandum dated 18 Nov 2004; PMLA 2002 Sec. 13 (Director, FIU-IND); Central Staffing Scheme / IRS & regulator deputation norms.",
+      "sources": [
+        "https://fiuindia.gov.in/",
+        "https://dor.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Headed by Director (Joint Secretary / Additional Secretary rank) with multi-disciplinary officers from CBDT, CBIC, RBI, SEBI, ED, and CBI."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Staffing Scheme / Department of Revenue appointment approved by Appointments Committee of the Cabinet (ACC).",
+      "sources": [
+        "https://dor.gov.in/",
+        "https://fiuindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No separate statutory selection committee in PMLA for Director, FIU-IND (unlike CVC Act Sec. 25 for ED Director)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Central Staffing Scheme deputation tenure (typically 3–5 years / ACC extensions) and Central Civil Services superannuation rules (60 years).",
+      "sources": [
+        "https://dor.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Standard central deputation/CCS norms govern tenure and age."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Services service/deputation rules; Dept of Revenue budgetary grant voted by Parliament.",
+      "sources": [
+        "https://dor.gov.in/",
+        "https://fiuindia.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "No separate statutory removal threshold; governed by central government service rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "PMLA 2002 Secs. 12, 12A, 13(2)(d) (monetary penalty ₹10,000–₹1,00,000 per failure), Sec. 26 (45-day appeal to Appellate Tribunal SAFEMA/PMLA), Sec. 42 (60-day appeal to High Court + 60-day condonable extension); Tribunals Reforms Act, 2026 (Act 17 of 2026) First Schedule Sl. No. 2.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://fiuindia.gov.in/",
+        "https://atfp.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified reporting directly to EIC (not ED), absence of arrest/attachment/ECIR powers, VDA registration/compliance enforcement, Sec. 13(2)(d) ₹10,000–₹1,00,000 penalty, and Sec. 26/42 appellate timelines. Updated mandate.appellate_pathway to include Tribunals Reforms Act, 2026 (Act 17 of 2026) First Schedule Sl. No. 2 & NTC governance of SAFEMA/PMLA Appellate Tribunal and the 60-day condonable extension under Sec. 42 PMLA."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "GoI O.M. 18 Nov 2004; Egmont Group admission May 2007; PayPal Payments Pvt. Ltd. v. FIU-IND (Delhi HC, 2023).",
+      "sources": [
+        "https://fiuindia.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Egmont Group 2007 milestone and Delhi HC 2023 PayPal reporting-entity judgment."
+    }
+  },
+  "unresolved_flags": []
+}

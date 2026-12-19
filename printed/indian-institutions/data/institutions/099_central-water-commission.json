@@ -1,0 +1,95 @@
+{
+  "id": "central-water-commission",
+  "order": 99,
+  "part": 5,
+  "name": "Central Water Commission",
+  "acronym": "CWC",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Executive resolution dated 4 April 1945 establishing the Central Waterways, Irrigation and Navigation Commission (CWINC); merged with Central Electricity Commission in April 1951 to form Central Water and Power Commission (CW&PC), and bifurcated in 1974 into CWC (water) and Central Electricity Authority (CEA, power). Functions as an attached office (non-statutory).",
+    "key_amendments": "Enactment of the Dam Safety Act, 2021 shifted statutory dam-safety regulatory enforcement to the newly created National Committee on Dam Safety (NCDS) and National Dam Safety Authority (NDSA), while CWC retains technical design, flood forecasting, hydrological data, and project appraisal roles.",
+    "nodal_ministry": "Ministry of Jal Shakti (Department of Water Resources, River Development & Ganga Rejuvenation)",
+    "established_year": "1945 (4 April, as CWINC; named CWC in 1974)",
+    "headquarters": "New Delhi (Sewa Bhawan, R.K. Puram) + 13 Regional Field Offices",
+    "essential_summary": "India's premier executive technical organization for surface water resources—handling flood forecasting, techno-economic appraisal of major irrigation/hydel projects, dam design, hydrological monitoring, and technical support on inter-state & international river disputes."
+  },
+  "composition": {
+    "chairperson": "1 Chairman holding the rank and status of Ex-Officio Secretary to the Government of India.",
+    "members": "Chairman (Ex-Officio Secretary) + 3 full-time Members (each holding Ex-Officio Additional Secretary rank) heading CWC's 3 functional Wings: Member (Designs & Research), Member (River Management), and Member (Water Planning & Projects).",
+    "eligibility_rules": "Manned primarily by officers of the Central Water Engineering Service (CWES, Group 'A' organized central engineering service recruited via UPSC Engineering Services Examination).",
+    "internal_wings": "3 Functional Wings at HQ (Designs & Research [D&R], River Management [RM], Water Planning & Projects [WP&P]) + 13 regional organizations across major river basins + National Water Academy (Pune) for capacity building."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet for Chairman and Members)",
+    "selection_committee": "Departmental promotion / ACC empanelment from senior CWES Group 'A' cadre and eligible engineering officers (no independent statutory Selection Panel).",
+    "selection_short": "Central Govt (ACC) from senior CWES engineering cadre",
+    "tenure": "Governed by Central Civil Service tenure and superannuation rules (no fixed statutory term).",
+    "age_limit": "60 years (Central civil service retirement age).",
+    "reappointment_and_post_retirement": "Standard Central civil service rules; no statutory post-retirement bar.",
+    "reappointment_short": "Standard civil-service retirement rules (60 yrs)",
+    "resignation_to": "Central Government (Ministry of Jal Shakti)",
+    "removal_procedure": "Central Civil Service (Classification, Control and Appeal) rules / Central Government transfer or repatriation.",
+    "removal_short": "Central Govt civil-service disciplinary/transfer rules",
+    "funding_and_salary": "Budgetary grants under Department of Water Resources, RD & GR, Ministry of Jal Shakti."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Flood Forecasting & Hydrological Monitoring",
+        "text": "Operates India's national flood forecasting network across major river basins and reservoirs, issuing flood bulletins and inflow forecasts while collecting hydrological/water-quality data."
+      },
+      {
+        "label": "Techno-Economic Project Appraisal",
+        "text": "Appraises techno-economic viability of major and medium irrigation, flood-control, and multipurpose river-valley projects proposed by States; monitors centrally assisted schemes (PMKSY-AIBP)."
+      },
+      {
+        "label": "Dam Engineering, Inter-State & Bilateral Support",
+        "text": "Provides specialized dam/barrage design & research, renders technical data/advice to Inter-State River Water Disputes Tribunals, and supports bilateral water treaties with Nepal, Bhutan, China, Pakistan & Bangladesh."
+      }
+    ],
+    "power_nature": "Executive Technical & Advisory Body (non-statutory—offers technical clearance/advice, not judicial awards or statutory penal orders).",
+    "special_powers": "No statutory judicial, arrest, or penal powers; acts as apex national repository of surface hydrological data and project appraisal standards.",
+    "jurisdiction_limits_and_exclusions": "Handles surface water & river-valley engineering—does NOT regulate groundwater extraction/NOCs (CGWA/CGWB), does NOT adjudicate inter-state water disputes (Art. 262 / Tribunals under ISRWD Act 1956), and no longer holds statutory dam-safety enforcement power (vested in NDSA under Dam Safety Act 2021).",
+    "reporting_chain": "Attached office reporting directly to Department of Water Resources, RD & GR, Ministry of Jal Shakti.",
+    "appellate_pathway": "Not an adjudicatory/regulatory tribunal; administrative actions subject to Central Govt administrative review or constitutional writ (Art. 226/32)."
+  },
+  "genesis": {
+    "founding_committee": "Conceptualized in 1945 by Dr. B.R. Ambedkar (then Member for Labour in Viceroy's Executive Council) with Rai Bahadur A.N. Khosla as founder Chairman of CWINC to plan multi-purpose river valley development.",
+    "landmark_cases": [
+      {
+        "label": "Evolution (1945 -> 1951 -> 1974 -> 2021)",
+        "text": "Founded as CWINC (1945), merged with Central Electricity Commission into CW&PC (1951), bifurcated into CWC & CEA (1974), and complemented by statutory NDSA under the Dam Safety Act, 2021."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "NOT Statutory Trap (Classic!)",
+        "text": "CWC is an EXECUTIVE attached office (created by 1945 executive resolution), NOT a statutory body—unlike NDSA (Dam Safety Act 2021), CGWA (EPA 1986), or Inter-State River Water Disputes Tribunals (ISRWD Act 1956)!"
+      },
+      {
+        "label": "Dr. B.R. Ambedkar Genesis Trap",
+        "text": "Dr. B.R. Ambedkar played the pivotal founding role in establishing CWINC (1945) and India's multi-purpose river-valley policy as Labour Member."
+      },
+      {
+        "label": "Surface Water vs Groundwater & Dam Safety Trap",
+        "text": "CWC handles surface water, flood forecasting & project design, whereas CGWA/CGWB handle groundwater, and NDSA (2021) is the statutory dam-safety regulator."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "CWC", "NDSA", "CGWA / CGWB"],
+      "rows": [
+        ["Legal Status", "Executive attached office (1945)", "Statutory Regulator (Dam Safety Act, 2021)", "CGWA Statutory (1997) / CGWB Executive (1970)"],
+        ["Nodal Ministry", "Ministry of Jal Shakti", "Ministry of Jal Shakti", "Ministry of Jal Shakti"],
+        ["Core Domain", "Flood forecasting, river design & project appraisal", "Statutory dam safety compliance & State DSOs", "Groundwater NOCs, penalties & aquifer mapping"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Irrigation / Water Resources Departments (State governments propose major/medium projects to CWC for techno-economic appraisal).",
+    "upsc_categories": ["Geography", "Polity", "Environment and Ecology"],
+    "linked_acts_and_missions": "Dam Safety Act 2021 (NDSA); Inter-State River Water Disputes Act 1956; PMKSY; National Hydrology Project; CGWA/CGWB (#98); NMCG (#100)."
+  }
+}

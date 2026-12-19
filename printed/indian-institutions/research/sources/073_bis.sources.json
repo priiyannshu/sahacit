@@ -1,0 +1,88 @@
+{
+  "id": "bis",
+  "order": 73,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5b",
+  "verified_by": "verifier-5b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Bureau of Indian Standards Act, 2016 (Act No. 11 of 2016, assented 21 Mar 2016, w.e.f. 12 Oct 2017, replacing BIS Act, 1986); BIS Rules, 2018",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.bis.gov.in/",
+        "https://egazette.gov.in/",
+        "https://www.prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 2016 Act commencement on 12 Oct 2017 replacing 1986 Act; confirmed BIS Act, 2016 was NOT amended in the final enacted Schedule of Jan Vishwas Act, 2026 (Act 8 of 2026) and updated key_amendments accordingly."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department of Consumer Affairs, Ministry of Consumer Affairs, Food and Public Distribution; HQ Manak Bhavan, New Delhi",
+      "sources": [
+        "https://www.bis.gov.in/",
+        "https://consumeraffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Department of Consumer Affairs (MoCAF&PD) and Manak Bhavan, New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "BIS Act, 2016 Secs. 3, 4, 5, 7; BIS Rules, 2018 Rules 3(1)(a)–(m), 3(3), 4 & 9",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.bis.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added exact 27-member Governing Council breakdown under Rule 3(1)(a)–(m) (President, VP, Secy CA, DG, 2 MPs, 3 Central Ministries, 5 State/UT zonal reps, 2 consumer, 1 farmer, 5 industry/CPSE, 3 S&T/research, 1 regulator, 1 accreditation body) plus up to 15 associated S&T experts under Rule 3(3)."
+    },
+    "selection_and_appointment": {
+      "citation": "BIS Act, 2016 Secs. 3 & 7; BIS Rules, 2018 Rule 9",
+      "sources": [
+        "https://www.bis.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Central Govt appoints Governing Council members and DG BIS under Rule 9 / CSS norms."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "BIS Rules, 2018 Rule 4 (2 yrs for non-ex-officio Council members) & Rule 9 (DG 3 yrs extendable up to +2 yrs, max age 60 yrs)",
+      "sources": [
+        "https://www.bis.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Rule 4 (2-yr term, eligible for reappointment) and Rule 9 (DG 3 yrs extendable up to 2 yrs, capped at 60 yrs)."
+    },
+    "removal_and_salary": {
+      "citation": "BIS Act, 2016 Secs. 18–20, 23–24; BIS Rules, 2018 Rule 9",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.bis.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified CCS/deputation removal/repatriation of DG, CAG audit (Sec. 23), and Parliamentary laying (Sec. 24)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "BIS Act, 2016 Secs. 10, 14–18, 28, 29(3), 33, 34",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.bis.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified QCOs (Secs. 16–17), mandatory HUID hallmarking (Sec. 14), Sec. 29(3) cognizable offence (>=₹2L / >=₹5L / 10x value / 2 yrs jail), Sec. 33 compounding (3-yr reset), and Sec. 34 appeal to DG -> Central Govt."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "ISI (6 Jan 1947) → BIS Act 1986 (1 Apr 1987) → BIS Act 2016 (12 Oct 2017); WTO-TBT Enquiry Point",
+      "sources": [
+        "https://www.bis.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed institutional lineage from 1947 ISI through 1986 and 2016 Acts."
+    }
+  },
+  "unresolved_flags": []
+}

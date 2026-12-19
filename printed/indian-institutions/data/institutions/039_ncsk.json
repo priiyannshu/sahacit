@@ -1,0 +1,96 @@
+{
+  "id": "ncsk",
+  "order": 39,
+  "part": 2,
+  "name": "National Commission for Safai Karamcharis",
+  "acronym": "NCSK",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory / Non-Statutory",
+    "basis": "Originally established as a statutory body on 12 Aug 1994 under the National Commission for Safai Karamcharis Act, 1993 (Act No. 64 of 1993). The 1993 Act had a sunset clause and LAPSED on 29 February 2004; since then, NCSK continues as a non-statutory body extended periodically by Union Cabinet Resolutions, while exercising statutory monitoring functions under Sec. 31 of the Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 (Act 25 of 2013).",
+    "key_amendments": "1993 Act extended twice (1997 -> 31 Mar 2002; 2002 -> 29 Feb 2004) before lapsing on 29 Feb 2004. Subsequently extended periodically by Cabinet Resolutions (most recently, Union Cabinet on 7 Feb 2025 approved a 3-year extension beyond 31 Mar 2025 up to 31 March 2028 with ~₹50.91 crore outlay). MS Act 2013 Sec. 31 conferred statutory monitoring duties over manual scavenging eradication.",
+    "nodal_ministry": "Ministry of Social Justice and Empowerment (Department of Social Justice and Empowerment)",
+    "established_year": "1994 (12 Aug 1994 under 1993 Act; non-statutory since 1 Mar 2004)",
+    "headquarters": "New Delhi (Lok Nayak Bhavan)",
+    "essential_summary": "Unique body that transitioned from statutory (1994–2004) to non-statutory (extended via Cabinet resolutions up to 31 Mar 2028), mandated to safeguard Safai Karamcharis' welfare and monitor implementation of the Manual Scavengers Act, 2013."
+  },
+  "composition": {
+    "chairperson": "Chairperson appointed by the Central Government (Rank of Union Minister of State by Government resolution/order).",
+    "members": "1 Chairperson + 1 Vice-Chairperson + 5 Members (including at least 1 woman member, mirroring original 1993 Act Sec. 3 structure; Vice-Chairperson & Members hold Secretary to GoI rank).",
+    "eligibility_rules": "Appointed by Central Govt from persons connected with socio-economic welfare and upliftment of Safai Karamcharis (non-statutory Cabinet resolution criteria; no constitutional or active statutory eligibility test).",
+    "internal_wings": "Secretariat headed by Secretary (Civil Servant) under Dept. of Social Justice & Empowerment; no permanent statutory regional benches (conducts State-level field reviews)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Department of Social Justice & Empowerment, MSJE)",
+    "selection_committee": "No independent statutory Selection Committee; appointed by Central Government.",
+    "selection_short": "Central Govt appointment (no statutory selection panel)",
+    "tenure": "3 years (or coterminous with the Commission's Cabinet-extended tenure—currently extended up to 31 March 2028)",
+    "age_limit": "Not fixed by statute (1993 Act lapsed; governed by executive resolution terms)",
+    "reappointment_and_post_retirement": "Governed by executive Government resolutions; no statutory bar on reappointment or post-retirement government employment.",
+    "reappointment_short": "Executive resolution terms (no statutory bar)",
+    "resignation_to": "Central Government (Ministry of Social Justice & Empowerment)",
+    "removal_procedure": "Executive pleasure / Government resolution terms of appointment (no constitutional or active statutory removal protection since 1993 Act lapsed in 2004).",
+    "removal_short": "Central Govt executive terms (1993 Act lapsed)",
+    "funding_and_salary": "Central Government budgetary grant under MSJE (e.g., ~₹50.91 crore approved for 2025–2028 extension); Chairperson enjoys Union MoS rank and Vice-Chairperson/Members enjoy Secretary to GoI rank."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Safai Karamchari Welfare & Grievances",
+        "text": "Recommends action plans to eliminate inequalities in status, facilities & opportunities for Safai Karamcharis; investigates specific grievances and takes suo motu notice of non-implementation of welfare schemes, hazardous-cleaning safety norms (zero-fatality goal), and wage/health guidelines."
+      },
+      {
+        "label": "Statutory Monitoring under MS Act, 2013 (Sec. 31)",
+        "text": "Monitors implementation of the Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013; inquires into complaints of contravention/non-implementation; advises Central/State Govts on effective enforcement; takes suo motu notice of MS Act violations."
+      }
+    ],
+    "power_nature": "Non-Statutory Recommendatory & Monitoring Body (with statutory monitoring mandate under MS Act 2013 Sec. 31; recommendations are advisory, NOT binding).",
+    "special_powers": "NO Civil Court powers (since NCSK Act 1993 lapsed on 29 Feb 2004, NCSK cannot summon witnesses on oath or compel document production like a Civil Court). Under MS Act, 2013 Sec. 31(2), however, NCSK has statutory power to call for information from any Government, local, or other authority regarding Act implementation/contraventions.",
+    "jurisdiction_limits_and_exclusions": "Cannot issue binding orders, impose penalties, or award statutory compensation; overlaps in SC-community matters with NCSC (Art. 338), though NCSK focuses specifically on Safai Karamcharis across communities.",
+    "reporting_chain": "Submits Annual Reports and recommendations to the Central Government (MSJE), which lays them before Parliament.",
+    "appellate_pathway": "Advisory recommendations only (no appellate tribunal); enforcement of manual scavenging bans & sewer-death compensation is pursued via Police/Magistrates (MS Act 2013) and High Court/SC writs."
+  },
+  "genesis": {
+    "founding_committee": "Enacted via NCSK Act, 1993 (constituted Aug 1994) to address socio-economic conditions of sanitation workers; transitioned to non-statutory resolution status after the 1993 Act's sunset clause took effect on 29 Feb 2004.",
+    "landmark_cases": [
+      {
+        "label": "Safai Karamchari Andolan v. Union of India (2014)",
+        "text": "SC banned hazardous manual sewer/septic-tank entry except in extreme notified emergencies with safety gear, mandated ₹10 lakh compensation for sewer deaths (enhanced to ₹30 lakh in Dr. Balram Singh v. UoI, Oct 2023), and ordered strict MS Act 2013 enforcement."
+      },
+      {
+        "label": "Dr. Balram Singh v. Union of India (Oct 2023)",
+        "text": "SC directed Centre and States to completely eradicate manual scavenging, enhanced sewer-death compensation to ₹30 lakh (permanent disability ₹20 lakh), and mandated accountability of Central/State agencies."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Statutory vs Non-Statutory Status Trap",
+        "text": "NCSK is a classic UPSC trap: it WAS created as a statutory body (1993 Act, constituted Aug 1994), but the 1993 Act LAPSED on 29 Feb 2004! Since March 2004 it is a NON-STATUTORY body extended via Cabinet resolutions (currently extended up to 31 March 2028)."
+      },
+      {
+        "label": "Civil Court Powers Trap",
+        "text": "Unlike NCSC (Art. 338), NHRC, NCW, or NCM, NCSK currently does NOT have Civil Court powers—even though it performs statutory monitoring functions under Sec. 31 of the MS Act, 2013!"
+      },
+      {
+        "label": "Community Scope Trap",
+        "text": "NCSK covers Safai Karamcharis (sanitation workers) regardless of caste/religion, whereas NCSC (Art. 338) covers Scheduled Castes broadly (though many Safai Karamcharis overlap)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NCSK", "NCSC (Art. 338)"],
+      "rows": [
+        ["Legal Status", "Non-statutory (1993 Act lapsed 29 Feb 2004; ext. to 31 Mar 2028)", "Constitutional (Art. 338, 89th Amend. 2003)"],
+        ["Nodal Ministry", "Ministry of Social Justice & Empowerment", "Ministry of Social Justice & Empowerment"],
+        ["Civil Court Powers", "NO (non-statutory; MS Act Sec. 31 monitoring only)", "YES (Art. 338(8) full Civil Court powers)"],
+        ["Target Scope", "Safai Karamcharis & manual scavenging eradication", "All Scheduled Castes across all sectors"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Safai Karamchari Commissions (constituted in several States); State/District Vigilance Committees under MS Act, 2013.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "NCSK Act 1993 (lapsed 2004); MS Act 2013 (Sec. 31); NAMASTE Scheme (Mechanised Sanitation Ecosystem); NCSC (#32)."
+  }
+}

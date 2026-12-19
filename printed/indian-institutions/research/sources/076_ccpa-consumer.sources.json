@@ -1,0 +1,88 @@
+{
+  "id": "ccpa-consumer",
+  "order": 76,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5b",
+  "verified_by": "verifier-5b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Consumer Protection Act, 2019 (Act No. 35 of 2019, Chapter III Secs. 10–27; CCPA est. 24 July 2020); Guidelines on Misleading Ads (2022), Dark Patterns (2023), Greenwashing (Oct 2024)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://consumeraffairs.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified CPA 2019 Chapter III, July 24, 2020 establishment notification, 2023 Dark Patterns Guidelines (13 patterns), and Oct 2024 Greenwashing Guidelines."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department of Consumer Affairs, Ministry of Consumer Affairs, Food and Public Distribution; HQ New Delhi",
+      "sources": [
+        "https://consumeraffairs.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Dept of Consumer Affairs (MoCAF&PD) and New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Consumer Protection Act, 2019 Secs. 10–17; CCPA (Qualification, Method of Recruitment, Procedure for Appointment, Term of Office, Resignation and Removal of Chief Commissioner and Commissioners) Rules, 2020",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://consumeraffairs.gov.in/",
+        "https://www.prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added mandatory >=25 years' professional experience requirement under CCPA Rules, 2020 alongside Chief Commissioner + 2 Commissioners (goods & services), DG Investigation Wing (Sec. 15), and District Collectors (Secs. 16–17)."
+    },
+    "selection_and_appointment": {
+      "citation": "Consumer Protection Act, 2019 Sec. 11; CCPA Rules, 2020",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://consumeraffairs.gov.in/",
+        "https://www.prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected draft's generic ACC description to specify the CCPA Rules 2020 Selection Committee chaired by a Member of NITI Aayog with two Central Govt Secretaries (Consumer Affairs & Legal Affairs)."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Consumer Protection Act, 2019 Sec. 11; CCPA Rules, 2020",
+      "sources": [
+        "https://consumeraffairs.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 5-yr term or 65-yr age limit, eligible for reappointment up to 65 yrs."
+    },
+    "removal_and_salary": {
+      "citation": "Consumer Protection Act, 2019 Secs. 11, 25–27; CCPA Rules, 2020",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://consumeraffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Central Govt removal grounds under CCPA Rules 2020, Sec. 26 CAG audit, and Sec. 27 Parliamentary laying."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Consumer Protection Act, 2019 Secs. 18, 20, 21, 22, 24, 88–89; Tribunals Reforms Act, 2026 (Act 17 of 2026, First Schedule Sl. No. 14 for NCDRC)",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.pib.gov.in/",
+        "https://consumeraffairs.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Sec. 24 30-day appeal to NCDRC and noted in twin_comparison that NCDRC is governed under Tribunals Reforms Act, 2026 (Act 17 of 2026, First Schedule Sl. No. 14)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "CPA 2019 legislative history; 2025–2026 Dark Patterns & Coaching/Service-Charge enforcement orders",
+      "sources": [
+        "https://www.pib.gov.in/",
+        "https://consumeraffairs.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 2025 self-audit declarations by 26 e-commerce platforms and June 2026 dark-pattern penalties."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,74 @@
+{
+  "id": "wdra",
+  "order": 75,
+  "part": 4,
+  "name": "Warehousing Development and Regulatory Authority",
+  "acronym": "WDRA",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Warehousing (Development and Regulation) Act, 2007 (Act No. 37 of 2007, assented 19 Sept 2007; Act commenced 25 Oct 2010, establishing WDRA on 26 Oct 2010).",
+    "key_amendments": "Warehousing (Development and Regulation) Registration of Warehouses Rules, 2017 & 2025 Amendment Rules mandated complete transition from paper Negotiable Warehouse Receipts (NWRs) to electronic NWRs (eNWRs). Draft WDR Amendment Bill underwent stakeholder consultation but remains un-enacted. (Note: Neither Jan Vishwas Act, 2023 nor Jan Vishwas Act, 2026 [Act 8 of 2026] amended the 2007 WDRA Act; Jan Vishwas 2023 omitted Sec. 38 of the separate Warehousing Corporations Act, 1962.)",
+    "nodal_ministry": "Ministry of Consumer Affairs, Food and Public Distribution (Department of Food and Public Distribution — DFPD)",
+    "established_year": "2010 (26 October 2010)",
+    "headquarters": "Hauz Khas Institutional Area, New Delhi",
+    "essential_summary": "India's statutory warehouse regulator under DFPD—registering and accrediting scientific agricultural warehouses and regulating electronic Negotiable Warehouse Receipts (eNWRs) so farmers can obtain post-harvest pledge finance without distress selling."
+  },
+  "composition": {
+    "chairperson": "Chairperson (Sec. 25(a)) — rank/salary equivalent to Secretary to the Government of India (Sec. 28).",
+    "members": "Compact 3-member max Authority (Sec. 25): 1 Chairperson + NOT MORE THAN 2 other full-time Members (salary equivalent to Additional Secretary to GoI, Sec. 28).",
+    "eligibility_rules": "Sec. 25: Appointed by Central Government from persons of ability, integrity, and standing with wide knowledge and experience in inventory management, insurance, preservation, quality control, agriculture banking, finance, economics, law, or administration.",
+    "internal_wings": "Accreditation & Registration Division; eNWR Repository Oversight (NERL — National E-Repository Ltd. & CCRL — CDSL Commodity Repository Ltd.); Legal & Inspection Wing."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Department of Food & Public Distribution) under Sec. 25.",
+    "selection_committee": "Search-cum-Selection Committee constituted by Central Government under WDRA (Conditions of Service) Rules (no separate statutory panel fixed inside Sec. 25).",
+    "selection_short": "Central Govt via Search-cum-Selection Committee",
+    "tenure": "Not exceeding 5 years (Sec. 26(1)).",
+    "age_limit": "65 years (whichever earlier — Sec. 26(1) proviso, for both Chairperson and Members).",
+    "reappointment_and_post_retirement": "Eligible for reappointment (Sec. 26(1), up to age 65). STRICT POST-RETIREMENT BAR under Sec. 29: barred for 2 years after ceasing to hold office from accepting ANY employment in any concern in the warehousing sector without prior Central Government approval!",
+    "reappointment_short": "Eligible for reappointment (max 65 yrs); 2-yr warehousing employment bar (Sec. 29)",
+    "resignation_to": "Central Government by giving not less than 3 months' written notice (Sec. 26(2)).",
+    "removal_procedure": "Removed by Central Government (Sec. 27(1)) if adjudged insolvent, physically/mentally incapable, convicted of moral turpitude, acquired prejudicial financial/other interest, or abused position against public interest. Mandatory reasonable opportunity of being heard on conflict-of-interest or abuse grounds (Sec. 27(2)). Central Govt may also supersede Authority up to 6 months in public interest/default (Sec. 41).",
+    "removal_short": "Central Govt (Sec. 27: statutory grounds + hearing on conflict/abuse)",
+    "funding_and_salary": "Warehousing Development and Regulatory Authority Fund (Sec. 37 — Central Govt grants, registration/accreditation fees); Chairperson paid Secretary-level and Members Additional Secretary-level salary (Sec. 28); accounts audited by CAG (Sec. 38) and laid before Parliament (Sec. 39)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Negotiable Warehouse Receipts (eNWRs) & Pledge Finance (Sec. 35)", "text": "Regulates issuance, transfer, and negotiability of eNWRs through registered repositories (NERL, CCRL) and links registered warehouses with e-NAM and scheduled banks so farmers obtain low-cost post-harvest loans without distress sales."},
+      {"label": "Warehouse Registration & Accreditation Agencies", "text": "Registers warehouses meeting scientific storage/assaying norms (Secs. 3–6) and accredits Accreditation Agencies to inspect and grade agricultural & non-agricultural godowns."},
+      {"label": "Repository & Depository Oversight", "text": "Certifies and supervises eNWR repositories, prescribes mandatory insurance/security safeguards for stored commodities, and enforces quality/quantity accountability of warehousemen."}
+    ],
+    "power_nature": "Statutory Sectoral Regulator for negotiable warehouse receipts and registered scientific warehousing.",
+    "special_powers": "Power to inspect registered warehouses, suspend/cancel registration, prescribe eNWR repository norms, and call for information/inquiries (Secs. 35–36); Central Govt may issue binding policy directions (Sec. 40) or supersede WDRA for up to 6 months (Sec. 41).",
+    "jurisdiction_limits_and_exclusions": "Regulates ONLY registered warehouses issuing NWRs/eNWRs—does NOT directly own/operate warehouses or procure MSP grain (that is FCI #74 & Central/State Warehousing Corporations under the 1962 Act); does NOT regulate commodity derivatives exchanges directly (SEBI #45 regulates commodity futures/spot exchanges).",
+    "reporting_chain": "Submits Annual Report and CAG-audited accounts to Central Government (DFPD), laid before both Houses of Parliament (Sec. 39).",
+    "appellate_pathway": "Aggrieved person may appeal WDRA orders to an Appellate Authority notified by the Central Government within 60 days (extendable up to 90 days total on sufficient cause; disposal target 90 days — Sec. 42)."
+  },
+  "genesis": {
+    "founding_committee": "Emerged from Expert Committee recommendations on agricultural marketing & negotiable warehouse receipts (early 2000s) to turn stored crops into bankable collateral via uniform statutory NWRs.",
+    "landmark_cases": [
+      {"label": "100% Transition to eNWRs & e-NAM Integration", "text": "Mandatory switch from paper receipts to electronic NWRs via NERL/CCRL eliminated duplicate/fake receipts and enabled instant pledge financing by banks."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "WDRA (2007 Act) vs CWC (1962 Act) Trap", "text": "Central Warehousing Corporation (CWC) is a CPSE operator created under the 1962 Act (whose Sec. 38 was omitted by Jan Vishwas Act 2023); WDRA is the statutory REGULATOR created under the 2007 Act (est. 2010)!"},
+      {"label": "Compact 3-Member Cap Trap (Sec. 25)", "text": "WDRA consists of a Chairperson and NOT MORE THAN 2 other Members (total max 3 full-time members)—unlike larger multi-stakeholder boards such as FSSAI (Chair + 22) or FCI (12 directors)."},
+      {"label": "Sec. 29 Post-Retirement Cooling-Off Trap", "text": "Under Sec. 29, WDRA Chairperson & Members are barred for 2 YEARS after leaving office from taking employment in any warehousing concern without prior Central Govt approval."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "WDRA (#75)", "CWC (1962 Act)", "FCI (#74)"],
+      "rows": [
+        ["Legal Status", "Statutory Regulator (WDR Act, 2007)", "Statutory CPSE Operator (WC Act, 1962)", "Statutory Trading Body (FC Act, 1964)"],
+        ["Nodal Ministry", "MoCAF&PD (DFPD)", "MoCAF&PD (DFPD)", "MoCAF&PD (DFPD)"],
+        ["Core Role", "Registers warehouses & regulates eNWRs", "Constructs & operates public warehouses", "MSP grain procurement & NFSA buffer stocks"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (single Central statutory regulator); registers State Warehousing Corporation (SWC), PACS, and private godowns nationwide.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Warehousing (Development and Regulation) Act 2007; Warehousing Corporations Act 1962; eNWRs; e-NAM; FCI (#74); NABARD (#51); SEBI (#45)."
+  }
+}

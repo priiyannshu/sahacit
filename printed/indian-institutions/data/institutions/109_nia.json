@@ -1,0 +1,77 @@
+{
+  "id": "nia",
+  "order": 109,
+  "part": 6,
+  "name": "National Investigation Agency",
+  "acronym": "NIA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "National Investigation Agency Act, 2008 (Act No. 34 of 2008, enacted 31 Dec 2008 post-26/11 Mumbai terror attacks, Secs. 3–10 & Schedule).",
+    "key_amendments": "NIA (Amendment) Act, 2019 (Act No. 16 of 2019, w.e.f. 2 August 2019): added extra-territorial jurisdiction outside India (Secs. 1 & 3), expanded Schedule to include Explosive Substances Act 1908, human trafficking (IPC 370/370A), counterfeit currency, prohibited arms under Arms Act 1959, and cyber-terrorism (IT Act Sec. 66F), and enabled designation of Sessions Courts as Special Courts (Secs. 11 & 22). Post-1 July 2024: BNS 2023 (incl. Sec. 113 Terrorist Act, Sec. 111 Organised Crime) & BNSS 2023 (Sec. 173 FIR / Ch. XXXI appeals, subject to special appeal procedure u/s 21 NIA Act) map onto IPC/CrPC references in the NIA Act.",
+    "nodal_ministry": "Ministry of Home Affairs (MHA — Counter Terrorism and Counter Radicalization [CTCR] Division)",
+    "established_year": "2009 (Act enacted 31 Dec 2008; agency operational 2009)",
+    "headquarters": "NIA Headquarters, CGO Complex, Lodhi Road, New Delhi (with Branch Offices nationwide)",
+    "essential_summary": "India's central counter-terrorism law enforcement agency exercising pan-India concurrent police powers over Scheduled Offences WITHOUT requiring State Government consent—plus extra-territorial jurisdiction over offences committed outside India against Indian citizens or interests."
+  },
+  "composition": {
+    "chairperson": "Director-General of NIA (senior IPS officer, DGP rank, vested with the administration of the Agency under Sec. 4(2) and powers equivalent to a State DGP).",
+    "members": "Single-headed investigating agency comprising officers drawn from IPS, State Police, CAPFs, and central services, assisted by Special Public Prosecutors (Sec. 15) and technical/forensic specialists.",
+    "eligibility_rules": "Officers are appointed/deputed under Central Government rules framed under Sec. 25 of the NIA Act; DG is a senior IPS officer empanelled at Centre.",
+    "internal_wings": "Investigation, Counter-Terrorism, Left-Wing Extremism (LWE), Terror Funding & Fake Currency (TFFC) cells, Cyber-Terrorism unit, Human Trafficking / Arms units, Legal & Prosecution wing, and Zonal/Branch Offices across States/UTs."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet — ACC) under Sec. 4(2) of the NIA Act, 2008.",
+    "selection_committee": "No separate statutory PM+LoP+CJI selection panel (unlike CBI/ED; appointed by Central Government / ACC).",
+    "selection_short": "Central Govt / ACC (no PM+LoP+CJI panel)",
+    "tenure": "Governed by Central deputation / AIS service rules (no fixed 2-year statutory minimum or 5-year statutory extension provision like CBI/ED in the NIA Act).",
+    "age_limit": "Standard AIS / IPS superannuation (60 years) or central deputation tenure rules.",
+    "reappointment_and_post_retirement": "No statutory reappointment or post-retirement employment bar in the NIA Act, 2008.",
+    "reappointment_short": "AIS/deputation tenure rules; no statutory post-ret. bar",
+    "resignation_to": "Central Government (Ministry of Home Affairs / DoPT).",
+    "removal_procedure": "Central Government administrative / All India Services (Discipline and Appeal) Rules; holds no statutory panel-consent transfer shield like CBI Director.",
+    "removal_short": "Central Govt / AIS disciplinary rules",
+    "funding_and_salary": "IPS / Central service pay scales; budget is VOTED by Parliament under Ministry of Home Affairs Demands for Grants (NOT charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Investigation of Scheduled Offences (Secs. 6–8)", "text": "Investigates and prosecutes offences listed in the Schedule: Atomic Energy Act 1962, UAPA 1967, Anti-Hijacking Act 1982/2016, Civil Aviation & Maritime Navigation Safety Acts, SAARC Convention (Suppression of Terrorism) Act 1993, WMD Act 2005, Explosive Substances Act 1908, plus offences against the State, fake currency, human trafficking, prohibited arms, and IT Act Sec. 66F cyber-terrorism."},
+      {"label": "Suo Motu & State-Referred Takeover (Sec. 6)", "text": "On receiving an FIR involving a Scheduled Offence, the State Govt forwards a report to the Central Govt, which decides within 15 days (Sec. 6(3)) whether NIA should investigate; under Sec. 6(5), the Central Govt can SUO MOTU direct NIA to take over ANY Scheduled Offence anywhere in India without State consent (halting State police probe under Sec. 6(6))."},
+      {"label": "Extra-Territorial & Connected Offences (Secs. 1(2)(d), 3(2), 8)", "text": "Since the 2019 Amendment, NIA can investigate Scheduled Offences committed OUTSIDE India affecting Indian citizens or Indian interests (subject to international treaties and host-country domestic laws), as well as any other connected offence under Sec. 8."}
+    ],
+    "power_nature": "Statutory Federal Police & Investigative Agency (exercises BNSS/CrPC police powers nationwide without State consent for Scheduled Offences; superintendence vests in Central Government under Sec. 4(1)).",
+    "special_powers": "Under Sec. 3(2), NIA officers have pan-India powers, duties, privileges, and liabilities of police officers throughout India and abroad (for extra-territorial Scheduled Offences); under Sec. 9, State Governments must extend all assistance; under Sec. 7, NIA may transfer investigation of a case back to a State Government.",
+    "jurisdiction_limits_and_exclusions": "Jurisdiction is strictly limited to SCHEDULED OFFENCES (plus connected offences under Sec. 8). Cannot investigate ordinary corruption (PC Act) or non-scheduled State IPC/BNS crimes on its own; under Sec. 10, State Governments retain concurrent power to investigate Scheduled Offences unless/until Central Government directs NIA takeover under Sec. 6.",
+    "reporting_chain": "Superintendence vests in the Central Government (Ministry of Home Affairs, Sec. 4(1)); administration in DG NIA (Sec. 4(2)).",
+    "appellate_pathway": "NIA Special Courts (constituted by Centre under Sec. 11 or State under Sec. 22, incl. designated Sessions Courts) → Appeal lies EXCLUSIVELY to a Two-Judge Bench of the High Court (Sec. 21) within 30 days (condonable on sufficient cause; second proviso to Sec. 21(5) bars entertaining appeals after 90 days—subject to pending SC consideration of an Art. 21 HC split) → Supreme Court (Art. 136)."
+  },
+  "genesis": {
+    "founding_committee": "2nd Administrative Reforms Commission (ARC) & post-26/11 (November 2008) Mumbai terrorist attacks consensus led to rapid passage of the NIA Act, 2008.",
+    "landmark_cases": [
+      {"label": "Pragyasingh Chandrapalsingh Thakur v. State of Maharashtra (Bombay HC / SC) & Naser Bin Abu Bakr Yafai v. State of Maharashtra (SC, 2021)", "text": "Upheld validity of NIA Act under Union List (Entry 1/8/93) & Concurrent List (Entries 1–2) and clarified that once Central Govt directs NIA takeover under Sec. 6(5), Special Court jurisdiction overrides ordinary Magistrate/Sessions courts."},
+      {"label": "State of Andhra Pradesh v. Mohd. Hussain (SC, 2014)", "text": "Clarified Sec. 21(2) & (4) of NIA Act: appeals from Special Court orders (including bail orders) lie ONLY to a Division Bench (2 judges) of the High Court, reinforcing the strict statutory appeal regime (note: whether Sec. 21(5)'s 90-day outer bar is mandatory or directory under Art. 21 is under SC consideration following divergent HC rulings)."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "State Consent Trap (NIA vs. CBI)", "text": "Unlike CBI (which NEEDS State consent under Sec. 6 of DSPE Act, 1946 unless ordered by HC/SC), NIA needs ZERO State consent! Under Sec. 6(5) of NIA Act, the Central Govt can suo motu direct NIA to investigate any Scheduled Offence anywhere in India."},
+      {"label": "Nodal Ministry Trap (MHA vs. DoPT)", "text": "NIA operates under the Ministry of Home Affairs (MHA), whereas CBI operates under DoPT (Ministry of Personnel, PG & Pensions)!"},
+      {"label": "2019 Amendment Trap (Extra-Territoriality & Schedule)", "text": "Post-2019 Amendment, NIA IS empowered to investigate Scheduled Offences committed OUTSIDE India, and its Schedule includes human trafficking, fake currency, prohibited arms, Explosive Substances Act, and cyber-terrorism (Sec. 66F IT Act)—it is NOT limited to domestic UAPA terror cases!"},
+      {"label": "Special Court Appeal Ceiling Trap (Sec. 21)", "text": "Appeals from NIA Special Courts lie to a 2-Judge High Court Bench (NOT single judge, and NOT direct to SC), within 30 days—with the second proviso to Sec. 21(5) stipulating that NO appeal shall be entertained after 90 days (statutory bar currently under SC scrutiny amid an HC split)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "National Investigation Agency (NIA)", "Central Bureau of Investigation (CBI)"],
+      "rows": [
+        ["Parent Statute", "NIA Act, 2008 (amended 2019)", "DSPE Act, 1946 (1963 MHA Resolution)"],
+        ["Nodal Ministry", "Ministry of Home Affairs (MHA)", "DoPT (Ministry of Personnel, PG & Pensions)"],
+        ["State Consent", "NOT required (Central Govt suo motu under Sec. 6(5))", "MANDATORY under Sec. 6 DSPE Act (unless HC/SC orders)"],
+        ["Director Selection", "Central Govt / ACC (no PM+LoP+CJI panel)", "PM + LoP (LS) + CJI/SC Judge panel (Sec. 4A DSPE Act)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Anti-Terrorism Squads (ATS) and Special Task Forces (STFs) — retain power under Sec. 10 until NIA takes over; coordinate under Sec. 9.",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "UAPA 1967; BNS & BNSS 2023; IT Act 2000 (Sec. 66F); Explosive Substances Act 1908; CBI (#28); ED (#29); NCB (#110); NATGRID / MAC."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "fiu-ind",
+  "order": 58,
+  "part": 3,
+  "name": "Financial Intelligence Unit - India",
+  "acronym": "FIU-IND",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive / Statutory",
+    "basis": "Established on 18 November 2004 via Government of India Office Memorandum (Department of Revenue, Ministry of Finance); operationalizes statutory AML/CFT compliance and penal powers under the Prevention of Money Laundering Act, 2002 (PMLA, Secs. 12, 12A, 12AA & 13) and PMLA (Maintenance of Records) Rules, 2005.",
+    "key_amendments": "Admitted to the Egmont Group in May 2007; Finance Act, 2019 (inserted Sec. 12AA enhanced due diligence); MoF Notification S.O. 1072(E) dated 7 March 2023 under Sec. 2(1)(sa)(vi) PMLA brought Virtual Digital Asset Service Providers (VDA SPs / crypto exchanges & custodians) under PMLA reporting obligations, leading to mandatory FIU-IND registration and Sec. 13 penalties on non-compliant domestic/offshore VDA platforms (2023–2026); Tribunals Reforms Act, 2026 (Act 17 of 2026, effective 25 Aug 2026) placed the SAFEMA/PMLA Appellate Tribunal under its First Schedule (Serial No. 2) & National Tribunals Commission (NTC).",
+    "nodal_ministry": "Ministry of Finance (Department of Revenue) — reports directly to the Economic Intelligence Council (EIC)",
+    "established_year": "2004 (18 November)",
+    "headquarters": "New Delhi (6th Floor, Tower-2, Jeevan Bharati Building, Connaught Place)",
+    "essential_summary": "India's central national financial intelligence agency receiving, analyzing, and disseminating Suspicious/Cash Transaction Reports (STRs/CTRs) under PMLA 2002 while exercising direct statutory inquiry and penalty powers over banks, intermediaries, and VDA platforms."
+  },
+  "composition": {
+    "chairperson": "Director, FIU-IND — heads the agency (typically an officer of Joint Secretary / Additional Secretary rank drawn from IRS or allied central services) and directly exercises statutory powers under Sec. 13 PMLA.",
+    "members": "Multi-disciplinary agency staffed by officers on deputation from the Central Board of Direct Taxes (CBDT), Central Board of Indirect Taxes and Customs (CBIC), Reserve Bank of India (RBI), SEBI, Enforcement Directorate (ED), CBI, and specialized intelligence/cadre analysts.",
+    "eligibility_rules": "Director and senior officers are drawn from organized Group 'A' civil/revenue services and financial regulators under Central Staffing Scheme / deputation rules; no separate statutory professional-degree board structure.",
+    "internal_wings": "Dedicated wings for Intelligence & Analysis, Compliance & Enforcement (PMLA Sec. 13 proceedings), Legal & Policy, Information Technology (FINnet 2.0 platform), and International Cooperation (Egmont Group & FATF cell)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Appointments Committee of the Cabinet / Department of Revenue, Ministry of Finance).",
+    "selection_committee": "Central Staffing Scheme / Department of Revenue empanelment and deputation process approved by ACC (no separate statutory selection panel in PMLA for Director, FIU-IND).",
+    "selection_short": "Central Staffing / Dept of Revenue → ACC",
+    "tenure": "Central deputation tenure as fixed by Central Government / ACC (typically 3 to 5 years, subject to extensions or additional charge norms).",
+    "age_limit": "Standard Central Civil Services superannuation rules apply (60 years unless extended under executive rules).",
+    "reappointment_and_post_retirement": "Eligible for tenure extension/re-deputation under Central Staffing norms; no statutory post-retirement bar in PMLA.",
+    "reappointment_short": "Central deputation rules; no statutory bar",
+    "resignation_to": "Central Government (Department of Revenue, Ministry of Finance)",
+    "removal_procedure": "Executive / Central Government service rules and deputation repatriation norms (no fixed statutory removal threshold unlike CVC/ED Director under CVC Act Sec. 25).",
+    "removal_short": "Central Govt / deputation repatriation rules",
+    "funding_and_salary": "Funded through budgetary grants of the Department of Revenue (Ministry of Finance), voted by Parliament; salaries follow Central Government Level pay matrices."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Collection & Analysis of Financial Intelligence", "text": "Receives mandatory Cash Transaction Reports (CTRs), Suspicious Transaction Reports (STRs), Cross-Border Wire Transfer Reports (CBWTRs), and Non-Profit Organization Transaction Reports (NTRs) from Reporting Entities via FINnet 2.0."},
+      {"label": "Dissemination to LEAs & Regulators", "text": "Analyzes intelligence and disseminates actionable financial alerts to domestic law enforcement and tax agencies (ED, CBI, CBDT, CBIC, NIA, NCB, State Police) and regulators (RBI, SEBI, IRDAI, IFSCA)."},
+      {"label": "Statutory AML/CFT Compliance Enforcement (PMLA Sec. 13)", "text": "Director exercises statutory powers to conduct inquiries, audit records, issue warnings/compliance directions, and impose monetary penalties on defaulting Reporting Entities (including VDA/crypto providers since Mar 2023)."},
+      {"label": "International Information Exchange", "text": "Represents India in the Egmont Group of FIUs (since May 2007) and supports Financial Action Task Force (FATF) mutual evaluations."}
+    ],
+    "power_nature": "Administrative Intelligence Agency with Statutory Quasi-Judicial Enforcement Powers (Sec. 13 PMLA monetary penalties and directions bind Reporting Entities; intelligence reports are non-investigative triggers).",
+    "special_powers": "Under PMLA Sec. 12A and Sec. 13, the Director can call for any information/records from Reporting Entities, conduct suo motu inquiries, levy monetary penalties (₹10,000 to ₹1,00,000 per failure under Sec. 13(2)(d)), and coordinate URL/app blocking of non-registered offshore VDA entities.",
+    "jurisdiction_limits_and_exclusions": "FIU-IND is NOT an investigative or prosecuting police agency—it CANNOT register criminal ECIRs, conduct physical searches/seizures (Sec. 17), arrest suspects (Sec. 19), attach properties (Sec. 5), or file prosecution complaints (all reserved for ED/police).",
+    "reporting_chain": "Reports directly to the Economic Intelligence Council (EIC), headed by the Union Finance Minister (NOT to the Directorate of Enforcement).",
+    "appellate_pathway": "Orders passed by Director, FIU-IND under PMLA Sec. 13 → Appellate Tribunal (SAFEMA/PMLA Appellate Tribunal, New Delhi, governed by Tribunals Reforms Act, 2026 [Act 17 of 2026] First Schedule Sl. No. 2 & National Tribunals Commission) under Sec. 26 PMLA (within 45 days) → High Court under Sec. 42 PMLA (within 60 days + 60-day condonable extension) → Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "Established via GoI Office Memorandum dated 18 November 2004 (MoF, Dept of Revenue) to operationalize India's AML/CFT regime under PMLA 2002 (commenced 1 July 2005) and meet FATF Recommendation standards.",
+    "landmark_cases": [
+      {"label": "PayPal Payments Pvt. Ltd. v. FIU-IND (Delhi HC, 2023)", "text": "Delhi High Court held that payment system operators facilitating cross-border transactions fall within 'payment system operator' / Reporting Entity obligations under Sec. 2(1)(wa) & Sec. 12 PMLA, while examining Sec. 13 penalty parameters."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Reporting Chain Trap (EIC vs ED)", "text": "FIU-IND does NOT report to the Directorate of Enforcement (ED)! It is an independent agency under Dept of Revenue (MoF) reporting directly to the Economic Intelligence Council (EIC) chaired by the Finance Minister."},
+      {"label": "No Arrest or Attachment Trap", "text": "FIU-IND CANNOT arrest, search/seize, or attach assets—it collects/analyzes financial intelligence and passes leads to ED/CBI/tax authorities, though its Director CAN impose monetary penalties under PMLA Sec. 13."},
+      {"label": "Crypto / VDA Reporting Trap", "text": "Since 7 March 2023 (S.O. 1072(E)), Virtual Digital Asset (VDA) exchanges, wallets, and custodians—both domestic and offshore serving India—are Reporting Entities under PMLA Sec. 2(1)(sa)(vi) and must register with FIU-IND."},
+      {"label": "Origin Trap", "text": "FIU-IND was created by an Executive Office Memorandum (Nov 2004), NOT directly by a section of PMLA—yet it exercises statutory powers conferred on its Director under PMLA Secs. 12–13."}
+    ],
+    "twin_comparison": {
+      "headers": ["Feature", "FIU-IND (#58)", "Directorate of Enforcement — ED (#29)"],
+      "rows": [
+        ["Origin & Role", "Nov 2004 O.M.; central financial intelligence & AML compliance unit", "1956 origin; statutory criminal/civil investigation & prosecution agency"],
+        ["Key Statutes", "PMLA 2002 (Secs. 12–13 reporting & penalties)", "PMLA 2002 (arrest/attachment), FEMA 1999, FEOA 2018"],
+        ["Reporting Line", "Directly to Economic Intelligence Council (EIC) headed by FM", "Department of Revenue (MoF); CVC oversight on integrity/Director"],
+        ["Core Powers", "Collects STRs/CTRs, issues Sec. 13 fines; NO arrest/attachment power", "Searches (Sec. 17), arrests (Sec. 19), attaches assets (Sec. 5)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (central national FIU under FATF standards; State Police / Economic Offences Wings receive disseminated FIU intelligence).",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "PMLA 2002; RBI (#44); SEBI (#45); ED (#29); CBDT (#59); CBIC (#60); Egmont Group & FATF."
+  }
+}

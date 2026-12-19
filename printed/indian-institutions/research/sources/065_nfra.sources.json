@@ -1,0 +1,88 @@
+{
+  "id": "nfra",
+  "order": 65,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4a",
+  "verified_by": "verifier-4a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Companies Act, 2013 (Act 18 of 2013), Sec. 132 (NFRA constituted 1 Oct 2018); NFRA Rules, 2018; NFRA (Manner of Appointment and other Terms and Conditions of Service of Chairperson and Members) Rules, 2018; NFRA Appointment of Part-time Members Rules, 2022 & Amendment Rules, 2025 (G.S.R. 42(E), w.e.f. 13 Jan 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://nfra.gov.in/",
+        "https://www.mca.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Clarified G.S.R. 42(E) (13 Jan 2026) amended the 2022 Part-time Members Rules; internal 4-division restructuring ordered Apr–May 2026 post-Feb 2025 Delhi HC ruling."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Corporate Affairs — Companies Act 2013); NFRA Head Office New Delhi.",
+      "sources": [
+        "https://www.mca.gov.in/",
+        "https://nfra.gov.in/",
+        "https://cabsec.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "MCA nodal ministry; HQ New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "Companies Act, 2013 Sec. 132(3) (Chair + ≤15 members); NFRA (Manner of Appointment...) Rules, 2018 Rule 3 (1 Chair + 3 FTMs + 9 PTMs; 25/20 yrs experience) & G.S.R. 42(E) (2026).",
+      "sources": [
+        "https://nfra.gov.in/",
+        "https://www.mca.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "9 part-time seats draw institutional representation from MCA, CAG (Dy. CAG), RBI (CFO), SEBI (ED), ICAI President/Standard Board Chairs & academics."
+    },
+    "selection_and_appointment": {
+      "citation": "NFRA (Manner of Appointment and other Terms and Conditions of Service of Chairperson and Members) Rules, 2018, Rule 4 (Search-cum-Selection Committee).",
+      "sources": [
+        "https://nfra.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Cabinet Secretary (Chair) + Addl. Principal Secretary to PM + MCA Secretary (Convener) + NFRA Chair (for FTMs) + 3 domain experts."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Companies Act, 2013 Sec. 132(3) proviso (2-yr audit-firm bar); NFRA (Manner of Appointment...) Rules, 2018 (3-yr term, max 2 terms, 65-yr cap).",
+      "sources": [
+        "https://nfra.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "3-year term (eligible for 1 reappointment) or age 65; 2-year post-retirement bar on association with audit/consultancy firms."
+    },
+    "removal_and_salary": {
+      "citation": "NFRA (Manner of Appointment...) Rules, 2018, Rule 7 (removal ONLY on Search-cum-Selection Committee recommendation); Companies Act, 2013 Sec. 132(13)–(15).",
+      "sources": [
+        "https://indiankanoon.org/",
+        "https://nfra.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Rule 7 restricts Central Govt removal strictly to recommendation of the Rule 4 Search-cum-Selection Committee on 5 enumerated grounds with mandatory hearing for (b)–(e)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Companies Act, 2013 Sec. 132(2), Sec. 132(4)(a)–(c), Sec. 132(5) (NCLAT appeal) & Sec. 423 (SC appeal); NFRA Rules, 2018 Rule 3 (≥₹500 cr capital / ≥₹1,000 cr turnover / ≥₹500 cr borrowings); Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://nfra.gov.in/",
+        "https://nclat.nic.in/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "VERIFIED",
+      "notes": "Sec. 132(4)(a) proviso bars ICAI parallel proceedings once NFRA initiates probe; appeals go to NCLAT (Sec. 132(5)) → SC (Sec. 423)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Standing Committee on Finance 21st Report (2010); Deloitte Haskins & Sells LLP v. Union of India (Delhi HC, 7 Feb 2025) & NFRA v. Snehal N. Muzoomdar / SC Clarification (Nov 2026).",
+      "sources": [
+        "https://nfra.gov.in/",
+        "https://indiankanoon.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated precise chronology: Delhi HC (7 Feb 2025) upheld Sec. 132(4) & NFRA Rules 2018 while quashing 11 show-cause notices for lack of functional separation; NFRA created 4 divisions (Apr–May 2026), and SC (Nov 2026) clarified interim restrictions applied strictly to those 11 writ petitions."
+    }
+  },
+  "unresolved_flags": []
+}

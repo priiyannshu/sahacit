@@ -1,0 +1,76 @@
+{
+  "id": "advocate-general-of-state",
+  "order": 12,
+  "part": 1,
+  "name": "Advocate General of the State",
+  "acronym": "AG (State)",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Part VI, Chapter II — Article 165 (Advocate-General for the State), Article 177 (Rights in State Legislature) & Article 194(4) (Legislative privileges).",
+    "key_amendments": "No direct textual amendments to Art. 165 or Art. 177 since 1950.",
+    "nodal_ministry": "State Law / Judicial Department (Constitutional Officer of State Govt)",
+    "established_year": "1950 (26 Jan — succeeded Provincial Advocates-General under Govt. of India Act, 1935)",
+    "headquarters": "State Capital / High Court Seat",
+    "essential_summary": "Highest Law Officer of the State, constitutionally mandated under Art. 165 to advise the State Government on legal matters and speak in the State Legislature without voting rights."
+  },
+  "composition": {
+    "chairperson": "Single constitutional office per State (assisted administratively by State Government Pleaders / Additional Advocates General appointed under State executive rules—Additional AGs are NOT constitutional posts).",
+    "members": "1 Advocate General per State (Union Territories do not have a constitutional Advocate General under Art. 165; UT legal representation is handled by Central/UT Standing Counsel).",
+    "eligibility_rules": "Art. 165(1) r/w Art. 217(2): Must be qualified to be appointed a Judge of a High Court — i.e., Citizen of India AND (a) held a judicial office in India for >=10 yrs OR (b) been an advocate of a High Court (or 2+ HCs in succession) for >=10 yrs. (NO 'distinguished jurist' route, unlike AGI!).",
+    "internal_wings": "Office of the Advocate General at the High Court; Additional Advocates General & State Law Officers function on State executive terms."
+  },
+  "lifecycle": {
+    "appointing_authority": "Governor of the State (Art. 165(1), acting on aid and advice of State Council of Ministers).",
+    "selection_committee": "None (Executive choice of State Council of Ministers headed by Chief Minister).",
+    "selection_short": "Governor (on State CoM advice)",
+    "tenure": "Not fixed by Constitution — holds office during the pleasure of the Governor (Art. 165(3)); resigns by convention when State Council of Ministers resigns.",
+    "age_limit": "NO upper retirement age ceiling in Constitution (unlike High Court Judges who retire at 62!).",
+    "reappointment_and_post_retirement": "Eligible for reappointment without term cap; private practice permitted during and after tenure (subject to State bar on appearing against State Govt).",
+    "reappointment_short": "Unlimited reappointment; no 62-yr age cap",
+    "resignation_to": "Governor of the State (writing addressed to Governor).",
+    "removal_procedure": "Constitution specifies NO impeachment or inquiry procedure — removed by Governor at any time (pleasure doctrine under Art. 165(3), exercised on State CoM advice).",
+    "removal_short": "Governor's pleasure (on State CoM advice)",
+    "funding_and_salary": "Constitution does NOT fix remuneration — receives such remuneration as the Governor may determine (Art. 165(3); paid from State exchequer as retainer/appearance fees)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Legal Advice to State Govt (Art. 165(2))", "text": "Advises the State Government upon legal matters referred by the Governor and performs other duties of a legal character assigned by the Governor or conferred by Constitution/law."},
+      {"label": "State Legislature Participation (Art. 177)", "text": "Has the constitutional right to speak in and take part in proceedings of the State Legislative Assembly (and Legislative Council in the 6 bicameral States) and any Legislative Committee of which named a member—WITHOUT a right to vote."},
+      {"label": "Privileges & Criminal Contempt Consent", "text": "Enjoys legislative privileges and immunities of an MLA/MLC while participating in House/Committee proceedings (Art. 194(4)); exercises statutory consent screen for private criminal contempt petitions before High Court (Contempt of Courts Act, 1971 Sec. 15)."}
+    ],
+    "power_nature": "Constitutional Legal Adviser & Chief Litigator of the State (Non-voting Legislative Participant).",
+    "special_powers": "Right of audience before courts in representation of State Govt; statutory consent authority under Sec. 15(1)(b) Contempt of Courts Act, 1971 in State High Court.",
+    "jurisdiction_limits_and_exclusions": "NOT a full-time government servant and NOT a member of the State Cabinet. Cannot vote in State Legislature (Art. 177) and cannot advise/appear against the State Government or defend criminal accused without permission. Additional Advocates General do NOT enjoy Art. 177 legislative participation rights.",
+    "reporting_chain": "Liaises with State Law Dept., Chief Minister & Governor.",
+    "appellate_pathway": "Advisory & representational role; High Court / Supreme Court adjudicate independently."
+  },
+  "genesis": {
+    "founding_committee": "Government of India Act, 1935 (Sec. 55 Provincial Advocate-General); Constituent Assembly (Art. 165).",
+    "landmark_cases": [
+      {"label": "M.T. Khan v. Govt. of Andhra Pradesh (2004)", "text": "SC held that while Art. 165 speaks of a single constitutional Advocate General, a State Govt may appoint Additional Advocates General under executive power (Art. 162)—though only the AG holds Art. 165/177 constitutional status."},
+      {"label": "State High Court Age Rulings (G.D. Karkare v. T.L. Shevde, 1952)", "text": "Affirmed that the High Court Judge retirement age under Art. 217(1) (60 yrs in 1952; raised to 62 yrs by 15th Amend. 1963) does NOT apply to the Advocate General—Art. 165(1) borrows only the initial qualification, not the age limit."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "62-Year Age Limit Does NOT Apply to AG", "text": "Even though AG must be qualified to be a High Court Judge (Art. 217(2)), the 62-year HC retirement age (Art. 217(1)) does NOT bar someone aged 62+ from serving as Advocate General!"},
+      {"label": "No Distinguished Jurist & No Additional AG Constitutional Status", "text": "Unlike AGI (Art. 124(3) distinguished jurist route), AG eligibility follows Art. 217(2) (10 yrs judicial office or 10 yrs HC advocate ONLY). Additional Advocates General are executive posts (M.T. Khan, 2004), NOT Art. 165/177 constitutional offices."},
+      {"label": "Pleasure Tenure & No Fixed Salary", "text": "Constitution fixes neither tenure nor salary for the Advocate General—both rest with the Governor (State CoM), and AG is NOT barred from private practice (except against the State)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Advocate General (Art. 165)", "Attorney General of India (Art. 76)"],
+      "rows": [
+        ["Appointment & Pleasure", "Governor (on State CoM advice)", "President (on Union CoM advice)"],
+        ["Qualification", "Qualified to be HC Judge (10 yrs judicial office / HC advocate; NO jurist route)", "Qualified to be SC Judge (incl. distinguished jurist route)"],
+        ["Legislature Right", "Art. 177: Speak in SLA/SLC & Committees (no vote)", "Art. 88: Speak in LS/RS, Joint Sitting & Committees (no vote)"],
+        ["Court Audience & Deputies", "State/HC representation; Addl. AGs are executive", "Art. 76(3) all Indian courts; SGI/ASGs under 1987 Rules"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "Union counterpart: Attorney General of India (Art. 76, #11); State executive head: Governor (#9) & CM/State Legislature (#10).",
+    "upsc_categories": ["Polity"],
+    "linked_acts_and_missions": "Constitution Part VI (Art. 165, 177, 194(4)); Contempt of Courts Act, 1971; AGI/SGI (#11)."
+  }
+}

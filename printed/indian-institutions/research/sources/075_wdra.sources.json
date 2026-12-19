@@ -1,0 +1,86 @@
+{
+  "id": "wdra",
+  "order": 75,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5b",
+  "verified_by": "verifier-5b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Warehousing (Development and Regulation) Act, 2007 (Act No. 37 of 2007, assented 19 Sept 2007, commenced 25 Oct 2010); WDR (Registration of Warehouses) Rules, 2017 & 2025 Amendment Rules",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://wdra.gov.in/",
+        "https://www.prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 2007 Act, Oct 2010 commencement, 2017 & 2025 Registration of Warehouses Rules, Jan Vishwas Act 2026 (Act 8 of 2026) did NOT amend the 2007 WDRA Act (while Jan Vishwas 2023 omitted Sec. 38 of 1962 Warehousing Corporations Act), and WDR Amendment Bill remains un-enacted."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Department of Food and Public Distribution, Ministry of Consumer Affairs, Food and Public Distribution; est. 26 Oct 2010; HQ New Delhi",
+      "sources": [
+        "https://wdra.gov.in/",
+        "https://dfpd.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DFPD nodal ministry and Hauz Khas, New Delhi headquarters."
+    },
+    "composition_and_eligibility": {
+      "citation": "Warehousing (Development and Regulation) Act, 2007 Secs. 24 & 25",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://wdra.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Chairperson + not more than 2 other full-time members and Sec. 25 domain expertise qualifications."
+    },
+    "selection_and_appointment": {
+      "citation": "Warehousing (Development and Regulation) Act, 2007 Sec. 25 & WDRA Rules",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://wdra.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Appointed by Central Govt via Search-cum-Selection Committee."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Warehousing (Development and Regulation) Act, 2007 Secs. 26(1) & 29",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://wdra.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified <=5-yr term, 65-yr age cap, reappointment eligibility (Sec. 26(1)), and 2-yr post-retirement bar on warehousing-sector employment without Central Govt approval (Sec. 29)."
+    },
+    "removal_and_salary": {
+      "citation": "Warehousing (Development and Regulation) Act, 2007 Secs. 26(2), 27(1)–(2), 28, 37–39, 41",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://wdra.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added Sec. 26(2) minimum 3 months' written notice requirement for resignation; verified Sec. 28 salary parity, Sec. 27 removal with hearing, Sec. 41 6-month supersession power, and Sec. 38 CAG audit."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Warehousing (Development and Regulation) Act, 2007 Secs. 3–6, 35–36, 40, 42",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://wdra.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified eNWR regulation via repositories (NERL, CCRL), Accreditation Agencies, and Sec. 42 appeal to Central Govt-notified Appellate Authority within 60 days (extendable up to 90 days; 90-day disposal target)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "WDR Act, 2007; Mandatory eNWR transition & e-NAM pledge-finance integration",
+      "sources": [
+        "https://wdra.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed policy rationale and 100% digital eNWR transition."
+    }
+  },
+  "unresolved_flags": []
+}

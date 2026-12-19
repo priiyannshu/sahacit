@@ -1,0 +1,96 @@
+{
+  "id": "law-commission-of-india",
+  "order": 42,
+  "part": 2,
+  "name": "Law Commission of India",
+  "acronym": "LCI",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Non-constitutional, non-statutory Executive Body constituted periodically by Gazette Notification / Executive Resolution of the Government of India (Ministry of Law and Justice, Department of Legal Affairs) for fixed 3-year terms.",
+    "key_amendments": "23rd Law Commission of India was constituted via Ministry of Law & Justice (Dept of Legal Affairs) Gazette Notification dated 2 September 2024 for a 3-year term from 1 September 2024 to 31 August 2027 (succeeding the 22nd Law Commission whose extended term ended 31 August 2024).",
+    "nodal_ministry": "Ministry of Law and Justice (Department of Legal Affairs)",
+    "established_year": "1955 (1st Law Commission of independent India; colonial predecessor 1834 under Charter Act 1833)",
+    "headquarters": "New Delhi (4th Floor, Lok Nayak Bhawan, Khan Market)",
+    "essential_summary": "Non-statutory executive legal-reform think tank reconstituted every 3 years under the Ministry of Law & Justice to review obsolete statutes, modernize criminal/civil laws, align laws with DPSPs, and recommend judicial administration reforms."
+  },
+  "composition": {
+    "chairperson": "Full-time Chairperson (traditionally a retired Judge of the Supreme Court or retired Chief Justice of a High Court; 23rd Commission notification allows serving or retired SC/HC Judges).",
+    "members": "23rd Law Commission composition (Sept 2024 Notification): 1 full-time Chairperson + 4 full-time Members (including Member-Secretary) + 2 Ex-officio Members (Secretary, Department of Legal Affairs & Secretary, Legislative Department) + not more than 5 Part-time Members.",
+    "eligibility_rules": "Not prescribed by Constitution or statute; set in each Gazette Notification (typically serving/retired SC Judges, HC Chief Justices/Judges, senior legal academics, jurists, and Indian Legal Service officers as Member-Secretary).",
+    "internal_wings": "Research & Legal Secretariat led by Member-Secretary (Dept of Legal Affairs / ILS officer); operates through sub-committees, public consultations & working groups rather than regional benches."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Law and Justice, Department of Legal Affairs, with Cabinet/ACC approval)",
+    "selection_committee": "Executive appointment by Central Government (no statutory Selection Committee).",
+    "selection_short": "Central Govt / Ministry of Law & Justice executive appointment",
+    "tenure": "3 years per Commission (23rd Law Commission: 1 September 2024 to 31 August 2027)",
+    "age_limit": "Not fixed by statute; governed by the Gazette Notification / Central Govt terms of appointment (if a serving SC/HC Judge is appointed, tenure runs alongside judicial superannuation).",
+    "reappointment_and_post_retirement": "No statutory bar on reappointment across Commissions or post-term assignments; part-time/full-time terms end automatically upon expiry of the 3-year Commission.",
+    "reappointment_short": "No statutory bar; term expires with Commission (3 yrs)",
+    "resignation_to": "Central Government (Ministry of Law and Justice)",
+    "removal_procedure": "Executive pleasure / terms of Gazette Notification (no constitutional or statutory removal protection).",
+    "removal_short": "Central Govt executive terms (non-statutory body)",
+    "funding_and_salary": "Budgetary allocation under Ministry of Law & Justice (Department of Legal Affairs); salaries/allowances fixed per Gazette terms of reference (with pension adjustment for retired judges)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Obsolete Law Repeal & DPSP Alignment (23rd LCI ToR)",
+        "text": "Identifies obsolete/unnecessary laws for repeal and develops SoPs for periodic statute review; examines existing laws in light of Directive Principles of State Policy (DPSP) & Preamble objectives; audits socio-economic laws affecting the poor, gender equality & globalization (food security/employment)."
+      },
+      {
+        "label": "Judicial Reforms & Government/Court References",
+        "text": "Recommends reforms to reduce judicial delays & arrears, simplify High Court procedures & case-flow management; submits research reports on references from Ministry of Law & Justice, Supreme Court, or High Courts, or suo motu."
+      }
+    ],
+    "power_nature": "Purely Advisory & Research Body (ZERO legislative, judicial, or binding enforcement power; Government/Parliament is NOT bound to accept its reports).",
+    "special_powers": "NONE — possesses NO Civil Court powers, no subpoena authority, and no adjudicatory jurisdiction; relies on public consultations, expert memoranda, and comparative legal research.",
+    "jurisdiction_limits_and_exclusions": "Cannot adjudicate disputes, invalidate statutes, or introduce bills directly in Parliament; works strictly on advisory Terms of Reference notified by the Ministry of Law & Justice.",
+    "reporting_chain": "Submits numbered Reports to the Central Government (Ministry of Law & Justice), which lays them before Parliament / refers them to concerned Ministries.",
+    "appellate_pathway": "Not applicable (advisory research reports only; non-justiciable)."
+  },
+  "genesis": {
+    "founding_committee": "First pre-independence Law Commission established in 1834 under the Charter Act of 1833 (chaired by Lord T.B. Macaulay — drafted IPC 1860); first Law Commission of independent India constituted in 1955 (chaired by Attorney-General M.C. Setalvad).",
+    "landmark_cases": [
+      {
+        "label": "22nd Law Commission Milestone (2020–2024)",
+        "text": "Submitted Reports up to Report No. 289 ('Trade Secrets and Economic Espionage', Mar 2024) alongside reports on simultaneous elections/POCSO/criminal law inputs before concluding on 31 Aug 2024."
+      },
+      {
+        "label": "Historical Codification & Reform Impact",
+        "text": "Pre-independence Commissions shaped IPC 1860, CPC, CrPC, Evidence Act & Contract Act; post-1955 Commissions catalyzed the Lokpal framework, Arbitration & Conciliation amendments, Commercial Courts Act 2015, and Criminal Law reforms."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Executive vs Statutory Body Trap",
+        "text": "Despite its huge authority and judicial leadership, the Law Commission of India is NEITHER a constitutional body NOR a statutory body—it is an EXECUTIVE body constituted periodically by Ministry of Law & Justice notifications!"
+      },
+      {
+        "label": "Non-Permanent & Non-Binding Trap",
+        "text": "LCI is NOT a permanent standing statutory institution; each Commission has a fixed 3-year tenure (23rd LCI: 1 Sep 2024 – 31 Aug 2027), and its recommendations are purely advisory—NOT binding on Government or Parliament."
+      },
+      {
+        "label": "1834 vs 1955 First Commission Trap",
+        "text": "First Law Commission in India = 1834 (Charter Act 1833, Lord Macaulay); First Law Commission of INDEPENDENT India = 1955 (M.C. Setalvad, who was also India's 1st Attorney General)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "Law Commission of India (LCI)", "NALSA (1987 Act)"],
+      "rows": [
+        ["Legal Status", "Executive (non-statutory, 3-yr Gazette renewals)", "Statutory (Legal Services Authorities Act, 1987)"],
+        ["Core Purpose", "Legal research, statute repeal & law reform reports", "Free legal aid & Lok Adalats (Art. 39A implementation)"],
+        ["Leadership", "Retired/serving SC or HC Judge (Govt-appointed)", "CJI (Patron-in-Chief) + 2nd senior-most SC Judge (Exec. Chair)"],
+        ["Binding Force", "Purely advisory reports (zero legal force)", "Lok Adalat awards = binding Civil Court decrees"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Law Commissions (constituted separately by several States via executive orders—not subordinate to LCI).",
+    "upsc_categories": ["Polity", "History and Art and Culture", "Current Affairs"],
+    "linked_acts_and_missions": "Charter Act 1833; BNS / BNSS / BSA 2023; Repealing & Amending Acts; Dept of Legal Affairs; Supreme Court (#7); NALSA (#41)."
+  }
+}

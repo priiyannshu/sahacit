@@ -1,0 +1,94 @@
+{
+  "id": "national-green-tribunal",
+  "order": 88,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "batch-pilot",
+  "verified_by": "batch-0-fix-verifier",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "National Green Tribunal Act, 2010 (Act No. 19 of 2010, assented 2 June 2010, w.e.f. 18 Oct 2010), Sec. 3 & Sec. 10A; Taxation Laws (Amendment) Act, 2017 (Act 18 of 2017), Sec. 18; Jan Vishwas (Amendment of Provisions) Act, 2023 (Act 18 of 2023); Biological Diversity (Amendment) Act, 2023 (w.e.f. 1 April 2024); Water (Prevention and Control of Pollution) Amendment Act, 2024 (Act 5 of 2024); Madras Bar Association v. UoI (19 Nov 2025, 2025 INSC 1330); Tribunals Reforms Act, 2026 (Act No. 17 of 2026, assented 13 Aug 2026, w.e.f. 25 Aug 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2129?view_type=browse",
+        "https://www.prsindia.org/billtrack/the-national-green-tribunal-bill-2009",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1923681",
+        "https://www.scobserver.in/cases/tribunals-reforms-act-2021/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated anchor.basis and anchor.key_amendments to include Act 19 of 2010 details, the 2017 Water Cess Act repeal (Taxation Laws (Amendment) Act, 2017, Sec. 18), the 2023–2024 Adjudicating Officer penalty-appeal amendments (Jan Vishwas 2023, Biological Diversity 2023, Water 2024), and the enacted Tribunals Reforms Act, 2026 (Act No. 17 of 2026; assented 13 Aug 2026, w.e.f. 25 Aug 2026) establishing the National Tribunals Commission (NTC) and substituting Sec. 10A."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Environment, Forest and Climate Change — NGT Act, 2010); NGT Act, 2010 Sec. 4(3)–(4) (Principal Bench New Delhi; 4 Zonal Benches: Bhopal, Pune, Kolkata, Chennai; circuit sittings at Shimla, Shillong, Jodhpur, Kochi).",
+      "sources": [
+        "https://cabsec.gov.in",
+        "https://greentribunal.gov.in",
+        "https://www.indiacode.nic.in/handle/123456789/2129?view_type=browse"
+      ],
+      "status": "VERIFIED",
+      "notes": "MoEFCC nodal ministry allocation under Allocation of Business Rules, 18 Oct 2010 establishment date, Principal Bench (New Delhi), 4 Zonal Benches (Bhopal Central, Pune West, Kolkata East, Chennai South), and circuit sittings (Shimla, Shillong, Jodhpur, Kochi) confirmed. Tribunals Reforms Act, 2026 NTC governance distinction reflected in lifecycle and mandate.reporting_chain."
+    },
+    "composition_and_eligibility": {
+      "citation": "NGT Act, 2010, Sec. 4(1) (1 Chairperson + 10–20 Judicial Members + 10–20 Expert Members) & Sec. 5(1)–(2); CPCB (Water Act 1974 Sec. 3) & NBWL (Wild Life Protection Act 1972 Sec. 5A) for twin comparison.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2129?view_type=browse",
+        "https://indiankanoon.org/doc/1575942/",
+        "https://greentribunal.gov.in"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected composition.eligibility_rules to state that under Sec. 5(2)(a), a Master of Science (physical or life sciences) requires a Doctorate degree (Ph.D.) alongside 15 yrs experience (incl. 5 yrs practical env/forest experience) in a reputed national-level institution. Harmonized traps.twin_comparison ('Sitting or retired SC Judge / HC Chief Justice') with composition.chairperson and Sec. 5(1) ('is, or has been')."
+    },
+    "selection_and_appointment": {
+      "citation": "NGT Act, 2010, Sec. 6 & Sec. 10A (as substituted by Tribunals Reforms Act, 2026); Madras Bar Association v. UoI (2025 INSC 1330); Tribunals Reforms Act, 2026 (Act No. 17 of 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2129?view_type=browse",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.scobserver.in/cases/tribunals-reforms-act-2021/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated lifecycle.appointing_authority, lifecycle.selection_committee, and selection_short to reflect the enacted Tribunals Reforms Act, 2026 (substituted Sec. 10A), channeling appointments through Search-cum-Selection Committees constituted by the judiciary-led National Tribunals Commission (NTC), recommending 1 primary candidate + 1 waitlisted candidate per vacancy for Central Govt appointment within 3 months."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NGT Act, 2010, Sec. 5(3)–(4) (proviso exempting Central/State Govt, local/statutory authority, and Govt company employment from 2-yr bar on NGT-party employment), Sec. 7 & Sec. 10A (substituted by Tribunals Reforms Act, 2026, Act No. 17 of 2026); Madras Bar Association v. UoI (2025 INSC 1330).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2129?view_type=browse",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026",
+        "https://www.scobserver.in/cases/tribunals-reforms-act-2021/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Removed banned '(check post-2025 tribunal bill)' placeholder; updated lifecycle.tenure, age_limit, reappointment_and_post_retirement, and reappointment_short to reflect Tribunals Reforms Act, 2026 (5-year tenure, standardized 70-yr Chair / 67-yr Member upper age caps dropping the 50-yr minimum floor, and eligibility for reappointment subject to performance evaluation and Chair consultation); and corrected NGT Act Sec. 5(4) & proviso so the 2-yr bar applies to employment with parties to NGT proceedings while expressly exempting Central/State Govts, local/statutory authorities, statutory corporations, and Govt companies."
+    },
+    "removal_and_salary": {
+      "citation": "NGT Act, 2010, Sec. 10(1)(a)–(e), Sec. 10(2)–(4), Sec. 10A (substituted by Tribunals Reforms Act, 2026) & Sec. 24 (Environmental Relief Fund under Public Liability Insurance Act, 1991).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2129?view_type=browse",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "CORRECTED",
+      "notes": "Replaced 'proved misbehaviour/incapacity' with the exact 5 statutory grounds in NGT Act Sec. 10(1)(a)–(e) (insolvency, moral turpitude conviction, physical/mental incapacity, prejudicial financial/other interest, abuse of position prejudicial to public interest), retained Sec. 10(2)–(4) SC Judge inquiry/CJI consultation safeguards, and added National Tribunals Commission (NTC) complaint screening and disciplinary inquiry oversight under Tribunals Reforms Act, 2026 (substituted Sec. 10A)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NGT Act, 2010, Secs. 14, 15(3), 16, 18(3), 19, 20, 22, 26(1) & Schedule I; Taxation Laws (Amendment) Act, 2017, Sec. 18; Jan Vishwas (Amendment of Provisions) Act, 2023; Biological Diversity (Amendment) Act, 2023, Sec. 55A(4); Water (Amendment) Act, 2024, Sec. 45C.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/2129?view_type=browse",
+        "https://prsindia.org/billtrack/the-water-prevention-and-control-of-pollution-amendment-bill-2024",
+        "https://prsindia.org/billtrack/the-biological-diversity-amendment-bill-2021",
+        "https://prsindia.org/billtrack/the-jan-vishwas-amendment-of-provisions-bill-2022"
+      ],
+      "status": "CORRECTED",
+      "notes": "Marked Water Cess Act, 1977 as repealed in 2017 (Sec. 18, Taxation Laws (Amendment) Act, 2017; surviving in Schedule I only for legacy pre-repeal matters); added 60-day Adjudicating Officer penalty appeals under Jan Vishwas Act, 2023 (Air/EPA/PLI), Biological Diversity (Amendment) Act, 2023 (Sec. 55A(4)), and Water (Amendment) Act, 2024 (Sec. 45C with 10% pre-deposit); and completed Sec. 26(1) penalties ('or both', ₹25,000/day continuing individual fine, and company proviso up to ₹25 crore + ₹1 lakh/day continuing fine)."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Law Commission of India 186th Report ('Proposal to Constitute Environment Courts', Sept 2003); M.C. Mehta v. UoI (1986); A.P. Pollution Control Board v. Prof. M.V. Nayudu (1999 & 2001); Municipal Corp. of Greater Mumbai v. Ankita Sinha (7 Oct 2021, 2021 SCC OnLine SC 897); MP High Court Advocates Bar Assoc. v. UoI (18 May 2022, 2022 INSC 586); Madras Bar Association v. UoI (19 Nov 2025, 2025 INSC 1330); Tribunals Reforms Act, 2026 (Act No. 17 of 2026).",
+      "sources": [
+        "https://www.prsindia.org/billtrack/the-national-green-tribunal-bill-2009",
+        "https://www.scobserver.in/cases/tribunals-reforms-act-2021/",
+        "https://prsindia.org/billtrack/the-tribunals-reforms-bill-2026"
+      ],
+      "status": "CORRECTED",
+      "notes": "Updated genesis.landmark_cases[2] so Madras Bar Association v. UoI (Nov 2025) is paired with Parliament's August 2026 enactment of the Tribunals Reforms Act, 2026 (Act No. 17 of 2026) operationalizing the National Tribunals Commission (NTC)."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "bar-council-of-india",
+  "order": 124,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7a",
+  "verified_by": "verifier-7a",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Advocates Act, 1961 (Act No. 25 of 1961, assented 19 May 1961), Sec. 4; Advocates (Amendment) Act, 2023 (Sec. 45A anti-tout); BCI Rules for Registration and Regulation of Foreign Lawyers and Foreign Law Firms in India (2023, amended May 2025); BCI Uniform Election Rules Ch. III Amendment (March/April 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://egazette.gov.in/",
+        "https://www.barcouncilofindia.org/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified May 2025 Foreign Lawyers Rules (60-day/12-month FIFO, reciprocity) and March/April 2026 Ch. III Uniform Election Rules amendment post-Dhanya Kumar Jain."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Law and Justice — Dept. of Legal Affairs); HQ New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/",
+        "https://www.barcouncilofindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Law & Justice nodal ministry and New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Advocates Act, 1961, Sec. 3(2) (SBCs 15/20/25 elected + Advocate General), Sec. 4(1)–(2) (AGI + SGI ex-officio + 1 member per SBC; elected Chairman & Vice-Chairman), Sec. 9 (3-member DCs), Sec. 10(2)(a)–(b) (9-member Exec Comm, 10-member Legal Education Comm: 5 BCI + 5 co-opted).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.barcouncilofindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified AGI + SGI ex-officio seats and 10-member Legal Education Committee split (5+5)."
+    },
+    "selection_and_appointment": {
+      "citation": "Advocates Act, 1961, Secs. 3–4 & Sec. 8 (direct STV elections to State Bar Councils; indirect election to BCI; Chair/VP elected by BCI); 2025–2026 SC High-Powered Election Supervisory Committee directives.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.barcouncilofindia.org/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified STV single-ballot election oversight and 2026 SC election orders."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Advocates Act, 1961, Sec. 4(3) (2-yr term for ex-officio SBC reps / 5-yr SBC cycle; 2-yr Chairman & Vice-Chairman tenure) & Sec. 8 (5-yr SBC term); no upper age limit.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.barcouncilofindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 4(3) 2-yr vs 5-yr member tenure rule and 2-yr Chair/VP tenure."
+    },
+    "removal_and_salary": {
+      "citation": "Advocates Act, 1961, Sec. 10B (3 consecutive absences), Sec. 12 (accounts/audit), Sec. 46 (OMITTED by Advocates (Amendment) Act, 1993 w.e.f. 26 Dec 1993), Sec. 48B (supervisory directions to SBCs); Advocates' Welfare Fund Act, 2001 Sec. 15 (20% of SBC enrolment fees to State Advocates' Welfare Fund).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.barcouncilofindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected erroneous citation to repealed Sec. 46 ('20% of enrolment fees under Sec. 46'): Sec. 46 of Advocates Act, 1961 was omitted by Advocates (Amendment) Act, 1993 (Act 70 of 1993), while Advocates' Welfare Fund Act, 2001 Sec. 15 directs 20% of SBC enrolment fees to the State Advocates' Welfare Fund (not BCI)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Advocates Act, 1961, Secs. 7, 24, 35–38 (SBC DC -> BCI DC -> SC within 60 days), 42 (Civil Court powers), 49; May 2025 Foreign Lawyers Rules (reciprocity, 60-day/12-month FIFO, court litigation bar).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.barcouncilofindia.org/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 38 direct SC appeal (60 days) and May 2025 Foreign Lawyers Rules non-litigation restriction."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "All-India Bar Committee (1951); 14th Law Commission Report (1958); Bar Council of India v. Bonnie Foi Law College (5-Judge SC, Feb 2023); Gaurav Kumar v. UoI (SC, July 2024).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://www.barcouncilofindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Bonnie Foi (2023) on AIBE and Gaurav Kumar (2024) on Sec. 24(1)(f) ₹750/₹125 statutory fee caps."
+    }
+  },
+  "unresolved_flags": []
+}

@@ -1,0 +1,84 @@
+{
+  "id": "nalsa-and-lok-adalats",
+  "order": 41,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2c",
+  "verified_by": "verifier-2c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Art. 39A (42nd Amendment Act, 1976); Legal Services Authorities Act, 1987 (Act No. 39 of 1987, enforced 9 Nov 1995); Amendment Act 1994; Amendment Act 2002 (Act No. 37 of 2002, w.e.f. 11 June 2002 inserting Chapter VI-A Secs. 22A–22E Permanent Lok Adalats); Central Govt Notification S.O. 803(E) dated 20 March 2015 (PLA ceiling raised from ₹10 lakh to ₹1 crore, superseding S.O. 2083(E)); NALSA Rules, 1995.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1908",
+        "https://nalsa.gov.in/",
+        "https://www.constitutionofindia.net/articles/article-39a-equal-justice-and-free-legal-aid/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified and added exact S.O. 803(E) issue date (20 March 2015) raising PLA pecuniary limit to ₹1 crore."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Law and Justice (Department of Justice — administrative/budgetary interface); HQ: Jaisalmer House, New Delhi.",
+      "sources": [
+        "https://nalsa.gov.in/",
+        "https://doj.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "composition_and_eligibility": {
+      "citation": "LSA Act Sec. 3(2) & NALSA Rules 1995 Rule 3: CJI (Patron-in-Chief), serving/retired SC Judge (Executive Chairman), <=12 total members (incl. Secy Dept of Justice, Secy Dept of Expenditure, 2 SLSA Chairmen & nominated eminent members) + Member-Secretary (Sec. 3(3)); PLA Sec. 22B(2) (District/Addl District Judge or higher + 2 utility-service experts).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1908",
+        "https://nalsa.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "selection_and_appointment": {
+      "citation": "LSA Act Sec. 3(2)(b)–(c) & Sec. 3(3): Executive Chairman nominated by President in consultation with CJI; nominated Members and Member-Secretary appointed by Central Govt in consultation with CJI.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1908",
+        "https://nalsa.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NALSA Rules, 1995 Rule 7(1): Nominated non-official members hold office for 2 years, eligible for re-nomination for not more than 1 additional term (max 2 terms); judicial members follow parent judicial superannuation.",
+      "sources": [
+        "https://nalsa.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "removal_and_salary": {
+      "citation": "LSA Act Secs. 14–17 (National/State/District Legal Aid Funds; Central Govt grants after Parliamentary appropriation); NALSA Rules, 1995 Rule 7(2) (nominated member may be removed by Central Govt if in its opinion it is not desirable to continue them as a member).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1908",
+        "https://nalsa.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected removal clause: actual NALSA Rules 1995 Rule 7(2) allows Central Govt removal if continuation is not desirable in Central Govt's opinion (removed unsubstantiated multi-ground insolvency/moral-turpitude list that belongs to State LSA rules)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "LSA Act Sec. 12 (8 free-aid categories incl. ₹5L SC income ceiling under Sec. 12(h)); Secs. 19–21 (Regular Lok Adalats: consensual only, Civil Court decree, court-fee refund, no appeal, non-compoundable offences excluded under Sec. 19(5) proviso); Secs. 22A–22E (PLAs: Public Utility Services <= ₹1 crore, non-compoundable offences excluded under Sec. 22C(1), mandatory conciliation then merits adjudication, final Civil Court decree, no appeal).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1908",
+        "https://nalsa.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Bhagwati Committee (1971/1973) & CILAS (1980); State of Punjab v. Jalour Singh (2008); Bar Council of India v. Union of India (2012); Canara Bank v. G.S. Jayarama (2022).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://nalsa.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": ""
+    }
+  },
+  "unresolved_flags": []
+}

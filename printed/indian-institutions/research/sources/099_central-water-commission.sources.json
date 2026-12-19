@@ -1,0 +1,86 @@
+{
+  "id": "central-water-commission",
+  "order": 99,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3b",
+  "verified_by": "verifier-3b",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Executive Resolution dated 4 April 1945 (CWINC) -> merged into CW&PC (1951) -> bifurcated into CWC & CEA (1974); attached office (non-statutory). Complemented by Dam Safety Act, 2021 (creating statutory NDSA/NCDS).",
+      "sources": [
+        "https://cwc.gov.in/",
+        "https://jalshakti-dowr.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed non-statutory attached-office status and 1945/1951/1974/2021 evolution."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (Ministry of Jal Shakti, DoWR, RD & GR); HQ: Sewa Bhawan, R.K. Puram, New Delhi.",
+      "sources": [
+        "https://cwc.gov.in/",
+        "https://jalshakti-dowr.gov.in/",
+        "https://cabsec.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Ministry of Jal Shakti and Sewa Bhawan, R.K. Puram HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "CWC Organisational Charter: Chairman (Ex-Officio Secretary to GoI) + 3 Members (Ex-Officio Addl. Secretaries) for Designs & Research, River Management, and Water Planning & Projects; manned by CWES (Group 'A').",
+      "sources": [
+        "https://cwc.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Chairman (Ex-Officio Secy), 3 Wing Members (Ex-Officio Addl. Secy), and CWES Group 'A' cadre."
+    },
+    "selection_and_appointment": {
+      "citation": "ACC / Central Government appointment from senior CWES engineering cadre.",
+      "sources": [
+        "https://cwc.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed ACC approval for Chairman and Members."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Central Civil Service Rules (superannuation at 60 years; no fixed statutory tenure).",
+      "sources": [
+        "https://cwc.gov.in/",
+        "https://jalshakti-dowr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 60-year retirement age under Central Civil Service rules."
+    },
+    "removal_and_salary": {
+      "citation": "Central Civil Service (CCA) Rules; DoWR, RD & GR budgetary allocation under Ministry of Jal Shakti.",
+      "sources": [
+        "https://jalshakti-dowr.gov.in/",
+        "https://cwc.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DoWR budget and civil-service disciplinary rules."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "CWC Charter: flood forecasting, techno-economic appraisal of major/medium projects, dam design, hydrological data & technical support to ISRWD Tribunals; excluded from statutory dam-safety enforcement (NDSA, 2021) & groundwater NOCs (CGWA).",
+      "sources": [
+        "https://cwc.gov.in/",
+        "https://jalshakti-dowr.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed advisory/technical non-statutory mandate and boundary with NDSA & CGWA."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Conceptualized by Dr. B.R. Ambedkar (Member for Labour, 1945) with Rai Bahadur A.N. Khosla as founder Chairman of CWINC.",
+      "sources": [
+        "https://cwc.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Dr. Ambedkar's founding role in CWINC (4 April 1945)."
+    }
+  },
+  "unresolved_flags": []
+}

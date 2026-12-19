@@ -1,0 +1,77 @@
+{
+  "id": "ncst",
+  "order": 33,
+  "part": 2,
+  "name": "National Commission for Scheduled Tribes",
+  "acronym": "NCST",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Constitutional",
+    "basis": "Constitution of India Part XVI, Article 338A (inserted by 89th Amendment Act, 2003 w.e.f. 19 Feb 2004); NCST Chairperson, Vice-Chairperson and Members (Conditions of Service and Tenure) Rules, 2004; Presidential Notification (2005) specifying additional tribal safeguard functions under Art. 338A(5)(f).",
+    "key_amendments": "89th Constitutional Amendment Act, 2003 (w.e.f. 19 Feb 2004): bifurcated the combined NCSC&ST (created by 65th Amend. 1990) into NCSC (Art. 338) and NCST (Art. 338A). 2005 Presidential Notification under Art. 338A(5)(f) assigned NCST 6 additional functions (minor forest produce, mineral/water rights, displacement relief, land alienation, shifting cultivation, PESA/Forests).",
+    "nodal_ministry": "Ministry of Tribal Affairs",
+    "established_year": "2004 (19 Feb)",
+    "headquarters": "Lok Nayak Bhawan, Khan Market, New Delhi",
+    "essential_summary": "Independent constitutional commission safeguarding rights of Scheduled Tribes across forest/land rights, PESA, rehabilitation, and reservation compliance—having Civil Court inquiry powers and mandatory policy-consultation status."
+  },
+  "composition": {
+    "chairperson": "Chairperson (under 2004 Rules: eminent socio-political worker belonging to the Scheduled Tribes who inspires confidence among STs).",
+    "members": "Chairperson + Vice-Chairperson + 3 other Members (5 total, Art. 338A(2)).",
+    "eligibility_rules": "Under Art. 338A(2) & NCST Rules, 2004 (Rule 3): ability, integrity & standing with selfless service to STs; Vice-Chairperson & at least 2 other Members belong to STs; AT LEAST ONE other Member must be a woman.",
+    "internal_wings": "Secretariat at New Delhi (Secretary to GoI rank) with Atrocities, Service Safeguards, Forest Rights & Land Alienation, and Socio-Economic Development Wings, plus 6 Regional Offices (Bhopal, Bhubaneswar, Jaipur, Raipur, Ranchi, Shillong)."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of India by warrant under his hand and seal (Art. 338A(3)).",
+    "selection_committee": "None prescribed in Art. 338A or 2004 Rules; appointed by President on Union Cabinet / Ministry of Tribal Affairs advice.",
+    "selection_short": "President by warrant under hand & seal (Cabinet advice; no panel)",
+    "tenure": "3 years from date of assumption of office (NCST Conditions of Service and Tenure Rules, 2004).",
+    "age_limit": "No upper age limit prescribed in Article 338A or the 2004 Rules.",
+    "reappointment_and_post_retirement": "Eligible for reappointment for a maximum of TWO terms (2004 Rules). No constitutional or rule-based blanket bar on post-retirement government employment.",
+    "reappointment_short": "Max 2 terms (2004 Rules); no post-retirement govt employment bar",
+    "resignation_to": "President of India (writing under own hand, Rule 8, 2004 Rules).",
+    "removal_procedure": "Art. 338A leaves tenure & removal to Presidential Rules (Art. 338A(2)). Under NCST Rules, 2004 (Rule 8): Chairperson removed on ground of misbehaviour ONLY by President after Supreme Court inquiry on Presidential reference (Art. 145(1)(j)), or directly by President on insolvency/outside paid employment/infirmity (after hearing); Vice-Chair & Members removed by President on specified grounds after hearing.",
+    "removal_short": "President (Rules, 2004: Chair via SC inquiry on misbehaviour; others direct after hearing)",
+    "funding_and_salary": "Chairperson accorded Cabinet Minister rank/status; Vice-Chairperson accorded Minister of State rank; Members hold Secretary to GoI rank/pay (2004 Rules). Funded via Ministry of Tribal Affairs budgetary grant."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Constitutional & Legal Safeguards (Art. 338A(5)(a)–(b))", "text": "Investigates and monitors constitutional/statutory safeguards for STs and inquires into specific complaints regarding deprivation of tribal rights and safeguards."},
+      {"label": "Planning & Annual Reporting (Art. 338A(5)(c)–(e))", "text": "Participates & advises on socio-economic development planning for STs; presents annual and special reports to President evaluating safeguard working."},
+      {"label": "Special Tribal Resource Functions (Art. 338A(5)(f))", "text": "Notified in 2005: safeguards ST ownership of Minor Forest Produce (MFP), mineral & water resource rights, prevention of tribal land alienation, full implementation of PESA Act 1996, relief/rehabilitation of displaced STs, and reducing shifting cultivation."},
+      {"label": "Mandatory Policy Consultation (Art. 338A(9))", "text": "Union AND every State Government MUST consult NCST on all major policy matters affecting Scheduled Tribes."}
+    ],
+    "power_nature": "Investigatory, Advisory & Recommendatory ONLY (cannot issue binding executable orders, reinstate employees, or cancel ST certificates).",
+    "special_powers": "Under Art. 338A(8), possesses all powers of a Civil Court trying a suit while investigating/inquiring into complaints (summoning persons across India, examining on oath, discovery/production of documents, affidavits, requisitioning public records, issuing commissions).",
+    "jurisdiction_limits_and_exclusions": "Cannot adjudicate disputes as a court, award enforceable compensation/arrears, or grant interim injunctions. Covers Scheduled Tribes ONLY (does NOT cover SCs, Anglo-Indians, or OBCs/SEBCs). Does not replace Governor's Fifth Schedule Tribes Advisory Councils (TACs) or Sixth Schedule Autonomous District Councils.",
+    "reporting_chain": "Reports to President of India → laid before Parliament with Action-Taken Memorandum (Art. 338A(6)); State-related reports sent to Governor → laid before State Legislature (Art. 338A(7)).",
+    "appellate_pathway": "Recommendations are non-binding → aggrieved parties pursue writ remedies in High Court (Art. 226), service remedies in CAT, or Supreme Court (Art. 32)."
+  },
+  "genesis": {
+    "founding_committee": "Dhebar Commission (1960–61) & Bhuria Committee (1994, PESA) highlighted distinct tribal vulnerabilities; 89th Constitutional Amendment Act, 2003 separated NCST from NCSC.",
+    "landmark_cases": [
+      {"label": "All India Indian Overseas Bank SC & ST Assn. (1996) / Collector, Bilaspur v. Ajit Jogi (2011)", "text": "Established that Art. 338/338A commissions hold Civil Court powers solely for inquiry—they lack adjudicatory power to issue binding stays, directives, or caste/tribe status cancellations."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Nodal Ministry Split Trap", "text": "NCSC and NCBC sit under the Ministry of Social Justice & Empowerment, whereas NCST sits under the SEPARATE Ministry of Tribal Affairs!"},
+      {"label": "Anglo-Indian Exclusion Trap", "text": "Unlike Art. 338(10) (which still assigns Anglo-Indians to NCSC), Art. 338A has NO residual mandate for Anglo-Indians—it covers Scheduled Tribes exclusively."},
+      {"label": "89th vs 65th Amendment Trap", "text": "65th Amendment (1990) created the COMBINED constitutional NCSC&ST; it was the 89th Amendment (2003, w.e.f. 19 Feb 2004) that inserted Art. 338A to carve out a separate NCST."},
+      {"label": "Woman Member & Regional Offices Trap", "text": "Under NCST Rules 2004, AT LEAST ONE Member must be a woman (not in Art. 338A text itself, which leaves composition details to Rules); NCST operates 6 Regional Offices (Bhopal, Bhubaneswar, Jaipur, Raipur, Ranchi, Shillong)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NCST (Art. 338A)", "NCSC (Art. 338)", "Fifth Schedule TAC / Sixth Schedule ADC"],
+      "rows": [
+        ["Nodal Ministry", "Ministry of Tribal Affairs", "Min. of Social Justice & Empowerment", "Tribal Affairs / MHA (State Governor)"],
+        ["Constitutional Anchor", "Art. 338A (89th Amend., 2003)", "Art. 338 (65th / 89th Amend.)", "Art. 244(1) & (2) (Sch. V & VI)"],
+        ["Role", "Pan-India monitoring, inquiry & policy consultation", "SC (+Anglo-Indian) safeguard monitoring", "Local tribal governance / autonomous lawmaking"],
+        ["Power Nature", "Recommendatory (Civil Court inquiry powers)", "Recommendatory (Civil Court inquiry powers)", "Advisory (TAC) / Legislative & Executive (ADC)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No uniform constitutional State ST Commissions under Art. 338A; Fifth Schedule Tribes Advisory Councils (TACs) and Sixth Schedule ADCs operate at State/District level alongside NCST's 6 Regional Offices.",
+    "upsc_categories": ["Polity", "Geography", "Environment and Ecology"],
+    "linked_acts_and_missions": "NCSC (#32); Fifth & Sixth Schedule Councils (#15); PESA Act, 1996; Forest Rights Act (FRA), 2006; SC/ST (Prevention of Atrocities) Act, 1989."
+  }
+}

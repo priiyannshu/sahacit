@@ -1,0 +1,76 @@
+{
+  "id": "ppvfra",
+  "order": 102,
+  "part": 5,
+  "name": "Protection of Plant Varieties & Farmers' Rights Authority",
+  "acronym": "PPV&FRA",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Protection of Plant Varieties and Farmers' Rights Act, 2001 (Act No. 53 of 2001, assented 30 October 2001; Authority established 11 November 2005 under Sec. 3); sui generis IP framework fulfilling WTO TRIPS Art. 27.3(b) while safeguarding Farmers' Rights (Sec. 39) & National Gene Fund (Sec. 45).",
+    "key_amendments": "Tribunals Reforms Act, 2021 (Act No. 33 of 2021, Sec. 23) omitted Secs. 54, 55, 58 & 59 of the PPV&FR Act and amended Secs. 56 & 57 (substituting 'High Court' for 'Tribunal'), abolishing the Plant Varieties Protection Appellate Tribunal (PVPAT) and transferring appellate jurisdiction directly to High Courts. Neither the Jan Vishwas (Amendment of Provisions) Act, 2023 nor the Tribunals Reforms Act, 2026 (Act No. 17 of 2026) amended PPV&FR Act 2001's penalty clauses (Secs. 70–73) or High Court appellate pathway.",
+    "nodal_ministry": "Ministry of Agriculture and Farmers Welfare (Department of Agriculture and Farmers Welfare) — NOT MoEFCC",
+    "established_year": "2005 (11 November; Act enacted 2001)",
+    "headquarters": "New Delhi (NASC Complex, Pusa; Plant Varieties Registry with branch offices)",
+    "essential_summary": "Statutory agricultural IP regulator under the Ministry of Agriculture & Farmers Welfare that registers new, extant, and farmers' plant varieties on DUS criteria, protects Farmers' Rights to save and exchange seed, and administers the National Gene Fund."
+  },
+  "composition": {
+    "chairperson": "1 Chairperson appointed by the Central Government (person of outstanding calibre & eminence with long practical experience in plant variety research/agriculture); serves as Chief Executive of the Authority (Sec. 7).",
+    "members": "Total 15 Members besides Chairperson (Sec. 3(4)–(5)(b)): (i) 8 ex-officio Members (Agriculture Commissioner; DDG Crop Sciences, ICAR; Joint Secretary Seeds; Horticulture Commissioner; Director, NBPGR; and Joint Secretary-rank representatives of DBT, MoEFCC, and Ministry of Law & Justice); (ii) 3 nominated representatives of State Governments (2 on rotation) and an Agricultural University (1); and (iii) 4 Central Govt-nominated stakeholders (1 farmers' org, 1 tribal org, 1 seed industry, 1 women's org in agriculture). Registrar-General acts as ex-officio Member-Secretary (Sec. 3(5)(c)); Chairperson appoints a 5-member Standing Committee including a farmers' org rep (Sec. 3(7)).",
+    "eligibility_rules": "Chairperson: outstanding calibre & eminence in plant variety protection/agricultural research. Nominated members represent statutory agricultural, tribal, women, seed-industry & State/SAU constituencies.",
+    "internal_wings": "Plant Varieties Registry (headed by Registrar-General of Plant Varieties, Sec. 12), 5-member Standing Committee (Sec. 3(7)) & other committees (Sec. 5), DUS Test Centres (coordinated with ICAR/SAUs), and National Gene Fund secretariat."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Agriculture and Farmers Welfare)",
+    "selection_committee": "Executive / Central Government selection & nomination process under PPV&FR Act Sec. 3 & Rules, 2003 (no independent judicial collegium).",
+    "selection_short": "Central Govt appointment / departmental nomination (Sec. 3)",
+    "tenure": "Chairperson: 5 years (PPV&FR Rules, 2003 Rule 12); Non-official members: 3 years (Rule 15(1)); Registrar-General: 5 years (eligible for 2nd term of 3 years, subject to 60 yrs cap).",
+    "age_limit": "Chairperson: 65 years upper age cap (Rule 12); Registrar-General: 60 years (Rules, 2003).",
+    "reappointment_and_post_retirement": "Chairperson eligible for reappointment subject to maximum 10 years total service or 65 years age cap (whichever is earlier, Rule 12); Registrar-General eligible for 2nd term of 3 years or 60 yrs. No statutory post-retirement bar.",
+    "reappointment_short": "Reappointment allowed (Chair up to 10 yrs / 65 yrs cap)",
+    "resignation_to": "Central Government (in writing, Rule 14 for Chairperson)",
+    "removal_procedure": "Under PPV&FR Rules, 2003 Rule 14, Central Government shall remove Chairperson (after reasonable opportunity of being heard) on insolvency, conviction for moral turpitude, physical/mental incapacity, failure to discharge duties, prejudicial financial/other interest, or abuse of position.",
+    "removal_short": "Central Govt removal on statutory insolvency/incapacity/misconduct grounds (Rule 14)",
+    "funding_and_salary": "Budgetary grants from Central Govt (MoA&FW) plus registration/renewal fees; Chairperson receives Secretary to GoI pay/perquisites (Rule 13); National Gene Fund (Sec. 45) separately receives benefit-sharing payments, royalty fees, Sec. 41 non-performance compensation, and grants."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Plant Variety Registration & DUS Testing", "text": "Registers New, Extant, Essentially Derived (EDV), and Farmers' varieties after testing Novelty (for new varieties) and Distinctiveness, Uniformity & Stability (DUS). Protection term (Sec. 24(6)): initial 9 yrs (trees/vines) or 6 yrs (other crops), renewable up to 18 yrs (trees/vines), 15 yrs (extant varieties from Seeds Act Sec. 5 notification), and 15 yrs (other crops)."},
+      {"label": "Farmers' Rights Protection (Sec. 39)", "text": "Secures a farmer's statutory right to save, use, sow, resow, exchange, share, or sell farm produce including seed of a registered variety—EXCEPT branded seed packaged and labeled with the registered denomination."},
+      {"label": "National Gene Fund & Benefit Sharing (Secs. 26 & 45)", "text": "Determines benefit-sharing claims and administers the National Gene Fund to reward farming/tribal communities conserving agro-biodiversity (Plant Genome Saviour Community Award, Farmer Reward & Recognition)."},
+      {"label": "Revocation & Interim Relief (Secs. 24(5) & 34)", "text": "Hears opposition/revocation petitions (e.g., non-eligibility, failure to disclose parental lineage, or public interest) and issues interim orders against abusive acts (Sec. 24(5))."}
+    ],
+    "power_nature": "Quasi-Judicial IP Registration, Revocation, Benefit-Sharing & Civil-Court-Power Authority.",
+    "special_powers": "Exercises Civil Court powers (summoning, discovery, evidence on affidavit, issuing commissions) under Sec. 11; can order compulsory licensing (Secs. 47–53) after 3 years if seed is unavailable or unreasonably priced.",
+    "jurisdiction_limits_and_exclusions": "Covers ONLY plant varieties under PPV&FR Act—does NOT grant patents on microorganisms/biotech processes (Controller General of Patents), approve GM crop environmental release (GEAC), or handle Access & Benefit Sharing of wild biological resources (NBA).",
+    "reporting_chain": "Reports administratively to Ministry of Agriculture & Farmers Welfare; annual report laid before Parliament.",
+    "appellate_pathway": "Appeals against Authority/Registrar orders lie directly to the High Court under amended Secs. 56–57 (since Tribunals Reforms Act, 2021 Sec. 23 abolished PVPAT and omitted Secs. 54, 55, 58 & 59)."
+  },
+  "genesis": {
+    "founding_committee": "Enacted to comply with WTO TRIPS Article 27.3(b) via a sui generis Indian model balancing plant breeders' rights with M.S. Swaminathan Research Foundation / farmers' rights advocacy (distinct from strict UPOV 1991).",
+    "landmark_cases": [
+      {"label": "PepsiCo India Holdings v. Kavitha Kuruganti (Delhi HC DB, Jan 2024)", "text": "Division Bench set aside Authority's Dec 2021 / Single Judge's 2023 revocation of FL-2027 (FC-5) potato registration (holding Sec. 34 grounds exhaustive and clerical errors non-fatal), while affirming farmers' statutory immunity under Sec. 39(1)(iv) against non-branded seed suits."},
+      {"label": "UPL Ltd. v. Registrar (Delhi HC, Feb 2024 — Sec. 24(5) Interim Power)", "text": "Delhi HC examined Registrar's wide Sec. 24(5) power against abusive acts during pendency, noting SC's 2017 stay (Pioneer Overseas) of Delhi HC's 2016 striking-down order (Prabhat Agri Biotech) keeps Sec. 24(5) prima facie operative."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "Nodal Ministry Trap (Classic!)", "text": "PPV&FRA sits under the Ministry of AGRICULTURE & Farmers Welfare—NOT MoEFCC (unlike NBA) and NOT Commerce & Industry (unlike Patent/GI Offices)!"},
+      {"label": "PVPAT Abolition Trap", "text": "The Plant Varieties Protection Appellate Tribunal (PVPAT) under Sec. 54 was ABOLISHED by the Tribunals Reforms Act, 2021; appeals now go directly to the High Court."},
+      {"label": "Farmers' Branded Seed Trap (Sec. 39(1)(iv))", "text": "Farmers CAN save, sow, exchange, share, and even sell seed of a protected variety—they are barred ONLY from selling 'branded seed' packaged under the breeder's registered name/brand."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "PPV&FRA", "NBA (Biodiversity)", "GEAC"],
+      "rows": [
+        ["Nodal Ministry", "Ministry of Agriculture & Farmers Welfare", "MoEFCC", "MoEFCC"],
+        ["Enabling Law", "PPV&FR Act, 2001 (Statutory)", "Biological Diversity Act, 2002 (Statutory)", "EPA 1986 / 1989 Rules (Statutory)"],
+        ["Core Mandate", "Plant variety IP registration (DUS), Farmers' Rights & Gene Fund", "Access & Benefit Sharing (ABS) of biological resources & TK", "Biosafety & commercial release approval of GMOs/LMOs"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (No State Plant Variety Authorities; State Govts & SAUs hold 3 seats on the central Authority and partner for DUS testing).",
+    "upsc_categories": ["Environment and Ecology", "Economics", "Science and Technology", "Polity"],
+    "linked_acts_and_missions": "PPV&FR Act 2001; Seeds Act 1966; Tribunals Reforms Act 2021; Biological Diversity Act 2002; NBA (#93); GEAC (#97); WTO TRIPS."
+  }
+}

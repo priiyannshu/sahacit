@@ -1,0 +1,99 @@
+{
+  "id": "nczma",
+  "order": 101,
+  "part": 5,
+  "name": "National Coastal Zone Management Authority",
+  "acronym": "NCZMA",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Environment (Protection) Act, 1986, Sec. 3(1) & Sec. 3(3) — originally constituted vide Notification S.O. 991(E) dated 26 November 1998 pursuant to Supreme Court direction in Indian Council for Enviro-Legal Action v. UoI (1996); reconstituted periodically (including S.O. 2194(E) dated 11 May 2022).",
+    "key_amendments": "CRZ Notification, 2019 (G.S.R. 37(E), 18 January 2019, based on Shailesh Nayak Committee 2014) replaced CRZ 2011 and introduced CRZ-III A (50m NDZ) vs CRZ-III B (200m NDZ); Island Coastal Regulation Zone (ICRZ) Notification, 2019 established separate rules for Andaman & Nicobar and Lakshadweep. Jan Vishwas Act, 2023 converted EPA Sec. 15 penalties into Adjudicating Officer civil penalties.",
+    "nodal_ministry": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "established_year": "1998 (26 November)",
+    "headquarters": "New Delhi (Indira Paryavaran Bhawan, MoEFCC)",
+    "essential_summary": "Apex statutory coastal regulator under MoEFCC constituted under EPA 1986 to coordinate State/UT Coastal Zone Management Authorities, approve Coastal Zone Management Plans (CZMPs/ICRZPs), and appraise coastal regulation zone (CRZ) clearances."
+  },
+  "composition": {
+    "chairperson": "Secretary / Additional Secretary, MoEFCC (meetings of the reconstituted NCZMA are chaired by Secretary, MoEFCC; original 1998 order designated Additional Secretary, Impact Assessment).",
+    "members": "25-member multi-disciplinary body under reconstituted Gazette orders (such as S.O. 2194(E), 2022; 23 ex-officio + expert members): Chairperson (MoEFCC) + Member-Secretary (JS/Addl. Secy dealing with CRZ in MoEFCC) + ex-officio reps from Central Ministries (Earth Sciences, Defence, Agriculture, Urban Affairs, Ports/Shipping/Waterways, Tourism) + NCSCM (Chennai) + domain experts & coastal/fisherfolk community representatives.",
+    "eligibility_rules": "Combines ex-officio Central ministerial officials and technical institutions (e.g., NCSCM, NIO, CMFRI) with non-official experts in marine biology, coastal geomorphology, environmental law, and coastal community representatives.",
+    "internal_wings": "National Centre for Sustainable Coastal Management (NCSCM, Chennai) serves as MoEFCC's technical coastal research arm; paired with 13 coastal State/UT Coastal Zone Management Authorities (SCZMAs/UTCZMAs)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (MoEFCC via Official Gazette S.O. notification under Sec. 3(3) EPA)",
+    "selection_committee": "Executive / Ministry nomination by MoEFCC (no independent statutory Selection Panel).",
+    "selection_short": "Central Govt (MoEFCC) Gazette notification",
+    "tenure": "3 years per reconstitution cycle under recent Gazette orders (e.g., S.O. 2194(E), May 2022; earlier 1998 order fixed 2-year terms).",
+    "age_limit": "No statutory age limit specified in Gazette order (ex-officio civil servants superannuate at 60 yrs).",
+    "reappointment_and_post_retirement": "Members may be re-nominated across triennial reconstitutions; no statutory post-retirement bar.",
+    "reappointment_short": "Re-nomination permitted on triennial reconstitution",
+    "resignation_to": "Central Government (MoEFCC)",
+    "removal_procedure": "Modified or superseded by Central Government (MoEFCC) Gazette notification under EPA Sec. 3(3).",
+    "removal_short": "Central Govt (MoEFCC) Gazette reconstitution",
+    "funding_and_salary": "Serviced administratively and financially through MoEFCC budgetary grants."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "CZMP & ICRZP Approval & Reclassification",
+        "text": "Examines and approves State/UT Coastal Zone Management Plans (CZMPs), Island Coastal Regulation Zone Plans (ICRZPs), and Integrated Island Management Plans (IIMPs) prepared under CRZ/ICRZ 2019."
+      },
+      {
+        "label": "CRZ Clearance Appraisal & Coordination",
+        "text": "Appraises/recommends CRZ clearances for high-sensitivity zones (especially CRZ-I & CRZ-IV, while CRZ-II & CRZ-III clearances are delegated to States/UTs) and coordinates all SCZMAs/UTCZMAs."
+      },
+      {
+        "label": "Violation Review & Coastal Policy",
+        "text": "Reviews CRZ violations and EPA Sec. 5 directions, advises Central Govt on coastal ecosystem policy (mangroves, coral reefs, sand dunes, turtle-nesting sites), and monitors compliance."
+      }
+    ],
+    "power_nature": "Statutory Regulatory, Advisory & Clearance Appraisal Authority under EPA 1986.",
+    "special_powers": "Empowered under EPA Sec. 3(3) & Sec. 5 to issue directions, review CZMP zone reclassifications, and enforce CRZ/ICRZ restrictions against unauthorized coastal construction.",
+    "jurisdiction_limits_and_exclusions": "Applies strictly to designated Coastal Regulation Zones (landward up to 500m from High Tide Line, tidal-influenced water bodies up to 50m or width of creek whichever is less [5 ppt salinity criterion], and territorial waters up to 12 NM in CRZ-IV) and Island CRZ areas—does NOT govern deep-sea EEZ fisheries/mining beyond 12 NM or inland freshwater rivers.",
+    "reporting_chain": "Constituted by and reports to MoEFCC; coordinates with coastal States/UTs and NCSCM.",
+    "appellate_pathway": "CRZ clearances and EPA Sec. 5 directions are appealable to the National Green Tribunal (NGT) under Sec. 16(g)/(h)/(i) of the NGT Act, 2010."
+  },
+  "genesis": {
+    "founding_committee": "Shailesh Nayak Committee (2014) review shaped the transition from CRZ 2011 to the CRZ Notification, 2019.",
+    "landmark_cases": [
+      {
+        "label": "Indian Council for Enviro-Legal Action v. Union of India (1996, W.P.(C) 664/1993)",
+        "text": "SC directed Central Government to constitute NCZMA at the Centre and SCZMAs in coastal States/UTs under Sec. 3(3) of EPA 1986 to strictly enforce coastal zone regulations."
+      },
+      {
+        "label": "Kerala State CZMA / Maradu Flats Demolition Case (2019)",
+        "text": "SC upheld strict CRZ enforcement and ordered demolition of illegal high-rise apartments built in CRZ-III zone without mandatory CZMA/CRZ clearances."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "CRZ-III A vs III B NDZ Trap (50m vs 200m)",
+        "text": "Under CRZ 2019, densely populated rural areas (CRZ-III A: >=2,161 persons/sq km as per 2011 Census) get a reduced 50m No Development Zone (NDZ) from HTL ONLY AFTER the State's 2019 CZMP is approved—otherwise 200m NDZ applies (same as CRZ-III B <2,161/sq km)!"
+      },
+      {
+        "label": "CRZ-I A vs CRZ-I B & Centre–State Clearance Split",
+        "text": "CRZ-I A covers ecologically sensitive areas (mangroves + 50m buffer where mangrove area >1,000 sq m [private lands exempt], corals, turtle nesting), while CRZ-I B covers the intertidal zone (LTL to HTL). MoEFCC/NCZMA handles CRZ-I & CRZ-IV clearances, whereas States/UTs handle CRZ-II & CRZ-III."
+      },
+      {
+        "label": "Nodal Ministry & Island Split Trap",
+        "text": "NCZMA sits under MoEFCC (NOT Ministry of Earth Sciences or Ports/Shipping!). Islands (A&N, Lakshadweep) follow the separate ICRZ Notification, 2019 rather than mainland CRZ 2019."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "NCZMA", "SCZMAs / UTCZMAs", "GEAC"],
+      "rows": [
+        ["Legal Anchor", "EPA 1986 Sec. 3(3) (1998; S.O. 2194(E) 2022)", "EPA 1986 Sec. 3(3) (State/UT orders)", "EPA 1986 + Rules 1989 (Rule 4(4))"],
+        ["Nodal Ministry", "MoEFCC (New Delhi)", "State/UT Environment Depts (MoEFCC notified)", "MoEFCC (Co-Chair: DBT)"],
+        ["Core Scope", "National CZMP approval; CRZ-I & IV clearances", "CRZ-II & III clearances; local CZMP & violations", "GMOs & hazardous microorganisms appraisal"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "13 State/UT Coastal Zone Management Authorities (SCZMAs/UTCZMAs) across 9 coastal States and 4 coastal UTs (reconstituted triennially by MoEFCC).",
+    "upsc_categories": ["Environment and Ecology", "Geography", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "EPA 1986; CRZ Notification 2019; ICRZ Notification 2019; Jan Vishwas Act 2023; NCSCM; MISHTI (mangroves); NGT (#88)."
+  }
+}

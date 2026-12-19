@@ -1,0 +1,83 @@
+{
+  "id": "nsc-and-mospi",
+  "order": 61,
+  "part": 3,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-4c",
+  "verified_by": "verifier-4c",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "GoI Resolution No. 85(2)/2005-C&P / A-11011/1/2005-Ad.I dated 1 June 2005 & Notification No. 465 dated 10 May 2006 (operationalized 12 July 2006); MoSPI Order dated 23 May 2019 (merging CSO & NSSO into NSO); MoSPI Oct 2024 streamlining order (standardizing NSO branding & restructuring NSS divisions); Collection of Statistics Act, 2008; Draft NSC Bills remain un-enacted.",
+      "sources": [
+        "https://www.mospi.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed executive Resolution origin, 2019 NSO merger, Oct 2024 MoSPI NSO branding standardization phasing out standalone NSSO/CSO terms, and un-enacted status of NSC statutory Bill through 2026."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "GoI (Allocation of Business) Rules, 1961 (MoSPI); Khurshid Lal Bhawan / Sardar Patel Bhawan, New Delhi.",
+      "sources": [
+        "https://www.mospi.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MoSPI nodal control and New Delhi headquarters."
+    },
+    "composition_and_eligibility": {
+      "citation": "GoI Resolution 1 June 2005: 1 Part-time Chairperson + 4 Part-time Members (Economic, Social/Environment, Statistical Operations, National Accounts/State Systems) + CEO, NITI Aayog (ex-officio) + Chief Statistician of India (Secretary MoSPI) as Secretary to NSC; MoSPI Oct 2024 NSS restructuring (HSD, EnSD, FOD).",
+      "sources": [
+        "https://www.mospi.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed 7-position structure including CEO NITI Aayog and CSI as Secretary to NSC. Updated composition.internal_wings to reflect MoSPI's October 2024 product-based NSS restructuring creating Household Survey Division (HSD, from SDRD) and Enterprise Survey Division (EnSD, combining DPD & Industrial Statistics Wing) alongside FOD and Coordination/Data Informatics divisions."
+    },
+    "selection_and_appointment": {
+      "citation": "GoI Resolution 1 June 2005: High-level Search Committee recommending panels for NSC Chair/Members and CSI → approved by ACC.",
+      "sources": [
+        "https://www.mospi.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Search Committee → ACC appointment mechanism."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "GoI Notification No. 465 dated 10 May 2006 (read with Resolution 1 June 2005): Chair max 3 yrs / 70 yrs; 4 Part-time Members max 3 yrs / 65 yrs; no reappointment to same post (Member eligible for Chair); CSI up to 5 yrs / 65 yrs (applicants <55 yrs).",
+      "sources": [
+        "https://www.mospi.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Resolved flag via Notification No. 465 (10 May 2006): NSC Part-time Chairperson is capped at 3 years or 70 years (whichever is earlier), whereas Part-time Members are capped at 3 years or 65 years (removed draft hedge about 70 yrs for Members). Also corrected reappointment_and_post_retirement: under Notification No. 465, Chairperson and Part-time Members are NOT eligible for reappointment to the same post (though a Member may be appointed as Chairperson)."
+    },
+    "removal_and_salary": {
+      "citation": "GoI Resolution 1 June 2005 / Notification No. 465 (10 May 2006): President removal on misbehaviour or incapacity only after Supreme Court inquiry report (modeled on Art. 317 safeguards); MoSPI parliamentary grant.",
+      "sources": [
+        "https://www.mospi.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified SC-inquiry removal safeguard (plus interim suspension pending inquiry) and clarified it is modeled on Art. 317 constitutional safeguards rather than overclaiming verbatim 'Article 145 procedure'."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "GoI Resolution 1 June 2005; Collection of Statistics Act, 2008; Census Act, 1948 (MHA / RGI); DPIIT (WPI) & Labour Bureau (CPI-IW/AL/RL).",
+      "sources": [
+        "https://www.mospi.gov.in/",
+        "https://www.pib.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified NSO surveys (PLFS, HCES, ASI, GDP, CPI, IIP), advisory nature of NSC, and MHA RGI exclusion for Decennial Census."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Rangarajan Commission (National Statistical Commission, 2000–2001).",
+      "sources": [
+        "https://www.mospi.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Rangarajan Commission genesis."
+    }
+  },
+  "unresolved_flags": []
+}

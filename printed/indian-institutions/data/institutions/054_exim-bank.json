@@ -1,0 +1,74 @@
+{
+  "id": "exim-bank",
+  "order": 54,
+  "part": 3,
+  "name": "Export-Import Bank of India",
+  "acronym": "EXIM Bank",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Export-Import Bank of India Act, 1981 (Act No. 28 of 1981, assented 11 Sept 1981; Act commenced 1 Jan 1982; commenced banking operations March 1982), taking over the International Finance Wing of IDBI.",
+    "key_amendments": "Export-Import Bank of India (Amendment) Act, 2011 (Act No. 11 of 2012, assented 12 Jan 2012): raised authorized capital to ₹10,000 crore (with Central Govt power to enhance further by notification) and enabled up to 2 Whole-Time Directors (DMDs). Regulated by RBI as one of India's 5 All-India Financial Institutions (AIFIs) under Basel III AIFI Master Directions (2023).",
+    "nodal_ministry": "Ministry of Finance (Department of Financial Services — DFS); implements GoI Lines of Credit (IDEAS) coordinated with MEA & DEA",
+    "established_year": "1982 (Commenced 1 Jan / Mar 1982)",
+    "headquarters": "Mumbai, Maharashtra (with domestic & overseas representative offices)",
+    "essential_summary": "100% Central Government-owned apex statutory All-India Financial Institution (AIFI) financing, facilitating, and promoting India's foreign trade—best known for Government-supported Lines of Credit (IDEAS), Buyer's Credit, project exports, and overseas investment finance."
+  },
+  "composition": {
+    "chairperson": "Chairman and Managing Director (Sec. 6(1)(a) — single person may hold both offices, or separate Chair/MD; in current practice headed by a full-time Managing Director alongside DMDs).",
+    "members": "Board of Directors (Sec. 6(1)): Chair/MD (Sec. 6(1)(a)) + up to 2 Whole-Time Directors/DMDs (Sec. 6(1)(aa)) + 1 RBI Nominee (Sec. 6(1)(b)) + 1 Development Bank/IDBI Nominee (Sec. 6(1)(c)) + 1 ECGC Nominee (Sec. 6(1)(d)) + up to 12 Central Govt-nominated Directors (Sec. 6(1)(e): 5 Govt Officials, <=3 Scheduled Bank representatives, <=4 trade/export-import finance experts).",
+    "eligibility_rules": "Sec. 6(1)(e)(iii) expert directors must hold special knowledge or professional experience in exports, imports, or their financing. Sec. 9 disqualifies insolvents, persons of unsound mind, moral-turpitude convicts, those who abused position detrimentally to public interest, or anyone removed from the Board.",
+    "internal_wings": "Lines of Credit (LoC / IDEAS) Group; Buyer's Credit & Project Exports Division; Corporate Banking & Overseas Investment Finance; Research & Analysis Group; Ubharte Sitaare Programme (co-managed with SIDBI)."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (FSIB recommends Managing Director & Deputy Managing Directors → ACC approves under Sec. 6(1)(a)–(aa)).",
+    "selection_committee": "Financial Services Institutions Bureau (FSIB) conducts selection and recommends MD and DMDs to Appointments Committee of the Cabinet (ACC).",
+    "selection_short": "FSIB → Central Govt (ACC)",
+    "tenure": "Chairman, Managing Director & Whole-Time Directors (Sec. 6(2)): term not exceeding 5 years as specified by Central Govt (typically 3 yrs initially). Nominated directors hold office during nominating authority's pleasure.",
+    "age_limit": "No numerical upper age cap in EXIM Bank Act, 1981 (FSIB/ACC executive superannuation/eligibility rules apply).",
+    "reappointment_and_post_retirement": "Chairman, Managing Director, and Whole-Time Directors ARE eligible for reappointment (Sec. 6(2)).",
+    "reappointment_short": "Eligible for reappointment (Sec. 6(2))",
+    "resignation_to": "Central Government (Chair/MD/WTD may relinquish office by >=3 months' written notice or 3 months' salary/allowances in lieu, Sec. 6(3)).",
+    "removal_procedure": "Central Government may terminate term of Chair/MD/WTD at any time via >=3 months' written notice (or 3 months' salary/allowances in lieu, Sec. 6(3)) OR remove at any time after giving reasonable opportunity of showing cause (Sec. 6(5)). Automatic disqualification under Sec. 9.",
+    "removal_short": "Central Govt (3 months' notice or show-cause under Sec. 6(3)/(5))",
+    "funding_and_salary": "100% Government of India owned (authorized capital ₹10,000 crore+, expandable by Central Govt notification); funded via GoI equity, domestic/international bond markets, and multilateral credit lines. Regulated by RBI as an AIFI."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Lines of Credit (LoCs) & IDEAS Scheme", "text": "Operates commercial LoCs and serves as implementing agency for Government of India-supported concessional Lines of Credit under the Indian Development and Economic Assistance Scheme (IDEAS — coordinated with MEA & DEA) across Africa, Asia, and Latin America to finance infrastructure/development projects using Indian goods & services."},
+      {"label": "Buyer's Credit & Supplier's Credit", "text": "Extends Buyer's Credit (under NEIA / commercial lines) directly to overseas buyers/governments so Indian capital-goods and engineering exporters receive upfront payment while foreign buyers repay over long tenures."},
+      {"label": "Overseas Investment Finance & Ubharte Sitaare", "text": "Finances Indian firms' overseas acquisitions/joint ventures, pre-/post-shipment export credit refinance, and co-implements the Ubharte Sitaare Programme (with SIDBI) to nurture export-champion MSMEs/mid-caps."}
+    ],
+    "power_nature": "Apex Statutory Export Credit Agency & Development Financial Institution (AIFI) regulated by RBI (Sec. 45L/45N RBI Act).",
+    "special_powers": "Coordinates export-financing policy across commercial banks, ECGC, and Indian missions; structures sovereign-guaranteed Concessional Financing Scheme (CFS) and IDEAS LoCs.",
+    "jurisdiction_limits_and_exclusions": "Provides export/import FINANCE and credit—does NOT provide standalone export credit INSURANCE against political/commercial default risks (that is ECGC Ltd.'s primary role under Ministry of Commerce) and does NOT formulate India's Foreign Trade Policy (DGFT, Ministry of Commerce).",
+    "reporting_chain": "Submits Annual Report and audited accounts to Central Government (laid before Parliament) and RBI.",
+    "appellate_pathway": "Regulated by RBI as an AIFI; commercial loan/recovery disputes go to DRT/NCLT/courts."
+  },
+  "genesis": {
+    "founding_committee": "Established via EXIM Bank Act, 1981 (operational 1982) by carving out the International Finance Wing of the Industrial Development Bank of India (IDBI).",
+    "landmark_cases": [
+      {"label": "Institutional Separation from IDBI (1982)", "text": "Like SIDBI later (1990), EXIM Bank was carved out of IDBI's specialized international finance wing to give India a dedicated statutory export-credit AIFI."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "EXIM Bank vs ECGC Trap", "text": "EXIM Bank is a STATUTORY AIFI under Ministry of FINANCE (DFS) providing trade FINANCE & LoCs; ECGC Ltd. is a govt-owned company under Ministry of COMMERCE providing export credit INSURANCE (though an ECGC nominee sits on EXIM Bank's Board under Sec. 6(1)(d)!)."},
+      {"label": "IDEAS Scheme Ministry Trap", "text": "EXIM Bank implements GoI-supported Lines of Credit under IDEAS, while policy/country selection and interest equalization sit with Ministry of External Affairs (MEA) and Dept. of Economic Affairs (MoF)."},
+      {"label": "EXIM Bank vs DGFT Trap", "text": "EXIM Bank handles export-import FINANCING; DGFT (Ministry of Commerce) administers Foreign Trade Policy, IEC codes, and export-import licensing."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "EXIM Bank (#54)", "ECGC Ltd.", "DGFT (#80)"],
+      "rows": [
+        ["Legal Status", "Statutory (EXIM Bank Act, 1981)", "CPSE / Govt Company (est. 1957)", "Attached Office (FTDR Act, 1992)"],
+        ["Nodal Ministry", "Ministry of Finance (DFS)", "Ministry of Commerce & Industry", "Ministry of Commerce & Industry"],
+        ["Core Function", "Trade finance, Buyer's Credit & IDEAS LoCs", "Export credit insurance to exporters & banks", "Foreign Trade Policy & IEC licensing"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (foreign trade and international credit are Union List subjects); operates regional domestic offices and overseas representative offices.",
+    "upsc_categories": ["Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "EXIM Bank Act 1981; EXIM Bank (Amendment) Act 2011; IDEAS (GoI Lines of Credit); NEIA; Ubharte Sitaare; RBI (#44); SIDBI (#52); DGFT (#80)."
+  }
+}

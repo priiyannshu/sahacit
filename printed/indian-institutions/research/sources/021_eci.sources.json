@@ -1,0 +1,99 @@
+{
+  "id": "election-commission-of-india",
+  "order": 21,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "pilot-draft",
+  "verified_by": "batch-0-fix-verifier",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution of India Part XV, Art. 324–329; Constitution (Sixty-first Amendment) Act, 1988 (Art. 326, w.e.f. 28 March 1989); CEC and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Act No. 49 of 2023, assented 28 Dec 2023, w.e.f. 2 Jan 2024 via S.O. 35(E)).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-324/",
+        "https://www.constitutionofindia.net/articles/article-329/",
+        "https://www.eci.gov.in/about-eci",
+        "https://www.indiacode.nic.in/bitstream/123456789/19721/1/a2023-49.pdf"
+      ],
+      "status": "CORRECTED",
+      "notes": "Expanded anchor.key_amendments with exact multi-member timeline (16 Oct 1989 expansion, abolished 1 Jan 1990, permanently restored 1 Oct 1993), 61st Amendment effective date (28 Mar 1989), and Act No. 49 of 2023 assent (28 Dec 2023) and commencement (2 Jan 2024, S.O. 35(E))."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Government of India (Allocation of Business) Rules, 1961 (Ministry of Law and Justice, Legislative Department, Item 5); ECI established 25 Jan 1950 (National Voters' Day since 2011); HQ Nirvachan Sadan, New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://www.eci.gov.in/about-eci",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1893492"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed via Cabinet Secretariat Allocation of Business Rules (Legislative Department handles elections and Election Commission), ECI portal, and PIB."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 324(2)–(3); CEC & Other ECs Act, 2023 Sec. 5 (Secretary-equivalent rank + integrity + election experience) & Sec. 18 (unanimity/majority); RPA 1950 Sec. 13A, 13AA, 13B, 13CC; RPA 1951 Sec. 20A, 21.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-324/",
+        "https://www.indiacode.nic.in/bitstream/123456789/19721/1/a2023-49.pdf",
+        "https://www.eci.gov.in/about-eci"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added Sec. 18 unanimity-as-far-as-possible / majority decision rule in composition.chairperson and explicit Sec. 5 citation in composition.eligibility_rules. Confirmed CEO/DEO/RO/ERO deputation under RPA 1950 Sec. 13CC."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 324(2); CEC & Other ECs Act, 2023 Sec. 6 (Search Committee headed by Minister of Law and Justice), Sec. 7(1)–(2) (Selection Committee & vacancy/defect saving clause), Sec. 8 (Procedure).",
+      "sources": [
+        "https://www.indiacode.nic.in/bitstream/123456789/19721/1/a2023-49.pdf",
+        "https://www.prsindia.org/billtrack/the-chief-election-commissioner-and-other-election-commissioners-appointment-conditions-of-service-and-term-of-office-bill-2023",
+        "https://www.scobserver.in/cases/election-commission-appointments-anoop-baranwal-v-union-of-india/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected lifecycle.selection_committee from Cabinet Secretary (Aug 2023 introduced Bill) to Minister of Law and Justice (plus two members not below Secretary to GoI) per Sec. 6 of enacted Act No. 49 of 2023. Added Sec. 7(2) clause saving appointments despite any vacancy or defect in Selection Committee, alongside Sec. 8(2) power to consider persons outside the 5-name panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "CEC & Other ECs Act, 2023 Sec. 9(1) (6 years or 65 years age), Sec. 9(2) (no re-appointment), Sec. 9(3) (6-year aggregate cap on EC elevated to CEC); Constitution Art. 324(5).",
+      "sources": [
+        "https://www.indiacode.nic.in/bitstream/123456789/19721/1/a2023-49.pdf",
+        "https://www.constitutionofindia.net/articles/article-324/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Tenure, 65-year age cap, re-appointment bar, and 6-year combined EC+CEC cap are verified under Sec. 9 of the 2023 Act. Neither Art. 324 nor the 2023 Act imposes a blanket bar on post-retirement government employment (Sec. 9(2) only bars re-appointment as CEC/EC)."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 112(3) & Art. 324(5) first & second provisos; CEC & Other ECs Act, 2023 Sec. 10 (Salary equal to Judge of the Supreme Court) & Sec. 11 (Resignation and removal).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-324/",
+        "https://www.constitutionofindia.net/articles/article-112/",
+        "https://www.indiacode.nic.in/bitstream/123456789/19721/1/a2023-49.pdf",
+        "https://www.scobserver.in/cases/election-commission-appointments-anoop-baranwal-v-union-of-india/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Corrected lifecycle.funding_and_salary and traps.common_traps[0]: Dec 2023 official amendments in enacted Sec. 10 of Act No. 49 of 2023 restored parity with a Judge of the Supreme Court (replacing Cabinet Secretary parity proposed in Clause 10 of the Aug 2023 Bill). Replaced the stale Salary Downgrade Trap with the Bill-vs-Act Trap. Clarified Art. 324(5) protection for CEC, voted (non-CFI) status under Art. 112(3), Centre/State/50:50 election expenditure sharing, and Regional Commissioners under Art. 324(5) second proviso."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 71(1), 103, 192, 243K, 243ZA, 324, 329, 356(5); RPA 1951 Sec. 29A & 80A; Election Symbols (Reservation and Allotment) Order, 1968 Para 15; CEC & Other ECs Act, 2023 Sec. 16.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-71/",
+        "https://www.constitutionofindia.net/articles/article-329/",
+        "https://www.constitutionofindia.net/articles/article-356/",
+        "https://www.constitutionofindia.net/articles/article-243k/",
+        "https://www.indiacode.nic.in/bitstream/123456789/19721/1/a2023-49.pdf",
+        "https://indiankanoon.org/doc/1959771/",
+        "https://www.eci.gov.in/about-eci"
+      ],
+      "status": "CORRECTED",
+      "notes": "Patched all documented omissions: Art. 71(1) exclusive Supreme Court jurisdiction for President/VP election disputes; Art. 356(5) ECI certification for extending President's Rule beyond 1 year; MCC non-statutory status with BNS/IPC & RPA 1951 overlap; Sec. 16 of 2023 Act civil/criminal immunity for official acts/words; INC(I) v. Institute of Social Welfare (2002) citation for party deregistration limits."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Mohinder Singh Gill v. CEC (1978); T.N. Seshan v. UoI (1995); Anoop Baranwal v. UoI (2023); ADR v. ECI (WP(C) 434 of 2023, 2024 INSC 341, decided 26 April 2024); Tarkunde Committee (1975) & Dinesh Goswami Committee (1990).",
+      "sources": [
+        "https://indiankanoon.org/doc/105747/",
+        "https://indiankanoon.org/doc/1384074/",
+        "https://indiankanoon.org/doc/144615217/",
+        "https://www.scobserver.in/reports/anoop-baranwal-v-union-of-india-judgement-summary/",
+        "https://www.sci.gov.in/pdf/LU/240424_171022.pdf"
+      ],
+      "status": "CORRECTED",
+      "notes": "Added Tarkunde Committee (1975) dating and full ADR v. ECI (2024) 5% burnt-memory/microcontroller verification details (CU, BU, VVPAT; BEL/ECIL engineers; written request within 7 days of result by 2nd/3rd-placed candidates; at candidate's cost, refunded if tampering found)."
+    }
+  },
+  "unresolved_flags": []
+}

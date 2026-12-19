@@ -1,0 +1,82 @@
+{
+  "id": "ntca",
+  "order": 90,
+  "part": 5,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-3a",
+  "verified_by": "verifier-3a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Wild Life (Protection) Act, 1972, Chapter IVB (Secs. 38L–38X), inserted by Wild Life (Protection) Amendment Act, 2006 (Act 39 of 2006, w.e.f. 4 September 2006); amended by Wild Life (Protection) Amendment Act, 2022 (Act 18 of 2022, w.e.f. 1 April 2023: Sec. 38L(2)(o) & new Sec. 38XA).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://ntca.gov.in/wp-content/uploads/2025/08/The-Wild-Life-Protection-Amendment-Act-2022_compressed.pdf",
+        "https://prsindia.org/files/bills_acts/acts_parliament/2022/The%20Wild%20Life%20(Protection)%20Amendment%20Act,%202022.pdf"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Act 18 of 2022 updated Sec. 38L(2)(o) to 'not below the rank of Inspector General of Forests' and inserted Sec. 38XA."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38L(2)(a); NTCA Regional Offices (Bengaluru, Guwahati, Nagpur) & HQ (New Delhi).",
+      "sources": [
+        "https://ntca.gov.in/",
+        "https://moef.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Under MoEFCC; HQ New Delhi with 3 regional offices."
+    },
+    "composition_and_eligibility": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38L(2)(a)–(o) (29 members total); Sec. 38U (State Steering Committee) & Sec. 38X (Tiger Conservation Foundation).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://ntca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Full bare-act list (a)–(o) verified: 1 Chair + 1 Vice-Chair + 3 MPs + 8 experts (min 2 tribal dev) + 3 MoEFCC officials + 6 CWLWs + 1 Law & Justice JS + 3 Secretaries (Tribal, Social Justice, Panchayati Raj) + 2 Chairs (NCST, NCSC) + 1 Member-Secretary = 29."
+    },
+    "selection_and_appointment": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38L(2) & Sec. 38N.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706"
+      ],
+      "status": "VERIFIED",
+      "notes": "2 LS + 1 RS MPs elected; 8 experts, 6 rotating CWLWs & Member-Secretary appointed/nominated by Central Govt."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38L(2)(h) (3-yr CWLW rotation) & Sec. 38M(1) (nominated experts not exceeding 3 years).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706"
+      ],
+      "status": "VERIFIED",
+      "notes": "No statutory upper age cap or re-nomination bar in Secs. 38L–38M."
+    },
+    "removal_and_salary": {
+      "citation": "Wild Life (Protection) Act, 1972, Sec. 38M(2)–(4) & Secs. 38Q–38S.",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706"
+      ],
+      "status": "VERIFIED",
+      "notes": "6 removal grounds under Sec. 38M(2); hearing required for abuse of position; funded by Parliamentary grants via MoEFCC + State Tiger Conservation Foundations (Sec. 38X)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Wild Life (Protection) Act, 1972, Secs. 38-O, 38V, 38W, 38X & 38XA; NGT Act 2010 Schedule I (WPA excluded).",
+      "sources": [
+        "https://www.indiacode.nic.in/handle/123456789/1706",
+        "https://ntca.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Sec. 38V core/buffer + Gram Sabha/FRA 2006 safeguards and Sec. 38W(1)–(2) alteration vs denotification dual locks with NBWL."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Tiger Task Force ('Joining the Dots', 2005); Ajay Dubey v. NTCA (SC, 2012); In Re: T.N. Godavarman (Corbett Safari Judgment, March 2024).",
+      "sources": [
+        "https://ntca.gov.in/",
+        "https://sci.gov.in"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed 2005 Sunita Narain Tiger Task Force genesis, 2012 Ajay Dubey core/buffer tourism ruling, and 2024 Corbett safari ruling."
+    }
+  },
+  "unresolved_flags": []
+}

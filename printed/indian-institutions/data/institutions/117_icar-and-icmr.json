@@ -1,0 +1,96 @@
+{
+  "id": "icar-and-icmr",
+  "order": 117,
+  "part": 6,
+  "name": "Indian Councils of Agricultural & Medical Research",
+  "acronym": "ICAR / ICMR",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Society",
+    "basis": "Both are autonomous non-statutory Societies registered under the Societies Registration Act, 1860: ICAR established 16 July 1929 as Imperial Council of Agricultural Research (linked to DARE created 15 Dec 1973 in Min. of Agriculture); ICMR originated 1911 as Indian Research Fund Association (IRFA), redesignated ICMR in 1949 (linked to Department of Health Research [DHR] created 2007 in MoHFW).",
+    "key_amendments": "ICAR: 1929 (registered Society); 1965–66 (reorganized, took over central agri institutes); 1973 (DARE created; Gajendragadkar Committee reforms); 2023–2026 (climate-resilient seed varieties, genome-edited crops, digital KVK outreach). | ICMR: 1911 (IRFA); 1949 (ICMR); 2007 (DHR created under MoHFW); 2020–2026 (COVID-19 testing/vaccine R&D, National Ethics Guidelines, MedTech/One Health & ICMR-DHR biomedical expansion).",
+    "nodal_ministry": "ICAR: Min. of Agriculture & Farmers Welfare (Dept. of Agricultural Research & Education — DARE) | ICMR: Min. of Health & Family Welfare (Dept. of Health Research — DHR)",
+    "established_year": "ICAR: 1929 (16 July; DARE 1973) | ICMR: 1911 (IRFA; renamed ICMR 1949; DHR 2007)",
+    "headquarters": "ICAR: Krishi Bhavan, New Delhi | ICMR: V. Ramalingaswami Bhawan, Ansari Nagar, New Delhi",
+    "essential_summary": "India's twin sectoral research societies under specialized government departments: ICAR (under DARE, Agriculture Ministry) leads agricultural, horticultural, fisheries, and livestock R&D across 113 institutes and 731 KVKs, while ICMR (under DHR, Health Ministry) steers national biomedical and public-health research across 27+ institutes."
+  },
+  "composition": {
+    "chairperson": "ICAR: Union Minister of Agriculture & Farmers Welfare is ex-officio President of ICAR Society; DG ICAR (concurrently Secretary, DARE) chairs the Governing Body (Rule 35). | ICMR: Union Minister of Health & Family Welfare is President of ICMR Governing Council (with MoS Health/DHR as 1st VP); DG ICMR (concurrently Secretary, DHR) serves as 2nd Vice-President of the Governing Council and Chairperson of the Executive Council.",
+    "members": "ICAR Society (Rule 4): Union Agri Minister (President), MoS Agriculture (VP), related Union Ministers, State Agri/Animal Husbandry Ministers, MPs (LS & RS), Secretaries, agri university VCs, scientists, farmers. ICAR Governing Body: DG ICAR (Chair), Member (Finance), NITI Aayog CEO/rep, Secretaries (DA&FW, DAHD), scientists, MPs & farmer reps. | ICMR Governing Council & Executive Council: Health Minister (President), MoS Health (1st VP), DG ICMR/Secy DHR (2nd VP of Governing Council & Chair of Executive Council), Secretaries (Health, AYUSH, DBT, CSIR, etc.), Financial Advisor, ICMR Institute Directors & eminent medical scientists; Senior DDG (Administration) serves as Member-Secretary of the Executive Council (Rule 26).",
+    "eligibility_rules": "Governed by respective Society Memoranda of Association & Rules and ACC executive appointment norms (DG ICAR and DG ICMR are eminent agricultural/biomedical scientists appointed at GoI Secretary rank).",
+    "internal_wings": "ICAR: 113 Institutes (incl. IARI, IVRI, NDRI, CIFE as Deemed Universities), 731 Krishi Vigyan Kendras (KVKs), Agricultural Technology Application Research Institutes (ATARIs), ASRB (recruitment board). | ICMR: 27+ permanent Institutes/Regional Medical Research Centres (incl. NIV Pune, NIN Hyderabad, NARI, NIRT, NICED), Scientific Advisory Board (SAB), National Ethics Committee registry."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government / Appointments Committee of the Cabinet (ACC) headed by the Prime Minister (for DG ICAR/Secy DARE and DG ICMR/Secy DHR).",
+    "selection_committee": "Search-cum-Selection Committee / ACC under respective Ministries and DoPT rules (no statutory panel).",
+    "selection_short": "Executive appointment by ACC / Search Panel",
+    "tenure": "Fixed contractual/deputation tenure (typically 3 years or up to superannuation/extension per ACC order).",
+    "age_limit": "Scientific superannuation (typically 60–62 years; ACC extensions permissible up to 65+ in public interest).",
+    "reappointment_and_post_retirement": "Extendable by ACC; post-retirement employment governed by Central Civil Services / Society conduct norms.",
+    "reappointment_short": "Extendable by ACC; service conduct norms apply",
+    "resignation_to": "Central Government (Ministry of Agriculture / MoHFW & ACC).",
+    "removal_procedure": "Executive order of Central Government / ACC (service rules / Society Bye-laws).",
+    "removal_short": "Executive order of Central Govt / ACC",
+    "funding_and_salary": "Parliamentary grants-in-aid routed via DARE (Agriculture) and DHR (MoHFW) Demands for Grants (Consolidated Fund of India — votable, NOT charged); audited by CAG."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "ICAR — Agricultural Research, Education & Extension (KVKs)",
+        "text": "Coordinates research in crops, horticulture, soil, livestock, and fisheries; releases high-yielding/climate-resilient varieties; accredits State Agricultural Universities (SAUs); and transfers farm tech via 731 KVKs."
+      },
+      {
+        "label": "ICMR — Biomedical Research, Surveillance & Ethical Standards",
+        "text": "Funds and conducts intramural/extramural research on communicable/non-communicable diseases, nutrition, antimicrobial resistance, and outbreak diagnostics (NIV Pune), and issues National Ethical Guidelines for Biomedical Research."
+      },
+      {
+        "label": "Policy Advice & Inter-Agency Missions",
+        "text": "Both Secretaries (DARE & DHR) sit on the ANRF Executive Council (#115); collaborate on One Health, zoonoses, nutrition (ICAR-ICMR biofortification), and national disease/crop resilience."
+      }
+    ],
+    "power_nature": "Autonomous National Research & Extension Societies (non-regulatory; ICMR ethics guidelines gain statutory force when referenced under NDCT Rules/CDSCO).",
+    "special_powers": "ICAR-ASRB conducts national Agricultural Research Service (ARS) recruitment; ICMR issues authoritative national biomedical ethics & diagnostic validation protocols.",
+    "jurisdiction_limits_and_exclusions": "ICAR does NOT fix MSP (CACP #62) or approve GM environmental release (GEAC #97); ICMR does NOT license drugs/vaccines (CDSCO) or regulate medical colleges/doctors (NMC #125).",
+    "reporting_chain": "ICAR reports via DARE (Min. of Agriculture) and ICMR reports via DHR (MoHFW); both lay Annual Reports & CAG-audited accounts before Parliament.",
+    "appellate_pathway": "Staff/service disputes lie before CAT (#123) where notified; administrative actions are reviewable via High Courts (Art. 226) / Supreme Court."
+  },
+  "genesis": {
+    "founding_committee": "ICAR: Royal Commission on Agriculture (Linlithgow Commission, 1928) -> registered 16 July 1929; Gajendragadkar Committee (1972) led to DARE (1973). | ICMR: Founded 1911 as IRFA (Sir Harcourt Butler / Sir Pardey Lukis); renamed ICMR (1949); DHR created (2007).",
+    "landmark_cases": [
+      {
+        "label": "P.K. Ramachandra Iyer v. Union of India (SC, 1984)",
+        "text": "Supreme Court held ICAR and its affiliated bodies are instrumentalities of 'State' under Article 12 of the Constitution given pervasive Central Government funding and administrative control."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "Ministerial Presidency vs PM Trap",
+        "text": "Unlike CSIR (#116) whose President is the PRIME MINISTER, ICAR's President is the UNION AGRICULTURE MINISTER and ICMR's President is the UNION HEALTH MINISTER."
+      },
+      {
+        "label": "Society Status + Dual-Hat DG=Secretary Trap",
+        "text": "Both ICAR and ICMR are Registered Societies (1860 Act), NOT statutory bodies—yet DG ICAR is concurrently Secretary, DARE (1973), and DG ICMR is concurrently Secretary, DHR (2007)."
+      },
+      {
+        "label": "Regulatory Exclusion Trap",
+        "text": "ICAR does NOT grant GM crop environmental clearance (GEAC #97) or recommend MSP (CACP #62); ICMR does NOT grant market approval for drugs/vaccines (CDSCO) or regulate medical education (NMC #125)."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "ICAR (#117)", "ICMR (#117)", "CSIR (#116)"],
+      "rows": [
+        ["Origin & Year", "1929 (Imperial CAR); DARE 1973", "1911 (IRFA); ICMR 1949; DHR 2007", "1942; DSIR 1985"],
+        ["Parent Dept.", "DARE (Min. of Agriculture)", "DHR (Min. of Health & FW)", "DSIR (Min. of Science & Tech)"],
+        ["President", "Union Agriculture Minister", "Union Health Minister", "Prime Minister"],
+        ["DG Dual Hat", "DG ICAR = Secretary, DARE", "DG ICMR = Secretary, DHR", "DG CSIR = Secretary, DSIR"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State Agricultural Universities (SAUs) & KVKs partner with ICAR; State Medical Research Councils/State Health Universities partner with ICMR.",
+    "upsc_categories": ["Science and Technology", "Economics", "Polity", "Current Affairs"],
+    "linked_acts_and_missions": "Societies Registration Act, 1860; One Health Mission; Green/Biofortification Missions; CSIR (#116); ANRF (#115); GEAC (#97); PPV&FRA (#102); NMC (#125)."
+  }
+}

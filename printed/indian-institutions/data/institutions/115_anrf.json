@@ -1,0 +1,98 @@
+{
+  "id": "anrf",
+  "order": 115,
+  "part": 6,
+  "name": "Anusandhan National Research Foundation",
+  "acronym": "ANRF",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Anusandhan National Research Foundation (ANRF) Act, 2023 (Act No. 25 of 2023; assented Aug 2023, brought into force on 5 February 2024), establishing ANRF as a body corporate and repealing the Science and Engineering Research Board (SERB) Act, 2008 (Act No. 9 of 2009).",
+    "key_amendments": "5 Feb 2024 (Act commenced; SERB dissolved and all SERB assets/funds merged into ANRF); Sept 2024 (first Governing Board meeting chaired by PM); 2024–2026 (launch of flagship PAIR hub-and-spoke university partnerships, PM Early Career Research Grant [PM-ECRG], MAHA Mission-mode programmes for EV/MedTech/AI/Critical Raw Materials, and ₹1 lakh crore Research, Development and Innovation [RDI] Scheme/Fund ecosystem leveraging Second-Level Fund Managers).",
+    "nodal_ministry": "Ministry of Science and Technology (Department of Science and Technology — DST)",
+    "established_year": "2024 (5 February — Act 25 of 2023 commencement)",
+    "headquarters": "New Delhi (hosted/coordinated via DST / Vasant Kunj)",
+    "essential_summary": "India's apex statutory research-funding foundation—replacing SERB (2008)—chaired by the Prime Minister (Governing Board) and steered operationally by the Principal Scientific Adviser (Executive Council), designed to seed research across State/central universities and mobilize ₹50,000 crore (2023–28) with ~72% private/philanthropic co-funding."
+  },
+  "composition": {
+    "chairperson": "Governing Board (Sec. 5): Prime Minister is ex-officio President; Union Ministers of Science & Technology and Education are ex-officio Vice-Presidents; Principal Scientific Adviser (PSA) is ex-officio Member-Secretary. | Executive Council (Sec. 7): PSA is ex-officio Chairperson (Sec. 7(2)(a)).",
+    "members": "Governing Board (Sec. 5): President (PM) + 2 Vice-Presidents (S&T & Education Ministers) + ex-officio Member-Secretary (PSA) + ex-officio Members (NITI Aayog S&T Member; Secretaries of DST, DSIR, DBT, Higher Education) + nominated Members (up to 5 from business/industry, 1 from Humanities & Social Sciences, up to 6 experts across health/math-physical/biological/engineering/computer sciences & innovation). | Executive Council (Sec. 7): PSA (Chair) + Secretaries of DST, DBT, DSIR, Higher Education (Sec. 7(2)(f)), Health Research, Agricultural Research, Defence R&D, Atomic Energy, CEO (Sec. 11), plus domain representatives.",
+    "eligibility_rules": "Nominated Governing Board members must be distinguished experts in natural sciences, engineering, technology, innovation, industry, or humanities/social sciences (Sec. 5); CEO appointed by President of Governing Board must hold rank not below Additional Secretary to GoI (Sec. 11).",
+    "internal_wings": "Two-tier governance: Apex Governing Board (strategic direction) -> Executive Council (day-to-day implementation, Sec. 7) -> Chief Executive Officer (CEO, Sec. 11) & Secretariat; statutory Funds (ANRF Fund, Innovation Fund, Science & Engineering Research Fund, Special Purpose Funds under Sec. 13)."
+  },
+  "lifecycle": {
+    "appointing_authority": "President of the Governing Board (Prime Minister) nominates non-ex-officio Governing Board members (Sec. 5), constitutes the Executive Council (Sec. 7), and appoints the CEO (Sec. 11).",
+    "selection_committee": "Presidential nomination / Central Government executive selection (no separate statutory LoP/CJI selection panel).",
+    "selection_short": "PM (as Governing Board President) / Central Govt",
+    "tenure": "Nominated Governing Board members hold office for 3 years (per ANRF Rules); ex-officio members serve co-terminus with substantive office; CEO tenure specified by appointment order.",
+    "age_limit": "No fixed upper age cap written into the Act for nominated Governing Board experts (CEO governed by GoI/ACC service terms).",
+    "reappointment_and_post_retirement": "Nominated members are eligible for reappointment under ANRF Rules; no statutory post-retirement bar.",
+    "reappointment_short": "3-yr term (nominated); reappointment permitted",
+    "resignation_to": "President of the Governing Board / Central Government.",
+    "removal_procedure": "Executive removal / vacation of office on grounds prescribed by Central Government rules (ex-officio members cease upon demitting office; CEO governed by appointment/service rules).",
+    "removal_short": "Central Govt / Governing Board President rules",
+    "funding_and_salary": "Target 5-year outlay (2023–28) of ₹50,000 crore: ₹14,000 crore Central Govt budgetary grant (incl. ₹4,000 cr merged SERB base) + ₹36,000 crore (~72%) from private sector, PSEs, philanthropy & international bodies; audited by CAG, budget approved by Governing Board & submitted to Central Govt (Sec. 14)."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "Strategic R&D Direction & University Capacity Building",
+        "text": "Seeding and scaling R&D across State universities, colleges, and nascent research institutions via PAIR (hub-and-spoke mentorship) and PM-ECRG (up to ₹60 lakh/3 yrs for early-career researchers)."
+      },
+      {
+        "label": "Mission-Mode Grand Challenges (MAHA)",
+        "text": "Drives multi-institutional Mission for Advancement in High-Impact Areas (MAHA) covering Electric Vehicles, MedTech, AI for Science & Engineering, Critical Raw Materials, 2D materials, water, and drones."
+      },
+      {
+        "label": "Industry-Academia & Deep-Tech Capital Mobilization",
+        "text": "Catalyzes private-sector R&D and deep-tech commercialization (alongside the ₹1 lakh cr RDI Scheme/Fund), absorbing all legacy SERB programmes."
+      },
+      {
+        "label": "National R&D Repository & Annual Survey",
+        "text": "Prepares annual scientific research outcomes and policy roadmaps bridging natural sciences, engineering, and humanities/social sciences."
+      }
+    ],
+    "power_nature": "Statutory Research-Funding, Grant-Making & Strategic Coordination Body Corporate (no regulatory, licensing, or punitive adjudication powers).",
+    "special_powers": "Empowered to receive private/CSR/philanthropic/foreign contributions into dedicated statutory funds (Sec. 13), fund international collaborative projects, and manage intellectual property/innovation partnerships.",
+    "jurisdiction_limits_and_exclusions": "Funding & strategic coordinator—does NOT operate its own chain of laboratories (unlike CSIR #116, ICAR/ICMR #117, or DRDO #114), does NOT award degrees or regulate universities (unlike UGC/AICTE #127), and does NOT replace DAE/DoS/DRDO operational budgets.",
+    "reporting_chain": "Executive Council submits budget & annual report to Governing Board -> forwarded to Central Govt (DST) -> laid before Parliament (accounts audited by CAG).",
+    "appellate_pathway": "No statutory appellate tribunal under the ANRF Act, 2023; administrative/grant disputes are subject to internal Executive Council review or Writ jurisdiction (Art. 226 / Art. 32)."
+  },
+  "genesis": {
+    "founding_committee": "National Education Policy (NEP) 2020 and O/o PSA (PM-STIAC) blueprint proposed establishing a National Research Foundation (NRF) to overcome India's low (~0.64% GDP) R&D spending and weak State-university research base, enacted as ANRF Act, 2023.",
+    "landmark_cases": []
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "PM vs PSA Dual-Tier Governance Trap (Match #004!)",
+        "text": "PRIME MINISTER is ex-officio President of the Governing Board (with S&T and Education Ministers as Vice-Presidents), while the PRINCIPAL SCIENTIFIC ADVISER (PSA) is Member-Secretary of the Governing Board AND ex-officio Chairperson of the Executive Council (Sec. 7(2)(a))."
+      },
+      {
+        "label": "SERB Repeal Trap",
+        "text": "ANRF Act, 2023 REPEALED the SERB Act, 2008 and dissolved the Science and Engineering Research Board (SERB) on 5 Feb 2024, folding its funds into ANRF."
+      },
+      {
+        "label": "Nodal Department & Funding Split Trap",
+        "text": "ANRF is anchored under DST (Ministry of Science & Technology)—NOT Ministry of Education—and ~72% (₹36,000 cr of ₹50,000 cr) of its 2023–28 outlay is targeted from NON-GOVERNMENT/private/philanthropic sources."
+      },
+      {
+        "label": "Includes Humanities & Social Sciences Trap",
+        "text": "Unlike SERB (science & engineering only), ANRF explicitly covers natural sciences, engineering, AND humanities, social sciences & arts interface."
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "ANRF (#115)", "O/o PSA (#4)", "CSIR (#116)"],
+      "rows": [
+        ["Legal Status", "Statutory Body Corporate (ANRF Act, 2023)", "Executive Office under Cabinet Secretariat", "Registered Society (1860 Act) under DSIR"],
+        ["Apex Chair", "PM (Governing Board); PSA (Executive Council)", "PSA to GoI (also chairs PM-STIAC & ETG)", "PM (Society President); DG CSIR (Governing Body)"],
+        ["Core Role", "Grants & R&D funding across universities/industry (no own labs)", "Apex cross-ministry S&T policy advice", "Runs 37 national industrial/scientific R&D labs"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "State S&T Councils & State Universities receive ANRF PAIR/CRG grants (no statutory State ANRFs exist).",
+    "upsc_categories": ["Science and Technology", "Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "ANRF Act, 2023 (Act 25 of 2023); NEP 2020; SERB Act 2008 (repealed); PM-ECRG, PAIR, MAHA & RDI Fund; PMO & PSA (#4); CSIR (#116); UGC (#127)."
+  }
+}

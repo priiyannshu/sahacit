@@ -1,0 +1,95 @@
+{
+  "id": "dgca-and-bcas",
+  "order": 71,
+  "part": 4,
+  "name": "DGCA & Bureau of Civil Aviation Security",
+  "acronym": "DGCA / BCAS",
+  "layout_mode": "compact",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "Bharatiya Vayuyan Adhiniyam, 2024 (Act No. 16 of 2024, assented 11 Dec 2024, commenced 1 Jan 2025 via S.O. 5646(E), repealing & replacing the colonial Aircraft Act, 1934): Sec. 3 (DGCA), Sec. 5 (BCAS), and Sec. 7 (AAIB). Both bodies earlier functioned as attached/executive offices (BCAS est. Jan 1978 as a cell under DGCA after the Sept 1976 Indian Airlines hijacking to Lahore & B.D. Pandey Committee, reorganized 1 Apr 1987) before receiving statutory status via the Aircraft (Amendment) Act, 2020 (Act No. 13 of 2020, assented 19 Sept 2020), now superseded and consolidated by the 2024 Act.",
+    "key_amendments": "Aircraft (Amendment) Act, 2020 (Act 13 of 2020) first conferred statutory status on DGCA, BCAS & AAIB and raised max penalties from ₹10 lakh to ₹1 crore. Bharatiya Vayuyan Adhiniyam, 2024 (Act 16 of 2024, 43 sections, w.e.f. 1 Jan 2025) replaced the 1934 Act entirely: re-constituted DGCA (Sec. 3), BCAS (Sec. 5) & AAIB (Sec. 7), expressly vested Central Govt superintendence & direction power over all three (Sec. 8), empowered Central Govt review of orders (Sec. 9), transferred Radio Telephone Operator (Restricted) Certificate licensing from DoT to DGCA, and codified 2-tier appellate review + direct Central Govt finality under Sec. 33. Notified Bharatiya Vayuyan Niyam, 2026 (220 rules, replacing Aircraft Rules, 1937 w.e.f. 1 Jan 2027).",
+    "nodal_ministry": "Ministry of Civil Aviation (MoCA)",
+    "established_year": "1978/1987 (BCAS) & 1927/1934 (DGCA); Statutory 2020, Re-enacted 2024 (w.e.f. 1 Jan 2025)",
+    "headquarters": "New Delhi (DGCA opp. Safdarjung Airport; BCAS at Janpath/Udaan Bhawan; Regional Offices across India)",
+    "essential_summary": "Twin statutory civil aviation regulatory authorities anchored under the Bharatiya Vayuyan Adhiniyam, 2024 (w.e.f. 1 Jan 2025)—DGCA governing flight safety, airworthiness, and licensing (Sec. 3), and BCAS governing civil aviation security and anti-sabotage standards (Sec. 5)—while AAIB (Sec. 7) handles independent accident investigation."
+  },
+  "composition": {
+    "chairperson": "DGCA is headed by the Director General of Civil Aviation (Sec. 3(1)); BCAS is headed by the Director General of Bureau of Civil Aviation Security (Sec. 5(1)). Both are appointed by Central Government via Official Gazette notification.",
+    "members": "Single-head statutory directorates (NOT multi-member commissions like CCI/AERA): each DG heads its agency with administration vested directly in the DG, assisted by Joint/Deputy Directors General, Regional Airworthiness/Safety Officers (DGCA) and Regional Directors/CISF-linked security auditors (BCAS). (Sibling body AAIB under Sec. 7 is headed by DG, AAIB.)",
+    "eligibility_rules": "Bharatiya Vayuyan Adhiniyam, 2024 leaves qualifications and staffing rules to Central Government Rules/cadre appointments (typically senior IAS/IPS officers or aviation safety specialists appointed via ACC).",
+    "internal_wings": "DGCA: Airworthiness, Flight Standards, Air Safety, Licensing, Aerodrome Standards & Air Transport Directorates + 14 Regional Airworthiness Offices. BCAS: Aviation Security Policy, Quality Control, Training (ASTIs), Bomb Detection & CISF-airport security coordination + Regional Offices."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Ministry of Civil Aviation / Appointments Committee of the Cabinet — ACC)",
+    "selection_committee": "Bharatiya Vayuyan Adhiniyam, 2024 does NOT create an independent Search/Selection Committee; appointments are made by Central Govt (ACC / Central Staffing Scheme or MoCA recruitment rules).",
+    "selection_short": "Central Govt (ACC / executive cadre rules; no statutory selection panel)",
+    "tenure": "NO fixed statutory tenure prescribed in Bharatiya Vayuyan Adhiniyam, 2024 (governed by Central Govt appointment orders / deputation tenure rules)",
+    "age_limit": "Governed by Central Civil Services / ACC superannuation rules (typically 60 years for serving officers; no separate statutory age ceiling in the 2024 Act)",
+    "reappointment_and_post_retirement": "Act is silent on reappointment or separate statutory cooling-off bars; governed by Central Civil Services (CCS) Conduct/Pension Rules.",
+    "reappointment_short": "No statutory tenure/bar in 2024 Act (Central Govt service rules govern)",
+    "resignation_to": "Central Government (Ministry of Civil Aviation / DoPT)",
+    "removal_procedure": "NO special statutory removal protection or judicial inquiry (unlike CCI/CERC/PNGRB): both DGCA and BCAS operate under the direct superintendence and control of the Central Government (Sec. 8), which may transfer, recall, or replace the Directors General under executive/service rules.",
+    "removal_short": "Central Govt superintendence (Sec. 8; no statutory removal shield)",
+    "funding_and_salary": "Budgetary allocations through Ministry of Civil Aviation (Consolidated Fund of India); administrative penalties adjudged under Sec. 32 (up to ₹1 crore) are credited to Government revenues."
+  },
+  "mandate": {
+    "core_functions": [
+      {
+        "label": "DGCA: Safety, Airworthiness & Licensing (Secs. 3–4)",
+        "text": "Carries out civil aviation safety oversight and regulatory functions: aircraft registration & airworthiness certification, licensing of pilots, engineers, ATC & Radio Telephone Operators (transferred from DoT in 2024 Act), airline Air Operator Certificates, aerodrome licensing, and Civil Aviation Requirements (CARs). Sec. 4 empowers DGCA to issue binding safety directions."
+      },
+      {
+        "label": "BCAS: Civil Aviation Security (Secs. 5–6)",
+        "text": "Lays down and enforces National Civil Aviation Security Programme (NCASP) standards per ICAO Annex 17: anti-hijacking & anti-sabotage protocols, screening standards, aerodrome/cargo security clearances, and surprise security audits. Sec. 6 empowers DG, BCAS to issue binding security directions."
+      },
+      {
+        "label": "Adjudication & Penalty Powers (Sec. 32)",
+        "text": "Designated officers (not below Deputy Secretary rank) may adjudicate rule contraventions and impose monetary penalties up to ₹1 crore after opportunity of hearing."
+      }
+    ],
+    "power_nature": "Statutory Safety/Security Regulatory & Enforcement Directorates operating under Central Government superintendence (Sec. 8: Central Govt may issue binding directions and under Sec. 9 may review/modify orders of DGCA/BCAS in public interest).",
+    "special_powers": "DGCA (Sec. 4) & BCAS (Sec. 6) can issue immediate binding operational/security directions to aerodromes, airlines, and personnel; powers to detain aircraft, suspend/cancel licences (Sec. 19), and enforce ICAO SARPs.",
+    "jurisdiction_limits_and_exclusions": "Neither DGCA nor BCAS investigates aircraft accidents/serious incidents (handled independently by AAIB under Sec. 7 to separate safety regulation from crash investigation per ICAO rules). Neither sets airport aeronautical tariffs/UDF (handled by AERA). Military/State defence aircraft remain outside civil commercial oversight unless notified.",
+    "reporting_chain": "Directly under Ministry of Civil Aviation; Sec. 8 expressly vests superintendence of DGCA, BCAS, and AAIB in the Central Government (which may also review orders under Sec. 9).",
+    "appellate_pathway": "Under Sec. 33 of Bharatiya Vayuyan Adhiniyam, 2024: orders under Sec. 19(2) (licence suspension/cancellation) or Sec. 32(4) (penalties) → First Appellate Officer (Sec. 33(1)) → Second Appellate Officer (Sec. 33(3)), within the period/manner prescribed by rules under Sec. 33(7) (30 days + 30 days condonable). Crucially, under Sec. 33(5), appeals against orders passed directly by DG, DGCA or DG, BCAS lie directly to the CENTRAL GOVERNMENT, and under Sec. 33(6) no further appeal lies against such order (final; no separate tribunal like TDSAT/APTEL)."
+  },
+  "genesis": {
+    "founding_committee": "B.D. Pandey Committee (1976, post-Indian Airlines hijacking) recommended creating BCAS (est. 1978, independent MoCA body 1987); ICAO safety/security audit mandates drove statutory elevation under Aircraft (Amendment) Act, 2020 and modernization in Bharatiya Vayuyan Adhiniyam, 2024.",
+    "landmark_cases": [
+      {
+        "label": "Bharatiya Vayuyan Adhiniyam, 2024 Structural Milestone",
+        "text": "Replaced the 90-year-old Aircraft Act, 1934 w.e.f. 1 Jan 2025, codifying statutory separation of safety regulation (DGCA, Sec. 3), aviation security (BCAS, Sec. 5), and crash investigation (AAIB, Sec. 7) while retaining Sec. 8 Central Govt superintendence."
+      }
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {
+        "label": "2024 Act Repealing 1934 Act Trap",
+        "text": "The Aircraft Act, 1934 (and its 2020 Amendment) has been REPEALED AND REPLACED by the Bharatiya Vayuyan Adhiniyam, 2024 (Act 16 of 2024, w.e.f. 1 Jan 2025)—statutory authority for DGCA (Sec. 3), BCAS (Sec. 5) & AAIB (Sec. 7) now flows from this 2024 Act!"
+      },
+      {
+        "label": "Statutory Directorates, NOT Autonomous Commissions Trap",
+        "text": "Even after 2020/2024 statutory recognition, DGCA and BCAS do NOT have fixed tenures or removal shields—Sec. 8 vests full superintendence in the Central Govt, Sec. 9 lets Central Govt review their orders, and Sec. 33 routes appeals against DGCA/BCAS orders to the CENTRAL GOVERNMENT (not TDSAT)!"
+      },
+      {
+        "label": "DGCA vs BCAS vs AAIB vs AERA Four-Way Split",
+        "text": "Safety & licensing = DGCA (Sec. 3); Security & anti-hijacking = BCAS (Sec. 5; physical deployment by CISF); Crash/accident investigation = AAIB (Sec. 7); Airport tariffs = AERA (2008 Act)!"
+      }
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "DGCA", "BCAS", "AAIB"],
+      "rows": [
+        ["2024 Act Anchor", "Section 3 & Section 4", "Section 5 & Section 6", "Section 7"],
+        ["Core Function", "Flight safety, airworthiness, pilot/aircraft licensing", "Aviation security (NCASP), screening, anti-sabotage", "Independent aircraft accident & incident investigation"],
+        ["Appeal / Review", "Sec. 33 appeal to Central Govt (final); Sec. 9 CG review", "Sec. 33 appeal to Central Govt (final); Sec. 9 CG review", "Technical investigation (not licensing/penalty adjudication)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "None (Civil aviation is exclusively Union List Entry 29).",
+    "upsc_categories": ["Polity", "Science and Technology", "Current Affairs"],
+    "linked_acts_and_missions": "Bharatiya Vayuyan Adhiniyam 2024 (Act 16 of 2024); Anti-Hijacking Act 2016; Suppression of Unlawful Acts against Safety of Civil Aviation Act 1982; AERA (#70); CISF (#111)."
+  }
+}

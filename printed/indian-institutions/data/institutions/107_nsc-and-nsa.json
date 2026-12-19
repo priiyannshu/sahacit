@@ -1,0 +1,76 @@
+{
+  "id": "nsc-and-nsa",
+  "order": 107,
+  "part": 6,
+  "name": "National Security Council, NSA & NSCS",
+  "acronym": "NSC / NSA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Executive",
+    "basis": "Established on 19 November 1998 and notified via Cabinet Secretariat Resolution dated 16 April 1999 (published in Gazette of India on 19 April 1999); supported by National Security Council Secretariat (NSCS) under Government of India (Allocation of Business) Rules, 1961 (Cabinet Secretariat).",
+    "key_amendments": "September 2018 reconstitution of Strategic Policy Group (SPG) replacing Cabinet Secretary with the National Security Advisor (NSA) as SPG Chairperson; June 2019 elevation of NSA post to Cabinet Minister rank in Order of Precedence (up from Minister of State rank); AoB Rules updates formalizing NSCS apex national cybersecurity coordination & National Cyber Security Coordinator (NCSC) under NSCS; 30 April 2025 reconstitution of the 7-member National Security Advisory Board (NSAB).",
+    "nodal_ministry": "Cabinet Secretariat / Prime Minister's Office (PMO) — extra-constitutional executive security advisory architecture",
+    "established_year": "1998 (19 Nov 1998; Cabinet Secretariat Resolution 16 Apr 1999)",
+    "headquarters": "Sardar Patel Bhawan / New Delhi (NSCS)",
+    "essential_summary": "India's apex three-tier executive advisory and strategic coordination architecture for internal, external, economic, technological, and cyber security—distinct from the Cabinet Committee on Security (CCS), which holds final political decision-making power."
+  },
+  "composition": {
+    "chairperson": "Prime Minister of India chairs Tier 1 (Apex National Security Council); the National Security Advisor (NSA) acts as Secretary to the NSC, heads the NSCS, and since September 2018 chairs Tier 2 (Strategic Policy Group).",
+    "members": "Three-tier structure: (1) Apex NSC: PM (Chair) + Ministers of Home Affairs, Defence, External Affairs, Finance & Vice-Chairman, NITI Aayog (with NSA as Secretary); (2) Strategic Policy Group (SPG): NSA (Chair) + Cabinet Secretary + Vice-Chairman NITI Aayog + 3 Service Chiefs (Army, Navy, Air Force) + RBI Governor + Foreign, Home, Finance, Defence, Defence Production, Revenue, Atomic Energy & Space Secretaries + Scientific Adviser to Raksha Mantri + Secretary (R) Cabinet Secretariat + Director IB + Secretary NSCS; (3) National Security Advisory Board (NSAB): eminent external experts, retired diplomats, armed forces commanders, and intelligence/police veterans (reconstituted in 2025 as a 7-member Board with a Chair).",
+    "eligibility_rules": "Non-statutory executive discretion: no Constitution/statute-mandated academic, rank, or age qualifications for NSA or NSAB members (drawn by experience/expertise from senior civil, diplomatic, intelligence, military, or domain backgrounds).",
+    "internal_wings": "National Security Council Secretariat (NSCS, integrating former Joint Intelligence Committee [JIC] functions into its intelligence assessment/coordination vertical), National Cyber Security Coordinator (NCSC) office, National Security Directive on Telecommunication Sector (NSDTS) / Trusted Telecom Cell, Maritime Security Coordinator (NMSC), Strategic & Military/Technology policy divisions."
+  },
+  "lifecycle": {
+    "appointing_authority": "Prime Minister / Appointments Committee of the Cabinet (ACC) for NSA, Deputy NSAs, and NSCS leadership; CCS / PM approves NSAB reconstitution.",
+    "selection_committee": "None prescribed by statute (executive prerogative of the Prime Minister / ACC; no Parliamentary or LoP panel).",
+    "selection_short": "Executive appointment by PM / ACC (non-statutory)",
+    "tenure": "No fixed statutory tenure for NSA (co-terminus with the term of the Prime Minister or until further orders, whichever is earlier); NSAB is periodically reconstituted for fixed executive terms (typically 2 years).",
+    "age_limit": "No statutory upper or lower age limit prescribed for NSA or NSAB members.",
+    "reappointment_and_post_retirement": "Eligible for reappointment at the Prime Minister's discretion without statutory term caps; post-tenure employment is not barred by statute.",
+    "reappointment_short": "Co-terminus with PM; reappointment unrestricted",
+    "resignation_to": "Prime Minister of India (executive appointing authority).",
+    "removal_procedure": "Pleasure of the Prime Minister / Central Government (executive order; no impeachment or inquiry threshold).",
+    "removal_short": "Executive pleasure of PM / Central Govt",
+    "funding_and_salary": "NSA accorded personal rank of Union Cabinet Minister since June 2019 (previously MoS rank); NSCS expenditure is VOTED by Parliament under Cabinet Secretariat demands for grants (NOT charged on CFI)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Three-Tier Strategic Advisory Mandate", "text": "NSC/NSCS integrates intelligence, diplomatic, military, economic, and technological inputs to advise the Prime Minister and Cabinet Committee on Security (CCS) on long-term national security strategy and external/internal threats."},
+      {"label": "Inter-Ministerial Policy Integration (SPG)", "text": "SPG (chaired by NSA since 2018; implemented across ministries by Cabinet Secretary) serves as the principal bureaucratic-military coordination forum linking Defence, MEA, MHA, Finance, RBI, Space, Atomic Energy, and Intelligence agencies."},
+      {"label": "National Cyber & Telecom Security Coordination", "text": "Houses the National Cyber Security Coordinator (NCSC) under NSCS to coordinate national cybersecurity strategy across CERT-In (MeitY), NCIIPC (NTRO), MHA (I4C), and Defence Cyber Agency, and oversees the National Security Directive on Telecommunication Sector (NSDTS) trusted-source framework."}
+    ],
+    "power_nature": "Advisory & Coordinating Executive Architecture (formulates strategic assessments and policy options; final binding political/financial approvals rest with the Cabinet Committee on Security [CCS]).",
+    "special_powers": "Coordinates multi-agency intelligence assessment (absorbing JIC Secretariat role) and issues strategic directives such as trusted-telecom source lists under NSDTS via designated committee structures; possesses no statutory police, arrest, or adjudicatory powers.",
+    "jurisdiction_limits_and_exclusions": "Does NOT possess statutory powers of arrest, investigation, or prosecution (unlike NIA/CBI/ED), and does NOT independently sanction defence capital procurements or commit armed forces—those constitutional/executive decisions belong to the CCS and Union Cabinet.",
+    "reporting_chain": "Reports directly to the Prime Minister and the Cabinet Committee on Security (CCS); no statutory mandate to lay annual reports before Parliament.",
+    "appellate_pathway": "Non-adjudicatory executive body (no statutory appellate tribunal; executive actions affecting rights are subject only to constitutional writ review under Art. 32 / Art. 226)."
+  },
+  "genesis": {
+    "founding_committee": "K.C. Pant Task Force (April 1998, constituted post-Pokhran-II nuclear tests) recommended the 3-tier NSC architecture; later reinforced by the Kargil Review Committee (1999) and Group of Ministers (GoM, 2001) on reforming the National Security System.",
+    "landmark_cases": [
+      {"label": "Institutional Doctrine & No Direct SC Ruling", "text": "NSC/NSCS is an executive Cabinet Secretariat body without a standalone Supreme Court constitutional challenge; its structural role rests on Art. 77(3) Allocation of Business / Transaction of Business powers and the 1999 Cabinet Secretariat Resolution."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "NSC vs. CCS Confusion Trap", "text": "The Cabinet Committee on Security (CCS, under Transaction of Business Rules, 1961) is the APEX DECISION-MAKING body (PM + Defence, Home, External Affairs & Finance Ministers), whereas the NSC is an ADVISORY & COORDINATING body where NSA serves as Secretary."},
+      {"label": "SPG Chairperson Trap (Pre- vs Post-2018)", "text": "From 1999 to 2018 the Cabinet Secretary chaired the Strategic Policy Group (SPG); in September 2018 the NSA replaced the Cabinet Secretary as SPG Chair (Cabinet Secretary remains a member and coordinates implementation)."},
+      {"label": "RBI Governor Membership Trap", "text": "Yes—the Governor of the Reserve Bank of India (RBI) IS a formal member of the Strategic Policy Group (SPG) alongside the 3 Service Chiefs and key Union Secretaries!"},
+      {"label": "Statutory / Tenure Trap", "text": "Neither NSC nor NSA is constitutional or statutory; the NSA has NO fixed tenure or statutory age limit (co-terminus with PM) and has held Cabinet Minister rank since June 2019 (not since 1998)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "National Security Council (NSC)", "Cabinet Committee on Security (CCS)"],
+      "rows": [
+        ["Legal Origin", "Executive (19 Nov 1998 / 16 Apr 1999 Cab. Sec. Resolution)", "Executive Cabinet Committee (Transaction of Business Rules, 1961)"],
+        ["Primary Role", "3-tier strategic advisory, intelligence & coordination body", "Apex political & executive decision-making authority"],
+        ["Composition", "Apex NSC + SPG (NSA-chaired) + NSAB (external experts)", "PM + Ministers of Defence, Home, External Affairs & Finance"],
+        ["Role of NSA", "Secretary to NSC, Head of NSCS, Chair of SPG (since 2018)", "Not a statutory Cabinet member; attends as invitee/adviser"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No state-level NSC counterparts (national security, defence, and foreign intelligence sit in the Union List).",
+    "upsc_categories": ["Polity", "Current Affairs"],
+    "linked_acts_and_missions": "CDS & DMA (#108); CERT-In & NCIIPC (#118); National Cyber Security Coordinator (NCSC); National Security Directive on Telecommunication Sector (NSDTS); Nuclear Command Authority (NCA)."
+  }
+}

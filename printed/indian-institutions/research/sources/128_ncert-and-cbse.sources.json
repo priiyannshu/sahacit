@@ -1,0 +1,88 @@
+{
+  "id": "ncert-and-cbse",
+  "order": 128,
+  "part": 7,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-7b",
+  "verified_by": "verifier-7b",
+  "last_verified": "2026-11-26",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Societies Registration Act, 1860 (NCERT est. 1 Sep 1961 GoI Resolution; CBSE est. 1929 Rajputana Board Resolution, reg. 1935, renamed 1952, reconstituted via MoE Resolution No. 209 dated 27 Feb 1962 w.e.f. 1 July 1962); NCERT formally notified Institution Deemed to be University under distinct category u/s 3 UGC Act, 1956 on 30 March 2026 (announced 1 Sep 2023); PARAKH (2023); NCF-FS 2022 & NCF-SE 2023.",
+      "sources": [
+        "https://ncert.nic.in/",
+        "https://www.cbse.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified both are autonomous societies (not statutory bodies) and confirmed MoE formally notified NCERT as Deemed-to-be-University on 30 March 2026."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Education (Department of School Education & Literacy); NCERT HQ Sri Aurobindo Marg, New Delhi; CBSE HQ Preet Vihar, New Delhi.",
+      "sources": [
+        "https://ncert.nic.in/",
+        "https://www.cbse.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed DSEL (MoE) administrative oversight and New Delhi HQs."
+    },
+    "composition_and_eligibility": {
+      "citation": "NCERT Memorandum of Association & Rules (Union Minister of Education ex-officio President of General Council; Director NCERT); CBSE Constitution/MoA (Chairperson IAS officer; Secretary DSEL Controlling Authority; Governing Body; 17+ Regional Offices & Sub-Regional Offices).",
+      "sources": [
+        "https://ncert.nic.in/",
+        "https://www.cbse.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Confirmed Union Education Minister chairs NCERT General Council and Secretary DSEL acts as CBSE Controlling Authority; updated CBSE regional office footprint from 16+ to 17+ Regional Offices & Sub-Regional Offices."
+    },
+    "selection_and_appointment": {
+      "citation": "Central Government (Ministry of Education) Search-cum-Selection / ACC deputation rules under respective MoAs.",
+      "sources": [
+        "https://ncert.nic.in/",
+        "https://www.cbse.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed executive/ACC appointment framework with no statutory selection panel."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "NCERT MoA & CBSE MoA / Central Govt deputation & academic superannuation rules (no Parliamentary statutory tenure or reappointment bar).",
+      "sources": [
+        "https://ncert.nic.in/",
+        "https://www.cbse.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed governed by MoA and Central service/deputation norms."
+    },
+    "removal_and_salary": {
+      "citation": "Central Govt / Controlling Authority powers under respective MoAs; NCERT funded via MoE grants-in-aid; CBSE self-financing via examination & affiliation fees.",
+      "sources": [
+        "https://ncert.nic.in/",
+        "https://www.cbse.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed key funding contrast: NCERT grant-funded vs CBSE self-financing."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "NCERT: NCF-FS/NCF-SE, textbooks, RIEs, PARAKH assessment norms, Deemed Univ. degrees (2026); CBSE: school affiliation & Class X/XII Board exams; Concurrent List Entry 25 limits over State Boards.",
+      "sources": [
+        "https://ncert.nic.in/",
+        "https://www.cbse.gov.in/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed NCERT/CBSE functional split and non-binding reach over State Boards."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Mudaliar Secondary Education Commission (1952–53) & 1961 merger (NCERT); 1929/1962 Resolutions (CBSE); Jigya Yadav v. CBSE (2021) 7 SCC 535 on Board bye-laws; 2023–2026 NEP 2020 reforms.",
+      "sources": [
+        "https://ncert.nic.in/",
+        "https://www.cbse.gov.in/",
+        "https://www.sci.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed historical evolution, NEP 2020 milestones, and SC precedent on CBSE bye-laws."
+    }
+  },
+  "unresolved_flags": []
+}

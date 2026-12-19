@@ -1,0 +1,87 @@
+{
+  "id": "aera",
+  "order": 70,
+  "part": 4,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-5a",
+  "verified_by": "verifier-5a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Airports Economic Regulatory Authority of India Act, 2008 (Act 27 of 2008); Finance Act, 2017; AERA (Amendment) Act, 2019 (Act 27 of 2019, assented 6 Aug 2019); AERA (Amendment) Act, 2021 (Act 28 of 2021, assented 12 Aug 2021); Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.aera.gov.in/",
+        "https://prsindia.org/billtrack/the-airports-economic-regulatory-authority-of-india-amendment-bill-2019",
+        "https://prsindia.org/billtrack/the-airports-economic-regulatory-authority-of-india-amendment-bill-2021"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified Act 27 of 2019 (3.5M threshold & Sec. 13(1A) bid-tariff carve-out), Act 28 of 2021 ('group of airports'), Finance Act 2017 merger of AERAAT into TDSAT, and 2026 Tribunals Reforms Act."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Allocation of Business Rules, 1961 (Ministry of Civil Aviation); AERA Act, 2008 Sec. 3 (HQ New Delhi).",
+      "sources": [
+        "https://www.aera.gov.in/",
+        "https://www.civilaviation.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "MoCA is nodal; HQ in New Delhi."
+    },
+    "composition_and_eligibility": {
+      "citation": "AERA Act, 2008 Sec. 4(1)–(2).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.aera.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "1 Chair + max 2 whole-time Members; expertise in aviation, economics, law, commerce, or consumer affairs."
+    },
+    "selection_and_appointment": {
+      "citation": "AERA Act, 2008 Sec. 5(1)–(6).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.aera.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "5-member Selection Committee chaired by Cabinet Secretary + Sec. Civil Aviation + Sec. Legal Affairs + Sec. Defence + 1 expert; recommends 2-name panel within 1 month."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "AERA Act, 2008 Sec. 6(1) & Sec. 6(5)(a)–(c).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.aera.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified 5-year term, asymmetric 65 (Chair) / 62 (Members) ceiling, and no-reappointment rule under Sec. 6(1); corrected Sec. 6(5) wording so both Govt-employment ineligibility (clause (a)) and commercial/private employment prohibition (clause (b)) carry the statutory 2-year bar (without inventing an unprinted 'prior CG approval' carve-out), while clause (c) bars representation before AERA."
+    },
+    "removal_and_salary": {
+      "citation": "AERA Act, 2008 Sec. 6(2)–(4), Sec. 8(1)–(3), Sec. 34 & Sec. 35.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.aera.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Central Govt removal on 6 enumerated grounds under Sec. 8(1); prescribed inquiry for misbehaviour/incapacity under Sec. 8(2)."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "AERA Act, 2008 Sec. 2(i), Sec. 13(1), Sec. 13(1A), Sec. 13(4), Sec. 18, Sec. 31(3) & Sec. 42; Tribunals Reforms Act, 2026.",
+      "sources": [
+        "https://www.aera.gov.in/",
+        "https://tdsat.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "30-day appeal to TDSAT (Sec. 18) → 90-day appeal to SC (Sec. 31(3), condonable for sufficient cause); corrected from 60 days during final cross-entry consistency check with #122 TDSAT."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Naresh Chandra Committee (2003); Consumer Online Foundation v. Union of India (2011).",
+      "sources": [
+        "https://main.sci.gov.in/",
+        "https://www.aera.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified SC ruling on Development Fees under AAI Act Sec. 22A & AERA oversight."
+    }
+  },
+  "unresolved_flags": []
+}

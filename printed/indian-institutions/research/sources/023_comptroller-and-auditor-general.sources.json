@@ -1,0 +1,85 @@
+{
+  "id": "comptroller-and-auditor-general",
+  "order": 23,
+  "part": 2,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-2a",
+  "verified_by": "verifier-2a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Constitution Part V Ch. V, Art. 148–151 & Art. 279(1); CAG's (Duties, Powers and Conditions of Service) Act, 1971 (Act No. 56 of 1971), amended by Act No. 45 of 1976 (w.e.f. 1 Mar 1976); Companies Act, 2013 Secs. 139 & 143.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/",
+        "https://www.indiacode.nic.in/",
+        "https://cag.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "1976 Amendment amended Secs. 10–11 to allow relieving CAG of Union account compilation."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Independent Constitutional Authority (Administrative liaison: Ministry of Finance, Dept. of Expenditure under GoI Allocation of Business Rules, 1961); HQ CAG Bhawan, New Delhi.",
+      "sources": [
+        "https://cabsec.gov.in/rules-of-business/",
+        "https://cag.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Established constitutionally on 26 Jan 1950 (predecessor Auditor General since 1860)."
+    },
+    "composition_and_eligibility": {
+      "citation": "Constitution Art. 148(1) (single-member office) & Art. 148(5) (IA&AD); Constitution & 1971 Act are silent on academic/service qualifications; Third Schedule Form IV oath.",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/",
+        "https://cag.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Single constitutional authority heading IA&AD."
+    },
+    "selection_and_appointment": {
+      "citation": "Constitution Art. 148(1): appointed by President by warrant under hand and seal (on Union CoM advice; no statutory selection panel).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Executive appointment by warrant."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "CAG DPC Act, 1971 Sec. 4 (6 years or 65 years age); Constitution Art. 148(4) (strict total bar on any further office under GoI or any State Govt).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Tenure and age are statutory under 1971 Act, while post-retirement bar is constitutional under Art. 148(4)."
+    },
+    "removal_and_salary": {
+      "citation": "Constitution Art. 148(1) proviso (removal like SC Judge), Art. 148(3) (non-diminution), Art. 148(6) (ALL IA&AD expenses charged on CFI); CAG DPC Act, 1971 Sec. 3 (salary equal to SC Judge) & Sec. 4 proviso (resignation to President).",
+      "sources": [
+        "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Both CAG salary and entire IA&AD administrative expenses are charged on CFI."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Constitution Art. 149–151, 279(1); CAG DPC Act, 1971 Secs. 13–20; Companies Act, 2013 Secs. 139(5)/(7) & 143(5)–(7); Food Corporations Act, 1964 Sec. 34(2).",
+      "sources": [
+        "https://cag.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://www.constitutionofindia.net/articles/article-148-comptroller-and-auditor-general-of-india/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Removed FCI from non-CAG-audited corporations trap (FCI is directly audited by CAG under Sec. 34(2) of Food Corporations Act, 1964, unlike RBI/SBI/LIC which use external CA firms); added Sec. 14(2) prior President/Governor/Administrator approval nuance to core_functions and harmonized CGA twin cell."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Constituent Assembly (Art. 148–151); Arvind Gupta v. UoI (2013); Association of Unified Telecom Service Providers v. UoI (2014); CPIL v. UoI (2012).",
+      "sources": [
+        "https://indiankanoon.org/",
+        "https://cag.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "SC upheld CAG's compliance and performance audit powers over revenue-sharing telecom/PPP contracts."
+    }
+  },
+  "unresolved_flags": []
+}

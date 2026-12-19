@@ -1,0 +1,88 @@
+{
+  "id": "ccpa-consumer",
+  "order": 76,
+  "part": 4,
+  "name": "Central Consumer Protection Authority",
+  "acronym": "CCPA",
+  "layout_mode": "blueprint",
+  "anchor": {
+    "legal_status": "Statutory",
+    "basis": "The Consumer Protection Act, 2019 (Act No. 35 of 2019, assented 9 Aug 2019; Chapter III Secs. 10–27 established CCPA w.e.f. 24 July 2020), replacing the Consumer Protection Act, 1986 which lacked a central enforcement regulator.",
+    "key_amendments": "Consumer Protection Act, 2019 introduced CCPA as an executive-regulatory class-action watchdog alongside 3-tier Consumer Commissions. Under Sec. 18, CCPA notified: Guidelines for Prevention of Misleading Advertisements and Endorsements (June 2022), Guidelines for Prevention and Regulation of Dark Patterns (Nov 2023 — banning 13 deceptive UI/UX practices), and Guidelines for Prevention and Regulation of Greenwashing or Misleading Environmental Claims (Oct 2024).",
+    "nodal_ministry": "Ministry of Consumer Affairs, Food and Public Distribution (Department of Consumer Affairs)",
+    "established_year": "2020 (24 July 2020)",
+    "headquarters": "Krishi Bhawan / Pandit Deendayal Antyodaya Bhawan, New Delhi",
+    "essential_summary": "India's statutory class-action consumer protection regulator under the Consumer Protection Act, 2019—empowered to act suo motu, order nationwide recalls of unsafe goods, penalize misleading advertisements and celebrity endorsers, and police dark patterns and greenwashing."
+  },
+  "composition": {
+    "chairperson": "Chief Commissioner (Sec. 10(2)) — full-time executive head of the Authority.",
+    "members": "Chief Commissioner + 2 Commissioners (one representing goods and one representing services — Sec. 10(2) & CCPA Rules 2020). Dedicated Investigation Wing (Sec. 15) headed by a Director General (DG).",
+    "eligibility_rules": "Sec. 11 & CCPA (Qualification, Method of Recruitment, Procedure for Appointment, Term of Office, Resignation and Removal of Chief Commissioner and Commissioners) Rules, 2020: requires >=25 years' professional experience in consumer law/welfare, law, economics, business, commerce, public affairs, or administration. DG of Investigation Wing appointed by Central Govt (Sec. 15(2)).",
+    "internal_wings": "Investigation Wing (headed by Director General, assisted by Addl./Joint/Deputy/Asst. DGs — Sec. 15); District Collectors (empowered under Secs. 16–17 to inquire/investigate on CCPA reference or complaints); National Consumer Helpline integration."
+  },
+  "lifecycle": {
+    "appointing_authority": "Central Government (Department of Consumer Affairs) under Secs. 10–11.",
+    "selection_committee": "Selection Committee under CCPA Rules, 2020: chaired by a Member of NITI Aayog with two Secretaries to the Government of India (Departments of Consumer Affairs & Legal Affairs) — executive selection channel (unlike NCDRC, which is governed by Tribunals Reforms Act, 2026 [Act 17 of 2026]).",
+    "selection_short": "NITI Aayog Member (Chair) + 2 Central Secretaries (CCPA Rules 2020)",
+    "tenure": "5 years (CCPA Rules, 2020).",
+    "age_limit": "65 years (whichever earlier — CCPA Rules, 2020).",
+    "reappointment_and_post_retirement": "Eligible for reappointment subject to the 65-year upper age ceiling (CCPA Rules, 2020).",
+    "reappointment_short": "Eligible for reappointment (up to age 65)",
+    "resignation_to": "Central Government in writing (Sec. 11 & CCPA Rules, 2020).",
+    "removal_procedure": "Removed by Central Government under CCPA Rules, 2020 if adjudged insolvent, engaged in outside paid employment, convicted of moral turpitude, acquired prejudicial financial/other interest, abused position against public interest, or physically/mentally incapable.",
+    "removal_short": "Central Govt (CCPA Rules 2020: insolvency, conflict, abuse, incapacity)",
+    "funding_and_salary": "Central Government grants-in-aid (Sec. 25); salaries/allowances prescribed under CCPA Rules, 2020 (Sec. 11); accounts audited by CAG (Sec. 26) and laid before Parliament (Sec. 27)."
+  },
+  "mandate": {
+    "core_functions": [
+      {"label": "Class-Action Consumer Rights & Suo Motu Probes (Sec. 18)", "text": "Protects, promotes, and enforces rights of consumers as a CLASS (not individual monetary damages); initiates suo motu, complaint-based, or Central Govt-directed inquiries into unfair trade practices and consumer rights violations."},
+      {"label": "Recall of Unsafe Goods & Price Reimbursement (Sec. 20)", "text": "Orders recall of dangerous/hazardous/unsafe goods, withdrawal of hazardous services, reimbursement of prices to purchasers, and discontinuation of unfair trade practices."},
+      {"label": "Misleading Ads, Endorser Liability & Penalties (Sec. 21)", "text": "Issues directions to discontinue/modify false ads; fines manufacturers/endorsers up to ₹10 lakh (1st offence) and up to ₹50 lakh (subsequent); bars celebrity/influencer endorsers up to 1 yr (1st offence) and 3 yrs (subsequent). Endorsers have a due-diligence defence (Sec. 21(5))."},
+      {"label": "Dark Patterns (2023) & Greenwashing (2024) Enforcement", "text": "Notified Guidelines banning 13 Dark Patterns (2023 — False Urgency, Basket Sneaking, Confirm Shaming, Drip Pricing, Subscription Traps, Forced Action, etc.) and Greenwashing Guidelines (Oct 2024 — requiring verifiable evidence for 'eco-friendly'/'sustainable'/'carbon-neutral' claims); levied penalties on e-commerce/edtech platforms through 2025–2026."}
+    ],
+    "power_nature": "Statutory Regulatory & Class-Action Enforcement Authority (binding recall, cease-and-desist, and civil-penalty powers; prosecutorial sanction under Secs. 88–89).",
+    "special_powers": "Investigation Wing (DG) & District Collectors possess search, seizure, and document-production powers (Sec. 22); can file class-action complaints before District/State/National Consumer Commissions (Sec. 18(2)(b)) and intervene in proceedings.",
+    "jurisdiction_limits_and_exclusions": "Handles CLASS-WIDE consumer violations—individual consumers seeking personal compensation/damages must approach District/State/National Consumer Disputes Redressal Commissions (DCDRC/SCDRC/NCDRC, NOT CCPA!). Sectoral regulators (RBI, SEBI, TRAI, FSSAI, IRDAI) retain primary technical jurisdiction in their specialized domains, though CCPA acts on horizontal unfair trade practices/misleading ads.",
+    "reporting_chain": "Submits Annual Report and CAG-audited accounts to Central Government (Dept of Consumer Affairs), laid before both Houses of Parliament (Sec. 27).",
+    "appellate_pathway": "Any person aggrieved by a CCPA order under Sec. 20 (recall/discontinuation) or Sec. 21 (misleading ad penalty) may appeal to the National Consumer Disputes Redressal Commission (NCDRC) within 30 days of receipt (Sec. 24)."
+  },
+  "extra_tables": [
+    {
+      "title": "CCPA Guidelines & Consumer Act Enforcement Toolkit (2020–2026)",
+      "headers": ["Instrument / Provision", "Year / Section", "Key Prelims Detail"],
+      "rows": [
+        ["Misleading Ads & Endorsements", "2022 Guidelines + Sec. 21", "Fine <=₹10L (1st) / <=₹50L (subsequent); endorser ban 1 yr / 3 yrs; surrogates banned."],
+        ["Dark Patterns Guidelines", "Nov 2023 (under Sec. 18)", "Classifies 13 deceptive UI/UX tricks (Basket Sneaking, Drip Pricing, Confirm Shaming, etc.) as Unfair Trade Practice."],
+        ["Greenwashing Guidelines", "Oct 2024 (under Sec. 18)", "Bars vague 'green/eco-friendly/net-zero' claims without verifiable scientific proof & disclosures."],
+        ["Appeal Against CCPA Orders", "Sec. 24, CPA 2019", "Lies ONLY to NCDRC within 30 days (not to High Court or CCI/NCLAT first)."]
+      ]
+    }
+  ],
+  "genesis": {
+    "founding_committee": "Parliamentary Standing Committee on Food, Consumer Affairs & Public Distribution recommendations on Consumer Protection Bill, 2015/2018—identifying the absence of an investigative, suo-motu class-action regulator under the 1986 Act.",
+    "landmark_cases": [
+      {"label": "Dark Patterns & EdTech/E-Commerce Enforcement (2025–2026)", "text": "CCPA secured self-audit compliance declarations from 26 major e-commerce platforms (2025) and penalized digital/edtech platforms (2026) for Basket Sneaking, Confirm Shaming, and Forced Action."},
+      {"label": "Service Charge / Hotel & Coaching Misleading Ads Rulings (2022–2025)", "text": "CCPA cracked down on misleading UPSC/coaching success claims and mandatory restaurant service charges, establishing class-wide consumer-rights jurisprudence under Sec. 18."}
+    ]
+  },
+  "traps": {
+    "common_traps": [
+      {"label": "CCPA vs NCDRC Trap (Regulator vs Tribunal)", "text": "CCPA is an EXECUTIVE-REGULATORY class-action watchdog (cannot award individual compensation to a single buyer); NCDRC is the apex quasi-judicial CONSUMER TRIBUNAL—AND NCDRC hears appeals from CCPA orders within 30 days (Sec. 24)!"},
+      {"label": "1986 vs 2019 Act Origin Trap", "text": "CCPA did NOT exist under the Consumer Protection Act, 1986—it was newly created by the Consumer Protection Act, 2019 (est. 24 July 2020)."},
+      {"label": "Endorser Criminal vs Civil Trap", "text": "Under Sec. 21, CCPA imposes civil monetary fines (up to ₹10L/₹50L) and endorsement bans (1/3 yrs) on endorsers—NOT imprisonment (imprisonment under Sec. 89 applies only to manufacturers/service providers via criminal court prosecution, not endorsers!)."}
+    ],
+    "twin_comparison": {
+      "headers": ["Dimension", "CCPA (#76)", "NCDRC (CPA 2019)", "CCI (#66)"],
+      "rows": [
+        ["Nature", "Statutory Executive Regulator (est. 2020)", "Quasi-Judicial Apex Consumer Tribunal (est. 1988; Tribunals Reforms Act 2026 Sl. No. 14)", "Statutory Market Competition Regulator (2002 Act)"],
+        ["Nodal Ministry", "Consumer Affairs (MoCAF&PD)", "Consumer Affairs (MoCAF&PD)", "Corporate Affairs (MCA)"],
+        ["Mandate & Appeal", "Class action, recalls, dark patterns; appeals → NCDRC (30d)", "Individual/group consumer claims (>₹2 cr); appeals → SC", "Anti-competitive agreements/abuse; appeals → NCLAT (60d)"]
+      ]
+    }
+  },
+  "links": {
+    "state_counterparts": "No separate State CCPAs—District Collectors (Secs. 16–17) act as field investigative arms for CCPA, while State/District Consumer Commissions (SCDRC/DCDRC) adjudicate individual consumer disputes.",
+    "upsc_categories": ["Polity", "Economics", "Current Affairs"],
+    "linked_acts_and_missions": "Consumer Protection Act 2019; Dark Patterns Guidelines 2023; Greenwashing Guidelines 2024; E-Commerce Rules 2020; FSSAI (#72); BIS (#73); CCI (#66); RERA (#77)."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "uidai",
+  "order": 119,
+  "part": 6,
+  "overall_status": "VERIFIED",
+  "researched_by": "researcher-6a",
+  "verified_by": "verifier-6a",
+  "last_verified": "2026-11-25",
+  "claims": {
+    "legal_basis_and_amendments": {
+      "citation": "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (Act No. 18 of 2016, Sec. 11); Aadhaar and Other Laws (Amendment) Act, 2019 (Act No. 14 of 2019, w.e.f. 25 July 2019); Jan Vishwas (Amendment of Provisions) Act, 2023 (Act No. 18 of 2023, Schedule Sl. No. 42, w.e.f. 30 Nov 2023 substituting Sec. 41); DPDP Act, 2023; Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://uidai.gov.in/",
+        "https://www.indiacode.nic.in/",
+        "https://www.meity.gov.in/",
+        "https://egazette.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Act 18 of 2016, 2019 Amendment Act (w.e.f. 25 July 2019, incl. Sec. 25 UIDAI Fund), Jan Vishwas 2023 Sl. No. 42 amending Sec. 41 (₹1L individual / ₹10L company civil penalty), and added Act 17 of 2026 TDSAT governance reform."
+    },
+    "nodal_ministry_and_hq": {
+      "citation": "Ministry of Electronics and Information Technology (MeitY) (shifted from Planning Commission in Sept 2015); HQ New Delhi (with CIDR & 8 Regional Offices).",
+      "sources": [
+        "https://uidai.gov.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed MeitY nodal ministry and Bangla Sahib Road, New Delhi HQ."
+    },
+    "composition_and_eligibility": {
+      "citation": "Aadhaar Act, 2016 Sec. 12 (Chairperson [part-time or full-time] + 2 part-time Members + CEO as Member-Secretary), Sec. 13 (10 yrs experience), Sec. 18 (CEO >= Additional Secretary to GoI).",
+      "sources": [
+        "https://uidai.gov.in/",
+        "https://www.indiacode.nic.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified exact 4-member statutory composition and Sec. 18 CEO rank."
+    },
+    "selection_and_appointment": {
+      "citation": "Aadhaar Act, 2016 Secs. 12 & 18 — appointed by Central Government (ACC); no statutory LoP/CJI selection panel.",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://uidai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Confirmed Central Govt appointment."
+    },
+    "tenure_age_and_reappointment": {
+      "citation": "Aadhaar Act, 2016 Sec. 14(1) (3-year term, eligible for re-appointment, 65-year upper age cap) & Sec. 14(3)(a) (resignation via >=30 days written notice).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://uidai.gov.in/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 3-year tenure, 65-year age cap, reappointment eligibility, and 30-day resignation notice."
+    },
+    "removal_and_salary": {
+      "citation": "Aadhaar Act, 2016 Sec. 15(1) (removal on 5 grounds: insolvency, incapacity, moral turpitude, prejudicial interest, abuse of position); Secs. 24–26 (2019 Amend. substituted Sec. 25 creating dedicated UIDAI Fund for grants/fees/charges, replacing 2016 CFI credit rule; CAG audit u/s 26).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://indiankanoon.org/",
+        "https://uidai.gov.in/",
+        "https://prsindia.org/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Distinguished Sec. 15 (removal) from Sec. 18 (CEO appointment) and corrected inverted Sec. 25 claim: 2016 Act credited fees to CFI, whereas 2019 Amendment substituted Sec. 25 to establish dedicated UIDAI Fund."
+    },
+    "mandate_exclusions_and_appeals": {
+      "citation": "Aadhaar Act, 2016 Secs. 7, 9 (not proof of citizenship/domicile; UIDAI Circular 08/2023 & EPFO Jan 2024 on DoB), 23, 23A, 33 (HC Judge + Secretary-level Oversight Committee [Cabinet Sec, Law Sec, MeitY Sec], 3-month validity, core biometrics barred), 33A–33F (AO civil penalties up to ₹1 cr -> TDSAT u/s 33C within 45 days -> SC u/s 33E within 45 days), 40 (supersession); Tribunals Reforms Act, 2026 (Act 17 of 2026).",
+      "sources": [
+        "https://www.indiacode.nic.in/",
+        "https://uidai.gov.in/",
+        "https://prsindia.org/",
+        "https://www.pib.gov.in/"
+      ],
+      "status": "CORRECTED",
+      "notes": "Verified Sec. 9 citizenship exclusion, Dec 2023 UIDAI Circular No. 08 / Jan 2024 EPFO DoB clarification, Sec. 33 Oversight Committee & 3-month cap, Sec. 33C/33E 45-day appellate timelines, and Act 17 of 2026 TDSAT governance reform."
+    },
+    "genesis_and_landmark_cases": {
+      "citation": "Planning Commission Notification (28 Jan 2009); Justice K.S. Puttaswamy (Retd.) v. UoI (2017 9-Judge Privacy; 26 Sept 2018 5-Judge 4:1 Aadhaar validity & Sec. 57 struck down).",
+      "sources": [
+        "https://www.sci.gov.in/",
+        "https://indiankanoon.org/",
+        "https://prsindia.org/"
+      ],
+      "status": "VERIFIED",
+      "notes": "Verified 2017 vs 2018 Puttaswamy distinction and Money Bill 4:1 majority (referred to larger bench in Rojer Mathew 2019)."
+    }
+  },
+  "unresolved_flags": []
+}
